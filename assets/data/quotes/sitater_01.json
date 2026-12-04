@@ -1,0 +1,2009 @@
+{
+  "pack": "sitater_01",
+  "free": true,
+  "title": {
+    "nb": "Kjente ord",
+    "sv": "Kända ord",
+    "da": "Kendte ord",
+    "en": "Famous words"
+  },
+  "sources": [
+    {
+      "id": "snl_caesar",
+      "title": "Gaius Julius Caesar",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Gaius_Julius_Caesar",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "lacus_suetonius_julius",
+      "title": "Suetonius: The Life of Julius Caesar (Loeb, 1913)",
+      "publisher": "LacusCurtius, University of Chicago",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Julius*.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "lacus_plutark_caesar",
+      "title": "Plutarch: Life of Caesar (Loeb, 1919)",
+      "publisher": "LacusCurtius, University of Chicago",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Caesar*.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "lacus_plutark_pompeius",
+      "title": "Plutarch: Life of Pompey (Loeb, 1917)",
+      "publisher": "LacusCurtius, University of Chicago",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Pompey*.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "snl_sokrates",
+      "title": "Sokrates",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Sokrates",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "perseus_platon_apologien",
+      "title": "Plato, Apology 38a (overs. H. N. Fowler)",
+      "publisher": "Perseus Digital Library, Tufts University",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0170:text=Apol.:section=38a",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "snl_arkimedes",
+      "title": "Arkimedes",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Arkimedes",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "lacus_vitruvius_9",
+      "title": "Vitruvius: On Architecture, bok 9, innledning",
+      "publisher": "LacusCurtius, University of Chicago",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Vitruvius/9*.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "brit_cogito",
+      "title": "cogito, ergo sum",
+      "publisher": "Encyclopædia Britannica",
+      "url": "https://www.britannica.com/topic/cogito-ergo-sum",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "hsp_newton_hooke",
+      "title": "Isaac Newton letter to Robert Hooke, 1675",
+      "publisher": "Historical Society of Pennsylvania",
+      "url": "https://digitallibrary.hsp.org/Detail/objects/9792",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "lindahall_newton",
+      "title": "Scientist of the Day: Isaac Newton",
+      "publisher": "Linda Hall Library",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/isaac-newton-3/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "rmg_tilbury",
+      "title": "Queen Elizabeth I's speech to the troops at Tilbury",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/stories/royal-history/queen-elizabeth-speech-troops-tilbury",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "wwp_tilbury_cabala",
+      "title": "Elizabeth I: Tilbury-talen etter Cabala (London, 1654)",
+      "publisher": "Women Writers Project, Northeastern University",
+      "url": "https://wwo.wwp.northeastern.edu/WWO/xq/view/elizabeth.tilburycabala.xml",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "snl_galilei",
+      "title": "Galileo Galilei",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Galileo_Galilei",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "sciam_galilei",
+      "title": "Did Galileo Truly Say, 'And Yet It Moves'? A Modern Detective Story",
+      "publisher": "Scientific American",
+      "url": "https://www.scientificamerican.com/blog/observations/did-galileo-truly-say-and-yet-it-moves-a-modern-detective-story/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "folger_julius_caesar",
+      "title": "Shakespeare: Julius Caesar, akt 3, scene 1",
+      "publisher": "Folger Shakespeare Library",
+      "url": "https://www.folger.edu/explore/shakespeares-works/julius-caesar/read/3/1/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "snl_marie_antoinette",
+      "title": "Marie Antoinette",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Marie_Antoinette",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "wikisource_rousseau_confessions_6",
+      "title": "Rousseau: Les Confessions, livre VI",
+      "publisher": "Wikisource (fransk)",
+      "url": "https://fr.wikisource.org/wiki/Les_Confessions_(Rousseau)/Livre_VI",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "nara_declaration_transcript",
+      "title": "Declaration of Independence: A Transcription",
+      "publisher": "National Archives (USA)",
+      "url": "https://www.archives.gov/founding-docs/declaration-transcript",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "nara_declaration_history",
+      "title": "The Declaration of Independence: A History",
+      "publisher": "National Archives (USA)",
+      "url": "https://www.archives.gov/founding-docs/declaration-history",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "snl_jefferson",
+      "title": "Thomas Jefferson",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Thomas_Jefferson",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "loc_gettysburg",
+      "title": "The Gettysburg Address (utstilling)",
+      "publisher": "Library of Congress",
+      "url": "https://www.loc.gov/exhibits/gettysburg-address/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "loc_gettysburg_nicolay",
+      "title": "Transcription of the Nicolay Copy of the Gettysburg Address",
+      "publisher": "Library of Congress",
+      "url": "https://www.loc.gov/exhibits/gettysburg-address/ext/trans-nicolay-copy.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "nps_gettysburg",
+      "title": "Gettysburg Address (Bliss copy)",
+      "publisher": "National Park Service, Lincoln Memorial",
+      "url": "https://www.nps.gov/linc/learn/historyculture/gettysburgaddress.htm",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "hansard_1940_05_13",
+      "title": "His Majesty's Government, HC Deb 13 May 1940 vol 360",
+      "publisher": "UK Parliament, Hansard",
+      "url": "https://api.parliament.uk/historic-hansard/commons/1940/may/13/his-majestys-government-1",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "hansard_1940_08_20",
+      "title": "War Situation, HC Deb 20 August 1940",
+      "publisher": "UK Parliament, Hansard",
+      "url": "https://api.parliament.uk/historic-hansard/commons/1940/aug/20/war-situation",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "snl_churchill",
+      "title": "Winston Churchill",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Winston_Churchill",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "yale_avalon_fdr1",
+      "title": "First Inaugural Address of Franklin D. Roosevelt, March 4, 1933",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/20th_century/froos1.asp",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "snl_roosevelt",
+      "title": "Franklin D. Roosevelt",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Franklin_D._Roosevelt",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "aip_einstein_born",
+      "title": "Albert Einstein to Max Born",
+      "publisher": "Physics Today (American Institute of Physics)",
+      "url": "https://physicstoday.aip.org/letters/albert-einstein-to-max-born-1",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "wissde_einstein_spuk",
+      "title": "Einsteins Spuk",
+      "publisher": "wissenschaft.de / Bild der Wissenschaft",
+      "url": "https://www.wissenschaft.de/astronomie-physik/einsteins-spuk-2/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "bok_born_briefwechsel",
+      "title": "Albert Einstein – Hedwig und Max Born: Briefwechsel 1916–1955",
+      "author": "Max Born (red. og kommentar)",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "ushmm_chamberlain",
+      "title": "Chamberlain's \"Peace for Our Time\" Speech",
+      "publisher": "United States Holocaust Memorial Museum, Holocaust Encyclopedia",
+      "url": "https://encyclopedia.ushmm.org/content/en/timeline-event/holocaust/1933-1938/chamberlains-peace-for-our-time-speech",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "snl_munchenavtalen",
+      "title": "Münchenavtalen",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Münchenavtalen",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "qi_voltaire_defend",
+      "title": "I Disapprove of What You Say, But I Will Defend to the Death Your Right to Say It",
+      "publisher": "Quote Investigator",
+      "url": "https://quoteinvestigator.com/2015/06/01/defend-say/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "qi_insanity",
+      "title": "Insanity Is Doing the Same Thing Over and Over Again and Expecting Different Results",
+      "publisher": "Quote Investigator",
+      "url": "https://quoteinvestigator.com/2017/03/23/same/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "qi_ford_horses",
+      "title": "My Customers Would Have Asked For a Faster Horse",
+      "publisher": "Quote Investigator",
+      "url": "https://quoteinvestigator.com/2011/07/28/ford-faster-horse/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "berlin_kennedy_rede",
+      "title": "Speech by John F. Kennedy in front of Schöneberg Town Hall",
+      "publisher": "Land Berlin (berlin.de)",
+      "url": "https://www.berlin.de/en/history/john-f-kennedy-in-berlin/8481884-8667176-speach-john-f-kennedy-schoeneberg-town-h.en.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "cfr_kennedy_berliner",
+      "title": "John F. Kennedy's \"Ich Bin ein Berliner\" Speech",
+      "publisher": "Council on Foreign Relations",
+      "url": "https://www.cfr.org/blog/john-f-kennedys-ich-bin-ein-berliner-speech",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "snl_kennedy",
+      "title": "John F. Kennedy",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/John_F._Kennedy",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "ucsb_kennedy_inaugural",
+      "title": "Inaugural Address, January 20, 1961",
+      "publisher": "The American Presidency Project, UC Santa Barbara",
+      "url": "https://www.presidency.ucsb.edu/documents/inaugural-address-2",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "nasa_apollo11_step",
+      "title": "50 Years Ago: One Small Step, One Giant Leap",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/feature/50-years-ago-one-small-step-one-giant-leap",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "snl_armstrong",
+      "title": "Neil Armstrong",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Neil_Armstrong",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "esa_vostok1",
+      "title": "The flight of Vostok 1",
+      "publisher": "European Space Agency (ESA)",
+      "url": "https://esa.int/About_Us/ESA_history/50_years_of_humans_in_space/The_flight_of_Vostok_1",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "snl_gagarin",
+      "title": "Jurij Gagarin",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Jurij_Gagarin",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "reagan_brandenburg",
+      "title": "Remarks on East-West Relations at the Brandenburg Gate in West Berlin",
+      "publisher": "Ronald Reagan Presidential Library",
+      "url": "https://www.reaganlibrary.gov/archives/speech/remarks-east-west-relations-brandenburg-gate-west-berlin",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "snl_berlinmuren",
+      "title": "Berlinmuren",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Berlinmuren",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "stanford_king_dream",
+      "title": "I Have a Dream",
+      "publisher": "The Martin Luther King, Jr. Research and Education Institute, Stanford University",
+      "url": "https://kinginstitute.stanford.edu/i-have-dream",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "snl_king",
+      "title": "Martin Luther King",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Martin_Luther_King",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "nmf_prepared_to_die",
+      "title": "\"I am prepared to die\"",
+      "publisher": "Nelson Mandela Foundation",
+      "url": "https://www.nelsonmandela.org/news/entry/i-am-prepared-to-die",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "snl_mandela",
+      "title": "Nelson Mandela",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Nelson_Mandela",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "vo_brundtland_1992",
+      "title": "Det er typisk norsk å være god (nyttårstale 1. januar 1992, NRK)",
+      "publisher": "Virksomme ord, Universitetet i Bergen",
+      "url": "https://www.virksommeord.no/talar/det-er-typisk-norsk-a-vaere-god.pdf",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "snl_brundtland",
+      "title": "Gro Harlem Brundtland",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Gro_Harlem_Brundtland",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "kongehuset_hagefest_2016",
+      "title": "Hagefest i Slottsparken – velkomsttale",
+      "publisher": "Det norske kongehus",
+      "url": "https://www.kongehuset.no/taler-og-budskap/kong-harald-v/hagefest-i-slottsparken-velkomsttale",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "kongehuset_garden_party_2016",
+      "title": "Garden party in the Palace Park – welcoming speech",
+      "publisher": "The Royal House of Norway",
+      "url": "https://www.royalcourt.no/official-speeches/king-harald/garden-party-in-the-palace-park-welcoming-speech",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "snl_harald_v",
+      "title": "Harald 5",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Harald_5",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "qi_gandhi_change",
+      "title": "Be the Change You Wish To See in the World",
+      "publisher": "Quote Investigator",
+      "url": "https://quoteinvestigator.com/2017/10/23/be-change/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "nyt_falser_words_2011",
+      "title": "Falser Words Were Never Spoken (Brian Morton, 30. august 2011)",
+      "publisher": "The New York Times",
+      "url": "https://www.nytimes.com/2011/08/30/opinion/falser-words-were-never-spoken.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "vo_harald_hagefest_2016",
+      "title": "Kong Harald V: Tale på hagefesten 1. september 2016",
+      "publisher": "Virksomme ord (Universitetet i Bergen)",
+      "url": "https://www.virksommeord.no/talar/hva-er-norge.pdf",
+      "accessed": "2026-11-27"
+    }
+  ],
+  "extra_people": [
+    {
+      "name": "Fridtjof Nansen",
+      "lang": "nb",
+      "year": 1922,
+      "regions": [
+        "skandinavia"
+      ]
+    },
+    {
+      "name": "Roald Amundsen",
+      "lang": "nb",
+      "year": 1911,
+      "regions": [
+        "skandinavia"
+      ]
+    },
+    {
+      "name": "Kong Haakon VII",
+      "lang": "nb",
+      "year": 1940,
+      "regions": [
+        "skandinavia"
+      ]
+    },
+    {
+      "name": "Kong Olav V",
+      "lang": "nb",
+      "year": 1970,
+      "regions": [
+        "skandinavia"
+      ]
+    },
+    {
+      "name": "Einar Gerhardsen",
+      "lang": "nb",
+      "year": 1950,
+      "regions": [
+        "skandinavia"
+      ]
+    },
+    {
+      "name": "Erna Solberg",
+      "lang": "nb",
+      "year": 2015,
+      "regions": [
+        "skandinavia"
+      ]
+    },
+    {
+      "name": "Jens Stoltenberg",
+      "lang": "nb",
+      "year": 2011,
+      "regions": [
+        "skandinavia"
+      ]
+    },
+    {
+      "name": "Sigrid Undset",
+      "lang": "nb",
+      "year": 1928,
+      "regions": [
+        "skandinavia"
+      ]
+    },
+    {
+      "name": "Henrik Ibsen",
+      "lang": "nb",
+      "year": 1880,
+      "regions": [
+        "skandinavia"
+      ]
+    },
+    {
+      "name": "Olof Palme",
+      "lang": "sv",
+      "year": 1975,
+      "regions": [
+        "skandinavia"
+      ]
+    },
+    {
+      "name": "Dag Hammarskjöld",
+      "lang": "sv",
+      "year": 1958,
+      "regions": [
+        "skandinavia"
+      ]
+    },
+    {
+      "name": "Dronning Margrethe II",
+      "lang": "da",
+      "year": 2000,
+      "regions": [
+        "skandinavia"
+      ]
+    },
+    {
+      "name": "Margaret Thatcher",
+      "lang": "en",
+      "year": 1980,
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "name": "Dronning Victoria",
+      "lang": "en",
+      "year": 1870,
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "name": "Eleanor Roosevelt",
+      "lang": "en",
+      "year": 1945,
+      "regions": [
+        "amerika"
+      ]
+    },
+    {
+      "name": "Marie Curie",
+      "lang": "fr",
+      "year": 1911,
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "name": "Augustus",
+      "lang": "la",
+      "year": -27,
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "name": "Cicero",
+      "lang": "la",
+      "year": -63,
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "name": "Kleopatra",
+      "lang": "grc",
+      "year": -40,
+      "regions": [
+        "afrika",
+        "midtosten"
+      ]
+    },
+    {
+      "name": "Alexander den store",
+      "lang": "grc",
+      "year": -330,
+      "regions": [
+        "europa",
+        "asia",
+        "midtosten"
+      ]
+    },
+    {
+      "name": "Nikita Khrusjtsjov",
+      "lang": "ru",
+      "year": 1961,
+      "regions": [
+        "europa",
+        "asia"
+      ]
+    },
+    {
+      "name": "Valentina Teresjkova",
+      "lang": "ru",
+      "year": 1963,
+      "regions": [
+        "europa",
+        "asia"
+      ]
+    },
+    {
+      "name": "Desmond Tutu",
+      "lang": "en",
+      "year": 1984,
+      "regions": [
+        "afrika"
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "id": "sit_caesar_veni",
+      "kind": "ekte",
+      "person": "Julius Caesar",
+      "person_info": {
+        "nb": "romersk hærfører og statsmann",
+        "sv": "romersk fältherre och statsman",
+        "da": "romersk hærfører og statsmand",
+        "en": "Roman general and statesman"
+      },
+      "year": -47,
+      "regions": [
+        "europa",
+        "midtosten"
+      ],
+      "original": {
+        "lang": "la",
+        "text": "Veni, vidi, vici."
+      },
+      "translation": {
+        "nb": "Jeg kom, jeg så, jeg seiret.",
+        "sv": "Jag kom, jag såg, jag segrade.",
+        "da": "Jeg kom, jeg så, jeg sejrede.",
+        "en": "I came, I saw, I conquered."
+      },
+      "context": {
+        "nb": "Caesar slo kong Farnakes av Pontos ved Zela (i dagens Tyrkia) i 47 f.Kr. etter et svært kort felttog. Ifølge Plutark meldte han seieren til Roma med disse tre ordene i et brev. Suetonius forteller at ordene sto på et skilt i triumftoget hans.",
+        "sv": "Caesar besegrade kung Farnakes av Pontos vid Zela (i dagens Turkiet) år 47 f.Kr. efter ett mycket kort fälttåg. Enligt Plutarchos meddelade han segern till Rom med dessa tre ord i ett brev. Suetonius berättar att orden stod på en skylt i hans triumftåg.",
+        "da": "Cæsar slog kong Farnakes af Pontos ved Zela (i det nuværende Tyrkiet) i 47 f.Kr. efter et meget kort felttog. Ifølge Plutarch meldte han sejren til Rom med disse tre ord i et brev. Sueton fortæller, at ordene stod på et skilt i hans triumftog.",
+        "en": "Caesar defeated King Pharnaces of Pontus at Zela (in present-day Turkey) in 47 BC after a very short campaign. According to Plutarch, he reported the victory to Rome in a letter with these three words. Suetonius says they were displayed on a placard in his triumph."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Caesar vant et slag så fort at han bare trengte tre ord for å fortelle det hjemme i Roma: Jeg kom, jeg så, jeg seiret!",
+        "sv": "Caesar vann ett slag så snabbt att han bara behövde tre ord för att berätta det hemma i Rom: Jag kom, jag såg, jag segrade!",
+        "da": "Cæsar vandt et slag så hurtigt, at han kun skulle bruge tre ord for at fortælle det hjemme i Rom: Jeg kom, jeg så, jeg sejrede!",
+        "en": "Caesar won a battle so quickly that he needed only three words to tell Rome about it: I came, I saw, I conquered!"
+      },
+      "gap": {
+        "word": "vici",
+        "wrong": [
+          "vixi",
+          "vinci"
+        ]
+      },
+      "sources": [
+        "snl_caesar",
+        "lacus_plutark_caesar",
+        "lacus_suetonius_julius"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_caesar_alea",
+      "kind": "ekte",
+      "person": "Julius Caesar",
+      "person_info": {
+        "nb": "romersk hærfører og statsmann",
+        "sv": "romersk fältherre och statsman",
+        "da": "romersk hærfører og statsmand",
+        "en": "Roman general and statesman"
+      },
+      "year": -49,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "la",
+        "text": "Iacta alea est."
+      },
+      "translation": {
+        "nb": "Terningen er kastet.",
+        "sv": "Tärningen är kastad.",
+        "da": "Terningen er kastet.",
+        "en": "The die is cast."
+      },
+      "context": {
+        "nb": "I januar 49 f.Kr. førte Caesar hæren over elven Rubicon inn i Italia, i strid med loven. Det utløste borgerkrig. Suetonius gjengir ordene på latin (oftest sitert som «Alea iacta est»), mens Plutark skriver at Caesar sa dem på gresk.",
+        "sv": "I januari 49 f.Kr. förde Caesar sin armé över floden Rubicon in i Italien, i strid med lagen. Det utlöste inbördeskrig. Suetonius återger orden på latin (oftast citerade som ”Alea iacta est”), medan Plutarchos skriver att Caesar sa dem på grekiska.",
+        "da": "I januar 49 f.Kr. førte Cæsar sin hær over floden Rubicon ind i Italien, i strid med loven. Det udløste borgerkrig. Sueton gengiver ordene på latin (oftest citeret som »Alea iacta est«), mens Plutarch skriver, at Cæsar sagde dem på græsk.",
+        "en": "In January 49 BC, Caesar led his army across the river Rubicon into Italy, breaking the law. This started a civil war. Suetonius gives the words in Latin (usually quoted as \"Alea iacta est\"), while Plutarch writes that Caesar said them in Greek."
+      },
+      "gap": {
+        "word": "alea",
+        "wrong": [
+          "sors",
+          "fortuna"
+        ]
+      },
+      "sources": [
+        "snl_caesar",
+        "lacus_suetonius_julius",
+        "lacus_plutark_pompeius",
+        "lacus_plutark_caesar"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_sokrates_liv",
+      "kind": "ekte",
+      "person": "Sokrates",
+      "person_info": {
+        "nb": "gresk filosof",
+        "sv": "grekisk filosof",
+        "da": "græsk filosof",
+        "en": "Greek philosopher"
+      },
+      "year": -399,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "grc",
+        "text": "ὁ δὲ ἀνεξέταστος βίος οὐ βιωτὸς ἀνθρώπῳ"
+      },
+      "translation": {
+        "nb": "Et uransaket liv er ikke verdt å leve.",
+        "sv": "Ett liv utan prövning är inte värt att leva.",
+        "da": "Et uransaget liv er ikke værd at leve.",
+        "en": "The unexamined life is not worth living."
+      },
+      "context": {
+        "nb": "Sokrates ble stilt for retten i Athen i 399 f.Kr., anklaget for å ikke tro på byens guder og for å forderve ungdommen. Ordene står i Platons «Sokrates' forsvarstale». Sokrates ble dømt til døden og tømte giftbegeret.",
+        "sv": "Sokrates ställdes inför rätta i Aten år 399 f.Kr., anklagad för att inte tro på stadens gudar och för att fördärva ungdomen. Orden finns i Platons ”Sokrates försvarstal”. Sokrates dömdes till döden och tömde giftbägaren.",
+        "da": "Sokrates blev stillet for retten i Athen i 399 f.Kr., anklaget for ikke at tro på byens guder og for at fordærve ungdommen. Ordene står i Platons »Sokrates' forsvarstale«. Sokrates blev dømt til døden og tømte giftbægeret.",
+        "en": "Socrates was put on trial in Athens in 399 BC, accused of not believing in the city's gods and of corrupting the young. The words appear in Plato's \"Apology\", his account of Socrates' defence speech. Socrates was sentenced to death and drank hemlock."
+      },
+      "sources": [
+        "perseus_platon_apologien",
+        "snl_sokrates"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_arkimedes_heureka",
+      "kind": "ekte",
+      "person": "Arkimedes",
+      "person_info": {
+        "nb": "gresk matematiker og oppfinner",
+        "sv": "grekisk matematiker och uppfinnare",
+        "da": "græsk matematiker og opfinder",
+        "en": "Greek mathematician and inventor"
+      },
+      "year": -250,
+      "year_approx": true,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "grc",
+        "text": "Εὕρηκα!"
+      },
+      "translation": {
+        "nb": "Jeg har funnet det!",
+        "sv": "Jag har funnit det!",
+        "da": "Jeg har fundet det!",
+        "en": "I have found it!"
+      },
+      "context": {
+        "nb": "Kong Hieron av Syrakus ville vite om kronen hans var av rent gull. Da Arkimedes så vannet renne over da han steg ned i badet, skjønte han hvordan det kunne måles, og løp naken hjem og ropte «Heureka!». Historien er fortalt av Vitruvius, om lag 200 år senere.",
+        "sv": "Kung Hieron av Syrakusa ville veta om hans krona var av rent guld. När Arkimedes såg vattnet rinna över när han steg ner i badet, förstod han hur det kunde mätas, och sprang naken hem och ropade ”Heureka!”. Historien berättas av Vitruvius, omkring 200 år senare.",
+        "da": "Kong Hieron af Syrakus ville vide, om hans krone var af rent guld. Da Arkimedes så vandet løbe over, da han steg ned i badet, forstod han, hvordan det kunne måles, og løb nøgen hjem og råbte »Heureka!«. Historien er fortalt af Vitruvius, omkring 200 år senere.",
+        "en": "King Hiero of Syracuse wanted to know if his crown was pure gold. Seeing the water overflow as he got into a bath, Archimedes realised how to test it and ran home naked shouting \"Eureka!\". The story is told by Vitruvius, about 200 years later."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Arkimedes satt i badet da han fikk en lur idé. Han ble så glad at han løp naken hjem og ropte «Heureka!», som betyr «Jeg har funnet det!».",
+        "sv": "Arkimedes satt i badet när han fick en smart idé. Han blev så glad att han sprang naken hem och ropade ”Heureka!”, som betyder ”Jag har funnit det!”.",
+        "da": "Arkimedes sad i badet, da han fik en god idé. Han blev så glad, at han løb nøgen hjem og råbte »Heureka!«, som betyder »Jeg har fundet det!«.",
+        "en": "Archimedes was in the bath when he had a clever idea. He was so happy that he ran home naked shouting \"Eureka!\", which means \"I have found it!\"."
+      },
+      "sources": [
+        "lacus_vitruvius_9",
+        "snl_arkimedes"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_descartes_pense",
+      "kind": "ekte",
+      "person": "René Descartes",
+      "person_info": {
+        "nb": "fransk filosof og matematiker",
+        "sv": "fransk filosof och matematiker",
+        "da": "fransk filosof og matematiker",
+        "en": "French philosopher and mathematician"
+      },
+      "year": 1637,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "fr",
+        "text": "Je pense, donc je suis."
+      },
+      "translation": {
+        "nb": "Jeg tenker, altså er jeg.",
+        "sv": "Jag tänker, alltså är jag.",
+        "da": "Jeg tænker, altså er jeg.",
+        "en": "I think, therefore I am."
+      },
+      "context": {
+        "nb": "Descartes ville finne noe han kunne være helt sikker på, og tvilte på alt annet. At han tenker, kunne han ikke tvile på. Setningen står på fransk i «Discours de la méthode» fra 1637. Den latinske formen «Cogito, ergo sum» kom senere, i «Principia philosophiae» (1644).",
+        "sv": "Descartes ville hitta något han kunde vara helt säker på, och tvivlade på allt annat. Att han tänker kunde han inte tvivla på. Meningen står på franska i ”Discours de la méthode” från 1637. Den latinska formen ”Cogito, ergo sum” kom senare, i ”Principia philosophiae” (1644).",
+        "da": "Descartes ville finde noget, han kunne være helt sikker på, og tvivlede på alt andet. At han tænker, kunne han ikke tvivle på. Sætningen står på fransk i »Discours de la méthode« fra 1637. Den latinske form »Cogito, ergo sum« kom senere, i »Principia philosophiae« (1644).",
+        "en": "Descartes wanted to find something he could be completely certain of, and doubted everything else. That he was thinking, he could not doubt. The sentence appears in French in his \"Discourse on the Method\" (1637). The Latin \"Cogito, ergo sum\" came later, in \"Principles of Philosophy\" (1644)."
+      },
+      "gap": {
+        "word": "pense",
+        "wrong": [
+          "doute",
+          "rêve"
+        ]
+      },
+      "sources": [
+        "brit_cogito"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_newton_kjemper",
+      "kind": "ekte",
+      "person": "Isaac Newton",
+      "person_info": {
+        "nb": "engelsk fysiker og matematiker",
+        "sv": "engelsk fysiker och matematiker",
+        "da": "engelsk fysiker og matematiker",
+        "en": "English physicist and mathematician"
+      },
+      "year": 1676,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "If I have seen further it is by standing on the shoulders of Giants."
+      },
+      "translation": {
+        "nb": "Hvis jeg har sett lenger, er det fordi jeg står på skuldrene til kjemper.",
+        "sv": "Om jag har sett längre, är det genom att stå på jättars axlar.",
+        "da": "Hvis jeg har set længere, er det ved at stå på kæmpers skuldre."
+      },
+      "context": {
+        "nb": "Newton skrev dette i et brev til forskerkollegaen Robert Hooke, datert 5. februar 1675 etter engelsk kalender (1676 etter vår tidsregning). Han mente at han bygde på arbeidet til tidligere forskere. Bildet av dverger på kjempers skuldre var kjent alt i middelalderen.",
+        "sv": "Newton skrev detta i ett brev till forskarkollegan Robert Hooke, daterat 5 februari 1675 enligt engelsk kalender (1676 enligt vår tideräkning). Han menade att han byggde på tidigare forskares arbete. Bilden av dvärgar på jättars axlar var känd redan under medeltiden.",
+        "da": "Newton skrev dette i et brev til forskerkollegaen Robert Hooke, dateret 5. februar 1675 efter engelsk kalender (1676 efter vores tidsregning). Han mente, at han byggede på tidligere forskeres arbejde. Billedet af dværge på kæmpers skuldre var kendt allerede i middelalderen.",
+        "en": "Newton wrote this in a letter to his fellow scientist Robert Hooke, dated 5 February 1675 in the English calendar of the time (1676 by modern reckoning). He meant that he built on the work of earlier scientists. The image of dwarfs on giants' shoulders was already known in the Middle Ages."
+      },
+      "gap": {
+        "word": "Giants",
+        "wrong": [
+          "Kings",
+          "Ancients"
+        ]
+      },
+      "sources": [
+        "hsp_newton_hooke",
+        "lindahall_newton"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_elizabeth_tilbury",
+      "kind": "ekte",
+      "person": "Elizabeth I",
+      "person_info": {
+        "nb": "dronning av England 1558–1603",
+        "sv": "drottning av England 1558–1603",
+        "da": "dronning af England 1558–1603",
+        "en": "Queen of England 1558–1603"
+      },
+      "year": 1588,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "I know I have the body of a weak and feeble woman; but I have the heart and stomach of a king."
+      },
+      "translation": {
+        "nb": "Jeg vet at jeg har kroppen til en svak og skrøpelig kvinne, men jeg har hjertet og motet til en konge.",
+        "sv": "Jag vet att jag har en svag och bräcklig kvinnas kropp, men jag har en kungs hjärta och mod.",
+        "da": "Jeg ved, at jeg har en svag og skrøbelig kvindes krop, men jeg har en konges hjerte og mod."
+      },
+      "context": {
+        "nb": "I august 1588 truet den spanske armadaen England. Elizabeth talte til soldatene som ventet på invasjon ved Tilbury ved Themsen. Ordlyden kjenner vi fra et brev av presten Leonel Sharp, trykt i 1654. Historikere regner talen som i hovedsak ekte, men ordlyden er usikker.",
+        "sv": "I augusti 1588 hotade den spanska armadan England. Elizabeth talade till soldaterna som väntade på invasion vid Tilbury vid Themsen. Ordalydelsen känner vi från ett brev av prästen Leonel Sharp, tryckt 1654. Historiker ser talet som i huvudsak äkta, men ordalydelsen är osäker.",
+        "da": "I august 1588 truede den spanske armada England. Elizabeth talte til soldaterne, der ventede på invasion ved Tilbury ved Themsen. Ordlyden kender vi fra et brev af præsten Leonel Sharp, trykt i 1654. Historikere regner talen for i hovedsagen ægte, men ordlyden er usikker.",
+        "en": "In August 1588 the Spanish Armada threatened England. Elizabeth addressed the troops awaiting invasion at Tilbury on the Thames. The wording is known from a letter by the clergyman Leonel Sharp, printed in 1654. Historians mostly accept the speech, but the exact wording is uncertain."
+      },
+      "gap": {
+        "word": "stomach",
+        "wrong": [
+          "soul",
+          "courage"
+        ]
+      },
+      "sources": [
+        "rmg_tilbury",
+        "wwp_tilbury_cabala"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_galilei_muove",
+      "kind": "feiltilskrevet",
+      "person": "Galileo Galilei",
+      "person_info": {
+        "nb": "italiensk astronom og fysiker",
+        "sv": "italiensk astronom och fysiker",
+        "da": "italiensk astronom og fysiker",
+        "en": "Italian astronomer and physicist"
+      },
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "it",
+        "text": "Eppur si muove."
+      },
+      "translation": {
+        "nb": "Og likevel beveger den seg.",
+        "sv": "Och ändå rör den sig.",
+        "da": "Og dog bevæger den sig.",
+        "en": "And yet it moves."
+      },
+      "context": {
+        "nb": "I 1633 ble Galilei dømt av inkvisisjonen i Roma og måtte avsverge at jorden beveger seg rundt solen. Ifølge legenden mumlet han disse ordene etterpå.",
+        "sv": "År 1633 dömdes Galilei av inkvisitionen i Rom och måste avsvärja att jorden rör sig runt solen. Enligt legenden mumlade han dessa ord efteråt.",
+        "da": "I 1633 blev Galilei dømt af inkvisitionen i Rom og måtte afsværge, at Jorden bevæger sig rundt om Solen. Ifølge legenden mumlede han disse ord bagefter.",
+        "en": "In 1633 Galileo was condemned by the Inquisition in Rome and forced to renounce the idea that the Earth moves around the Sun. According to legend, he muttered these words afterwards."
+      },
+      "truth": {
+        "nb": "Ingen fra Galileis egen tid forteller om ordene. Det eldste sikre trykte sporet er Giuseppe Barettis bok «The Italian Library» (London, 1757), over hundre år etter rettssaken. Et maleri med ordene er påstått å være fra 1640-årene, men dateringen er omstridt.",
+        "sv": "Ingen från Galileis egen tid berättar om orden. Det äldsta säkra tryckta spåret är Giuseppe Barettis bok ”The Italian Library” (London, 1757), över hundra år efter rättegången. En målning med orden påstås vara från 1640-talet, men dateringen är omstridd.",
+        "da": "Ingen fra Galileis egen tid fortæller om ordene. Det ældste sikre trykte spor er Giuseppe Barettis bog »The Italian Library« (London, 1757), over hundrede år efter retssagen. Et maleri med ordene påstås at være fra 1640'erne, men dateringen er omstridt.",
+        "en": "No one from Galileo's own time reports the words. The earliest reliable printed trace is Giuseppe Baretti's book \"The Italian Library\" (London, 1757), more than a century after the trial. A painting with the words is claimed to date from the 1640s, but that dating is disputed."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Galilei måtte love at jorden står stille. Mange tror han hvisket «Og likevel beveger den seg!», men det ble først skrevet ned over hundre år senere.",
+        "sv": "Galilei tvingades lova att jorden står still. Många tror att han viskade ”Och ändå rör den sig!”, men det skrevs ner först över hundra år senare.",
+        "da": "Galilei måtte love, at Jorden står stille. Mange tror, han hviskede »Og dog bevæger den sig!«, men det blev først skrevet ned over hundrede år senere.",
+        "en": "Galileo had to promise that the Earth stands still. Many think he whispered \"And yet it moves!\", but this was first written down over a hundred years later."
+      },
+      "sources": [
+        "snl_galilei",
+        "sciam_galilei"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_caesar_brute",
+      "kind": "feiltilskrevet",
+      "person": "Julius Caesar",
+      "person_info": {
+        "nb": "romersk hærfører og statsmann",
+        "sv": "romersk fältherre och statsman",
+        "da": "romersk hærfører og statsmand",
+        "en": "Roman general and statesman"
+      },
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "la",
+        "text": "Et tu, Brute?"
+      },
+      "translation": {
+        "nb": "Også du, Brutus?",
+        "sv": "Även du, Brutus?",
+        "da": "Også du, Brutus?",
+        "en": "You too, Brutus?"
+      },
+      "context": {
+        "nb": "Caesar ble drept av en gruppe senatorer i Roma 15. mars 44 f.Kr. Blant dem var Marcus Brutus, som Caesar hadde vist stor gunst. Ordene skal ha vært Caesars siste.",
+        "sv": "Caesar mördades av en grupp senatorer i Rom den 15 mars 44 f.Kr. Bland dem fanns Marcus Brutus, som Caesar hade visat stor ynnest. Orden ska ha varit Caesars sista.",
+        "da": "Cæsar blev dræbt af en gruppe senatorer i Rom den 15. marts 44 f.Kr. Blandt dem var Marcus Brutus, som Cæsar havde vist stor gunst. Ordene skal have været Cæsars sidste.",
+        "en": "Caesar was killed by a group of senators in Rome on 15 March 44 BC. Among them was Marcus Brutus, whom Caesar had greatly favoured. The words are said to have been Caesar's last."
+      },
+      "truth": {
+        "nb": "Den latinske replikken er fra Shakespeares skuespill «Julius Caesar» (1599). Suetonius skriver at Caesar døde uten et ord, men nevner at «noen har skrevet» at han sa på gresk «Også du, barn?» til Brutus. Plutark sier bare at han dro togaen over hodet.",
+        "sv": "Den latinska repliken kommer från Shakespeares pjäs ”Julius Caesar” (1599). Suetonius skriver att Caesar dog utan ett ord, men nämner att ”några har skrivit” att han sa ”Även du, barn?” på grekiska till Brutus. Plutarchos säger bara att han drog togan över huvudet.",
+        "da": "Den latinske replik er fra Shakespeares skuespil »Julius Cæsar« (1599). Sueton skriver, at Cæsar døde uden et ord, men nævner, at »nogle har skrevet«, at han sagde »Også du, barn?« på græsk til Brutus. Plutarch siger kun, at han trak togaen over hovedet.",
+        "en": "The Latin line comes from Shakespeare's play \"Julius Caesar\" (1599). Suetonius says Caesar died without a word, but notes that \"some have written\" he said in Greek \"You too, child?\" to Brutus. Plutarch says only that he pulled his toga over his head."
+      },
+      "sources": [
+        "folger_julius_caesar",
+        "lacus_suetonius_julius",
+        "lacus_plutark_caesar"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_marie_antoinette_brioche",
+      "kind": "feiltilskrevet",
+      "person": "Marie Antoinette",
+      "person_info": {
+        "nb": "dronning av Frankrike 1774–1792",
+        "sv": "drottning av Frankrike 1774–1792",
+        "da": "dronning af Frankrig 1774–1792",
+        "en": "Queen of France 1774–1792"
+      },
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "fr",
+        "text": "Qu'ils mangent de la brioche."
+      },
+      "translation": {
+        "nb": "La dem spise brioche.",
+        "sv": "Låt dem äta brioche.",
+        "da": "Lad dem spise brioche.",
+        "en": "Let them eat brioche."
+      },
+      "context": {
+        "nb": "Marie Antoinette skal ha sagt dette da hun fikk høre at folket ikke hadde brød. Det brukes ofte som bevis på hvor lite kongefamilien forsto av fattigdommen før den franske revolusjonen. På norsk siteres det gjerne som «La dem spise kake».",
+        "sv": "Marie Antoinette ska ha sagt detta när hon fick höra att folket inte hade bröd. Det används ofta som bevis på hur lite kungafamiljen förstod av fattigdomen före franska revolutionen. På svenska citeras det ofta som ”Låt dem äta bakelser”.",
+        "da": "Marie Antoinette skal have sagt dette, da hun hørte, at folket ikke havde brød. Det bruges ofte som bevis på, hvor lidt kongefamilien forstod af fattigdommen før den franske revolution. På dansk citeres det ofte som »Lad dem spise kage«.",
+        "en": "Marie Antoinette is supposed to have said this on hearing that the people had no bread. It is often used to show how little the royal family understood the poverty before the French Revolution. In English it is usually quoted as \"Let them eat cake\"."
+      },
+      "truth": {
+        "nb": "Historien står i Rousseaus «Bekjennelser», bok 6, skrevet rundt 1765. Der er det en ikke navngitt «stor prinsesse» som svarer slik. Marie Antoinette var da et barn i Wien og kom først til Frankrike i 1770. Det finnes ingen bevis for at hun sa det.",
+        "sv": "Historien finns i Rousseaus ”Bekännelser”, bok 6, skriven omkring 1765. Där är det en icke namngiven ”stor prinsessa” som svarar så. Marie Antoinette var då ett barn i Wien och kom till Frankrike först 1770. Det finns inga bevis för att hon sa det.",
+        "da": "Historien står i Rousseaus »Bekendelser«, bog 6, skrevet omkring 1765. Der er det en unavngiven »stor prinsesse«, der svarer sådan. Marie Antoinette var dengang et barn i Wien og kom først til Frankrig i 1770. Der er intet bevis for, at hun sagde det.",
+        "en": "The story appears in Rousseau's \"Confessions\", Book 6, written around 1765. There an unnamed \"great princess\" gives the reply. Marie Antoinette was then a child in Vienna and only came to France in 1770. There is no evidence that she said it."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Mange tror dronningen sa dette om fattige folk uten brød. Men historien ble skrevet av en forfatter da hun bare var et lite barn.",
+        "sv": "Många tror att drottningen sa detta om fattiga människor utan bröd. Men historien skrevs av en författare när hon bara var ett litet barn.",
+        "da": "Mange tror, at dronningen sagde dette om fattige folk uden brød. Men historien blev skrevet af en forfatter, da hun kun var et lille barn.",
+        "en": "Many think the queen said this about poor people with no bread. But a writer wrote the story down when she was only a small child."
+      },
+      "sources": [
+        "wikisource_rousseau_confessions_6",
+        "snl_marie_antoinette"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_jefferson_equal",
+      "kind": "ekte",
+      "person": "Thomas Jefferson",
+      "person_info": {
+        "nb": "amerikansk statsmann, USAs 3. president",
+        "sv": "amerikansk statsman, USA:s 3:e president",
+        "da": "amerikansk statsmand, USA's 3. præsident",
+        "en": "American statesman, 3rd US president"
+      },
+      "year": 1776,
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "We hold these truths to be self-evident, that all men are created equal"
+      },
+      "translation": {
+        "nb": "Vi holder disse sannhetene for å være selvinnlysende, at alle mennesker er skapt like",
+        "sv": "Vi håller dessa sanningar för självklara, att alla människor är skapade jämlika",
+        "da": "Vi anser disse sandheder for selvindlysende, at alle mennesker er skabt lige"
+      },
+      "context": {
+        "nb": "Fra USAs uavhengighetserklæring, vedtatt av Kongressen 4. juli 1776. Thomas Jefferson skrev utkastet for en komité på fem, og Kongressen endret teksten før vedtaket. Erklæringen begrunnet hvorfor de 13 koloniene brøt med Storbritannia.",
+        "sv": "Från USA:s självständighetsförklaring, antagen av kongressen den 4 juli 1776. Thomas Jefferson skrev utkastet åt en kommitté på fem, och kongressen ändrade texten före beslutet. Förklaringen motiverade varför de 13 kolonierna bröt med Storbritannien.",
+        "da": "Fra USA's uafhængighedserklæring, vedtaget af Kongressen 4. juli 1776. Thomas Jefferson skrev udkastet for et udvalg på fem, og Kongressen ændrede teksten før vedtagelsen. Erklæringen begrundede, hvorfor de 13 kolonier brød med Storbritannien.",
+        "en": "From the US Declaration of Independence, adopted by Congress on 4 July 1776. Thomas Jefferson wrote the draft for a committee of five, and Congress revised the text before adopting it. The Declaration set out why the 13 colonies broke with Great Britain."
+      },
+      "gap": {
+        "word": "equal",
+        "wrong": [
+          "free",
+          "alike"
+        ]
+      },
+      "sources": [
+        "nara_declaration_transcript",
+        "nara_declaration_history",
+        "snl_jefferson"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_lincoln_people",
+      "kind": "ekte",
+      "person": "Abraham Lincoln",
+      "person_info": {
+        "nb": "USAs 16. president",
+        "sv": "USA:s 16:e president",
+        "da": "USA's 16. præsident",
+        "en": "16th president of the United States"
+      },
+      "year": 1863,
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "that government of the people, by the people, for the people, shall not perish from the earth."
+      },
+      "translation": {
+        "nb": "at styre av folket, ved folket, for folket, ikke skal forsvinne fra jorden.",
+        "sv": "att styre av folket, genom folket, för folket, inte ska försvinna från jorden.",
+        "da": "at styre af folket, ved folket, for folket, ikke skal forsvinde fra jorden."
+      },
+      "context": {
+        "nb": "Slutten på Gettysburg-talen 19. november 1863, da en soldatkirkegård ble innviet i Gettysburg under den amerikanske borgerkrigen. Lincoln holdt en kort tale etter hovedtaleren Edward Everett. Ordene er blitt et av de mest kjente uttrykkene for demokrati.",
+        "sv": "Slutet på Gettysburgtalet den 19 november 1863, när en soldatkyrkogård invigdes i Gettysburg under det amerikanska inbördeskriget. Lincoln höll ett kort tal efter huvudtalaren Edward Everett. Orden har blivit ett av de mest kända uttrycken för demokrati.",
+        "da": "Slutningen på Gettysburg-talen 19. november 1863, da en soldaterkirkegård blev indviet i Gettysburg under den amerikanske borgerkrig. Lincoln holdt en kort tale efter hovedtaleren Edward Everett. Ordene er blevet et af de mest kendte udtryk for demokrati.",
+        "en": "The close of the Gettysburg Address, 19 November 1863, at the dedication of a soldiers' cemetery at Gettysburg during the American Civil War. Lincoln gave a short speech after the main speaker, Edward Everett. The words became one of the best-known expressions of democracy."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Lincoln var president i USA under en krig mellom nord og sør. I en kort tale sa han at folket selv skal styre landet sitt.",
+        "sv": "Lincoln var president i USA under ett krig mellan nord och syd. I ett kort tal sa han att folket självt ska styra sitt land.",
+        "da": "Lincoln var præsident i USA under en krig mellem nord og syd. I en kort tale sagde han, at folket selv skal styre sit land.",
+        "en": "Lincoln was president of the USA during a war between North and South. In a short speech he said the people should govern their own country."
+      },
+      "gap": {
+        "word": "perish",
+        "wrong": [
+          "vanish",
+          "fall"
+        ]
+      },
+      "sources": [
+        "loc_gettysburg",
+        "loc_gettysburg_nicolay",
+        "nps_gettysburg"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_churchill_blood",
+      "kind": "ekte",
+      "person": "Winston Churchill",
+      "person_info": {
+        "nb": "britisk statsminister 1940–45 og 1951–55",
+        "sv": "brittisk premiärminister 1940–45 och 1951–55",
+        "da": "britisk premierminister 1940–45 og 1951–55",
+        "en": "British prime minister 1940–45 and 1951–55"
+      },
+      "year": 1940,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "I have nothing to offer but blood, toil, tears and sweat."
+      },
+      "translation": {
+        "nb": "Jeg har ikke noe annet å tilby enn blod, slit, tårer og svette.",
+        "sv": "Jag har inget annat att erbjuda än blod, möda, tårar och svett.",
+        "da": "Jeg har intet andet at tilbyde end blod, slid, tårer og sved."
+      },
+      "context": {
+        "nb": "Fra Churchills første tale som statsminister i Underhuset 13. mai 1940, tre dager etter at han tok over etter Neville Chamberlain. Tyskland hadde nettopp gått til angrep i vest, og Churchill ba Parlamentet støtte den nye samlingsregjeringen.",
+        "sv": "Från Churchills första tal som premiärminister i underhuset den 13 maj 1940, tre dagar efter att han tagit över efter Neville Chamberlain. Tyskland hade just gått till anfall i väst, och Churchill bad parlamentet stödja den nya samlingsregeringen.",
+        "da": "Fra Churchills første tale som premierminister i Underhuset 13. maj 1940, tre dage efter at han havde overtaget efter Neville Chamberlain. Tyskland var netop gået til angreb i vest, og Churchill bad Parlamentet støtte den nye samlingsregering.",
+        "en": "From Churchill's first speech as prime minister in the House of Commons on 13 May 1940, three days after he succeeded Neville Chamberlain. Germany had just launched its attack in the west, and Churchill asked Parliament to back his new coalition government."
+      },
+      "gap": {
+        "word": "toil",
+        "wrong": [
+          "pain",
+          "fire"
+        ]
+      },
+      "sources": [
+        "hansard_1940_05_13",
+        "snl_churchill"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_churchill_few",
+      "kind": "ekte",
+      "person": "Winston Churchill",
+      "person_info": {
+        "nb": "britisk statsminister 1940–45 og 1951–55",
+        "sv": "brittisk premiärminister 1940–45 och 1951–55",
+        "da": "britisk premierminister 1940–45 og 1951–55",
+        "en": "British prime minister 1940–45 and 1951–55"
+      },
+      "year": 1940,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "Never in the field of human conflict was so much owed by so many to so few."
+      },
+      "translation": {
+        "nb": "Aldri i menneskelige konflikters historie har så mange skyldt så få så mye.",
+        "sv": "Aldrig i mänskliga konflikters historia har så många haft så få att tacka för så mycket.",
+        "da": "Aldrig i menneskelige konflikters historie har så mange skyldt så få så meget."
+      },
+      "context": {
+        "nb": "Fra Churchills tale i Underhuset 20. august 1940, midt under slaget om Storbritannia. «De få» var jagerflygerne i Royal Air Force som forsvarte landet mot det tyske luftvåpenet. Flygerne kalles fortsatt «The Few».",
+        "sv": "Från Churchills tal i underhuset den 20 augusti 1940, mitt under slaget om Storbritannien. ”De få” var jaktpiloterna i Royal Air Force som försvarade landet mot det tyska flygvapnet. Piloterna kallas fortfarande ”The Few”.",
+        "da": "Fra Churchills tale i Underhuset 20. august 1940, midt under slaget om England. »De få« var jagerpiloterne i Royal Air Force, som forsvarede landet mod det tyske luftvåben. Piloterne kaldes stadig »The Few«.",
+        "en": "From Churchill's speech in the House of Commons on 20 August 1940, in the middle of the Battle of Britain. \"The few\" were the Royal Air Force fighter pilots defending the country against the German air force. They are still known as \"The Few\"."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Under andre verdenskrig kjempet noen få flygere mot tyske fly over Storbritannia. Churchill takket dem med disse ordene.",
+        "sv": "Under andra världskriget kämpade några få piloter mot tyska flygplan över Storbritannien. Churchill tackade dem med de här orden.",
+        "da": "Under anden verdenskrig kæmpede nogle få piloter mod tyske fly over Storbritannien. Churchill takkede dem med disse ord.",
+        "en": "During the Second World War a small group of pilots fought German planes over Britain. Churchill thanked them with these words."
+      },
+      "gap": {
+        "word": "few",
+        "wrong": [
+          "brave",
+          "young"
+        ]
+      },
+      "sources": [
+        "hansard_1940_08_20",
+        "snl_churchill"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_roosevelt_fear",
+      "kind": "ekte",
+      "person": "Franklin D. Roosevelt",
+      "person_info": {
+        "nb": "USAs 32. president (1933–1945)",
+        "sv": "USA:s 32:a president (1933–1945)",
+        "da": "USA's 32. præsident (1933–1945)",
+        "en": "32nd US president (1933–1945)"
+      },
+      "year": 1933,
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "the only thing we have to fear is fear itself"
+      },
+      "translation": {
+        "nb": "det eneste vi har å frykte, er frykten selv",
+        "sv": "det enda vi har att frukta är fruktan själv",
+        "da": "det eneste, vi har at frygte, er frygten selv"
+      },
+      "context": {
+        "nb": "Fra Roosevelts første innsettelsestale 4. mars 1933, midt i den store depresjonen. Bankene var i krise og arbeidsløsheten var svært høy. Han ville gi folk mot og lovet rask handling mot krisen.",
+        "sv": "Från Roosevelts första installationstal den 4 mars 1933, mitt under den stora depressionen. Bankerna var i kris och arbetslösheten var mycket hög. Han ville ge folk mod och lovade snabba åtgärder mot krisen.",
+        "da": "Fra Roosevelts første indsættelsestale 4. marts 1933, midt i den store depression. Bankerne var i krise, og arbejdsløsheden var meget høj. Han ville give folk mod og lovede hurtig handling mod krisen.",
+        "en": "From Roosevelt's first inaugural address on 4 March 1933, in the depths of the Great Depression. The banks were in crisis and unemployment was very high. He wanted to give people courage and promised swift action against the crisis."
+      },
+      "gap": {
+        "word": "only",
+        "wrong": [
+          "first",
+          "real"
+        ]
+      },
+      "sources": [
+        "yale_avalon_fdr1",
+        "snl_roosevelt"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_einstein_dice",
+      "kind": "ekte",
+      "person": "Albert Einstein",
+      "person_info": {
+        "nb": "tyskfødt fysiker, kjent for relativitetsteorien",
+        "sv": "tyskfödd fysiker, känd för relativitetsteorin",
+        "da": "tyskfødt fysiker, kendt for relativitetsteorien",
+        "en": "German-born physicist, known for relativity"
+      },
+      "year": 1926,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "de",
+        "text": "Die Theorie liefert viel, aber dem Geheimnis des Alten bringt sie uns kaum näher. Jedenfalls bin ich überzeugt, daß der nicht würfelt."
+      },
+      "translation": {
+        "nb": "Teorien gir mye, men den bringer oss knapt nærmere den Gamles hemmelighet. Jeg er i alle fall overbevist om at han ikke kaster terning.",
+        "sv": "Teorin ger mycket, men den för oss knappast närmare den Gamles hemlighet. Jag är i alla fall övertygad om att han inte kastar tärning.",
+        "da": "Teorien giver meget, men den bringer os næppe nærmere den Gamles hemmelighed. Jeg er i hvert fald overbevist om, at han ikke kaster terninger.",
+        "en": "The theory yields a lot, but it hardly brings us closer to the secret of the Old One. In any case I am convinced that He does not throw dice."
+      },
+      "context": {
+        "nb": "Fra et brev til fysikeren Max Born 4. desember 1926. Born tolket kvantemekanikken som et spørsmål om sannsynlighet, men Einstein mente naturen må følge faste lover. «Den Gamle» var hans bilde på naturens lover. Ordene gjengis ofte som «Gud kaster ikke terning».",
+        "sv": "Från ett brev till fysikern Max Born den 4 december 1926. Born tolkade kvantmekaniken som en fråga om sannolikhet, men Einstein menade att naturen måste följa fasta lagar. ”Den Gamle” var hans bild för naturlagarna. Orden återges ofta som ”Gud kastar inte tärning”.",
+        "da": "Fra et brev til fysikeren Max Born 4. december 1926. Born tolkede kvantemekanikken som et spørgsmål om sandsynlighed, men Einstein mente, at naturen må følge faste love. »Den Gamle« var hans billede på naturens love. Ordene gengives ofte som »Gud kaster ikke terninger«.",
+        "en": "From a letter to the physicist Max Born on 4 December 1926. Born read quantum mechanics in terms of probability, but Einstein believed nature must follow fixed laws. \"The Old One\" was his image for the laws of nature. The words are often rendered as \"God does not play dice\"."
+      },
+      "gap": {
+        "word": "würfelt",
+        "wrong": [
+          "spielt",
+          "zaubert"
+        ]
+      },
+      "sources": [
+        "aip_einstein_born",
+        "wissde_einstein_spuk",
+        "bok_born_briefwechsel"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_chamberlain_peace",
+      "kind": "ekte",
+      "person": "Neville Chamberlain",
+      "person_info": {
+        "nb": "britisk statsminister 1937–1940",
+        "sv": "brittisk premiärminister 1937–1940",
+        "da": "britisk premierminister 1937–1940",
+        "en": "British prime minister 1937–1940"
+      },
+      "year": 1938,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "I believe it is peace for our time."
+      },
+      "translation": {
+        "nb": "Jeg tror det er fred for vår tid.",
+        "sv": "Jag tror att det är fred för vår tid.",
+        "da": "Jeg tror, det er fred for vor tid."
+      },
+      "context": {
+        "nb": "Sagt utenfor Downing Street 10 i London 30. september 1938, etter at Chamberlain hadde undertegnet Münchenavtalen med Hitler. Tsjekkoslovakia måtte gi fra seg Sudetenland. I mars 1939 okkuperte Tyskland resten av de tsjekkiske landene, og i september brøt krigen ut.",
+        "sv": "Sagt utanför Downing Street 10 i London den 30 september 1938, efter att Chamberlain undertecknat Münchenöverenskommelsen med Hitler. Tjeckoslovakien måste avstå Sudetenland. I mars 1939 ockuperade Tyskland resten av de tjeckiska länderna, och i september bröt kriget ut.",
+        "da": "Sagt uden for Downing Street 10 i London 30. september 1938, efter at Chamberlain havde underskrevet Münchenaftalen med Hitler. Tjekkoslovakiet måtte afstå Sudeterlandet. I marts 1939 besatte Tyskland resten af de tjekkiske lande, og i september brød krigen ud.",
+        "en": "Said outside 10 Downing Street in London on 30 September 1938, after Chamberlain had signed the Munich Agreement with Hitler. Czechoslovakia had to give up the Sudetenland. In March 1939 Germany occupied the rest of the Czech lands, and in September war broke out."
+      },
+      "gap": {
+        "word": "peace",
+        "wrong": [
+          "victory",
+          "safety"
+        ]
+      },
+      "sources": [
+        "ushmm_chamberlain",
+        "snl_munchenavtalen"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_voltaire_defend",
+      "kind": "feiltilskrevet",
+      "person": "Voltaire",
+      "person_info": {
+        "nb": "fransk forfatter og filosof (1694–1778)",
+        "sv": "fransk författare och filosof (1694–1778)",
+        "da": "fransk forfatter og filosof (1694–1778)",
+        "en": "French writer and philosopher (1694–1778)"
+      },
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "I disapprove of what you say, but I will defend to the death your right to say it."
+      },
+      "translation": {
+        "nb": "Jeg er uenig i det du sier, men jeg vil til døden forsvare din rett til å si det.",
+        "sv": "Jag ogillar det du säger, men jag kommer att till döden försvara din rätt att säga det.",
+        "da": "Jeg er uenig i det, du siger, men jeg vil til døden forsvare din ret til at sige det."
+      },
+      "context": {
+        "nb": "Sitatet brukes ofte som motto for ytringsfrihet og tilskrives nesten alltid den franske opplysningsfilosofen Voltaire.",
+        "sv": "Citatet används ofta som motto för yttrandefrihet och tillskrivs nästan alltid den franske upplysningsfilosofen Voltaire.",
+        "da": "Citatet bruges ofte som motto for ytringsfrihed og tilskrives næsten altid den franske oplysningsfilosof Voltaire.",
+        "en": "The line is often used as a motto for free speech and is almost always attributed to the French Enlightenment philosopher Voltaire."
+      },
+      "truth": {
+        "nb": "Ordene ble skrevet av britiske Evelyn Beatrice Hall i boka «The Friends of Voltaire» (1906) under pseudonymet S. G. Tallentyre. Hun beskrev Voltaires holdning da en bok av Helvétius ble brent. I 1939 skrev hun at formuleringen var hennes egen.",
+        "sv": "Orden skrevs av britten Evelyn Beatrice Hall i boken ”The Friends of Voltaire” (1906) under pseudonymen S. G. Tallentyre. Hon beskrev Voltaires hållning när en bok av Helvétius brändes. År 1939 skrev hon att formuleringen var hennes egen.",
+        "da": "Ordene blev skrevet af briten Evelyn Beatrice Hall i bogen »The Friends of Voltaire« (1906) under pseudonymet S. G. Tallentyre. Hun beskrev Voltaires holdning, da en bog af Helvétius blev brændt. I 1939 skrev hun, at formuleringen var hendes egen.",
+        "en": "The words were written by the British author Evelyn Beatrice Hall in \"The Friends of Voltaire\" (1906), under the pen name S. G. Tallentyre. She was describing Voltaire's attitude when a book by Helvétius was burned. In 1939 she wrote that the phrasing was her own."
+      },
+      "sources": [
+        "qi_voltaire_defend"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_einstein_insanity",
+      "kind": "feiltilskrevet",
+      "person": "Albert Einstein",
+      "person_info": {
+        "nb": "tyskfødt fysiker, kjent for relativitetsteorien",
+        "sv": "tyskfödd fysiker, känd för relativitetsteorin",
+        "da": "tyskfødt fysiker, kendt for relativitetsteorien",
+        "en": "German-born physicist, known for relativity"
+      },
+      "regions": [
+        "europa",
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "Insanity is doing the same thing over and over again and expecting different results."
+      },
+      "translation": {
+        "nb": "Galskap er å gjøre det samme om og om igjen og vente et annet resultat.",
+        "sv": "Galenskap är att göra samma sak om och om igen och förvänta sig ett annat resultat.",
+        "da": "Galskab er at gøre det samme igen og igen og forvente et andet resultat."
+      },
+      "context": {
+        "nb": "Et populært ordtak om å lære av feil. Det deles ofte på nett og i foredrag med Albert Einsteins navn under.",
+        "sv": "Ett populärt talesätt om att lära av misstag. Det delas ofta på nätet och i föredrag med Albert Einsteins namn under.",
+        "da": "Et populært ordsprog om at lære af sine fejl. Det deles ofte på nettet og i foredrag med Albert Einsteins navn under.",
+        "en": "A popular saying about learning from mistakes. It is often shared online and in talks with Albert Einstein's name attached."
+      },
+      "truth": {
+        "nb": "Det eldste kjente sporet er fra 1981: en avis i Knoxville (USA) siterte en deltaker på et Al-Anon-møte, og et hefte fra Anonyme Narkomane brukte nesten samme ord. Ordtaket kommer trolig fra tolvtrinnsgrupper. Det ble knyttet til Einstein rundt 1990, lenge etter hans død i 1955.",
+        "sv": "Det äldsta kända spåret är från 1981: en tidning i Knoxville (USA) citerade en deltagare på ett Al-Anon-möte, och en broschyr från Anonyma Narkomaner använde nästan samma ord. Talesättet kommer troligen från tolvstegsgrupper. Det kopplades till Einstein runt 1990, långt efter hans död 1955.",
+        "da": "Det ældste kendte spor er fra 1981: en avis i Knoxville (USA) citerede en deltager på et Al-Anon-møde, og en pjece fra Anonyme Narkomaner brugte næsten de samme ord. Ordsproget stammer formentlig fra tolvtrinsgrupper. Det blev knyttet til Einstein omkring 1990, længe efter hans død i 1955.",
+        "en": "The earliest known trace is from 1981: a Knoxville (USA) newspaper quoted someone at an Al-Anon meeting, and a Narcotics Anonymous pamphlet used almost the same words. The saying probably comes from twelve-step groups. It was linked to Einstein around 1990, long after his death in 1955."
+      },
+      "sources": [
+        "qi_insanity"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_ford_horses",
+      "kind": "feiltilskrevet",
+      "person": "Henry Ford",
+      "person_info": {
+        "nb": "amerikansk bilprodusent (1863–1947)",
+        "sv": "amerikansk biltillverkare (1863–1947)",
+        "da": "amerikansk bilfabrikant (1863–1947)",
+        "en": "American car maker (1863–1947)"
+      },
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "If I had asked people what they wanted, they would have said faster horses."
+      },
+      "translation": {
+        "nb": "Hvis jeg hadde spurt folk hva de ville ha, ville de ha sagt raskere hester.",
+        "sv": "Om jag hade frågat folk vad de ville ha, skulle de ha sagt snabbare hästar.",
+        "da": "Hvis jeg havde spurgt folk, hvad de ville have, ville de have sagt hurtigere heste."
+      },
+      "context": {
+        "nb": "Sitatet brukes ofte om nyskaping: at folk ikke alltid vet hva de vil ha før de ser det. Det tilskrives Henry Ford, som gjorde bilen til allemannseie med Model T.",
+        "sv": "Citatet används ofta om innovation: att folk inte alltid vet vad de vill ha förrän de ser det. Det tillskrivs Henry Ford, som gjorde bilen till var mans egendom med Model T.",
+        "da": "Citatet bruges ofte om innovation: at folk ikke altid ved, hvad de vil have, før de ser det. Det tilskrives Henry Ford, som gjorde bilen til hvermandseje med Model T.",
+        "en": "The line is often used about innovation: people do not always know what they want until they see it. It is attributed to Henry Ford, who made the car affordable to ordinary people with the Model T."
+      },
+      "truth": {
+        "nb": "Quote Investigator har ikke funnet bevis for at Ford sa dette. Det eldste sporet er fra 1999, da en skipsdesigner spekulerte i hva Fords kunder ville ha sagt. Den første direkte tilskrivelsen er et leserbrev fra 2001. Ford døde i 1947.",
+        "sv": "Quote Investigator har inte hittat belägg för att Ford sa detta. Det äldsta spåret är från 1999, då en fartygsdesigner spekulerade i vad Fords kunder skulle ha sagt. Den första direkta tillskrivningen är ett läsarbrev från 2001. Ford dog 1947.",
+        "da": "Quote Investigator har ikke fundet belæg for, at Ford sagde dette. Det ældste spor er fra 1999, da en skibsdesigner spekulerede i, hvad Fords kunder ville have sagt. Den første direkte tilskrivning er et læserbrev fra 2001. Ford døde i 1947.",
+        "en": "Quote Investigator has found no evidence that Ford said this. The earliest trace is from 1999, when a ship designer speculated about what Ford's customers would have said. The first direct attribution is a letter to a magazine in 2001. Ford died in 1947."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Mange tror bilmannen Henry Ford sa dette. Men ingen har funnet det i noe han skrev eller sa. Sitatet dukket opp over 50 år etter at han døde.",
+        "sv": "Många tror att bilmannen Henry Ford sa detta. Men ingen har hittat det i något han skrev eller sa. Citatet dök upp över 50 år efter hans död.",
+        "da": "Mange tror, at bilmanden Henry Ford sagde dette. Men ingen har fundet det i noget, han skrev eller sagde. Citatet dukkede op over 50 år efter hans død.",
+        "en": "Many people think car maker Henry Ford said this. But no one has found it in anything he wrote or said. The quote appeared over 50 years after he died."
+      },
+      "sources": [
+        "qi_ford_horses"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_kennedy_berliner",
+      "kind": "ekte",
+      "person": "John F. Kennedy",
+      "person_info": {
+        "nb": "USAs 35. president",
+        "sv": "USA:s 35:e president",
+        "da": "USA's 35. præsident",
+        "en": "35th president of the United States"
+      },
+      "year": 1963,
+      "regions": [
+        "europa",
+        "amerika"
+      ],
+      "original": {
+        "lang": "de",
+        "text": "Ich bin ein Berliner."
+      },
+      "translation": {
+        "nb": "Jeg er en berliner.",
+        "sv": "Jag är en berlinare.",
+        "da": "Jeg er en berliner.",
+        "en": "I am a Berliner."
+      },
+      "context": {
+        "nb": "Kennedy talte foran rådhuset i Schöneberg i Vest-Berlin 26. juni 1963, to år etter at muren ble bygd, til flere hundre tusen mennesker. Han ville vise at USA sto ved byen. Historien om at han kalte seg en smultring, er en myte: berlinerne forsto ham helt riktig.",
+        "sv": "Kennedy talade framför rådhuset i Schöneberg i Västberlin den 26 juni 1963, två år efter att muren byggts, inför flera hundra tusen människor. Han ville visa att USA stod bakom staden. Historien om att han kallade sig en munk är en myt: berlinarna förstod honom helt rätt.",
+        "da": "Kennedy talte foran rådhuset i Schöneberg i Vestberlin 26. juni 1963, to år efter at muren blev bygget, for flere hundrede tusinde mennesker. Han ville vise, at USA stod ved byen. Historien om, at han kaldte sig en berlinerbolle, er en myte: berlinerne forstod ham fuldt ud.",
+        "en": "Kennedy spoke outside Schöneberg Town Hall in West Berlin on 26 June 1963, two years after the Wall was built, to several hundred thousand people. He wanted to show that the US stood by the city. The story that he called himself a doughnut is a myth: Berliners understood him perfectly."
+      },
+      "gap": {
+        "word": "Berliner",
+        "wrong": [
+          "Amerikaner",
+          "Deutscher"
+        ]
+      },
+      "sources": [
+        "berlin_kennedy_rede",
+        "cfr_kennedy_berliner",
+        "snl_kennedy"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_kennedy_ask",
+      "kind": "ekte",
+      "person": "John F. Kennedy",
+      "person_info": {
+        "nb": "USAs 35. president",
+        "sv": "USA:s 35:e president",
+        "da": "USA's 35. præsident",
+        "en": "35th president of the United States"
+      },
+      "year": 1961,
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "And so, my fellow Americans: ask not what your country can do for you — ask what you can do for your country."
+      },
+      "translation": {
+        "nb": "Så, mine landsmenn: spør ikke hva landet ditt kan gjøre for deg – spør hva du kan gjøre for landet ditt.",
+        "sv": "Och så, mina landsmän: fråga inte vad ert land kan göra för er – fråga vad ni kan göra för ert land.",
+        "da": "Og så, mine landsmænd: spørg ikke, hvad jeres land kan gøre for jer – spørg, hvad I kan gøre for jeres land."
+      },
+      "context": {
+        "nb": "Fra Kennedys innsettelsestale i Washington 20. januar 1961, da han ble USAs president, 43 år gammel. Talen var kort, og han ba amerikanerne om å bidra selv, midt i den kalde krigen. Linjen ble en av de mest siterte i amerikansk politikk.",
+        "sv": "Från Kennedys installationstal i Washington den 20 januari 1961, när han blev USA:s president, 43 år gammal. Talet var kort, och han bad amerikanerna att själva bidra, mitt under kalla kriget. Raden blev en av de mest citerade i amerikansk politik.",
+        "da": "Fra Kennedys indsættelsestale i Washington 20. januar 1961, da han blev USA's præsident, 43 år gammel. Talen var kort, og han bad amerikanerne om selv at bidrage midt i den kolde krig. Linjen blev en af de mest citerede i amerikansk politik.",
+        "en": "From Kennedy's inaugural address in Washington on 20 January 1961, when he became US president at 43. The speech was short, and he asked Americans to contribute themselves, in the middle of the Cold War. The line became one of the most quoted in American politics."
+      },
+      "gap": {
+        "word": "Americans",
+        "wrong": [
+          "citizens",
+          "countrymen"
+        ]
+      },
+      "sources": [
+        "ucsb_kennedy_inaugural",
+        "snl_kennedy"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_armstrong_step",
+      "kind": "ekte",
+      "person": "Neil Armstrong",
+      "person_info": {
+        "nb": "amerikansk astronaut, først på månen",
+        "sv": "amerikansk astronaut, först på månen",
+        "da": "amerikansk astronaut, først på Månen",
+        "en": "American astronaut, first on the Moon"
+      },
+      "year": 1969,
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "That's one small step for [a] man, one giant leap for mankind."
+      },
+      "translation": {
+        "nb": "Det er et lite steg for et menneske, et kjempesprang for menneskeheten.",
+        "sv": "Det är ett litet steg för en människa, ett jättekliv för mänskligheten.",
+        "da": "Det er et lille skridt for et menneske, et kæmpe spring for menneskeheden."
+      },
+      "context": {
+        "nb": "Armstrong sa dette da han som første menneske satte foten på månen med Apollo 11, 20. juli 1969 amerikansk tid (21. juli, 03.56 norsk tid). Han sa selv at han sa «a man», men ordet «a» høres ikke på opptaket. Derfor skrives det ofte i klammer.",
+        "sv": "Armstrong sa detta när han som första människa satte foten på månen med Apollo 11, den 20 juli 1969 amerikansk tid (21 juli svensk tid). Han sa själv att han sa ”a man”, men ordet ”a” hörs inte på inspelningen. Därför skrivs det ofta inom hakparentes.",
+        "da": "Armstrong sagde dette, da han som det første menneske satte foden på Månen med Apollo 11, 20. juli 1969 amerikansk tid (21. juli dansk tid). Han sagde selv, at han sagde »a man«, men ordet »a« høres ikke på optagelsen. Derfor skrives det ofte i klammer.",
+        "en": "Armstrong said this as he became the first person to set foot on the Moon with Apollo 11, on 20 July 1969 US time (21 July UTC). He said he spoke the words \"a man\", but the \"a\" cannot be heard on the recording, so it is often written in brackets."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Neil Armstrong sa dette da han ble det første mennesket som gikk på månen, i 1969. Millioner så det på TV.",
+        "sv": "Neil Armstrong sa detta när han blev den första människan som gick på månen, år 1969. Miljoner såg det på tv.",
+        "da": "Neil Armstrong sagde dette, da han blev det første menneske, der gik på Månen, i 1969. Millioner så det i fjernsynet.",
+        "en": "Neil Armstrong said this when he became the first person to walk on the Moon, in 1969. Millions watched on TV."
+      },
+      "gap": {
+        "word": "leap",
+        "wrong": [
+          "jump",
+          "stride"
+        ]
+      },
+      "sources": [
+        "nasa_apollo11_step",
+        "snl_armstrong"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_gagarin_pojekhali",
+      "kind": "ekte",
+      "person": "Jurij Gagarin",
+      "person_info": {
+        "nb": "sovjetisk kosmonaut, første menneske i rommet",
+        "sv": "sovjetisk kosmonaut, första människan i rymden",
+        "da": "sovjetisk kosmonaut, første menneske i rummet",
+        "en": "Soviet cosmonaut, first human in space"
+      },
+      "year": 1961,
+      "regions": [
+        "europa",
+        "asia"
+      ],
+      "original": {
+        "lang": "ru",
+        "text": "Поехали!"
+      },
+      "translation": {
+        "nb": "Av sted!",
+        "sv": "Nu åker vi!",
+        "da": "Af sted!",
+        "en": "Off we go!"
+      },
+      "context": {
+        "nb": "Gagarin ropte dette over radioen da raketten med romskipet Vostok 1 løftet seg fra Bajkonur 12. april 1961. Han ble det første mennesket i rommet og gikk én gang rundt jorden på under to timer. Ordet uttales omtrent «pajekhali».",
+        "sv": "Gagarin ropade detta över radion när raketen med rymdskeppet Vostok 1 lyfte från Bajkonur den 12 april 1961. Han blev den första människan i rymden och flög ett varv runt jorden på under två timmar. Ordet uttalas ungefär ”pajechali”.",
+        "da": "Gagarin råbte dette over radioen, da raketten med rumskibet Vostok 1 lettede fra Bajkonur 12. april 1961. Han blev det første menneske i rummet og fløj én gang rundt om Jorden på under to timer. Ordet udtales omtrent »pajechali«.",
+        "en": "Gagarin called this over the radio as the rocket carrying the Vostok 1 spacecraft lifted off from Baikonur on 12 April 1961. He became the first human in space and circled the Earth once in under two hours. The word is pronounced roughly \"pa-ye-KHA-li\"."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Gagarin ropte dette da raketten hans tok av i 1961. Han var det første mennesket som reiste ut i rommet.",
+        "sv": "Gagarin ropade detta när hans raket lyfte år 1961. Han var den första människan som åkte ut i rymden.",
+        "da": "Gagarin råbte dette, da hans raket lettede i 1961. Han var det første menneske, der rejste ud i rummet.",
+        "en": "Gagarin shouted this as his rocket took off in 1961. He was the first person ever to travel into space."
+      },
+      "sources": [
+        "esa_vostok1",
+        "snl_gagarin"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_reagan_wall",
+      "kind": "ekte",
+      "person": "Ronald Reagan",
+      "person_info": {
+        "nb": "USAs 40. president",
+        "sv": "USA:s 40:e president",
+        "da": "USA's 40. præsident",
+        "en": "40th president of the United States"
+      },
+      "year": 1987,
+      "regions": [
+        "europa",
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "Mr. Gorbachev, tear down this wall!"
+      },
+      "translation": {
+        "nb": "Herr Gorbatsjov, riv denne muren!",
+        "sv": "Herr Gorbatjov, riv den här muren!",
+        "da": "Hr. Gorbatjov, riv denne mur ned!"
+      },
+      "context": {
+        "nb": "Reagan talte ved Brandenburger Tor i Vest-Berlin 12. juni 1987 og utfordret Sovjetunionens leder Mikhail Gorbatsjov til å åpne Berlinmuren. To år senere, 9. november 1989, ble grenseovergangene åpnet, og muren falt.",
+        "sv": "Reagan talade vid Brandenburger Tor i Västberlin den 12 juni 1987 och utmanade Sovjetunionens ledare Michail Gorbatjov att öppna Berlinmuren. Två år senare, den 9 november 1989, öppnades gränsövergångarna och muren föll.",
+        "da": "Reagan talte ved Brandenburger Tor i Vestberlin 12. juni 1987 og udfordrede Sovjetunionens leder Mikhail Gorbatjov til at åbne Berlinmuren. To år senere, 9. november 1989, blev grænseovergangene åbnet, og muren faldt.",
+        "en": "Reagan spoke at the Brandenburg Gate in West Berlin on 12 June 1987, challenging Soviet leader Mikhail Gorbachev to open the Berlin Wall. Two years later, on 9 November 1989, the border crossings opened and the Wall fell."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Berlin var delt av en mur. I 1987 ba USAs president Sovjetunionens leder om å rive den. To år senere falt muren.",
+        "sv": "Berlin var delat av en mur. År 1987 bad USA:s president Sovjetunionens ledare att riva den. Två år senare föll muren.",
+        "da": "Berlin var delt af en mur. I 1987 bad USA's præsident Sovjetunionens leder om at rive den ned. To år senere faldt muren.",
+        "en": "Berlin was split by a wall. In 1987 the US president asked the Soviet leader to tear it down. Two years later it fell."
+      },
+      "gap": {
+        "word": "wall",
+        "wrong": [
+          "gate",
+          "fence"
+        ]
+      },
+      "sources": [
+        "reagan_brandenburg",
+        "snl_berlinmuren"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_king_dream",
+      "kind": "ekte",
+      "person": "Martin Luther King Jr.",
+      "person_info": {
+        "nb": "amerikansk prest og borgerrettighetsleder",
+        "sv": "amerikansk präst och medborgarrättsledare",
+        "da": "amerikansk præst og borgerrettighedsleder",
+        "en": "American minister and civil rights leader"
+      },
+      "year": 1963,
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "I have a dream today."
+      },
+      "translation": {
+        "nb": "Jeg har en drøm i dag.",
+        "sv": "Jag har en dröm i dag.",
+        "da": "Jeg har en drøm i dag."
+      },
+      "context": {
+        "nb": "Fra talen ved Lincoln-monumentet i Washington 28. august 1963, under marsjen for arbeid og frihet. Rundt 250 000 mennesker krevde like rettigheter for svarte amerikanere. King gjentok «I have a dream» flere ganger og beskrev et USA uten rasediskriminering.",
+        "sv": "Från talet vid Lincolnmonumentet i Washington den 28 augusti 1963, under marschen för arbete och frihet. Omkring 250 000 människor krävde lika rättigheter för svarta amerikaner. King upprepade ”I have a dream” flera gånger och beskrev ett USA utan rasdiskriminering.",
+        "da": "Fra talen ved Lincoln-monumentet i Washington 28. august 1963 under marchen for arbejde og frihed. Omkring 250.000 mennesker krævede lige rettigheder for sorte amerikanere. King gentog »I have a dream« flere gange og beskrev et USA uden racediskrimination.",
+        "en": "From the speech at the Lincoln Memorial in Washington on 28 August 1963, during the March on Washington for Jobs and Freedom. Around 250,000 people demanded equal rights for Black Americans. King repeated \"I have a dream\" several times, describing an America free of racial discrimination."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "I 1963 talte King til en enorm folkemengde i USA. Han drømte om et land der svarte og hvite har de samme rettighetene.",
+        "sv": "År 1963 talade King inför en enorm folkmassa i USA. Han drömde om ett land där svarta och vita har samma rättigheter.",
+        "da": "I 1963 talte King til en kæmpe menneskemængde i USA. Han drømte om et land, hvor sorte og hvide har de samme rettigheder.",
+        "en": "In 1963 King spoke to a huge crowd in the USA. He dreamed of a country where Black and white people have the same rights."
+      },
+      "gap": {
+        "word": "dream",
+        "wrong": [
+          "hope",
+          "plan"
+        ]
+      },
+      "sources": [
+        "stanford_king_dream",
+        "snl_king"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_mandela_ideal",
+      "kind": "ekte",
+      "person": "Nelson Mandela",
+      "person_info": {
+        "nb": "sørafrikansk frihetskjemper og president",
+        "sv": "sydafrikansk frihetskämpe och president",
+        "da": "sydafrikansk frihedskæmper og præsident",
+        "en": "South African freedom fighter and president"
+      },
+      "year": 1964,
+      "regions": [
+        "afrika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "But if needs be, it is an ideal for which I am prepared to die."
+      },
+      "translation": {
+        "nb": "Men om det må være, er det et ideal jeg er villig til å dø for.",
+        "sv": "Men om det måste vara, är det ett ideal som jag är beredd att dö för.",
+        "da": "Men hvis det skal være, er det et ideal, jeg er parat til at dø for."
+      },
+      "context": {
+        "nb": "Slutten på Mandelas tale fra tiltalebenken i Rivonia-rettssaken i Pretoria 20. april 1964. Han var anklaget for sabotasje mot apartheidstyret og risikerte dødsstraff. Idealet var et fritt og demokratisk samfunn. Han ble dømt til livsvarig fengsel og satt fanget i 27 år.",
+        "sv": "Slutet på Mandelas tal från de anklagades bänk i Rivoniarättegången i Pretoria den 20 april 1964. Han var anklagad för sabotage mot apartheidregimen och riskerade dödsstraff. Idealet var ett fritt och demokratiskt samhälle. Han dömdes till livstids fängelse och satt fängslad i 27 år.",
+        "da": "Slutningen på Mandelas tale fra anklagebænken i Rivonia-retssagen i Pretoria 20. april 1964. Han var anklaget for sabotage mod apartheidstyret og risikerede dødsstraf. Idealet var et frit og demokratisk samfund. Han blev idømt livsvarigt fængsel og sad fængslet i 27 år.",
+        "en": "The close of Mandela's statement from the dock at the Rivonia Trial in Pretoria on 20 April 1964. Accused of sabotage against the apartheid regime, he faced the death penalty. The ideal was a free and democratic society. He was sentenced to life imprisonment and spent 27 years in prison."
+      },
+      "gap": {
+        "word": "ideal",
+        "wrong": [
+          "cause",
+          "dream"
+        ]
+      },
+      "sources": [
+        "nmf_prepared_to_die",
+        "snl_mandela"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_brundtland_typisk",
+      "kind": "ekte",
+      "person": "Gro Harlem Brundtland",
+      "person_info": {
+        "nb": "norsk statsminister (Ap) i tre perioder",
+        "sv": "norsk statsminister (Ap) under tre perioder",
+        "da": "norsk statsminister (Ap) i tre perioder",
+        "en": "Norwegian prime minister (Labour), three terms"
+      },
+      "year": 1992,
+      "regions": [
+        "skandinavia"
+      ],
+      "original": {
+        "lang": "nb",
+        "text": "Det er typisk norsk å være god."
+      },
+      "translation": {
+        "sv": "Det är typiskt norskt att vara bra.",
+        "da": "Det er typisk norsk at være god.",
+        "en": "It is typically Norwegian to be good."
+      },
+      "context": {
+        "nb": "Fra statsministerens nyttårstale på NRK 1. januar 1992. I talen spurte Brundtland om landet trengte et nytt slagord. Uttrykket ble stående, og brukes i dag både med stolthet og med ironi om norsk selvgodhet.",
+        "sv": "Från statsministerns nyårstal i NRK den 1 januari 1992. I talet frågade Brundtland om landet behövde en ny slogan. Uttrycket blev kvar och används i dag både med stolthet och med ironi om norsk självgodhet.",
+        "da": "Fra statsministerens nytårstale i NRK 1. januar 1992. I talen spurgte Brundtland, om landet trængte til et nyt slogan. Udtrykket blev hængende og bruges i dag både med stolthed og med ironi om norsk selvglæde.",
+        "en": "From the prime minister's New Year address on NRK on 1 January 1992. In the speech, Brundtland asked whether the country needed a new slogan. The phrase stuck and is used today both with pride and ironically about Norwegian smugness."
+      },
+      "gap": {
+        "word": "typisk",
+        "wrong": [
+          "ekte",
+          "veldig"
+        ]
+      },
+      "sources": [
+        "vo_brundtland_1992",
+        "snl_brundtland"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_harald_nordmenn",
+      "kind": "ekte",
+      "person": "Kong Harald V",
+      "person_info": {
+        "nb": "Norges konge 1991–2026",
+        "sv": "Norges kung 1991–2026",
+        "da": "Norges konge 1991–2026",
+        "en": "King of Norway 1991–2026"
+      },
+      "year": 2016,
+      "regions": [
+        "skandinavia"
+      ],
+      "original": {
+        "lang": "nb",
+        "text": "Nordmenn har også innvandret fra Afghanistan, Pakistan og Polen, Sverige, Somalia og Syria."
+      },
+      "translation": {
+        "sv": "Norrmän har också invandrat från Afghanistan, Pakistan och Polen, Sverige, Somalia och Syrien.",
+        "da": "Nordmænd er også indvandret fra Afghanistan, Pakistan og Polen, Sverige, Somalia og Syrien.",
+        "en": "Norwegians have also immigrated from Afghanistan, Pakistan and Poland, Sweden, Somalia and Syria."
+      },
+      "context": {
+        "nb": "Fra kongens velkomsttale på hagefesten i Slottsparken i Oslo 1. september 2016, da kongeparet feiret 25 år på tronen. Rundt 1500 gjester fra hele landet var invitert. Talen om hvem nordmenn er, ble delt over hele verden.",
+        "sv": "Från kungens välkomsttal på trädgårdsfesten i Slottsparken i Oslo den 1 september 2016, när kungaparet firade 25 år på tronen. Omkring 1 500 gäster från hela landet var inbjudna. Talet om vilka norrmän är spreds över hela världen.",
+        "da": "Fra kongens velkomsttale ved havefesten i Slotsparken i Oslo 1. september 2016, da kongeparret fejrede 25 år på tronen. Omkring 1.500 gæster fra hele landet var inviteret. Talen om, hvem nordmænd er, blev delt over hele verden.",
+        "en": "From the King's welcoming speech at the garden party in the Palace Park in Oslo on 1 September 2016, marking 25 years on the throne for the King and Queen. Around 1,500 guests from all over Norway attended. The speech about who Norwegians are was shared around the world."
+      },
+      "gap": {
+        "word": "Polen",
+        "wrong": [
+          "Litauen",
+          "Russland"
+        ]
+      },
+      "sources": [
+        "kongehuset_hagefest_2016",
+        "kongehuset_garden_party_2016",
+        "snl_harald_v",
+        "vo_harald_hagefest_2016"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_gandhi_change",
+      "kind": "feiltilskrevet",
+      "person": "Mahatma Gandhi",
+      "person_info": {
+        "nb": "indisk frihetsleder (1869–1948)",
+        "sv": "indisk frihetsledare (1869–1948)",
+        "da": "indisk frihedsleder (1869–1948)",
+        "en": "Indian independence leader (1869–1948)"
+      },
+      "regions": [
+        "asia"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "Be the change you wish to see in the world."
+      },
+      "translation": {
+        "nb": "Vær selv den forandringen du ønsker å se i verden.",
+        "sv": "Var själv den förändring du vill se i världen.",
+        "da": "Vær selv den forandring, du ønsker at se i verden."
+      },
+      "context": {
+        "nb": "Et populært motto om å begynne med seg selv. Det står på plakater, krus og T-skjorter, nesten alltid med Mahatma Gandhi som avsender.",
+        "sv": "Ett populärt motto om att börja med sig själv. Det står på affischer, muggar och t-shirtar, nästan alltid med Mahatma Gandhi som avsändare.",
+        "da": "Et populært motto om at begynde med sig selv. Det står på plakater, krus og T-shirts, næsten altid med Mahatma Gandhi som afsender.",
+        "en": "A popular motto about starting with yourself. It appears on posters, mugs and T-shirts, almost always credited to Mahatma Gandhi."
+      },
+      "truth": {
+        "nb": "Ingen har funnet setningen i Gandhis tekster. Nærmest kommer en artikkel fra 1913, der han skrev at verden endrer seg når vi endrer oss selv. Den korte formen dukket opp på 1970-tallet, blant annet hos læreren Arleen Lorrance i 1974. New York Times avkreftet koblingen i 2011.",
+        "sv": "Ingen har hittat meningen i Gandhis texter. Närmast kommer en artikel från 1913, där han skrev att världen förändras när vi förändrar oss själva. Den korta formen dök upp på 1970-talet, bland annat hos läraren Arleen Lorrance 1974. New York Times avfärdade kopplingen 2011.",
+        "da": "Ingen har fundet sætningen i Gandhis tekster. Nærmest kommer en artikel fra 1913, hvor han skrev, at verden ændrer sig, når vi ændrer os selv. Den korte form dukkede op i 1970'erne, blandt andet hos læreren Arleen Lorrance i 1974. New York Times afviste koblingen i 2011.",
+        "en": "No one has found the sentence in Gandhi's writings. The closest is a 1913 article in which he wrote that the world changes when we change ourselves. The short form appeared in the 1970s, including in teacher Arleen Lorrance's 1974 writing. The New York Times debunked the link in 2011."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Mange tror Gandhi sa dette, men ingen har funnet det i det han skrev. Han skrev noe lignende i 1913, men med andre ord.",
+        "sv": "Många tror att Gandhi sa detta, men ingen har hittat det i det han skrev. Han skrev något liknande 1913, men med andra ord.",
+        "da": "Mange tror, at Gandhi sagde dette, men ingen har fundet det i det, han skrev. Han skrev noget lignende i 1913, men med andre ord.",
+        "en": "Many people think Gandhi said this, but no one has found it in his writings. He wrote something similar in 1913, but in other words."
+      },
+      "sources": [
+        "qi_gandhi_change",
+        "nyt_falser_words_2011"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    }
+  ]
+}

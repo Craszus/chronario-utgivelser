@@ -1,0 +1,1895 @@
+{
+  "pack": "sitater_06_revolusjoner",
+  "free": false,
+  "title": {
+    "nb": "Revolusjoner og nye ideer",
+    "sv": "Revolutioner och nya idéer",
+    "da": "Revolutioner og nye idéer",
+    "en": "Revolutions and new ideas"
+  },
+  "sources": [
+    {
+      "id": "snl_luther",
+      "title": "Martin Luther",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Martin_Luther",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "bpb_worms_1521",
+      "title": "Schlaglicht 1521: Luther und Karl V. in Worms",
+      "publisher": "Bundeszentrale für politische Bildung",
+      "url": "https://www.bpb.de/themen/zeit-kulturgeschichte/reformation/235570/schlaglicht-1521-luther-und-karl-v-in-worms/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "lutherhaus_apfelbaum",
+      "title": "Luther in Eisenach (om «Apfelbäumchen»-sitatet)",
+      "publisher": "Lutherhaus Eisenach",
+      "url": "https://lutherhaus-eisenach.com/luther-in-eisenach-en",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "digi20_schloemann",
+      "title": "Martin Schloemann: Luthers Apfelbäumchen? Ein Kapitel deutscher Mentalitätsgeschichte seit dem Zweiten Weltkrieg (1994)",
+      "publisher": "Bayerische Staatsbibliothek, digi20",
+      "url": "https://digi20.digitale-sammlungen.de/en/fs3/object/context/bsb00049341_00001.html",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_machiavelli",
+      "title": "Niccolò Machiavelli",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Niccolò_Machiavelli",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "ws_principe_17",
+      "title": "Niccolò Machiavelli: Il Principe, kapittel XVII",
+      "publisher": "Wikisource (it)",
+      "url": "https://it.wikisource.org/wiki/Il_Principe/Capitolo_XVII",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "ws_principe_18",
+      "title": "Niccolò Machiavelli: Il Principe, kapittel XVIII",
+      "publisher": "Wikisource (it)",
+      "url": "https://it.wikisource.org/wiki/Il_Principe/Capitolo_XVIII",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "focus_machiavellico",
+      "title": "Perché si dice machiavellico?",
+      "publisher": "Focus",
+      "url": "https://www.focus.it/cultura/curiosita/perche-si-dice-machiavellico",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_hamlet",
+      "title": "Hamlet",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Hamlet",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "ws_kant_aufklaerung",
+      "title": "Immanuel Kant: Beantwortung der Frage: Was ist Aufklärung? (Berlinische Monatsschrift, desember 1784)",
+      "publisher": "Wikisource (de)",
+      "url": "https://de.wikisource.org/wiki/Beantwortung_der_Frage:_Was_ist_Aufkl%C3%A4rung%3F",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_rousseau",
+      "title": "Jean-Jacques Rousseau",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Jean-Jacques_Rousseau",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "ws_contrat_social",
+      "title": "Jean-Jacques Rousseau: Du contrat social (1762), bok I, kapittel 1",
+      "publisher": "Wikisource (fr)",
+      "url": "https://fr.wikisource.org/wiki/Du_contrat_social/Édition_1762/Livre_I/Chapitre_1",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "ws_paine_crisis",
+      "title": "Thomas Paine: The American Crisis, nr. I (23. desember 1776)",
+      "publisher": "Wikisource (en)",
+      "url": "https://en.wikisource.org/wiki/The_American_Crisis/The_Crisis_No._I",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "ia_robespierre_rapport",
+      "title": "Maximilien Robespierre: Rapport sur les principes de morale politique (18 pluviôse an II, 1794)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/details/rapportsurlespri00robe_16",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "pitt_robespierre",
+      "title": "Maximilien Robespierre, «Speech to the National Convention» (5. februar 1794)",
+      "publisher": "University of Pittsburgh",
+      "url": "https://sites.pitt.edu/~syd/terror.html",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_toussaint",
+      "title": "Toussaint Louverture",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Toussaint_Louverture",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "ia_lacroix_memoires",
+      "title": "Pamphile de Lacroix: Mémoires pour servir à l'histoire de la révolution de Saint-Domingue, bind 2 (1819)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/details/mmoirespourser02lacr",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_bolivar",
+      "title": "Simón Bolívar",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Simón_Bolívar",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "ncsu_bolivar_1830",
+      "title": "Bolívar's Final Proclamation to the People of Colombia (10. desember 1830)",
+      "publisher": "North Carolina State University",
+      "url": "https://faculty.chass.ncsu.edu/slatta/hi216/documents/bolivar/sb1830.htm",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "ws_douglass_july",
+      "title": "Frederick Douglass: What to the Slave is the Fourth of July? (5. juli 1852)",
+      "publisher": "Wikisource (en)",
+      "url": "https://en.wikisource.org/wiki/What_to_the_Slave_is_the_Fourth_of_July%3F",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_manifest",
+      "title": "Det kommunistiske manifest",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Det_kommunistiske_manifest",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "ws_manifest",
+      "title": "Manifest der Kommunistischen Partei (London, februar 1848)",
+      "publisher": "Wikisource (de)",
+      "url": "https://de.wikisource.org/wiki/Manifest_der_Kommunistischen_Partei_(1848)",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_bismarck",
+      "title": "Otto von Bismarck",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Otto_von_Bismarck",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "ghdi_bismarck_1862",
+      "title": "Auszug aus Bismarcks «Blut und Eisen»-Rede (30. september 1862)",
+      "publisher": "German History in Documents and Images (GHI)",
+      "url": "https://germanhistorydocs.org/de/vom-vormaerz-bis-zur-preussischen-vorherrschaft-1815-1866/auszug-aus-bismarcks-blut-und-eisen-rede-1862",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "qi_sausages",
+      "title": "Quote Origin: Laws are Like Sausages. Better Not to See Them Being Made",
+      "publisher": "Quote Investigator",
+      "url": "https://quoteinvestigator.com/2010/07/08/laws-sausages/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_juarez",
+      "title": "Benito Juárez",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Benito_Juárez",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "juarez_manifiesto_1867",
+      "title": "Benito Juárez: Manifiesto a la Nación (15. juli 1867)",
+      "publisher": "University of Waterloo (transkripsjon)",
+      "url": "https://cs.uwaterloo.ca/~alopez-o/politics/benito.html",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "ws_charter_oath",
+      "title": "五箇条の御誓文 (Charter-eden, 1868)",
+      "publisher": "Wikisource (ja)",
+      "url": "https://ja.wikisource.org/wiki/五箇条の御誓文",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_meiji",
+      "title": "Meiji",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Meiji",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_stanley",
+      "title": "Henry Morton Stanley",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Henry_Morton_Stanley",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "fordham_stanley",
+      "title": "Henry M. Stanley: How I Found Livingstone (utdrag)",
+      "publisher": "Internet Modern History Sourcebook, Fordham University",
+      "url": "https://sourcebooks.web.fordham.edu/mod/1871stanley.asp",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "stortinget_sverdrup",
+      "title": "Johan Sverdrup preget debatten i den nye stortingssalen",
+      "publisher": "Stortinget",
+      "url": "https://stortinget.no/no/Stortinget-og-demokratiet/Historikk/stortingsbygningen/anekdoter-fra-stortingsbygningens-historie/johan-sverdrup-preget-debatten-i-den-nye-stortingssalen/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_sverdrup",
+      "title": "Johan Sverdrup",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Johan_Sverdrup",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_hugo",
+      "title": "Victor Hugo",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Victor_Hugo",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "ws_hugo_crime",
+      "title": "Victor Hugo: Histoire d'un crime, Conclusion, X",
+      "publisher": "Wikisource (fr)",
+      "url": "https://fr.wikisource.org/wiki/Histoire_d’un_crime/Conclusion",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "belur_vivekananda",
+      "title": "Swami Vivekananda's Speeches at the World's Parliament of Religions, Chicago, 1893",
+      "publisher": "Belur Math (Ramakrishna Math and Mission)",
+      "url": "https://belurmath.org/swami-vivekananda-speeches-at-the-parliament-of-religions-chicago-1893/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "artic_vivekananda",
+      "title": "Swami Vivekananda and His 1893 Speech",
+      "publisher": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/swami-vivekananda-and-his-1893-speech",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "ws_rizal_adios",
+      "title": "José Rizal: Mi último adiós (Bagumbayan, 30. desember 1896)",
+      "publisher": "Wikisource (es)",
+      "url": "https://es.wikisource.org/wiki/Mi_último_adiós",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "loc_roosevelt_stick",
+      "title": "«Speak Softly …» Theodore Roosevelt til Henry L. Sprague, 26. januar 1900 (American Treasures, arkivert)",
+      "publisher": "Library of Congress",
+      "url": "https://webarchive.library.unt.edu/eot2008/20090112095022/http:/www.loc.gov/exhibits/treasures/trm139.html",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_herzl",
+      "title": "Theodor Herzl",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Theodor_Herzl",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "huc_altneuland",
+      "title": "Altneuland: Herzl's Legend",
+      "publisher": "Hebrew Union College, Klau Library",
+      "url": "https://huc.edu/library_blog/altneuland-herzls-legend/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_grey",
+      "title": "Edward Grey",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Edward_Grey",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "ia_grey_25years",
+      "title": "Viscount Grey of Fallodon: Twenty-Five Years 1892–1916, bind 2 (1925)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/details/twentyfiveyears1002unse_d5s9",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "nara_wilson_1917",
+      "title": "President Woodrow Wilson's Address to Congress Requesting a Declaration of War Against Germany (2. april 1917)",
+      "publisher": "National Archives (USA)",
+      "url": "https://www.archives.gov/milestone-documents/address-to-congress-declaration-of-war-against-germany",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_letat",
+      "title": "L'État c'est moi",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/L'%C3%89tat_c'est_moi",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "qi_burke_evil",
+      "title": "Quote Origin: The Only Thing Necessary for the Triumph of Evil is that Good Men Do Nothing",
+      "publisher": "Quote Investigator",
+      "url": "https://quoteinvestigator.com/2010/12/04/good-men-do/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "lex_dalgas_myte",
+      "title": "MYTE: Sagde Dalgas «Hvad udad tabes, skal indad vindes»?",
+      "publisher": "Lex.dk (Den Store Danske)",
+      "url": "https://lex.dk/MYTE_Sagde_Dalgas_%E2%80%9CHvad_udad_tabes,_skal_indad_vindes%E2%80%9D%3F",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "fi_franklin_never",
+      "title": "7 Things Benjamin Franklin Never Said",
+      "publisher": "The Franklin Institute",
+      "url": "https://www.fi.edu/en/science-and-education/benjamin-franklin/7-things-benjamin-franklin-never-said",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "qi_tell_forget",
+      "title": "Quote Origin: Tell Me and I Forget; Teach Me and I May Remember; Involve Me and I Learn",
+      "publisher": "Quote Investigator",
+      "url": "https://quoteinvestigator.com/2019/02/27/tell/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "wcp_myths",
+      "title": "Myths of the Crossing",
+      "publisher": "Washington Crossing Historic Park",
+      "url": "https://www.washingtoncrossingpark.org/cross-with-us/myths/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "ws_bolivar_proclama",
+      "title": "Última proclama del Libertador Simón Bolívar (Santa Marta, 10. desember 1830)",
+      "publisher": "Wikisource (es)",
+      "url": "https://es.wikisource.org/wiki/%C3%9Altima_proclama_del_Libertador_Sim%C3%B3n_Bol%C3%ADvar",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wiki_vivekananda",
+      "title": "Swami Vivekananda",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Swami_Vivekananda",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wiki_charter_oath",
+      "title": "Charter Oath",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Charter_Oath",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wiki_sakoku",
+      "title": "Sakoku",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Sakoku",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wist_roosevelt_stick",
+      "title": "Theodore Roosevelt: «Speak softly and carry a big stick» (brev til Henry L. Sprague, 26. januar 1900)",
+      "publisher": "WIST Quotations",
+      "url": "https://wist.info/roosevelt-theodore/16285",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "extra_people": [
+    {
+      "name": "Napoleon Bonaparte",
+      "lang": "fr",
+      "year": 1805,
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "name": "Erasmus av Rotterdam",
+      "lang": "la",
+      "year": 1511,
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "name": "Leonardo da Vinci",
+      "lang": "it",
+      "year": 1505,
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "name": "Montesquieu",
+      "lang": "fr",
+      "year": 1748,
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "name": "Giuseppe Garibaldi",
+      "lang": "it",
+      "year": 1860,
+      "regions": [
+        "europa",
+        "amerika"
+      ]
+    },
+    {
+      "name": "Vladimir Lenin",
+      "lang": "ru",
+      "year": 1917,
+      "regions": [
+        "europa",
+        "asia"
+      ]
+    },
+    {
+      "name": "Menelik II",
+      "lang": "am",
+      "year": 1896,
+      "regions": [
+        "afrika"
+      ]
+    },
+    {
+      "name": "Sun Yat-sen",
+      "lang": "zh",
+      "year": 1911,
+      "regions": [
+        "asia"
+      ]
+    },
+    {
+      "name": "Itō Hirobumi",
+      "lang": "ja",
+      "year": 1889,
+      "regions": [
+        "asia"
+      ]
+    },
+    {
+      "name": "Christian Michelsen",
+      "lang": "nb",
+      "year": 1905,
+      "regions": [
+        "skandinavia"
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "id": "sit_r_luther_worms",
+      "kind": "ekte",
+      "person": "Martin Luther",
+      "person_info": {
+        "nb": "tysk reformator",
+        "sv": "tysk reformator",
+        "da": "tysk reformator",
+        "en": "German reformer"
+      },
+      "year": 1521,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "de",
+        "text": "Und solang mein Gewissen durch die Worte Gottes gefangen ist, kann und will ich nicht widerrufen, weil gegen das Gewissen zu handeln beschwerlich, unheilsam und gefährlich ist. Gott helfe mir! Amen."
+      },
+      "translation": {
+        "nb": "Så lenge min samvittighet er bundet av Guds ord, kan og vil jeg ikke trekke noe tilbake, for å handle mot samvittigheten er tungt, usunt for sjelen og farlig. Gud hjelpe meg! Amen.",
+        "sv": "Så länge mitt samvete är bundet av Guds ord kan och vill jag inte ta tillbaka något, för att handla mot samvetet är tungt, ohälsosamt för själen och farligt. Gud hjälpe mig! Amen.",
+        "da": "Så længe min samvittighed er bundet af Guds ord, kan og vil jeg ikke tage noget tilbage, for at handle mod samvittigheden er tungt, usundt for sjælen og farligt. Gud hjælpe mig! Amen.",
+        "en": "As long as my conscience is captive to the Word of God, I cannot and will not recant, for to act against conscience is burdensome, harmful to the soul and dangerous. God help me! Amen."
+      },
+      "context": {
+        "nb": "I april 1521 sto munken Martin Luther foran keiser Karl 5. på riksdagen i Worms og ble bedt om å ta tilbake skriftene sine. Han nektet med mindre han ble overbevist av Skriften eller fornuften. Etterpå ble han erklært fredløs og gjemt på borgen Wartburg.",
+        "sv": "I april 1521 stod munken Martin Luther inför kejsar Karl V på riksdagen i Worms och ombads ta tillbaka sina skrifter. Han vägrade om han inte blev övertygad av Skriften eller förnuftet. Efteråt förklarades han fredlös och gömdes på borgen Wartburg.",
+        "da": "I april 1521 stod munken Martin Luther foran kejser Karl 5. på rigsdagen i Worms og blev bedt om at tage sine skrifter tilbage. Han nægtede, medmindre han blev overbevist af Skriften eller fornuften. Bagefter blev han erklæret fredløs og gemt på borgen Wartburg.",
+        "en": "In April 1521 the monk Martin Luther stood before Emperor Charles V at the Diet of Worms and was told to take back his writings. He refused unless convinced by Scripture or reason. Afterwards he was declared an outlaw and hidden at Wartburg Castle."
+      },
+      "gap": {
+        "word": "widerrufen",
+        "wrong": [
+          "schweigen",
+          "gehorchen"
+        ]
+      },
+      "sources": [
+        "snl_luther",
+        "bpb_worms_1521"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_r_machiavelli_fryktet",
+      "kind": "ekte",
+      "person": "Niccolò Machiavelli",
+      "person_info": {
+        "nb": "italiensk statsmann og forfatter",
+        "sv": "italiensk statsman och författare",
+        "da": "italiensk statsmand og forfatter",
+        "en": "Italian statesman and writer"
+      },
+      "year": 1513,
+      "year_approx": true,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "it",
+        "text": "è molto più sicuro l'esser temuto che amato, quando s'abbi a mancare dell'un de' duoi."
+      },
+      "translation": {
+        "nb": "Det er mye tryggere å bli fryktet enn elsket, hvis man må klare seg uten det ene av de to.",
+        "sv": "Det är mycket säkrare att bli fruktad än älskad, om man måste klara sig utan det ena av de två.",
+        "da": "Det er meget sikrere at blive frygtet end elsket, hvis man må undvære det ene af de to.",
+        "en": "It is much safer to be feared than loved, if one of the two must be lacking."
+      },
+      "context": {
+        "nb": "Fra «Fyrsten» (Il Principe), som Machiavelli skrev i 1513 etter at han var kastet ut av styret i Firenze. Boka gir råd til en hersker og ser på makt slik den er, ikke slik den burde være. Han skriver at det beste er å være både elsket og fryktet, men at det sjelden går.",
+        "sv": "Ur ”Fursten” (Il Principe), som Machiavelli skrev 1513 efter att han kastats ut ur styret i Florens. Boken ger råd till en härskare och ser på makt som den är, inte som den borde vara. Han skriver att det bästa är att vara både älskad och fruktad, men att det sällan går.",
+        "da": "Fra »Fyrsten« (Il Principe), som Machiavelli skrev i 1513, efter at han var smidt ud af styret i Firenze. Bogen giver råd til en hersker og ser på magt, som den er, ikke som den burde være. Han skriver, at det bedste er at være både elsket og frygtet, men at det sjældent lykkes.",
+        "en": "From \"The Prince\" (Il Principe), which Machiavelli wrote in 1513 after being pushed out of the government of Florence. The book advises a ruler and looks at power as it is, not as it ought to be. He says it is best to be both loved and feared, but that this is rarely possible."
+      },
+      "gap": {
+        "word": "temuto",
+        "wrong": [
+          "odiato",
+          "lodato"
+        ]
+      },
+      "sources": [
+        "snl_machiavelli",
+        "ws_principe_17"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_r_shakespeare_vaere",
+      "kind": "ekte",
+      "person": "William Shakespeare",
+      "person_info": {
+        "nb": "engelsk dramatiker",
+        "sv": "engelsk dramatiker",
+        "da": "engelsk dramatiker",
+        "en": "English playwright"
+      },
+      "year": 1600,
+      "year_approx": true,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "To be, or not to be, that is the question."
+      },
+      "translation": {
+        "nb": "Å være eller ikke være, det er spørsmålet.",
+        "sv": "Att vara eller inte vara, det är frågan.",
+        "da": "At være eller ikke være, det er spørgsmålet."
+      },
+      "context": {
+        "nb": "Slik begynner den mest kjente monologen i skuespillet «Hamlet», skrevet rundt 1599–1601. Den danske prinsen Hamlet grubler over livet og døden og om han skal handle eller ikke. Stykket ble først trykt i 1603, men den kjente ordlyden kom i utgaven fra 1604–05.",
+        "sv": "Så börjar den mest kända monologen i skådespelet ”Hamlet”, skrivet omkring 1599–1601. Den danske prinsen Hamlet grubblar över livet och döden och om han ska handla eller inte. Pjäsen trycktes första gången 1603, men den kända ordalydelsen kom i utgåvan från 1604–05.",
+        "da": "Sådan begynder den mest kendte monolog i skuespillet »Hamlet«, skrevet omkring 1599–1601. Den danske prins Hamlet grubler over livet og døden, og om han skal handle eller ej. Stykket blev først trykt i 1603, men den kendte ordlyd kom i udgaven fra 1604–05.",
+        "en": "These words open the most famous speech in the play \"Hamlet\", written around 1599–1601. The Danish prince Hamlet broods over life and death and whether he should act. The play was first printed in 1603, but the familiar wording comes from the 1604–05 edition."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Dette sier prinsen Hamlet i et skuespill fra rundt år 1600. Hamlet er en prins fra Danmark som må ta en vanskelig avgjørelse.",
+        "sv": "Detta säger prinsen Hamlet i en pjäs från omkring år 1600. Hamlet är en prins från Danmark som måste fatta ett svårt beslut.",
+        "da": "Dette siger prinsen Hamlet i et skuespil fra omkring år 1600. Hamlet er en prins fra Danmark, som skal træffe en svær beslutning.",
+        "en": "Prince Hamlet says this in a play from around the year 1600. Hamlet is a prince of Denmark who has to make a hard choice."
+      },
+      "gap": {
+        "word": "question",
+        "wrong": [
+          "answer",
+          "problem"
+        ]
+      },
+      "sources": [
+        "snl_hamlet"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_r_kant_sapere_aude",
+      "kind": "ekte",
+      "person": "Immanuel Kant",
+      "person_info": {
+        "nb": "tysk filosof",
+        "sv": "tysk filosof",
+        "da": "tysk filosof",
+        "en": "German philosopher"
+      },
+      "year": 1784,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "de",
+        "text": "Sapere aude! Habe Muth dich deines eigenen Verstandes zu bedienen!"
+      },
+      "translation": {
+        "nb": "Våg å vite! Ha mot til å bruke din egen forstand!",
+        "sv": "Våga veta! Ha mod att använda ditt eget förstånd!",
+        "da": "Vov at vide! Hav mod til at bruge din egen forstand!",
+        "en": "Dare to know! Have the courage to use your own understanding!"
+      },
+      "context": {
+        "nb": "Fra essayet «Svar på spørsmålet: Hva er opplysning?», trykt i Berlinische Monatsschrift i desember 1784. Kant kaller dette opplysningstidens motto. Folk skal tenke selv i stedet for å la andre tenke for dem. «Sapere aude» er latin og betyr «våg å vite».",
+        "sv": "Ur essän ”Svar på frågan: Vad är upplysning?”, tryckt i Berlinische Monatsschrift i december 1784. Kant kallar detta upplysningstidens motto. Människor ska tänka själva i stället för att låta andra tänka åt dem. ”Sapere aude” är latin och betyder ”våga veta”.",
+        "da": "Fra essayet »Svar på spørgsmålet: Hvad er oplysning?«, trykt i Berlinische Monatsschrift i december 1784. Kant kalder dette oplysningstidens motto. Folk skal tænke selv i stedet for at lade andre tænke for dem. »Sapere aude« er latin og betyder »vov at vide«.",
+        "en": "From the essay \"An Answer to the Question: What Is Enlightenment?\", printed in the Berlinische Monatsschrift in December 1784. Kant calls this the motto of the Enlightenment: people should think for themselves instead of letting others think for them. \"Sapere aude\" is Latin for \"dare to know\"."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Filosofen Kant skrev dette i 1784. Han mente at alle burde tenke selv og ikke bare tro på det andre sier.",
+        "sv": "Filosofen Kant skrev detta 1784. Han tyckte att alla borde tänka själva och inte bara tro på det andra säger.",
+        "da": "Filosoffen Kant skrev dette i 1784. Han mente, at alle burde tænke selv og ikke bare tro på det, andre siger.",
+        "en": "The philosopher Kant wrote this in 1784. He believed everyone should think for themselves and not just believe what others say."
+      },
+      "gap": {
+        "word": "Verstandes",
+        "wrong": [
+          "Herzens",
+          "Willens"
+        ]
+      },
+      "sources": [
+        "ws_kant_aufklaerung"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_r_rousseau_lenker",
+      "kind": "ekte",
+      "person": "Jean-Jacques Rousseau",
+      "person_info": {
+        "nb": "fransk-sveitsisk filosof",
+        "sv": "fransk-schweizisk filosof",
+        "da": "fransk-schweizisk filosof",
+        "en": "Franco-Swiss philosopher"
+      },
+      "year": 1762,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "fr",
+        "text": "L'homme est né libre, et partout il est dans les fers."
+      },
+      "translation": {
+        "nb": "Mennesket er født fritt, og overalt er det i lenker.",
+        "sv": "Människan är född fri, och överallt är hon i bojor.",
+        "da": "Mennesket er født frit, og overalt er det i lænker.",
+        "en": "Man is born free, and everywhere he is in chains."
+      },
+      "context": {
+        "nb": "Første setning i «Om samfunnspakten» (Du contrat social) fra 1762. Rousseau spør hva som kan gjøre makt over mennesker rettferdig, og svarer at makten må komme fra folket selv. Boka er blitt kalt den franske revolusjonens katekisme.",
+        "sv": "Första meningen i ”Om samhällsfördraget” (Du contrat social) från 1762. Rousseau frågar vad som kan göra makt över människor rättvis och svarar att makten måste komma från folket självt. Boken har kallats franska revolutionens katekes.",
+        "da": "Første sætning i »Samfundspagten« (Du contrat social) fra 1762. Rousseau spørger, hvad der kan gøre magt over mennesker retfærdig, og svarer, at magten må komme fra folket selv. Bogen er blevet kaldt den franske revolutions katekismus.",
+        "en": "The first sentence of \"The Social Contract\" (Du contrat social) from 1762. Rousseau asks what can make power over people legitimate, and answers that it must come from the people themselves. The book has been called the catechism of the French Revolution."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Rousseau skrev dette i 1762. Han mente at alle mennesker er født frie, men at konger og lover ofte holder dem fanget.",
+        "sv": "Rousseau skrev detta 1762. Han menade att alla människor föds fria, men att kungar och lagar ofta håller dem fångna.",
+        "da": "Rousseau skrev dette i 1762. Han mente, at alle mennesker er født frie, men at konger og love tit holder dem fanget.",
+        "en": "Rousseau wrote this in 1762. He believed all people are born free, but that kings and laws often keep them trapped."
+      },
+      "gap": {
+        "word": "libre",
+        "wrong": [
+          "seul",
+          "bon"
+        ]
+      },
+      "sources": [
+        "snl_rousseau",
+        "ws_contrat_social"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_r_paine_souls",
+      "kind": "ekte",
+      "person": "Thomas Paine",
+      "person_info": {
+        "nb": "britisk-amerikansk skribent",
+        "sv": "brittisk-amerikansk skribent",
+        "da": "britisk-amerikansk skribent",
+        "en": "British-American writer"
+      },
+      "year": 1776,
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "These are the times that try men's souls."
+      },
+      "translation": {
+        "nb": "Dette er tider som setter menneskenes sjel på prøve.",
+        "sv": "Detta är tider som sätter människornas själar på prov.",
+        "da": "Dette er tider, der sætter menneskenes sjæle på prøve."
+      },
+      "context": {
+        "nb": "Første setning i heftet «The American Crisis», datert 23. desember 1776. Den amerikanske hæren hadde tapt slag på slag mot britene, og mange ga opp. Paine ville få soldatene til å holde ut. Ifølge tradisjonen lot George Washington teksten lese høyt for troppene, men det er ikke dokumentert.",
+        "sv": "Första meningen i häftet ”The American Crisis”, daterat 23 december 1776. Den amerikanska armén hade förlorat slag efter slag mot britterna, och många gav upp. Paine ville få soldaterna att hålla ut. Enligt traditionen lät George Washington läsa texten högt för trupperna, men det är inte belagt.",
+        "da": "Første sætning i hæftet »The American Crisis«, dateret 23. december 1776. Den amerikanske hær havde tabt slag på slag mod briterne, og mange gav op. Paine ville få soldaterne til at holde ud. Ifølge traditionen lod George Washington teksten læse højt for tropperne, men det er ikke dokumenteret.",
+        "en": "The first sentence of the pamphlet \"The American Crisis\", dated 23 December 1776. The American army had lost battle after battle to the British, and many were giving up. Paine wanted the soldiers to hold on. Tradition says George Washington had it read aloud to his troops, but this is undocumented."
+      },
+      "gap": {
+        "word": "souls",
+        "wrong": [
+          "hearts",
+          "patience"
+        ]
+      },
+      "sources": [
+        "ws_paine_crisis",
+        "wcp_myths"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_r_robespierre_terror",
+      "kind": "ekte",
+      "person": "Maximilien de Robespierre",
+      "person_info": {
+        "nb": "fransk revolusjonsleder",
+        "sv": "fransk revolutionsledare",
+        "da": "fransk revolutionsleder",
+        "en": "French revolutionary leader"
+      },
+      "year": 1794,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "fr",
+        "text": "La terreur n'est autre chose que la justice prompte, sévère, inflexible ; elle est donc une émanation de la vertu."
+      },
+      "translation": {
+        "nb": "Terror er ikke annet enn rask, streng og ubøyelig rettferdighet; den springer altså ut av dyden.",
+        "sv": "Terror är inget annat än snabb, sträng och obeveklig rättvisa; den springer alltså fram ur dygden.",
+        "da": "Terror er ikke andet end hurtig, streng og ubøjelig retfærdighed; den udspringer altså af dyden.",
+        "en": "Terror is nothing other than justice, swift, severe and unbending; it is therefore an outgrowth of virtue."
+      },
+      "context": {
+        "nb": "Fra en tale i Nasjonalkonventet i Paris i februar 1794, på vegne av Velferdskomiteen. Robespierre forsvarte terroren, der tusenvis ble henrettet som «revolusjonens fiender». Et halvt år senere, i juli 1794, ble han selv giljotinert.",
+        "sv": "Ur ett tal i Nationalkonventet i Paris i februari 1794, för Välfärdsutskottets räkning. Robespierre försvarade skräckväldet, då tusentals avrättades som ”revolutionens fiender”. Ett halvår senare, i juli 1794, giljotinerades han själv.",
+        "da": "Fra en tale i Nationalkonventet i Paris i februar 1794 på vegne af Velfærdskomitéen. Robespierre forsvarede terrorvældet, hvor tusinder blev henrettet som »revolutionens fjender«. Et halvt år senere, i juli 1794, blev han selv guillotineret.",
+        "en": "From a speech to the National Convention in Paris in February 1794, on behalf of the Committee of Public Safety. Robespierre defended the Terror, in which thousands were executed as \"enemies of the revolution\". Six months later, in July 1794, he was guillotined himself."
+      },
+      "gap": {
+        "word": "justice",
+        "wrong": [
+          "colère",
+          "vengeance"
+        ]
+      },
+      "sources": [
+        "ia_robespierre_rapport",
+        "pitt_robespierre"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_r_toussaint_treet",
+      "kind": "ekte",
+      "person": "Toussaint Louverture",
+      "person_info": {
+        "nb": "leder av revolusjonen på Haiti",
+        "sv": "ledare för revolutionen på Haiti",
+        "da": "leder af revolutionen på Haiti",
+        "en": "leader of the Haitian Revolution"
+      },
+      "year": 1802,
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "fr",
+        "text": "En me renversant, on n'a abattu à Saint-Domingue que le tronc de l'arbre de la liberté des noirs ; il repoussera par les racines, parce qu'elles sont profondes et nombreuses."
+      },
+      "translation": {
+        "nb": "Ved å felle meg har man på Saint-Domingue bare hogd ned stammen på de svartes frihetstre. Det vil vokse opp igjen fra røttene, for de er dype og mange.",
+        "sv": "Genom att störta mig har man på Saint-Domingue bara huggit ner stammen på de svartas frihetsträd. Det kommer att växa upp igen från rötterna, för de är djupa och många.",
+        "da": "Ved at vælte mig har man på Saint-Domingue kun fældet stammen på de sortes frihedstræ. Det vil vokse op igen fra rødderne, for de er dybe og mange.",
+        "en": "In overthrowing me, they have cut down in Saint-Domingue only the trunk of the tree of Black liberty. It will grow back from the roots, for they are deep and many."
+      },
+      "context": {
+        "nb": "Toussaint Louverture var en tidligere slave som ledet opprøret mot slaveriet i den franske kolonien Saint-Domingue. I 1802 ble han arrestert av Napoleons hær. Ifølge general Pamphile de Lacroix sa han dette om bord på skipet som førte ham til Frankrike. Haiti ble fritt i 1804.",
+        "sv": "Toussaint Louverture var en tidigare slav som ledde upproret mot slaveriet i den franska kolonin Saint-Domingue. År 1802 greps han av Napoleons armé. Enligt general Pamphile de Lacroix sa han detta ombord på skeppet som förde honom till Frankrike. Haiti blev fritt 1804.",
+        "da": "Toussaint Louverture var en tidligere slave, der ledede oprøret mod slaveriet i den franske koloni Saint-Domingue. I 1802 blev han arresteret af Napoleons hær. Ifølge general Pamphile de Lacroix sagde han dette om bord på skibet, der førte ham til Frankrig. Haiti blev frit i 1804.",
+        "en": "Toussaint Louverture was a former slave who led the revolt against slavery in the French colony of Saint-Domingue. In 1802 he was arrested by Napoleon's army. According to General Pamphile de Lacroix, he said this aboard the ship taking him to France. Haiti became free in 1804."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Toussaint var slave, men ledet kampen for frihet på Haiti. Da han ble tatt til fange i 1802, sa han at friheten var som et tre med dype røtter.",
+        "sv": "Toussaint var slav men ledde kampen för frihet på Haiti. När han tillfångatogs 1802 sa han att friheten var som ett träd med djupa rötter.",
+        "da": "Toussaint var slave, men ledede kampen for frihed på Haiti. Da han blev taget til fange i 1802, sagde han, at friheden var som et træ med dybe rødder.",
+        "en": "Toussaint was enslaved but led the fight for freedom in Haiti. When he was captured in 1802, he said freedom was like a tree with deep roots."
+      },
+      "gap": {
+        "word": "racines",
+        "wrong": [
+          "branches",
+          "feuilles"
+        ]
+      },
+      "sources": [
+        "snl_toussaint",
+        "ia_lacroix_memoires"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Ordene er gjengitt av Lacroix i 1819 (sagt til kommandanten på skipet Le Héros), ikke skrevet ned av Toussaint selv. Lacroix-teksten er ikke kontrollert mot skanningen.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_r_bolivar_sepulcro",
+      "kind": "ekte",
+      "person": "Simón Bolívar",
+      "person_info": {
+        "nb": "søramerikansk frigjøringshelt",
+        "sv": "sydamerikansk frihetshjälte",
+        "da": "sydamerikansk frihedshelt",
+        "en": "South American liberator"
+      },
+      "year": 1830,
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "es",
+        "text": "¡Si mi muerte contribuye a que cesen los partidos y se consolide la unión, yo bajaré tranquilo al sepulcro!"
+      },
+      "translation": {
+        "nb": "Hvis min død kan bidra til at partistriden opphører og samholdet styrkes, vil jeg gå rolig i graven.",
+        "sv": "Om min död kan bidra till att partistriderna upphör och enheten stärks, ska jag gå lugn i graven.",
+        "da": "Hvis min død kan bidrage til, at partistriden ophører og sammenholdet styrkes, vil jeg gå rolig i graven.",
+        "en": "If my death helps to end the party strife and strengthen the union, I shall go down peacefully to the grave."
+      },
+      "context": {
+        "nb": "Bolívar ledet kampen som frigjorde store deler av Sør-Amerika fra Spania. Drømmen hans var et samlet Stor-Colombia, men landet gikk i oppløsning. Syk av tuberkulose skrev han en siste kunngjøring nær Santa Marta 10. desember 1830. Han døde en uke senere.",
+        "sv": "Bolívar ledde kampen som befriade stora delar av Sydamerika från Spanien. Hans dröm var ett enat Storcolombia, men landet föll sönder. Sjuk i tuberkulos skrev han ett sista upprop nära Santa Marta den 10 december 1830. Han dog en vecka senare.",
+        "da": "Bolívar ledede kampen, der befriede store dele af Sydamerika fra Spanien. Hans drøm var et samlet Storcolombia, men landet gik i opløsning. Syg af tuberkulose skrev han en sidste proklamation nær Santa Marta 10. december 1830. Han døde en uge senere.",
+        "en": "Bolívar led the struggle that freed much of South America from Spain. His dream was a united Gran Colombia, but the country fell apart. Ill with tuberculosis, he wrote a last proclamation near Santa Marta on 10 December 1830. He died a week later."
+      },
+      "gap": {
+        "word": "unión",
+        "wrong": [
+          "paz",
+          "patria"
+        ]
+      },
+      "sources": [
+        "snl_bolivar",
+        "ncsu_bolivar_1830",
+        "ws_bolivar_proclama"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Ordlyden følger Wikisource-avskriften («á que», «yo bajaré»), her med moderne aksent («a que»). Andre avskrifter har «para que». Ikke sjekket mot Bolívars samlede verker.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_r_douglass_fourth",
+      "kind": "ekte",
+      "person": "Frederick Douglass",
+      "person_info": {
+        "nb": "amerikansk forkjemper mot slaveriet",
+        "sv": "amerikansk kämpe mot slaveriet",
+        "da": "amerikansk forkæmper mod slaveriet",
+        "en": "American abolitionist"
+      },
+      "year": 1852,
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "What, to the American slave, is your 4th of July?"
+      },
+      "translation": {
+        "nb": "Hva er deres 4. juli for den amerikanske slaven?",
+        "sv": "Vad är er 4 juli för den amerikanska slaven?",
+        "da": "Hvad er jeres 4. juli for den amerikanske slave?"
+      },
+      "context": {
+        "nb": "Frederick Douglass hadde selv rømt fra slaveriet. 5. juli 1852 holdt han tale i Rochester i delstaten New York om USAs nasjonaldag. Han spurte hva feiringen av frihet betydde for millioner som fortsatt var slaver. Svaret hans var at den bare viste urettferdigheten.",
+        "sv": "Frederick Douglass hade själv rymt från slaveriet. Den 5 juli 1852 höll han tal i Rochester i delstaten New York om USA:s nationaldag. Han frågade vad firandet av frihet betydde för miljoner som fortfarande var slavar. Hans svar var att det bara visade orättvisan.",
+        "da": "Frederick Douglass var selv flygtet fra slaveriet. 5. juli 1852 holdt han tale i Rochester i delstaten New York om USA's nationaldag. Han spurgte, hvad fejringen af frihed betød for millioner, der stadig var slaver. Hans svar var, at den kun viste uretfærdigheden.",
+        "en": "Frederick Douglass had escaped from slavery himself. On 5 July 1852 he spoke in Rochester, New York, about America's national day. He asked what a celebration of freedom meant to millions who were still enslaved. His answer was that it only revealed the injustice."
+      },
+      "gap": {
+        "word": "slave",
+        "wrong": [
+          "farmer",
+          "soldier"
+        ]
+      },
+      "sources": [
+        "ws_douglass_july"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_r_marx_engels_foren",
+      "kind": "ekte",
+      "person": "Marx & Engels",
+      "person_info": {
+        "nb": "tyske filosofer og forfattere",
+        "sv": "tyska filosofer och författare",
+        "da": "tyske filosoffer og forfattere",
+        "en": "German philosophers and writers"
+      },
+      "year": 1848,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "de",
+        "text": "Proletarier aller Länder vereinigt Euch!"
+      },
+      "translation": {
+        "nb": "Proletarer i alle land, foren dere!",
+        "sv": "Proletärer i alla länder, förena er!",
+        "da": "Proletarer i alle lande, foren jer!",
+        "en": "Proletarians of all countries, unite!"
+      },
+      "context": {
+        "nb": "De siste ordene i «Det kommunistiske manifest», som Karl Marx og Friedrich Engels ga ut i London i februar 1848, samme år som revolusjoner brøt ut i Europa. Proletarer er arbeidere som bare eier sin egen arbeidskraft. Manifestet ble et av de mest leste politiske skriftene i verden.",
+        "sv": "De sista orden i ”Kommunistiska manifestet”, som Karl Marx och Friedrich Engels gav ut i London i februari 1848, samma år som revolutioner bröt ut i Europa. Proletärer är arbetare som bara äger sin egen arbetskraft. Manifestet blev en av världens mest lästa politiska skrifter.",
+        "da": "De sidste ord i »Det kommunistiske manifest«, som Karl Marx og Friedrich Engels udgav i London i februar 1848, samme år, som revolutioner brød ud i Europa. Proletarer er arbejdere, der kun ejer deres egen arbejdskraft. Manifestet blev et af verdens mest læste politiske skrifter.",
+        "en": "The closing words of \"The Communist Manifesto\", published by Karl Marx and Friedrich Engels in London in February 1848, the same year revolutions broke out across Europe. Proletarians are workers who own nothing but their labour. It became one of the most widely read political texts in the world."
+      },
+      "gap": {
+        "word": "vereinigt",
+        "wrong": [
+          "erhebt",
+          "befreit"
+        ]
+      },
+      "sources": [
+        "snl_manifest",
+        "ws_manifest"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_r_bismarck_jern_blod",
+      "kind": "ekte",
+      "person": "Otto von Bismarck",
+      "person_info": {
+        "nb": "prøyssisk og tysk statsleder",
+        "sv": "preussisk och tysk statsman",
+        "da": "preussisk og tysk statsmand",
+        "en": "Prussian and German statesman"
+      },
+      "year": 1862,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "de",
+        "text": "Nicht durch Reden und Majoritätsbeschlüsse werden die großen Fragen der Zeit entschieden – das ist der große Fehler von 1848 und 1849 gewesen –, sondern durch Eisen und Blut."
+      },
+      "translation": {
+        "nb": "Det er ikke gjennom taler og flertallsvedtak at tidens store spørsmål avgjøres – det var den store feilen i 1848 og 1849 – men gjennom jern og blod.",
+        "sv": "Det är inte genom tal och majoritetsbeslut som tidens stora frågor avgörs – det var det stora misstaget 1848 och 1849 – utan genom järn och blod.",
+        "da": "Det er ikke gennem taler og flertalsbeslutninger, at tidens store spørgsmål afgøres – det var den store fejl i 1848 og 1849 – men gennem jern og blod.",
+        "en": "The great questions of the day are not decided by speeches and majority decisions – that was the great mistake of 1848 and 1849 – but by iron and blood."
+      },
+      "context": {
+        "nb": "Bismarck var nettopp blitt statsminister i Preussen da han sa dette til budsjettkomiteen i Landdagen 30. september 1862. Parlamentet ville ikke betale for kongens hærreform. Senere samlet Bismarck Tyskland gjennom tre kriger og fikk tilnavnet «jernkansleren».",
+        "sv": "Bismarck hade just blivit ministerpresident i Preussen när han sa detta till lantdagens budgetutskott den 30 september 1862. Parlamentet ville inte betala för kungens arméreform. Senare enade Bismarck Tyskland genom tre krig och fick smeknamnet ”järnkanslern”.",
+        "da": "Bismarck var netop blevet ministerpræsident i Preussen, da han sagde dette til landdagens budgetudvalg 30. september 1862. Parlamentet ville ikke betale for kongens hærreform. Senere samlede Bismarck Tyskland gennem tre krige og fik tilnavnet »jernkansleren«.",
+        "en": "Bismarck had just become Prussia's minister-president when he said this to the budget committee of the Landtag on 30 September 1862. Parliament refused to pay for the king's army reform. Bismarck later united Germany through three wars and was called the \"Iron Chancellor\"."
+      },
+      "gap": {
+        "word": "Eisen",
+        "wrong": [
+          "Gold",
+          "Glauben"
+        ]
+      },
+      "sources": [
+        "snl_bismarck",
+        "ghdi_bismarck_1862"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Ordlyden er bekreftet mot GHDI (tysk utgave). «Tre kriger» står ikke i SNL-artikkelen.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_r_juarez_respekt",
+      "kind": "ekte",
+      "person": "Benito Juárez",
+      "person_info": {
+        "nb": "meksikansk president",
+        "sv": "mexikansk president",
+        "da": "mexicansk præsident",
+        "en": "Mexican president"
+      },
+      "year": 1867,
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "es",
+        "text": "Entre los individuos, como entre las naciones, el respeto al derecho ajeno es la paz."
+      },
+      "translation": {
+        "nb": "Mellom mennesker, som mellom nasjoner, er respekt for andres rett fred.",
+        "sv": "Mellan människor, liksom mellan nationer, är respekt för andras rätt fred.",
+        "da": "Mellem mennesker, som mellem nationer, er respekt for andres ret fred.",
+        "en": "Among individuals, as among nations, respect for the rights of others is peace."
+      },
+      "context": {
+        "nb": "Juárez var urfolksbarn av zapotekisk ætt og ble Mexicos president. Frankrike invaderte landet og gjorde Maximilian av Østerrike til keiser. Da franskmennene trakk seg ut og Maximilian ble henrettet i 1867, kom Juárez tilbake til hovedstaden og skrev dette i et manifest til folket 15. juli.",
+        "sv": "Juárez var ett urfolksbarn av zapotekisk börd och blev Mexikos president. Frankrike invaderade landet och gjorde Maximilian av Österrike till kejsare. När fransmännen drog sig tillbaka och Maximilian avrättades 1867 återvände Juárez till huvudstaden och skrev detta i ett manifest till folket den 15 juli.",
+        "da": "Juárez tilhørte det oprindelige folk zapotekerne og blev Mexicos præsident. Frankrig invaderede landet og gjorde Maximilian af Østrig til kejser. Da franskmændene trak sig ud og Maximilian blev henrettet i 1867, vendte Juárez tilbage til hovedstaden og skrev dette i et manifest til folket 15. juli.",
+        "en": "Juárez was born into the Indigenous Zapotec people and became president of Mexico. France invaded and made Maximilian of Austria emperor. When the French withdrew and Maximilian was executed in 1867, Juárez returned to the capital and wrote this in a manifesto to the nation on 15 July."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Benito Juárez var president i Mexico. I 1867, etter en krig, skrev han at fred kommer når vi respekterer andres rettigheter.",
+        "sv": "Benito Juárez var president i Mexiko. År 1867, efter ett krig, skrev han att fred kommer när vi respekterar andras rättigheter.",
+        "da": "Benito Juárez var præsident i Mexico. I 1867, efter en krig, skrev han, at fred kommer, når vi respekterer andres rettigheder.",
+        "en": "Benito Juárez was president of Mexico. In 1867, after a war, he wrote that peace comes when we respect other people's rights."
+      },
+      "gap": {
+        "word": "paz",
+        "wrong": [
+          "ley",
+          "libertad"
+        ]
+      },
+      "sources": [
+        "snl_juarez",
+        "juarez_manifiesto_1867"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Teksten er hentet fra en avskrift (University of Waterloo). Sjekk mot en offentlig utgave av manifestet.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_r_meiji_kunnskap",
+      "kind": "ekte",
+      "person": "Keiser Meiji",
+      "person_info": {
+        "nb": "japansk keiser",
+        "sv": "japansk kejsare",
+        "da": "japansk kejser",
+        "en": "Emperor of Japan"
+      },
+      "year": 1868,
+      "regions": [
+        "asia"
+      ],
+      "original": {
+        "lang": "ja",
+        "text": "智識ヲ世界ニ求メ大ニ皇基ヲ振起スヘシ"
+      },
+      "translation": {
+        "nb": "Kunnskap skal søkes i hele verden, så grunnlaget for keiserens styre blir sterkt.",
+        "sv": "Kunskap ska sökas i hela världen, så att grunden för kejsarens styre blir stark.",
+        "da": "Viden skal søges i hele verden, så grundlaget for kejserens styre bliver stærkt.",
+        "en": "Knowledge shall be sought throughout the world, so as to greatly strengthen the foundations of imperial rule."
+      },
+      "context": {
+        "nb": "Femte og siste punkt i Charter-eden, som den unge keiseren Mutsuhito (Meiji) avla 6. april 1868. Japan hadde vært stengt for omverdenen i over 200 år til 1850-tallet, og ville nå lære av andre land. Eden ble skrevet av keiserens rådgivere og innledet Meiji-tiden, da Japan ble moderne.",
+        "sv": "Femte och sista punkten i Charter-eden, som den unge kejsaren Mutsuhito (Meiji) avlade den 6 april 1868. Japan hade varit stängt för omvärlden i över 200 år fram till 1850-talet och ville nu lära av andra länder. Eden skrevs av kejsarens rådgivare och inledde Meijitiden, då Japan moderniserades.",
+        "da": "Femte og sidste punkt i Charter-eden, som den unge kejser Mutsuhito (Meiji) aflagde 6. april 1868. Japan havde været lukket for omverdenen i over 200 år frem til 1850’erne og ville nu lære af andre lande. Eden blev skrevet af kejserens rådgivere og indledte Meiji-tiden, hvor Japan blev moderniseret.",
+        "en": "The fifth and last article of the Charter Oath, sworn by the young Emperor Mutsuhito (Meiji) on 6 April 1868. Closed to the outside world for over 200 years until the 1850s, Japan now wanted to learn from other countries. Written by the emperor's advisers, it opened the Meiji era, when Japan modernised."
+      },
+      "sources": [
+        "ws_charter_oath",
+        "snl_meiji",
+        "wiki_charter_oath",
+        "wiki_sakoku"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_r_stanley_livingstone",
+      "kind": "ekte",
+      "person": "Henry Morton Stanley",
+      "person_info": {
+        "nb": "britisk-amerikansk journalist og oppdager",
+        "sv": "brittisk-amerikansk journalist och upptäckare",
+        "da": "britisk-amerikansk journalist og opdager",
+        "en": "British-American journalist and explorer"
+      },
+      "year": 1871,
+      "regions": [
+        "afrika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "Dr. Livingstone, I presume?"
+      },
+      "translation": {
+        "nb": "Doktor Livingstone, formoder jeg?",
+        "sv": "Doktor Livingstone, förmodar jag?",
+        "da": "Doktor Livingstone, formoder jeg?"
+      },
+      "context": {
+        "nb": "Ingen i Europa hadde hørt fra misjonæren og oppdageren David Livingstone på flere år. En amerikansk avis sendte journalisten Stanley for å finne ham. I november 1871 møttes de i Ujiji ved Tanganyikasjøen. Stanley gjengir hilsenen i boka «How I Found Livingstone» (1872).",
+        "sv": "Ingen i Europa hade hört av missionären och upptäckaren David Livingstone på flera år. En amerikansk tidning skickade journalisten Stanley för att hitta honom. I november 1871 möttes de i Ujiji vid Tanganyikasjön. Stanley återger hälsningen i boken ”How I Found Livingstone” (1872).",
+        "da": "Ingen i Europa havde hørt fra missionæren og opdageren David Livingstone i flere år. En amerikansk avis sendte journalisten Stanley for at finde ham. I november 1871 mødtes de i Ujiji ved Tanganyikasøen. Stanley gengiver hilsenen i bogen »How I Found Livingstone« (1872).",
+        "en": "No one in Europe had heard from the missionary and explorer David Livingstone for years. An American newspaper sent the journalist Stanley to find him. In November 1871 they met at Ujiji on Lake Tanganyika. Stanley gives the greeting in his book \"How I Found Livingstone\" (1872)."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Stanley lette i Afrika i mange måneder etter oppdageren Livingstone. Da han endelig fant ham i 1871, hilste han høflig, som om de møttes på gata.",
+        "sv": "Stanley letade i Afrika i många månader efter upptäckaren Livingstone. När han äntligen hittade honom 1871 hälsade han artigt, som om de möttes på gatan.",
+        "da": "Stanley ledte i Afrika i mange måneder efter opdageren Livingstone. Da han endelig fandt ham i 1871, hilste han høfligt, som om de mødtes på gaden.",
+        "en": "Stanley searched Africa for months for the explorer Livingstone. When he finally found him in 1871, he greeted him politely, as if they had met in the street."
+      },
+      "gap": {
+        "word": "presume",
+        "wrong": [
+          "suppose",
+          "believe"
+        ]
+      },
+      "sources": [
+        "snl_stanley",
+        "fordham_stanley"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Datoen er omstridt (SNL: 1. nov., andre: 10. nov.); kilden oppgir ikke dato.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_r_sverdrup_sal",
+      "kind": "ekte",
+      "person": "Johan Sverdrup",
+      "person_info": {
+        "nb": "norsk politiker og statsminister",
+        "sv": "norsk politiker och statsminister",
+        "da": "norsk politiker og statsminister",
+        "en": "Norwegian politician and prime minister"
+      },
+      "year": 1872,
+      "regions": [
+        "skandinavia"
+      ],
+      "original": {
+        "lang": "nb",
+        "text": "…at al Magt og Kraft samles her i denne Sal til Afgjørelse af Samfundets høieste og vigtigste Anliggender."
+      },
+      "translation": {
+        "nb": "…at all makt og kraft samles her i denne salen for å avgjøre samfunnets høyeste og viktigste saker.",
+        "sv": "…att all makt och kraft samlas här i denna sal för att avgöra samhällets högsta och viktigaste angelägenheter.",
+        "da": "…at al magt og kraft samles her i denne sal til afgørelse af samfundets højeste og vigtigste anliggender.",
+        "en": "…that all power and strength be gathered here in this hall to decide society's highest and most important affairs."
+      },
+      "context": {
+        "nb": "Sverdrup sa dette i Stortinget i 1872, i debatten om statsrådene skulle møte i Stortinget. Kortformen «all makt i denne sal» ble slagordet i kampen for parlamentarisme: regjeringen skulle styre med Stortingets tillit. Det ble gjennomført i 1884, med Sverdrup som statsminister.",
+        "sv": "Sverdrup sa detta i Stortinget 1872, i debatten om statsråden skulle delta i Stortingets möten. Kortformen ”all makt i denna sal” blev slagordet i kampen för parlamentarism: regeringen skulle styra med Stortingets förtroende. Det genomfördes 1884, med Sverdrup som statsminister.",
+        "da": "Sverdrup sagde dette i Stortinget i 1872, i debatten om, hvorvidt ministrene skulle møde i Stortinget. Kortformen »al magt i denne sal« blev slagordet i kampen for parlamentarisme: regeringen skulle styre med Stortingets tillid. Det blev gennemført i 1884 med Sverdrup som statsminister.",
+        "en": "Sverdrup said this in the Storting in 1872, in the debate on whether cabinet ministers should attend parliament. The short form \"all power in this hall\" became the slogan of the fight for parliamentary rule: the government must have parliament's confidence. It came in 1884, with Sverdrup as prime minister."
+      },
+      "gap": {
+        "word": "Magt",
+        "wrong": [
+          "Ære",
+          "Rigdom"
+        ]
+      },
+      "sources": [
+        "stortinget_sverdrup",
+        "snl_sverdrup"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_r_hugo_ideer",
+      "kind": "ekte",
+      "person": "Victor Hugo",
+      "person_info": {
+        "nb": "fransk forfatter",
+        "sv": "fransk författare",
+        "da": "fransk forfatter",
+        "en": "French writer"
+      },
+      "year": 1878,
+      "year_approx": true,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "fr",
+        "text": "On résiste à l'invasion des armées ; on ne résiste pas à l'invasion des idées."
+      },
+      "translation": {
+        "nb": "Man kan stå imot hærer som invaderer; man kan ikke stå imot ideer som invaderer.",
+        "sv": "Man kan stå emot arméer som invaderar; man kan inte stå emot idéer som invaderar.",
+        "da": "Man kan modstå hære, der invaderer; man kan ikke modstå idéer, der invaderer.",
+        "en": "One can resist the invasion of armies; one cannot resist the invasion of ideas."
+      },
+      "context": {
+        "nb": "Fra avslutningen på «Historien om en forbrytelse», Hugos beretning om Louis Napoleons statskupp i desember 1851. Hugo kjempet mot kuppet og levde deretter i eksil i nesten 20 år. Det meste ble skrevet i 1851–52, men avslutningen, om keiserens fall i 1870, kom senere. Boka kom i to bind i 1877–78.",
+        "sv": "Ur avslutningen av ”Historien om ett brott”, Hugos berättelse om Louis Napoleons statskupp i december 1851. Hugo kämpade mot kuppen och levde sedan i exil i nästan 20 år. Det mesta skrevs 1851–52, men avslutningen, om kejsarens fall 1870, kom senare. Boken kom i två band 1877–78.",
+        "da": "Fra afslutningen på »Historien om en forbrydelse«, Hugos beretning om Louis Napoleons statskup i december 1851. Hugo kæmpede mod kuppet og levede derefter i eksil i næsten 20 år. Det meste blev skrevet i 1851–52, men afslutningen, om kejserens fald i 1870, kom senere. Bogen udkom i to bind i 1877–78.",
+        "en": "From the conclusion of \"The History of a Crime\", Hugo's account of Louis Napoleon's coup of December 1851. Hugo fought the coup and then lived in exile for nearly 20 years. Most of it was written in 1851–52, but the conclusion, on the emperor's fall in 1870, came later. It appeared in two volumes in 1877–78."
+      },
+      "gap": {
+        "word": "idées",
+        "wrong": [
+          "rois",
+          "lois"
+        ]
+      },
+      "sources": [
+        "snl_hugo",
+        "ws_hugo_crime"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_r_vivekananda_chicago",
+      "kind": "ekte",
+      "person": "Swami Vivekananda",
+      "person_info": {
+        "nb": "indisk munk og filosof",
+        "sv": "indisk munk och filosof",
+        "da": "indisk munk og filosof",
+        "en": "Indian monk and philosopher"
+      },
+      "year": 1893,
+      "regions": [
+        "asia",
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "Sectarianism, bigotry, and its horrible descendant, fanaticism, have long possessed this beautiful earth."
+      },
+      "translation": {
+        "nb": "Sekterisme, trangsynthet og deres fryktelige etterkommer, fanatisme, har lenge hatt makten over denne vakre jorden.",
+        "sv": "Sekterism, trångsynthet och deras fruktansvärda avkomma, fanatism, har länge haft makten över denna vackra jord.",
+        "da": "Sekterisme, snæversynethed og deres frygtelige efterkommer, fanatisme, har længe haft magten over denne smukke jord."
+      },
+      "context": {
+        "nb": "Vivekananda talte på det første verdensparlamentet for religionene i Chicago 11. september 1893. Han åpnet med «Sisters and Brothers of America» og fikk stående applaus. I talen ba han om toleranse mellom religionene. Han gjorde hinduismen og yoga kjent i Vesten.",
+        "sv": "Vivekananda talade vid det första världsparlamentet för religionerna i Chicago den 11 september 1893. Han inledde med ”Sisters and Brothers of America” och fick stående ovationer. I talet bad han om tolerans mellan religionerna. Han gjorde hinduismen och yoga kända i väst.",
+        "da": "Vivekananda talte ved det første verdensparlament for religionerne i Chicago 11. september 1893. Han indledte med »Sisters and Brothers of America« og fik stående bifald. I talen bad han om tolerance mellem religionerne. Han gjorde hinduismen og yoga kendt i Vesten.",
+        "en": "Vivekananda spoke at the first World's Parliament of Religions in Chicago on 11 September 1893. He opened with \"Sisters and Brothers of America\" and received a standing ovation. In the speech he called for tolerance between religions. He made Hinduism and yoga known in the West."
+      },
+      "gap": {
+        "word": "fanaticism",
+        "wrong": [
+          "ignorance",
+          "poverty"
+        ]
+      },
+      "sources": [
+        "belur_vivekananda",
+        "artic_vivekananda",
+        "wiki_vivekananda"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_r_rizal_adios",
+      "kind": "ekte",
+      "person": "José Rizal",
+      "person_info": {
+        "nb": "filippinsk forfatter og nasjonalhelt",
+        "sv": "filippinsk författare och nationalhjälte",
+        "da": "filippinsk forfatter og nationalhelt",
+        "en": "Filipino writer and national hero"
+      },
+      "year": 1896,
+      "regions": [
+        "asia"
+      ],
+      "original": {
+        "lang": "es",
+        "text": "Adiós, Patria adorada, región del sol querida, Perla del Mar de Oriente, nuestro perdido Edén!"
+      },
+      "translation": {
+        "nb": "Farvel, elskede fedreland, kjære solens rike, Perle i Østens hav, vårt tapte Eden!",
+        "sv": "Farväl, älskade fosterland, solens kära rike, Pärla i Österns hav, vårt förlorade Eden!",
+        "da": "Farvel, elskede fædreland, solens kære rige, Perle i Østens hav, vores tabte Eden!",
+        "en": "Farewell, beloved Fatherland, dear land of the sun, Pearl of the Orient Sea, our lost Eden!"
+      },
+      "context": {
+        "nb": "Første linjer i diktet «Mitt siste farvel». Rizal kritiserte det spanske kolonistyret på Filippinene i romanene sine og ble dømt for opprør. Han skrev diktet natten før han ble skutt i Manila 30. desember 1896. I dag regnes han som Filippinenes nasjonalhelt.",
+        "sv": "Första raderna i dikten ”Mitt sista farväl”. Rizal kritiserade det spanska kolonialstyret i Filippinerna i sina romaner och dömdes för uppror. Han skrev dikten natten innan han sköts i Manila den 30 december 1896. I dag räknas han som Filippinernas nationalhjälte.",
+        "da": "Første linjer i digtet »Mit sidste farvel«. Rizal kritiserede det spanske kolonistyre på Filippinerne i sine romaner og blev dømt for oprør. Han skrev digtet natten før, han blev skudt i Manila 30. december 1896. I dag regnes han som Filippinernes nationalhelt.",
+        "en": "The opening lines of the poem \"My Last Farewell\". Rizal criticised Spanish colonial rule in the Philippines in his novels and was convicted of rebellion. He wrote the poem the night before he was shot in Manila on 30 December 1896. Today he is the national hero of the Philippines."
+      },
+      "gap": {
+        "word": "querida",
+        "wrong": [
+          "dorada",
+          "lejana"
+        ]
+      },
+      "sources": [
+        "ws_rizal_adios"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Bare Wikisource er oppført (SNL har ikke artikkel). Legg til et leksikon (Britannica/ne.se) for dommen og henrettelsen. Wikisource-teksten mangler aksenter; aksentene er lagt til etter moderne rettskriving.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_r_roosevelt_stokk",
+      "kind": "ekte",
+      "person": "Theodore Roosevelt",
+      "person_info": {
+        "nb": "amerikansk president",
+        "sv": "amerikansk president",
+        "da": "amerikansk præsident",
+        "en": "American president"
+      },
+      "year": 1900,
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "Speak softly and carry a big stick; you will go far."
+      },
+      "translation": {
+        "nb": "Snakk lavt og bær en stor stokk, så kommer du langt.",
+        "sv": "Tala lågt och bär en stor käpp, så kommer du långt.",
+        "da": "Tal lavt og bær en stor stok, så kommer du langt."
+      },
+      "context": {
+        "nb": "Roosevelt var guvernør i New York da han skrev dette i et brev til Henry L. Sprague 26. januar 1900. Han kalte det et vestafrikansk ordtak, men det er ikke funnet noen eldre kilde. Som president fra 1901 ble «den store stokken» et bilde på hans utenrikspolitikk.",
+        "sv": "Roosevelt var guvernör i New York när han skrev detta i ett brev till Henry L. Sprague den 26 januari 1900. Han kallade det ett västafrikanskt ordspråk, men ingen äldre källa har hittats. Som president från 1901 blev ”den stora käppen” en bild för hans utrikespolitik.",
+        "da": "Roosevelt var guvernør i New York, da han skrev dette i et brev til Henry L. Sprague 26. januar 1900. Han kaldte det et vestafrikansk ordsprog, men der er ikke fundet nogen ældre kilde. Som præsident fra 1901 blev »den store stok« et billede på hans udenrigspolitik.",
+        "en": "Roosevelt was governor of New York when he wrote this in a letter to Henry L. Sprague on 26 January 1900. He called it a West African proverb, but no older source has been found. As president from 1901, the \"big stick\" became a symbol of his foreign policy."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "President Roosevelt mente at man skal være rolig og vennlig, men samtidig vise at man er sterk. Han skrev det i et brev i 1900.",
+        "sv": "President Roosevelt menade att man ska vara lugn och vänlig, men samtidigt visa att man är stark. Han skrev det i ett brev år 1900.",
+        "da": "Præsident Roosevelt mente, at man skal være rolig og venlig, men samtidig vise, at man er stærk. Han skrev det i et brev i 1900.",
+        "en": "President Roosevelt believed you should be calm and friendly, but also show that you are strong. He wrote it in a letter in 1900."
+      },
+      "gap": {
+        "word": "stick",
+        "wrong": [
+          "sword",
+          "flag"
+        ]
+      },
+      "sources": [
+        "loc_roosevelt_stick",
+        "wist_roosevelt_stick"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_r_herzl_eventyr",
+      "kind": "ekte",
+      "person": "Theodor Herzl",
+      "person_info": {
+        "nb": "østerriksk journalist, sionismens grunnlegger",
+        "sv": "österrikisk journalist, sionismens grundare",
+        "da": "østrigsk journalist, zionismens grundlægger",
+        "en": "Austrian journalist, founder of Zionism"
+      },
+      "year": 1902,
+      "regions": [
+        "europa",
+        "midtosten"
+      ],
+      "original": {
+        "lang": "de",
+        "text": "Wenn ihr wollt, ist es kein Märchen."
+      },
+      "translation": {
+        "nb": "Hvis dere vil det, er det ikke et eventyr.",
+        "sv": "Om ni vill det är det ingen saga.",
+        "da": "Hvis I vil det, er det ikke et eventyr.",
+        "en": "If you will it, it is no fairy tale."
+      },
+      "context": {
+        "nb": "Mottoet på tittelsiden til Herzls roman «Altneuland» (Det gamle nye landet) fra 1902. I boka er Palestina blitt et moderne jødisk hjemland. Seks år før hadde Herzl skrevet «Jødestaten», og han regnes som grunnleggeren av den politiske sionismen.",
+        "sv": "Mottot på titelsidan till Herzls roman ”Altneuland” (Det gamla nya landet) från 1902. I boken har Palestina blivit ett modernt judiskt hemland. Sex år tidigare hade Herzl skrivit ”Judestaten”, och han räknas som grundaren av den politiska sionismen.",
+        "da": "Mottoet på titelsiden til Herzls roman »Altneuland« (Det gamle nye land) fra 1902. I bogen er Palæstina blevet et moderne jødisk hjemland. Seks år før havde Herzl skrevet »Jødestaten«, og han regnes som grundlæggeren af den politiske zionisme.",
+        "en": "The motto on the title page of Herzl's novel \"Altneuland\" (The Old New Land) from 1902. In the book, Palestine has become a modern Jewish homeland. Six years earlier Herzl had written \"The Jewish State\", and he is regarded as the founder of political Zionism."
+      },
+      "gap": {
+        "word": "Märchen",
+        "wrong": [
+          "Traum",
+          "Wunder"
+        ]
+      },
+      "sources": [
+        "snl_herzl",
+        "huc_altneuland"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Senere opplag skriver «Wenn Ihr wollt» med stor I; sjekk førsteutgaven fra 1902.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_r_grey_lampene",
+      "kind": "ekte",
+      "person": "Edward Grey",
+      "person_info": {
+        "nb": "britisk utenriksminister",
+        "sv": "brittisk utrikesminister",
+        "da": "britisk udenrigsminister",
+        "en": "British foreign secretary"
+      },
+      "year": 1914,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "The lamps are going out all over Europe; we shall not see them lit again in our life-time."
+      },
+      "translation": {
+        "nb": "Lampene slukkes over hele Europa; vi får ikke se dem tent igjen i vår levetid.",
+        "sv": "Lamporna släcks över hela Europa; vi kommer inte att se dem tändas igen under vår livstid.",
+        "da": "Lamperne slukkes over hele Europa; vi kommer ikke til at se dem tændt igen i vores levetid."
+      },
+      "context": {
+        "nb": "Grey var britisk utenriksminister da første verdenskrig brøt ut. Kvelden 3. august 1914 sto han ved vinduet i utenriksdepartementet mens gatelyktene ble tent. Dagen etter gikk Storbritannia inn i krigen. Ordene er kjent fra Greys memoarer (1925), der en venn husker dem.",
+        "sv": "Grey var brittisk utrikesminister när första världskriget bröt ut. Kvällen den 3 augusti 1914 stod han vid fönstret i utrikesministeriet medan gatlyktorna tändes. Dagen efter gick Storbritannien med i kriget. Orden är kända från Greys memoarer (1925), där en vän minns dem.",
+        "da": "Grey var britisk udenrigsminister, da første verdenskrig brød ud. Om aftenen 3. august 1914 stod han ved vinduet i udenrigsministeriet, mens gadelygterne blev tændt. Dagen efter gik Storbritannien med i krigen. Ordene kendes fra Greys erindringer (1925), hvor en ven husker dem.",
+        "en": "Grey was Britain's foreign secretary when the First World War broke out. On the evening of 3 August 1914 he stood at a window in the Foreign Office as the street lamps were lit. The next day Britain entered the war. The words are known from Grey's memoirs (1925), as a friend recalled them."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Grey sa dette kvelden før Storbritannia gikk inn i første verdenskrig i 1914. Han så gatelyktene bli tent og tenkte på den mørke tiden som kom.",
+        "sv": "Grey sa detta kvällen innan Storbritannien gick med i första världskriget 1914. Han såg gatlyktorna tändas och tänkte på den mörka tid som väntade.",
+        "da": "Grey sagde dette aftenen før, Storbritannien gik med i første verdenskrig i 1914. Han så gadelygterne blive tændt og tænkte på den mørke tid, der kom.",
+        "en": "Grey said this the evening before Britain joined the First World War in 1914. He watched the street lamps being lit and thought of the dark times ahead."
+      },
+      "gap": {
+        "word": "lamps",
+        "wrong": [
+          "fires",
+          "stars"
+        ]
+      },
+      "sources": [
+        "snl_grey",
+        "ia_grey_25years"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Grey skriver selv at det er vennen (J.A. Spender) som husker ordene, og at det trolig var 3. august. SNL daterer memoarene til 1926; Internet Archive-utgaven er fra 1925.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_r_wilson_demokrati",
+      "kind": "ekte",
+      "person": "Woodrow Wilson",
+      "person_info": {
+        "nb": "amerikansk president",
+        "sv": "amerikansk president",
+        "da": "amerikansk præsident",
+        "en": "American president"
+      },
+      "year": 1917,
+      "regions": [
+        "amerika",
+        "europa"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "The world must be made safe for democracy."
+      },
+      "translation": {
+        "nb": "Verden må gjøres trygg for demokratiet.",
+        "sv": "Världen måste göras säker för demokratin.",
+        "da": "Verden skal gøres sikker for demokratiet."
+      },
+      "context": {
+        "nb": "Fra talen president Wilson holdt for begge kamrene i Kongressen 2. april 1917, der han ba om krigserklæring mot Tyskland. Tyske ubåter hadde senket amerikanske skip. Få dager senere gikk USA inn i første verdenskrig.",
+        "sv": "Ur talet som president Wilson höll inför båda kamrarna i kongressen den 2 april 1917, då han bad om krigsförklaring mot Tyskland. Tyska ubåtar hade sänkt amerikanska fartyg. Några dagar senare gick USA in i första världskriget.",
+        "da": "Fra talen, som præsident Wilson holdt for begge kamre i Kongressen 2. april 1917, hvor han bad om krigserklæring mod Tyskland. Tyske ubåde havde sænket amerikanske skibe. Få dage senere gik USA ind i første verdenskrig.",
+        "en": "From the speech President Wilson gave to a joint session of Congress on 2 April 1917, asking for a declaration of war on Germany. German submarines had been sinking American ships. A few days later the United States entered the First World War."
+      },
+      "gap": {
+        "word": "democracy",
+        "wrong": [
+          "peace",
+          "trade"
+        ]
+      },
+      "sources": [
+        "nara_wilson_1917"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_r_ludvig_staten",
+      "kind": "feiltilskrevet",
+      "person": "Ludvig XIV",
+      "person_info": {
+        "nb": "fransk konge, «Solkongen»",
+        "sv": "fransk kung, ”Solkungen”",
+        "da": "fransk konge, »Solkongen«",
+        "en": "French king, the \"Sun King\""
+      },
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "fr",
+        "text": "L'État, c'est moi."
+      },
+      "translation": {
+        "nb": "Staten, det er jeg.",
+        "sv": "Staten, det är jag.",
+        "da": "Staten, det er mig.",
+        "en": "I am the State."
+      },
+      "context": {
+        "nb": "Ludvig XIV var konge av Frankrike i 72 år og styrte med enevelde. Ordene skal han ha sagt til parlamentet i Paris, og de brukes ofte som det fremste eksemplet på eneveldet.",
+        "sv": "Ludvig XIV var kung av Frankrike i 72 år och styrde med envälde. Orden ska han ha sagt till parlamentet i Paris, och de används ofta som det främsta exemplet på enväldet.",
+        "da": "Ludvig 14. var konge af Frankrig i 72 år og styrede med enevælde. Ordene skal han have sagt til parlamentet i Paris, og de bruges ofte som det fremmeste eksempel på enevælden.",
+        "en": "Louis XIV was king of France for 72 years and ruled as an absolute monarch. He is supposed to have said this to the Parlement of Paris, and it is often used as the prime example of absolutism."
+      },
+      "truth": {
+        "nb": "Ifølge Store norske leksikon stammer uttrykket neppe fra Ludvig XIV. Det har likevel blitt et symbol på det kongelige eneveldet.",
+        "sv": "Enligt Store norske leksikon kommer uttrycket knappast från Ludvig XIV. Det har ändå blivit en symbol för det kungliga enväldet.",
+        "da": "Ifølge Store norske leksikon stammer udtrykket næppe fra Ludvig 14. Det er alligevel blevet et symbol på den kongelige enevælde.",
+        "en": "According to the Norwegian encyclopedia Store norske leksikon, the phrase is unlikely to come from Louis XIV. Even so, it has become a symbol of royal absolutism."
+      },
+      "sources": [
+        "snl_letat"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_r_machiavelli_maalet",
+      "kind": "feiltilskrevet",
+      "person": "Niccolò Machiavelli",
+      "person_info": {
+        "nb": "italiensk statsmann og forfatter",
+        "sv": "italiensk statsman och författare",
+        "da": "italiensk statsmand og forfatter",
+        "en": "Italian statesman and writer"
+      },
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "it",
+        "text": "Il fine giustifica i mezzi."
+      },
+      "translation": {
+        "nb": "Målet helliger midlet.",
+        "sv": "Ändamålet helgar medlen.",
+        "da": "Målet helliger midlet.",
+        "en": "The end justifies the means."
+      },
+      "context": {
+        "nb": "Setningen regnes ofte som kjernen i Machiavellis bok «Fyrsten» fra 1513, og ordet «machiavellisk» brukes om politikk uten moralske skrupler.",
+        "sv": "Meningen ses ofta som kärnan i Machiavellis bok ”Fursten” från 1513, och ordet ”machiavellisk” används om politik utan moraliska skrupler.",
+        "da": "Sætningen regnes tit for kernen i Machiavellis bog »Fyrsten« fra 1513, og ordet »machiavellistisk« bruges om politik uden moralske skrupler.",
+        "en": "The phrase is often seen as the core of Machiavelli's book \"The Prince\" from 1513, and \"Machiavellian\" is used about politics without moral scruples."
+      },
+      "truth": {
+        "nb": "Ordene står ikke i «Fyrsten» eller andre verk av Machiavelli. Nærmest kommer kapittel 18, der han skriver at man ser på resultatet («si guarda al fine»), og at midlene da blir dømt som hederlige. Slagordet er en senere forenkling av tankene hans.",
+        "sv": "Orden står inte i ”Fursten” eller i andra verk av Machiavelli. Närmast kommer kapitel 18, där han skriver att man ser till resultatet (”si guarda al fine”) och att medlen då bedöms som hederliga. Slagordet är en senare förenkling av hans tankar.",
+        "da": "Ordene står ikke i »Fyrsten« eller andre værker af Machiavelli. Nærmest kommer kapitel 18, hvor han skriver, at man ser på resultatet (»si guarda al fine«), og at midlerne så bliver bedømt som hæderlige. Slagordet er en senere forenkling af hans tanker.",
+        "en": "The words are not in \"The Prince\" or any other work by Machiavelli. The closest is chapter 18, where he writes that people look at the outcome (\"si guarda al fine\") and that the means will then be judged honourable. The slogan is a later simplification of his ideas."
+      },
+      "sources": [
+        "ws_principe_18",
+        "focus_machiavellico",
+        "snl_machiavelli"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_r_luther_epletre",
+      "kind": "feiltilskrevet",
+      "person": "Martin Luther",
+      "person_info": {
+        "nb": "tysk reformator",
+        "sv": "tysk reformator",
+        "da": "tysk reformator",
+        "en": "German reformer"
+      },
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "de",
+        "text": "Wenn ich wüsste, dass morgen die Welt untergeht, würde ich heute noch ein Apfelbäumchen pflanzen."
+      },
+      "translation": {
+        "nb": "Om jeg visste at verden gikk under i morgen, ville jeg likevel plante et lite epletre i dag.",
+        "sv": "Om jag visste att världen gick under i morgon skulle jag ändå plantera ett litet äppelträd i dag.",
+        "da": "Hvis jeg vidste, at verden gik under i morgen, ville jeg alligevel plante et lille æbletræ i dag.",
+        "en": "If I knew the world would end tomorrow, I would still plant a little apple tree today."
+      },
+      "context": {
+        "nb": "Ordene er svært populære i Tyskland og i Norden, på plakater, i taler og i begravelser, og blir nesten alltid tillagt reformatoren Martin Luther.",
+        "sv": "Orden är mycket populära i Tyskland och Norden, på affischer, i tal och vid begravningar, och tillskrivs nästan alltid reformatorn Martin Luther.",
+        "da": "Ordene er meget populære i Tyskland og Norden, på plakater, i taler og ved begravelser, og tilskrives næsten altid reformatoren Martin Luther.",
+        "en": "The words are very popular in Germany and the Nordic countries, on posters, in speeches and at funerals, and are nearly always credited to the reformer Martin Luther."
+      },
+      "truth": {
+        "nb": "Ordene finnes ikke i noe av det Luther skrev eller sa. Det eldste kjente sporet er et brev fra den hessiske presten Karl Lotz 5. oktober 1944, over 400 år etter Luthers tid. Etter 1950 spredte sitatet seg som et «Luther-ord».",
+        "sv": "Orden finns inte i något som Luther skrev eller sa. Det äldsta kända spåret är ett brev från den hessiske prästen Karl Lotz den 5 oktober 1944, över 400 år efter Luthers tid. Efter 1950 spreds citatet som ett ”Lutherord”.",
+        "da": "Ordene findes ikke i noget af det, Luther skrev eller sagde. Det ældste kendte spor er et brev fra den hessiske præst Karl Lotz 5. oktober 1944, over 400 år efter Luthers tid. Efter 1950 spredte citatet sig som et »Luther-ord«.",
+        "en": "The words appear nowhere in what Luther wrote or said. The earliest known trace is a letter by the Hessian pastor Karl Lotz on 5 October 1944, more than 400 years after Luther. After 1950 the line spread as a \"Luther saying\"."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Mange tror Martin Luther sa dette for 500 år siden. Men det dukket først opp i et brev i 1944, lenge etter at han var død.",
+        "sv": "Många tror att Martin Luther sa detta för 500 år sedan. Men det dök upp först i ett brev 1944, långt efter att han hade dött.",
+        "da": "Mange tror, at Martin Luther sagde dette for 500 år siden. Men det dukkede først op i et brev i 1944, længe efter at han var død.",
+        "en": "Many think Martin Luther said this 500 years ago. But it first appeared in a letter in 1944, long after he had died."
+      },
+      "sources": [
+        "lutherhaus_apfelbaum",
+        "digi20_schloemann"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Den tyske ordlyden varierer («untergeht/unterginge», «Apfelbäumchen/Apfelbaum»). Lotz skrev en annen variant.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_r_burke_ondskap",
+      "kind": "feiltilskrevet",
+      "person": "Edmund Burke",
+      "person_info": {
+        "nb": "irsk-britisk politiker og filosof",
+        "sv": "irländsk-brittisk politiker och filosof",
+        "da": "irsk-britisk politiker og filosof",
+        "en": "Irish-British politician and philosopher"
+      },
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "The only thing necessary for the triumph of evil is for good men to do nothing."
+      },
+      "translation": {
+        "nb": "Det eneste som trengs for at ondskapen skal seire, er at gode mennesker ikke gjør noe.",
+        "sv": "Det enda som behövs för att ondskan ska segra är att goda människor inte gör något.",
+        "da": "Det eneste, der skal til, for at ondskaben sejrer, er, at gode mennesker intet gør."
+      },
+      "context": {
+        "nb": "Edmund Burke (1729–1797) var en kjent britisk politiker og tenker som skrev mot den franske revolusjonen. Setningen er et av de mest siterte «Burke-sitatene» i verden.",
+        "sv": "Edmund Burke (1729–1797) var en känd brittisk politiker och tänkare som skrev mot franska revolutionen. Meningen är ett av de mest citerade ”Burke-citaten” i världen.",
+        "da": "Edmund Burke (1729–1797) var en kendt britisk politiker og tænker, der skrev mod den franske revolution. Sætningen er et af de mest citerede »Burke-citater« i verden.",
+        "en": "Edmund Burke (1729–1797) was a famous British politician and thinker who wrote against the French Revolution. The line is one of the most quoted \"Burke quotes\" in the world."
+      },
+      "truth": {
+        "nb": "Ingen har funnet ordene i Burkes skrifter. Filosofen John Stuart Mill sa i 1867 noe lignende: onde mennesker trenger bare at gode mennesker ser på og ikke gjør noe. Den moderne setningen ble først knyttet til Burke i en tale i 1920.",
+        "sv": "Ingen har hittat orden i Burkes skrifter. Filosofen John Stuart Mill sa 1867 något liknande: onda människor behöver bara att goda människor ser på och inte gör något. Den moderna meningen knöts till Burke först i ett tal 1920.",
+        "da": "Ingen har fundet ordene i Burkes skrifter. Filosoffen John Stuart Mill sagde i 1867 noget lignende: onde mennesker behøver kun, at gode mennesker ser på og intet gør. Den moderne sætning blev først knyttet til Burke i en tale i 1920.",
+        "en": "No one has found the words in Burke's writings. The philosopher John Stuart Mill said something similar in 1867: bad men need only that good men look on and do nothing. The modern wording was first linked to Burke in a speech in 1920."
+      },
+      "sources": [
+        "qi_burke_evil"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_r_dalgas_udad",
+      "kind": "feiltilskrevet",
+      "person": "Enrico Dalgas",
+      "person_info": {
+        "nb": "dansk ingeniør og pioner for heideoppdyrking",
+        "sv": "dansk ingenjör och pionjär för hedodling",
+        "da": "dansk ingeniør og pioner for hedeopdyrkning",
+        "en": "Danish engineer and heathland pioneer"
+      },
+      "regions": [
+        "skandinavia"
+      ],
+      "original": {
+        "lang": "da",
+        "text": "Hvad udad tabes, skal indad vindes."
+      },
+      "translation": {
+        "nb": "Det som tapes utad, skal vinnes innad.",
+        "sv": "Det som förloras utåt ska vinnas inåt.",
+        "en": "What is lost outwardly shall be won inwardly."
+      },
+      "context": {
+        "nb": "Etter at Danmark tapte Sønderjylland i krigen i 1864, ble motoet et slagord for å gjøre Danmark sterkere innenfra. Det knyttes nesten alltid til Enrico Dalgas, som fikk de jyske lyngheiene dyrket opp.",
+        "sv": "Efter att Danmark förlorat Sønderjylland i kriget 1864 blev mottot ett slagord för att göra Danmark starkare inifrån. Det knyts nästan alltid till Enrico Dalgas, som fick de jylländska ljunghedarna uppodlade.",
+        "da": "Efter at Danmark tabte Sønderjylland i krigen i 1864, blev mottoet et slagord for at gøre Danmark stærkere indefra. Det knyttes næsten altid til Enrico Dalgas, som fik de jyske heder opdyrket.",
+        "en": "After Denmark lost Southern Jutland in the war of 1864, the motto became a slogan for making Denmark stronger from within. It is nearly always linked to Enrico Dalgas, who led the cultivation of Jutland's heathlands."
+      },
+      "truth": {
+        "nb": "Ifølge Den Store Danske er det ingen tegn på at Dalgas sa det. Ordene kommer fra dikteren H.P. Holst og står på en minnemynt fra den nordiske industriutstillingen i København i 1872: «hvad udad tabes, det maa indad vindes».",
+        "sv": "Enligt Den Store Danske finns inga tecken på att Dalgas sa det. Orden kommer från diktaren H.P. Holst och står på en minnesmynt från den nordiska industriutställningen i Köpenhamn 1872: ”hvad udad tabes, det maa indad vindes”.",
+        "da": "Ifølge Den Store Danske er der intet, der tyder på, at Dalgas sagde det. Ordene kommer fra digteren H.P. Holst og står på en skuemønt fra den nordiske industriudstilling i København i 1872: »hvad udad tabes, det maa indad vindes«.",
+        "en": "According to the Danish encyclopedia Den Store Danske, there is no sign Dalgas said it. The words come from the poet H.P. Holst and appear on a medal from the Nordic Industrial Exhibition in Copenhagen in 1872: \"hvad udad tabes, det maa indad vindes\"."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Mange tror Enrico Dalgas sa dette etter at Danmark tapte en krig. Men ordene ble skrevet av en dikter og satt på en mynt i 1872.",
+        "sv": "Många tror att Enrico Dalgas sa detta efter att Danmark förlorat ett krig. Men orden skrevs av en diktare och sattes på en mynt 1872.",
+        "da": "Mange tror, Enrico Dalgas sagde dette, efter at Danmark tabte en krig. Men ordene blev skrevet af en digter og sat på en mønt i 1872.",
+        "en": "Many think Enrico Dalgas said this after Denmark lost a war. But the words were written by a poet and put on a medal in 1872."
+      },
+      "sources": [
+        "lex_dalgas_myte"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_r_franklin_involver",
+      "kind": "feiltilskrevet",
+      "person": "Benjamin Franklin",
+      "person_info": {
+        "nb": "amerikansk statsmann og oppfinner",
+        "sv": "amerikansk statsman och uppfinnare",
+        "da": "amerikansk statsmand og opfinder",
+        "en": "American statesman and inventor"
+      },
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "Tell me and I forget, teach me and I remember, involve me and I learn."
+      },
+      "translation": {
+        "nb": "Fortell meg, og jeg glemmer. Lær meg, og jeg husker. Involver meg, og jeg lærer.",
+        "sv": "Berätta för mig och jag glömmer. Lär mig och jag minns. Involvera mig och jag lär mig.",
+        "da": "Fortæl mig det, og jeg glemmer. Lær mig det, og jeg husker. Involver mig, og jeg lærer."
+      },
+      "context": {
+        "nb": "Sitatet henger på veggene i mange skoler og brukes ofte i foredrag om læring. Det tillegges nesten alltid Benjamin Franklin, en av grunnleggerne av USA.",
+        "sv": "Citatet hänger på väggarna i många skolor och används ofta i föredrag om lärande. Det tillskrivs nästan alltid Benjamin Franklin, en av USA:s grundare.",
+        "da": "Citatet hænger på væggene på mange skoler og bruges tit i foredrag om læring. Det tilskrives næsten altid Benjamin Franklin, en af USA's grundlæggere.",
+        "en": "The quote hangs on the walls of many schools and is often used in talks about learning. It is nearly always credited to Benjamin Franklin, one of America's founders."
+      },
+      "truth": {
+        "nb": "Det finnes ingen bevis for at Franklin sa det. Ideen ligner en tekst av den kinesiske filosofen Xunzi fra 200-tallet f.Kr. Den moderne formen dukket opp som et «kinesisk ordtak» i 1953 og ble først knyttet til Franklin i en bok fra 1986.",
+        "sv": "Det finns inga bevis för att Franklin sa det. Idén liknar en text av den kinesiske filosofen Xunzi från 200-talet f.Kr. Den moderna formen dök upp som ett ”kinesiskt ordspråk” 1953 och knöts till Franklin först i en bok från 1986.",
+        "da": "Der er intet bevis for, at Franklin sagde det. Idéen ligner en tekst af den kinesiske filosof Xunzi fra 200-tallet f.Kr. Den moderne form dukkede op som et »kinesisk ordsprog« i 1953 og blev først knyttet til Franklin i en bog fra 1986.",
+        "en": "There is no evidence Franklin said it. The idea resembles a passage by the Chinese philosopher Xunzi from the 200s BC. The modern form appeared as a \"Chinese saying\" in 1953 and was first linked to Franklin in a book from 1986."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Mange tror Benjamin Franklin sa dette. Men det er ikke funnet hos ham. Ideen ligner noe en kinesisk filosof skrev for over 2000 år siden.",
+        "sv": "Många tror att Benjamin Franklin sa detta. Men det har inte hittats hos honom. Idén liknar något en kinesisk filosof skrev för över 2000 år sedan.",
+        "da": "Mange tror, Benjamin Franklin sagde dette. Men det er ikke fundet hos ham. Idéen ligner noget, en kinesisk filosof skrev for over 2000 år siden.",
+        "en": "Many think Benjamin Franklin said this. But it has never been found in his writings. The idea is like something a Chinese philosopher wrote over 2,000 years ago."
+      },
+      "sources": [
+        "fi_franklin_never",
+        "qi_tell_forget"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_r_bismarck_poelser",
+      "kind": "feiltilskrevet",
+      "person": "Otto von Bismarck",
+      "person_info": {
+        "nb": "prøyssisk og tysk statsleder",
+        "sv": "preussisk och tysk statsman",
+        "da": "preussisk og tysk statsmand",
+        "en": "Prussian and German statesman"
+      },
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "Laws are like sausages. It is better not to see them being made."
+      },
+      "translation": {
+        "nb": "Lover er som pølser. Det er best å ikke se hvordan de blir laget.",
+        "sv": "Lagar är som korvar. Det är bäst att inte se hur de görs.",
+        "da": "Love er som pølser. Det er bedst ikke at se, hvordan de bliver lavet."
+      },
+      "context": {
+        "nb": "Spøken om lover og pølser er populær blant politikere og journalister over hele verden, og blir nesten alltid tillagt Tysklands «jernkansler» Otto von Bismarck.",
+        "sv": "Skämtet om lagar och korvar är populärt bland politiker och journalister i hela världen och tillskrivs nästan alltid Tysklands ”järnkansler” Otto von Bismarck.",
+        "da": "Spøgen om love og pølser er populær blandt politikere og journalister i hele verden og tilskrives næsten altid Tysklands »jernkansler« Otto von Bismarck.",
+        "en": "The joke about laws and sausages is popular with politicians and journalists worldwide, and is nearly always credited to Germany's \"Iron Chancellor\" Otto von Bismarck."
+      },
+      "truth": {
+        "nb": "Det er ikke funnet hos Bismarck. Den eldste kjente versjonen er fra den amerikanske dikteren og advokaten John Godfrey Saxe, sitert i en avis i Michigan i mars 1869. Først på 1930-tallet ble spøken knyttet til Bismarck.",
+        "sv": "Det har inte hittats hos Bismarck. Den äldsta kända versionen kommer från den amerikanske poeten och advokaten John Godfrey Saxe, citerad i en tidning i Michigan i mars 1869. Först på 1930-talet knöts skämtet till Bismarck.",
+        "da": "Det er ikke fundet hos Bismarck. Den ældste kendte version er fra den amerikanske digter og advokat John Godfrey Saxe, citeret i en avis i Michigan i marts 1869. Først i 1930'erne blev spøgen knyttet til Bismarck.",
+        "en": "It has not been found in Bismarck. The earliest known version is by the American poet and lawyer John Godfrey Saxe, quoted in a Michigan newspaper in March 1869. Only in the 1930s was the joke linked to Bismarck."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Mange tror den tyske lederen Bismarck sa at lover er som pølser. Men spøken kommer fra en amerikansk dikter i 1869.",
+        "sv": "Många tror att den tyske ledaren Bismarck sa att lagar är som korvar. Men skämtet kommer från en amerikansk poet 1869.",
+        "da": "Mange tror, at den tyske leder Bismarck sagde, at love er som pølser. Men spøgen kommer fra en amerikansk digter i 1869.",
+        "en": "Many think the German leader Bismarck said laws are like sausages. But the joke comes from an American poet in 1869."
+      },
+      "sources": [
+        "qi_sausages"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    }
+  ]
+}

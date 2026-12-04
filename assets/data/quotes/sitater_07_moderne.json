@@ -1,0 +1,1971 @@
+{
+  "pack": "sitater_07_moderne",
+  "free": false,
+  "title": {
+    "nb": "1900-tallet og vår tid",
+    "sv": "1900-talet och vår tid",
+    "da": "1900-tallet og vores tid",
+    "en": "The 20th century and today"
+  },
+  "sources": [
+    {
+      "id": "snl_owen",
+      "title": "Wilfred Owen",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Wilfred_Owen",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "ox_owen",
+      "title": "Wilfred Owen: Preface (manuskriptet)",
+      "publisher": "First World War Poetry Digital Archive, University of Oxford",
+      "url": "https://war.site.ox.ac.uk/wilfred-owen",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "gutenberg_owen",
+      "title": "Wilfred Owen: Poems (1920), Preface",
+      "publisher": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/wilfred-owen/poetry/text/preface",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_degaulle",
+      "title": "Charles de Gaulle",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Charles_de_Gaulle",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "oise_appel",
+      "title": "Texte de l'appel du 18 juin 1940",
+      "publisher": "Préfecture de l'Oise",
+      "url": "https://www.oise.gouv.fr/index.php/contenu/telechargement/67161/408514/file/Texte de l'Appel du 18 juin 1940.pdf",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_frank",
+      "title": "Anne Frank",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Anne_Frank",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "afh_bron9",
+      "title": "Geef les, bron 9: Anne Frank en discriminatie (dagboksitater)",
+      "publisher": "Anne Frank Stichting",
+      "url": "https://www.annefrank.org/de/downloads/filer_public/cd/4e/cd4e1442-ed37-423e-bd75-779d3472c626/bron_9_nl-v01.pdf",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_hirohito",
+      "title": "Hirohito",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Hirohito",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "ws_shusen",
+      "title": "大東亜戦争終結ノ詔書 (14. august 1945)",
+      "publisher": "Wikisource (ja)",
+      "url": "https://ja.wikisource.org/wiki/大東亜戦争終結ノ詔書",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "nara_shusen",
+      "title": "「終戦の詔書」原本の特別展示",
+      "publisher": "国立公文書館 (National Archives of Japan)",
+      "url": "https://www.archives.go.jp/exhibition/jousetsu_08_08.html",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "lex_5maj",
+      "title": "5. maj 1945",
+      "publisher": "Lex – Danmarks Nationalleksikon",
+      "url": "https://lex.dk/5._maj_1945",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "kb_frihedsbudskab",
+      "title": "The message of liberation",
+      "publisher": "Det Kgl. Bibliotek",
+      "url": "https://www.kb.dk/en/inspiration/liberation/message-liberation",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_gandhi",
+      "title": "Mahatma Gandhi",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Mahatma_Gandhi",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "mkgandhi_quit",
+      "title": "Quit India Speech (Bombay, 8. august 1942)",
+      "publisher": "Mahatma Gandhi – Complete Information Website (mkgandhi.org)",
+      "url": "https://www.mkgandhi.org/speeches/qui.htm",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_nehru",
+      "title": "Jawaharlal Nehru",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Jawaharlal_Nehru",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "ws_tryst",
+      "title": "A Tryst With Destiny (Constituent Assembly Debates, bok 1, 1950)",
+      "publisher": "Wikisource (en)",
+      "url": "https://en.wikisource.org/wiki/A_Tryst_With_Destiny",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_lie",
+      "title": "Trygve Lie",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Trygve_Lie",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "un_urquhart_lie",
+      "title": "Character Sketches: Trygve Lie by Brian Urquhart",
+      "publisher": "UN News",
+      "url": "https://news.un.org/en/spotlight/character-sketches-trygve-lie-brian-urquhart",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_nkrumah",
+      "title": "Kwame Nkrumah",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Kwame_Nkrumah",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "joy_nkrumah",
+      "title": "Full text: First independence speech by Kwame Nkrumah",
+      "publisher": "MyJoyOnline",
+      "url": "https://www.myjoyonline.com/full-text-first-independence-speech-by-kwame-nkrumah/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_malcolmx",
+      "title": "Malcolm X",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Malcolm_X",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "dn_malcolmx",
+      "title": "By Any Means Necessary: Remembering Malcolm X",
+      "publisher": "Democracy Now!",
+      "url": "https://www.democracynow.org/2015/5/19/by_any_means_necessary_remembering_malcolm",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_aldrin",
+      "title": "Buzz Aldrin",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Buzz_Aldrin",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "nasa_alsj_step",
+      "title": "Apollo 11 Lunar Surface Journal: One Small Step",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/wp-content/uploads/static/history//alsj/a11/a11.step.html",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_allende",
+      "title": "Salvador Allende",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Salvador_Allende",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "ws_allende",
+      "title": "Última alocución de Salvador Allende (Radio Magallanes, 11. september 1973)",
+      "publisher": "Wikisource (es)",
+      "url": "https://es.wikisource.org/wiki/Última_alocución_de_Salvador_Allende",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_rabin",
+      "title": "Yitzhak Rabin",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Yitzhak_Rabin",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "ecf_rabin",
+      "title": "Yitzhak Rabin: Speech at the signing of the Declaration of Principles (Washington, 13. september 1993)",
+      "publisher": "Israeli Center for Education and Culture (ECF)",
+      "url": "https://content.ecf.org.il/files/M00878_RabinDOPSpeech1993English.pdf",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_lindgren",
+      "title": "Astrid Lindgren",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Astrid_Lindgren",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "fpdb_lindgren",
+      "title": "Friedenspreis 1978: Astrid Lindgren, Dankesrede «Niemals Gewalt»",
+      "publisher": "Börsenverein des Deutschen Buchhandels",
+      "url": "https://www.friedenspreis-des-deutschen-buchhandels.de/fileadmin/user_upload/preistraeger/reden_1950-1999/1978_lindgren.pdf",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_havel",
+      "title": "Václav Havel",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Václav_Havel",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "ct24_havel",
+      "title": "Pravda a láska už netáhne. Proč se z Havlova hesla stala nadávka?",
+      "publisher": "ČT24 (Česká televize)",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/pravda-a-laska-uz-netahne-proc-se-z-havlova-hesla-stala-nadavka-109453",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_brandt",
+      "title": "Willy Brandt",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Willy_Brandt",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "bwbs_heft8",
+      "title": "Schriftenreihe Heft 8: Wächst zusammen, was zusammengehört? (med Bernd Rother: «Jetzt wächst zusammen, was zusammengehört» og intervjuet i SFB 10.11.1989)",
+      "publisher": "Bundeskanzler-Willy-Brandt-Stiftung",
+      "url": "https://www.willy-brandt-biografie.de/wp-content/uploads/2019/09/Heft_08_Waechst_zusammen.pdf",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_wiesel",
+      "title": "Elie Wiesel",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Elie_Wiesel",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "nobel_wiesel",
+      "title": "Elie Wiesel – Acceptance Speech (Oslo, 10. desember 1986)",
+      "publisher": "Nobelprize.org",
+      "url": "https://www.nobelprize.org/prizes/peace/1986/wiesel/acceptance-speech/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "marginalian_wiesel",
+      "title": "Elie Wiesel's Nobel Peace Prize acceptance speech",
+      "publisher": "The Marginalian",
+      "url": "https://www.themarginalian.org/2014/12/10/elie-wiesel-nobel-prize-speech/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_annan",
+      "title": "Kofi Annan",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Kofi_Annan",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "un_annan_2001",
+      "title": "Annan om Nobelforedraget og «a gate of fire» (19. desember 2001)",
+      "publisher": "UN News",
+      "url": "https://news.un.org/en/story/2001/12/23392",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "nobel_annan",
+      "title": "Kofi Annan – Nobel Lecture (Oslo, 10. desember 2001)",
+      "publisher": "Nobelprize.org",
+      "url": "https://www.nobelprize.org/prizes/peace/2001/annan/lecture/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_jobs",
+      "title": "Steve Jobs",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Steve_Jobs",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "macworld_jobs",
+      "title": "Apple at 40: Remembering when Steve Jobs went electric",
+      "publisher": "Macworld",
+      "url": "https://www.macworld.com/article/227736/apple-at-40-remembering-when-steve-jobs-went-electric.html",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_obama",
+      "title": "Barack Obama",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Barack_Obama",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "abc_obama_2008",
+      "title": "Full transcript: Sen. Barack Obama's victory speech (Grant Park, 4. november 2008)",
+      "publisher": "ABC News",
+      "url": "https://abcnews.com/Politics/Vote2008/story?id=6181477",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_gore",
+      "title": "Al Gore",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Al_Gore",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "cbs_gore",
+      "title": "Al Gore's Nobel Lecture (Oslo, 10. desember 2007)",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/al-gores-nobel-lecture/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_merkel",
+      "title": "Angela Merkel",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Angela_Merkel",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "breg_merkel_2015",
+      "title": "Sommerpressekonferenz von Bundeskanzlerin Merkel (31. august 2015), mitschrift",
+      "publisher": "Die Bundesregierung",
+      "url": "https://www.bundesregierung.de/breg-de/service/archiv-bundesregierung/sommerpressekonferenz-von-bundeskanzlerin-merkel-848300",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_murad",
+      "title": "Nadia Murad",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Nadia_Murad",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "nadias_initiative",
+      "title": "About Nadia Murad",
+      "publisher": "Nadia's Initiative",
+      "url": "https://nadiasinitiative.org/about/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "bs_murad",
+      "title": "A victim's comeback (om The Last Girl)",
+      "publisher": "Business Standard",
+      "url": "https://www.business-standard.com/article/beyond-business/a-victim-s-comeback-119020100023_1.html",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_solberg",
+      "title": "Erna Solberg",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Erna_Solberg",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "regj_korona_2020",
+      "title": "Statsministerens innledning på pressekonferanse om nye tiltak mot koronasmitte (12. mars 2020)",
+      "publisher": "Regjeringen.no",
+      "url": "https://www.regjeringen.no/no/aktuelt/statsministerens-innledning-pa-pressekonferanse-om-nye-tiltak-mot-koronasmitte/id2693335/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "qi_keep_going",
+      "title": "Quote Origin: If You're Going Through Hell, Keep Going",
+      "publisher": "Quote Investigator",
+      "url": "https://quoteinvestigator.com/2014/09/14/keep-going/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "churchill_falsely",
+      "title": "Quotes Falsely Attributed to Winston Churchill",
+      "publisher": "International Churchill Society",
+      "url": "https://winstonchurchill.org/resources/quotes/quotes-falsely-attributed/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "qi_stages",
+      "title": "Quote Origin: First They Ignore You, Then They Laugh at You, Then They Attack You, Then You Win",
+      "publisher": "Quote Investigator",
+      "url": "https://quoteinvestigator.com/2017/08/13/stages/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "qi_deepest",
+      "title": "Quote Origin: Our Deepest Fear Is Not That We Are Inadequate",
+      "publisher": "Quote Investigator",
+      "url": "https://quoteinvestigator.com/2019/06/30/deepest/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "qi_artists_steal",
+      "title": "Quote Origin: Good Artists Copy; Great Artists Steal",
+      "publisher": "Quote Investigator",
+      "url": "https://quoteinvestigator.com/2013/03/06/artists-steal/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_picasso",
+      "title": "Pablo Picasso",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Pablo_Picasso",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "nara_huerta",
+      "title": "Dolores Huerta: «Sí, se puede!»",
+      "publisher": "Prologue (U.S. National Archives)",
+      "url": "https://prologue.blogs.archives.gov/2023/10/11/dolores-huerta-si-se-puede",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "npr_huerta",
+      "title": "Dolores Huerta: The Civil Rights Icon Who Showed Farmworkers 'Sí Se Puede'",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/sections/thesalt/2017/09/17/551490281/dolores-huerta-the-civil-rights",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "afj_apollo13",
+      "title": "Apollo 13 Flight Journal, Day 3 part 2: «Houston, we've had a problem»",
+      "publisher": "Apollo Flight Journal (NASA/apollojournals.org)",
+      "url": "https://apollojournals.org/afj/ap13fj/08day3-problem.html",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "fox_aldrin_desolation",
+      "title": "Apollo 11: Buzz Aldrin on «magnificent desolation»",
+      "publisher": "Fox News",
+      "url": "https://www.foxnews.com/science/apollo-11-buzz-aldrin-magnificent-desolation",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "kjzz_huerta",
+      "title": "Dolores Huerta tells the story of «Sí se puede» at Santa Rita Hall in Phoenix",
+      "publisher": "KJZZ",
+      "url": "https://www.kjzz.org/2022-05-13/content-1779739-dolores-huerta-tells-story-si-se-puede-santa-rita-hall-phoenix",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "elmostrador_allende",
+      "title": "La frase del último discurso que Allende nunca dijo",
+      "publisher": "El Mostrador",
+      "url": "https://www.elmostrador.cl/noticias/2023/09/09/la-frase-del-ultimo-discurso-que-allende-nunca-dijo/",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "extra_people": [
+    {
+      "name": "Mikhail Gorbatsjov",
+      "lang": "ru",
+      "year": 1989,
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "name": "Lech Wałęsa",
+      "lang": "pl",
+      "year": 1980,
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "name": "Golda Meir",
+      "lang": "he",
+      "year": 1970,
+      "regions": [
+        "midtosten"
+      ]
+    },
+    {
+      "name": "Anwar Sadat",
+      "lang": "ar",
+      "year": 1977,
+      "regions": [
+        "midtosten",
+        "afrika"
+      ]
+    },
+    {
+      "name": "Desmond Tutu",
+      "lang": "en",
+      "year": 1994,
+      "regions": [
+        "afrika"
+      ]
+    },
+    {
+      "name": "Julius Nyerere",
+      "lang": "sw",
+      "year": 1961,
+      "regions": [
+        "afrika"
+      ]
+    },
+    {
+      "name": "Indira Gandhi",
+      "lang": "hi",
+      "year": 1971,
+      "regions": [
+        "asia"
+      ]
+    },
+    {
+      "name": "Einar Gerhardsen",
+      "lang": "nb",
+      "year": 1945,
+      "regions": [
+        "skandinavia"
+      ]
+    },
+    {
+      "name": "Gunnar Sønsteby",
+      "lang": "nb",
+      "year": 1944,
+      "regions": [
+        "skandinavia"
+      ]
+    },
+    {
+      "name": "Thor Heyerdahl",
+      "lang": "nb",
+      "year": 1947,
+      "regions": [
+        "skandinavia"
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "id": "sit_m_owen_pity",
+      "kind": "ekte",
+      "person": "Wilfred Owen",
+      "person_info": {
+        "nb": "britisk soldat og krigspoet",
+        "sv": "brittisk soldat och krigspoet",
+        "da": "britisk soldat og krigsdigter",
+        "en": "British soldier and war poet"
+      },
+      "year": 1918,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "My subject is War, and the pity of War. The Poetry is in the pity."
+      },
+      "translation": {
+        "nb": "Emnet mitt er krigen, og krigens sorg. Poesien ligger i medfølelsen.",
+        "sv": "Mitt ämne är kriget, och krigets sorg. Poesin finns i medkänslan.",
+        "da": "Mit emne er krigen og krigens sorg. Poesien ligger i medfølelsen."
+      },
+      "context": {
+        "nb": "Owen kjempet i skyttergravene i første verdenskrig og skrev dikt om hvor grusom krigen var. Han skrev disse ordene i et utkast til forord, trolig våren 1918. Han ble drept 4. november 1918, en uke før våpenhvilen. Diktene kom ut etter hans død, i 1920.",
+        "sv": "Owen stred i skyttegravarna under första världskriget och skrev dikter om hur grym kriget var. Han skrev orden i ett utkast till förord, troligen våren 1918. Han dödades den 4 november 1918, en vecka före vapenstilleståndet. Dikterna gavs ut efter hans död, 1920.",
+        "da": "Owen kæmpede i skyttegravene under første verdenskrig og skrev digte om, hvor grusom krigen var. Han skrev ordene i et udkast til et forord, formentlig i foråret 1918. Han blev dræbt 4. november 1918, en uge før våbenhvilen. Digtene udkom efter hans død, i 1920.",
+        "en": "Owen fought in the trenches of the First World War and wrote poems about its cruelty. He wrote these words in a draft preface, probably in spring 1918. He was killed on 4 November 1918, a week before the Armistice. His poems were published after his death, in 1920."
+      },
+      "gap": {
+        "word": "Poetry",
+        "wrong": [
+          "Music",
+          "Glory"
+        ]
+      },
+      "sources": [
+        "snl_owen",
+        "ox_owen",
+        "gutenberg_owen"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_m_degaulle_flamme",
+      "kind": "ekte",
+      "person": "Charles de Gaulle",
+      "person_info": {
+        "nb": "fransk general og senere president",
+        "sv": "fransk general och senare president",
+        "da": "fransk general og senere præsident",
+        "en": "French general, later president"
+      },
+      "year": 1940,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "fr",
+        "text": "Quoi qu'il arrive, la Flamme de la résistance française ne doit pas s'éteindre et ne s'éteindra pas."
+      },
+      "translation": {
+        "nb": "Hva som enn skjer, må flammen i den franske motstanden ikke slukne, og den skal ikke slukne.",
+        "sv": "Vad som än händer får den franska motståndets låga inte slockna, och den ska inte slockna.",
+        "da": "Hvad der end sker, må den franske modstands flamme ikke gå ud, og den vil ikke gå ud.",
+        "en": "Whatever happens, the flame of French resistance must not go out, and it will not go out."
+      },
+      "context": {
+        "nb": "Tyskland hadde nettopp beseiret Frankrike, og den franske regjeringen ba om våpenstillstand. 18. juni 1940 talte de Gaulle i BBC-radioen fra London og ba franskmenn om å fortsette kampen. Talen ble ikke tatt opp, så teksten vi kjenner, er en senere gjengivelse.",
+        "sv": "Tyskland hade just besegrat Frankrike, och den franska regeringen bad om vapenstillestånd. Den 18 juni 1940 talade de Gaulle i BBC:s radio från London och uppmanade fransmännen att fortsätta kampen. Talet spelades inte in, så texten vi känner är en senare återgivning.",
+        "da": "Tyskland havde netop besejret Frankrig, og den franske regering bad om våbenstilstand. Den 18. juni 1940 talte de Gaulle i BBC's radio fra London og opfordrede franskmændene til at kæmpe videre. Talen blev ikke optaget, så den tekst, vi kender, er en senere gengivelse.",
+        "en": "Germany had just defeated France, and the French government was seeking an armistice. On 18 June 1940 de Gaulle spoke on BBC radio from London, urging the French to fight on. The speech was not recorded, so the text we know is a later reconstruction."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "I 1940 hadde Tyskland tatt over Frankrike. De Gaulle snakket i radioen fra London og sa at franskmennene ikke måtte gi opp.",
+        "sv": "År 1940 hade Tyskland tagit över Frankrike. De Gaulle talade i radio från London och sa att fransmännen inte fick ge upp.",
+        "da": "I 1940 havde Tyskland taget magten i Frankrig. De Gaulle talte i radioen fra London og sagde, at franskmændene ikke måtte give op.",
+        "en": "In 1940 Germany had taken over France. De Gaulle spoke on the radio from London and said the French must not give up."
+      },
+      "gap": {
+        "word": "Flamme",
+        "wrong": [
+          "Lumière",
+          "Voix"
+        ]
+      },
+      "sources": [
+        "snl_degaulle",
+        "oise_appel"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_m_frank_goedheid",
+      "kind": "ekte",
+      "person": "Anne Frank",
+      "person_info": {
+        "nb": "jødisk jente som skrev dagbok i skjul",
+        "sv": "judisk flicka som skrev dagbok i gömstället",
+        "da": "jødisk pige, der skrev dagbog i skjul",
+        "en": "Jewish girl who kept a diary in hiding"
+      },
+      "year": 1944,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "nl",
+        "text": "Toch houd ik ze vast, ondanks alles, omdat ik nog steeds aan de innerlijke goedheid van den mens geloof."
+      },
+      "translation": {
+        "nb": "Likevel holder jeg fast ved dem, tross alt, fordi jeg fortsatt tror at menneskene innerst inne er gode.",
+        "sv": "Ändå håller jag fast vid dem, trots allt, eftersom jag fortfarande tror på människans inre godhet.",
+        "da": "Alligevel holder jeg fast ved dem, trods alt, fordi jeg stadig tror på menneskets indre godhed.",
+        "en": "Yet I hold on to them, in spite of everything, because I still believe in the inner goodness of people."
+      },
+      "context": {
+        "nb": "Anne Frank skjulte seg med familien i et bakhus i Amsterdam fra 1942 for å unngå nazistenes jødeforfølgelse. Dette skrev hun i dagboken 15. juli 1944, om drømmene og håpene sine. Tre uker senere ble de oppdaget. Hun døde i konsentrasjonsleiren Bergen-Belsen i 1945.",
+        "sv": "Anne Frank gömde sig med familjen i ett bakhus i Amsterdam från 1942 för att undgå nazisternas judeförföljelse. Detta skrev hon i dagboken den 15 juli 1944, om sina drömmar och förhoppningar. Tre veckor senare upptäcktes de. Hon dog i koncentrationslägret Bergen-Belsen 1945.",
+        "da": "Anne Frank skjulte sig med sin familie i et baghus i Amsterdam fra 1942 for at undgå nazisternes jødeforfølgelse. Dette skrev hun i dagbogen 15. juli 1944 om sine drømme og håb. Tre uger senere blev de opdaget. Hun døde i koncentrationslejren Bergen-Belsen i 1945.",
+        "en": "From 1942 Anne Frank hid with her family in a secret annex in Amsterdam to escape the Nazi persecution of Jews. She wrote this in her diary on 15 July 1944, about her dreams and hopes. Three weeks later they were discovered. She died in Bergen-Belsen concentration camp in 1945."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Anne Frank måtte gjemme seg for nazistene under andre verdenskrig. I dagboken skrev hun at hun fortsatt trodde at mennesker er gode.",
+        "sv": "Anne Frank var tvungen att gömma sig för nazisterna under andra världskriget. I dagboken skrev hon att hon fortfarande trodde att människor är goda.",
+        "da": "Anne Frank måtte skjule sig for nazisterne under anden verdenskrig. I dagbogen skrev hun, at hun stadig troede på, at mennesker er gode.",
+        "en": "Anne Frank had to hide from the Nazis during the Second World War. In her diary she wrote that she still believed people are good."
+      },
+      "gap": {
+        "word": "goedheid",
+        "wrong": [
+          "wijsheid",
+          "kracht"
+        ]
+      },
+      "sources": [
+        "snl_frank",
+        "afh_bron9"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Ordlyden er bekreftet mot Anne Frank-stiftelsens undervisningsmateriale. Dagboken er opphavsrettslig beskyttet i deler av verden; sitatet er kort.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_m_hirohito_utholde",
+      "kind": "ekte",
+      "person": "Keiser Hirohito",
+      "person_info": {
+        "nb": "Japans keiser 1926–1989",
+        "sv": "Japans kejsare 1926–1989",
+        "da": "Japans kejser 1926–1989",
+        "en": "Emperor of Japan 1926–1989"
+      },
+      "year": 1945,
+      "regions": [
+        "asia"
+      ],
+      "original": {
+        "lang": "ja",
+        "text": "堪ヘ難キヲ堪ヘ忍ヒ難キヲ忍ヒ以テ萬世ノ爲ニ太平ヲ開カムト欲ス"
+      },
+      "translation": {
+        "nb": "Vi vil tåle det som ikke kan tåles og bære det som ikke kan bæres, for å åpne veien til fred for alle kommende slekter.",
+        "sv": "Vi vill uthärda det outhärdliga och bära det som inte går att bära, för att öppna vägen till fred för alla kommande släkten.",
+        "da": "Vi vil udholde det uudholdelige og bære det, der ikke kan bæres, for at åbne vejen til fred for alle kommende slægter.",
+        "en": "We wish to endure the unendurable and bear the unbearable, so as to open the way to peace for all generations to come."
+      },
+      "context": {
+        "nb": "Etter atombombene over Hiroshima og Nagasaki besluttet Japan å overgi seg. 15. august 1945 hørte japanerne keiserens stemme i radioen for første gang, da en innspilling av overgivelseserklæringen ble sendt. Han nevnte aldri ordet «overgivelse», men disse ordene ble kjent i hele landet.",
+        "sv": "Efter atombomberna över Hiroshima och Nagasaki beslöt Japan att kapitulera. Den 15 augusti 1945 hörde japanerna kejsarens röst i radio för första gången, när en inspelning av kapitulationsförklaringen sändes. Han nämnde aldrig ordet ”kapitulation”, men dessa ord blev kända i hela landet.",
+        "da": "Efter atombomberne over Hiroshima og Nagasaki besluttede Japan at overgive sig. Den 15. august 1945 hørte japanerne kejserens stemme i radioen for første gang, da en optagelse af overgivelseserklæringen blev sendt. Han nævnte aldrig ordet »overgivelse«, men disse ord blev kendt i hele landet.",
+        "en": "After the atomic bombs on Hiroshima and Nagasaki, Japan decided to surrender. On 15 August 1945 the Japanese heard their emperor's voice on the radio for the first time, as a recording of the surrender rescript was broadcast. He never used the word 'surrender', but these words became known nationwide."
+      },
+      "sources": [
+        "snl_hirohito",
+        "ws_shusen",
+        "nara_shusen"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_m_sorensen_overgivet",
+      "kind": "ekte",
+      "person": "Johannes G. Sørensen",
+      "person_info": {
+        "nb": "dansk speaker i BBC under krigen",
+        "sv": "dansk hallåman i BBC under kriget",
+        "da": "dansk speaker i BBC under krigen",
+        "en": "Danish BBC announcer during the war"
+      },
+      "year": 1945,
+      "regions": [
+        "skandinavia",
+        "europa"
+      ],
+      "original": {
+        "lang": "da",
+        "text": "I dette øjeblik meddeles det, at Montgomery har oplyst, at de tyske tropper i Holland, Nordvesttyskland og i Danmark har overgivet sig."
+      },
+      "translation": {
+        "nb": "I dette øyeblikk meldes det at Montgomery har opplyst at de tyske troppene i Nederland, Nordvest-Tyskland og i Danmark har overgitt seg.",
+        "sv": "I detta ögonblick meddelas det att Montgomery har uppgett att de tyska trupperna i Holland, nordvästra Tyskland och i Danmark har kapitulerat.",
+        "en": "At this moment it is announced that Montgomery has stated that the German troops in Holland, north-west Germany and in Denmark have surrendered."
+      },
+      "context": {
+        "nb": "Danmark hadde vært okkupert av Tyskland siden 9. april 1940. Kvelden 4. mai 1945 kl. 20.35 leste Sørensen denne meldingen i BBCs danske sending fra London. Folk satte lys i vinduene, og 5. mai kl. 8 var Danmark fritt. Meldingen kalles «frihedsbudskabet».",
+        "sv": "Danmark hade varit ockuperat av Tyskland sedan den 9 april 1940. Kvällen den 4 maj 1945 kl. 20.35 läste Sørensen meddelandet i BBC:s danska sändning från London. Folk ställde ljus i fönstren, och den 5 maj kl. 8 var Danmark fritt. Meddelandet kallas ”frihedsbudskabet”.",
+        "da": "Danmark havde været besat af Tyskland siden 9. april 1940. Om aftenen 4. maj 1945 kl. 20.35 læste Sørensen meddelelsen op i BBC's danske udsendelse fra London. Folk satte lys i vinduerne, og 5. maj kl. 8 var Danmark frit. Meddelelsen kaldes frihedsbudskabet.",
+        "en": "Denmark had been occupied by Germany since 9 April 1940. At 8.35 pm on 4 May 1945 Sørensen read this message on the BBC's Danish service from London. People put candles in their windows, and at 8 am on 5 May Denmark was free. It is called the 'message of liberation'."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Denne radiomeldingen 4. mai 1945 fortalte danskene at krigen var slutt for dem. Folk satte levende lys i vinduene for å feire.",
+        "sv": "Detta radiomeddelande den 4 maj 1945 berättade för danskarna att kriget var slut för dem. Folk ställde levande ljus i fönstren för att fira.",
+        "da": "Denne radiomeddelelse 4. maj 1945 fortalte danskerne, at krigen var slut for dem. Folk satte levende lys i vinduerne for at fejre det.",
+        "en": "This radio message on 4 May 1945 told the Danes that the war was over for them. People put candles in their windows to celebrate."
+      },
+      "gap": {
+        "word": "overgivet",
+        "wrong": [
+          "trukket",
+          "samlet"
+        ]
+      },
+      "sources": [
+        "lex_5maj",
+        "kb_frihedsbudskab"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_m_gandhi_doordie",
+      "kind": "ekte",
+      "person": "Mahatma Gandhi",
+      "person_info": {
+        "nb": "leder i Indias frihetskamp",
+        "sv": "ledare i Indiens frihetskamp",
+        "da": "leder af Indiens frihedskamp",
+        "en": "leader of India's freedom struggle"
+      },
+      "year": 1942,
+      "regions": [
+        "asia"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "We shall either free India or die in the attempt; we shall not live to see the perpetuation of our slavery."
+      },
+      "translation": {
+        "nb": "Enten gjør vi India fritt, eller så dør vi i forsøket; vi skal ikke leve for å se slaveriet vårt vare evig.",
+        "sv": "Antingen gör vi Indien fritt eller så dör vi i försöket; vi ska inte leva för att se vårt slaveri fortsätta för evigt.",
+        "da": "Enten gør vi Indien frit, eller også dør vi i forsøget; vi skal ikke leve for at se vores slaveri vare ved."
+      },
+      "context": {
+        "nb": "8. august 1942 talte Gandhi til Kongresspartiet i Bombay og krevde at britene skulle forlate India («Quit India»). Han ga folket mottoet «Do or Die» – gjør det eller dø. Han talte på hindustani; dette er den engelske utgaven. Dagen etter ble han og de fleste lederne arrestert.",
+        "sv": "Den 8 augusti 1942 talade Gandhi till Kongresspartiet i Bombay och krävde att britterna skulle lämna Indien (”Quit India”). Han gav folket mottot ”Do or Die” – gör det eller dö. Han talade hindustani; detta är den engelska utgåvan. Dagen efter greps han och de flesta ledarna.",
+        "da": "Den 8. august 1942 talte Gandhi til Kongrespartiet i Bombay og krævede, at briterne skulle forlade Indien (»Quit India«). Han gav folket mottoet »Do or Die« – gør det eller dø. Han talte hindustani; dette er den engelske udgave. Dagen efter blev han og de fleste ledere anholdt.",
+        "en": "On 8 August 1942 Gandhi addressed the Congress Party in Bombay and demanded that the British leave India ('Quit India'). He gave the people the motto 'Do or Die'. He spoke in Hindustani; this is the published English version. The next day he and most of the leaders were arrested."
+      },
+      "gap": {
+        "word": "attempt",
+        "wrong": [
+          "struggle",
+          "fight"
+        ]
+      },
+      "sources": [
+        "snl_gandhi",
+        "mkgandhi_quit"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Talen ble holdt på hindustani; teksten er den publiserte engelske utgaven (mkgandhi.org), og original.lang står derfor som «en». Konteksten sier nå dette.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_m_nehru_midnatt",
+      "kind": "ekte",
+      "person": "Jawaharlal Nehru",
+      "person_info": {
+        "nb": "Indias første statsminister",
+        "sv": "Indiens första premiärminister",
+        "da": "Indiens første premierminister",
+        "en": "India's first prime minister"
+      },
+      "year": 1947,
+      "regions": [
+        "asia"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "At the stroke of the midnight hour, when the world sleeps, India will awake to life and freedom."
+      },
+      "translation": {
+        "nb": "Når klokken slår midnatt, mens verden sover, skal India våkne til liv og frihet.",
+        "sv": "När klockan slår midnatt, medan världen sover, ska Indien vakna till liv och frihet.",
+        "da": "Når klokken slår midnat, mens verden sover, vil Indien vågne til liv og frihed."
+      },
+      "context": {
+        "nb": "India hadde vært britisk koloni i nesten 200 år. Sent på kvelden 14. august 1947 holdt Nehru talen «A Tryst with Destiny» i den grunnlovgivende forsamlingen i New Delhi. Ved midnatt ble India selvstendig. Samtidig ble Pakistan skilt ut som egen stat.",
+        "sv": "Indien hade varit brittisk koloni i nästan 200 år. Sent på kvällen den 14 augusti 1947 höll Nehru talet ”A Tryst with Destiny” i den konstituerande församlingen i New Delhi. Vid midnatt blev Indien självständigt. Samtidigt blev Pakistan en egen stat.",
+        "da": "Indien havde været britisk koloni i næsten 200 år. Sent om aftenen 14. august 1947 holdt Nehru talen »A Tryst with Destiny« i den grundlovgivende forsamling i New Delhi. Ved midnat blev Indien selvstændigt. Samtidig blev Pakistan en selvstændig stat.",
+        "en": "India had been a British colony for almost 200 years. Late on 14 August 1947 Nehru gave his speech 'A Tryst with Destiny' to the Constituent Assembly in New Delhi. At midnight India became independent. At the same time Pakistan became a separate state."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Nehru sa dette like før midnatt 14. august 1947. Da ble India et fritt land etter lang tid som britisk koloni.",
+        "sv": "Nehru sa detta strax före midnatt den 14 augusti 1947. Då blev Indien ett fritt land efter lång tid som brittisk koloni.",
+        "da": "Nehru sagde dette lige før midnat 14. august 1947. Så blev Indien et frit land efter lang tid som britisk koloni.",
+        "en": "Nehru said this just before midnight on 14 August 1947. Then India became a free country after a long time as a British colony."
+      },
+      "gap": {
+        "word": "freedom",
+        "wrong": [
+          "peace",
+          "glory"
+        ]
+      },
+      "sources": [
+        "snl_nehru",
+        "ws_tryst"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_m_lie_umulig",
+      "kind": "ekte",
+      "person": "Trygve Lie",
+      "person_info": {
+        "nb": "norsk politiker, FNs første generalsekretær",
+        "sv": "norsk politiker, FN:s förste generalsekreterare",
+        "da": "norsk politiker, FN's første generalsekretær",
+        "en": "Norwegian politician, first UN Secretary-General"
+      },
+      "year": 1953,
+      "regions": [
+        "skandinavia",
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "Welcome, Dag Hammarskjöld, to the most impossible job on this earth."
+      },
+      "translation": {
+        "nb": "Velkommen, Dag Hammarskjöld, til den mest umulige jobben på jorden.",
+        "sv": "Välkommen, Dag Hammarskjöld, till det mest omöjliga jobbet på jorden.",
+        "da": "Velkommen, Dag Hammarskjöld, til det mest umulige job på jorden."
+      },
+      "context": {
+        "nb": "Nordmannen Trygve Lie ble FNs første generalsekretær i 1946. Under den kalde krigen ble han motarbeidet både av Sovjetunionen og av antikommunister i USA, og han gikk av. Da etterfølgeren, svensken Dag Hammarskjöld, landet i New York 9. april 1953, tok Lie imot ham med disse ordene.",
+        "sv": "Norrmannen Trygve Lie blev FN:s förste generalsekreterare 1946. Under kalla kriget motarbetades han både av Sovjetunionen och av antikommunister i USA, och han avgick. När efterträdaren, svensken Dag Hammarskjöld, landade i New York den 9 april 1953 tog Lie emot honom med dessa ord.",
+        "da": "Nordmanden Trygve Lie blev FN's første generalsekretær i 1946. Under den kolde krig blev han modarbejdet af både Sovjetunionen og antikommunister i USA, og han gik af. Da efterfølgeren, svenskeren Dag Hammarskjöld, landede i New York 9. april 1953, tog Lie imod ham med disse ord.",
+        "en": "Norway's Trygve Lie became the first UN Secretary-General in 1946. During the Cold War he faced opposition from both the Soviet Union and anti-communists in the US, and he resigned. When his successor, the Swede Dag Hammarskjöld, landed in New York on 9 April 1953, Lie greeted him with these words."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Trygve Lie fra Norge var FNs første sjef. Da svensken Dag Hammarskjöld tok over i 1953, spøkte Lie med at jobben var nesten umulig.",
+        "sv": "Trygve Lie från Norge var FN:s förste chef. När svensken Dag Hammarskjöld tog över 1953 skämtade Lie om att jobbet var nästan omöjligt.",
+        "da": "Trygve Lie fra Norge var FN's første chef. Da svenskeren Dag Hammarskjöld tog over i 1953, spøgte Lie med, at jobbet var næsten umuligt.",
+        "en": "Trygve Lie from Norway was the first head of the UN. When the Swede Dag Hammarskjöld took over in 1953, Lie joked that the job was almost impossible."
+      },
+      "gap": {
+        "word": "impossible",
+        "wrong": [
+          "important",
+          "dangerous"
+        ]
+      },
+      "sources": [
+        "snl_lie",
+        "un_urquhart_lie"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_m_nkrumah_fri",
+      "kind": "ekte",
+      "person": "Kwame Nkrumah",
+      "person_info": {
+        "nb": "Ghanas første statsminister og president",
+        "sv": "Ghanas förste premiärminister och president",
+        "da": "Ghanas første premierminister og præsident",
+        "en": "Ghana's first prime minister and president"
+      },
+      "year": 1957,
+      "regions": [
+        "afrika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "At long last, the battle has ended! And thus, Ghana, your beloved country is free forever!"
+      },
+      "translation": {
+        "nb": "Endelig er kampen over! Og dermed, Ghana, er ditt elskede land fritt for alltid!",
+        "sv": "Äntligen är striden över! Och därmed, Ghana, är ditt älskade land fritt för alltid!",
+        "da": "Endelig er kampen slut! Og dermed, Ghana, er dit elskede land frit for altid!"
+      },
+      "context": {
+        "nb": "Gullkysten var britisk koloni. Ved midnatt mellom 5. og 6. mars 1957 ble landet selvstendig under navnet Ghana, som den første kolonien sør for Sahara. Nkrumah talte til en jublende folkemengde i Accra. Mange afrikanske land fulgte etter de neste årene.",
+        "sv": "Guldkusten var en brittisk koloni. Vid midnatt mellan den 5 och 6 mars 1957 blev landet självständigt under namnet Ghana, som den första kolonin söder om Sahara. Nkrumah talade till en jublande folkmassa i Accra. Många afrikanska länder följde efter de närmaste åren.",
+        "da": "Guldkysten var britisk koloni. Ved midnat mellem 5. og 6. marts 1957 blev landet selvstændigt under navnet Ghana, som den første koloni syd for Sahara. Nkrumah talte til en jublende menneskemængde i Accra. Mange afrikanske lande fulgte efter i de næste år.",
+        "en": "The Gold Coast was a British colony. At midnight between 5 and 6 March 1957 it became independent as Ghana, the first colony south of the Sahara to do so. Nkrumah spoke to a cheering crowd in Accra. Many African countries followed in the years after."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "I 1957 ble Ghana i Afrika et fritt land etter å ha vært britisk koloni. Nkrumah ropte dette til en stor, jublende folkemengde.",
+        "sv": "År 1957 blev Ghana i Afrika ett fritt land efter att ha varit brittisk koloni. Nkrumah ropade detta till en stor, jublande folkmassa.",
+        "da": "I 1957 blev Ghana i Afrika et frit land efter at have været britisk koloni. Nkrumah råbte dette til en stor, jublende menneskemængde.",
+        "en": "In 1957 Ghana in Africa became a free country after being a British colony. Nkrumah shouted this to a huge, cheering crowd."
+      },
+      "gap": {
+        "word": "forever",
+        "wrong": [
+          "today",
+          "again"
+        ]
+      },
+      "sources": [
+        "snl_nkrumah",
+        "joy_nkrumah"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_m_malcolmx_means",
+      "kind": "ekte",
+      "person": "Malcolm X",
+      "person_info": {
+        "nb": "amerikansk borgerrettsforkjemper",
+        "sv": "amerikansk medborgarrättskämpe",
+        "da": "amerikansk borgerrettighedsforkæmper",
+        "en": "American civil rights activist"
+      },
+      "year": 1964,
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "…to bring about the freedom of these people by any means necessary."
+      },
+      "translation": {
+        "nb": "… å skaffe disse menneskene frihet, med alle nødvendige midler.",
+        "sv": "… att skaffa dessa människor frihet, med alla nödvändiga medel.",
+        "da": "… at skaffe disse mennesker frihed, med alle nødvendige midler."
+      },
+      "context": {
+        "nb": "Malcolm X var en av de mest kjente stemmene for svarte amerikaneres rettigheter. Han mente, i motsetning til Martin Luther King, at svarte hadde rett til å forsvare seg. Uttrykket «by any means necessary» brukte han da han grunnla Organization of Afro-American Unity i 1964. Han ble drept i 1965.",
+        "sv": "Malcolm X var en av de mest kända rösterna för svarta amerikaners rättigheter. Till skillnad från Martin Luther King menade han att svarta hade rätt att försvara sig. Uttrycket ”by any means necessary” använde han när han grundade Organization of Afro-American Unity 1964. Han mördades 1965.",
+        "da": "Malcolm X var en af de mest kendte stemmer for sorte amerikaneres rettigheder. Modsat Martin Luther King mente han, at sorte havde ret til at forsvare sig. Udtrykket »by any means necessary« brugte han, da han grundlagde Organization of Afro-American Unity i 1964. Han blev dræbt i 1965.",
+        "en": "Malcolm X was one of the best-known voices for the rights of Black Americans. Unlike Martin Luther King, he argued that Black people had the right to defend themselves. He used the phrase when founding the Organization of Afro-American Unity in 1964. He was assassinated in 1965."
+      },
+      "gap": {
+        "word": "necessary",
+        "wrong": [
+          "possible",
+          "available"
+        ]
+      },
+      "sources": [
+        "snl_malcolmx",
+        "dn_malcolmx"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_m_aldrin_desolation",
+      "kind": "ekte",
+      "person": "Buzz Aldrin",
+      "person_info": {
+        "nb": "amerikansk astronaut på Apollo 11",
+        "sv": "amerikansk astronaut på Apollo 11",
+        "da": "amerikansk astronaut på Apollo 11",
+        "en": "American astronaut on Apollo 11"
+      },
+      "year": 1969,
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "Magnificent desolation."
+      },
+      "translation": {
+        "nb": "Storslått øde.",
+        "sv": "Storslagen ödslighet.",
+        "da": "Storslået øde."
+      },
+      "context": {
+        "nb": "21. juli 1969 (20. juli i USA) gikk Aldrin ut på månen, rundt 20 minutter etter Neil Armstrong. Han så seg rundt og sa først «Beautiful view!», og så disse to ordene. Senere forklarte han at han tenkte både på den storslåtte prestasjonen og på det helt øde landskapet.",
+        "sv": "Den 21 juli 1969 (20 juli i USA) klev Aldrin ut på månen, ungefär 20 minuter efter Neil Armstrong. Han såg sig omkring och sa först ”Beautiful view!” och sedan dessa två ord. Senare förklarade han att han tänkte både på den storslagna bedriften och på det helt öde landskapet.",
+        "da": "Den 21. juli 1969 (20. juli i USA) gik Aldrin ud på månen, omkring 20 minutter efter Neil Armstrong. Han så sig omkring og sagde først »Beautiful view!« og så disse to ord. Senere forklarede han, at han tænkte både på den storslåede bedrift og på det helt øde landskab.",
+        "en": "On 20 July 1969 (US time) Aldrin stepped onto the Moon, about 20 minutes after Neil Armstrong. He looked around and first said 'Beautiful view!', then these two words. He later explained he was thinking both of the magnificent achievement and of the utterly desolate landscape."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Buzz Aldrin var det andre mennesket på månen i 1969. Da han så det grå, tomme landskapet, sa han dette.",
+        "sv": "Buzz Aldrin var den andra människan på månen 1969. När han såg det grå, tomma landskapet sa han detta.",
+        "da": "Buzz Aldrin var det andet menneske på månen i 1969. Da han så det grå, tomme landskab, sagde han dette.",
+        "en": "Buzz Aldrin was the second person on the Moon in 1969. When he saw the grey, empty landscape, he said this."
+      },
+      "sources": [
+        "snl_aldrin",
+        "nasa_alsj_step",
+        "fox_aldrin_desolation"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_m_allende_alamedas",
+      "kind": "ekte",
+      "person": "Salvador Allende",
+      "person_info": {
+        "nb": "Chiles president 1970–1973",
+        "sv": "Chiles president 1970–1973",
+        "da": "Chiles præsident 1970–1973",
+        "en": "President of Chile 1970–1973"
+      },
+      "year": 1973,
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "es",
+        "text": "Sigan ustedes sabiendo que, mucho más temprano que tarde, de nuevo abrirán las grandes alamedas por donde pase el hombre libre para construir una sociedad mejor."
+      },
+      "translation": {
+        "nb": "Vit at dere før heller enn siden igjen skal åpne de brede alleene, der det frie mennesket kan gå for å bygge et bedre samfunn.",
+        "sv": "Vet att ni snarare förr än senare åter ska öppna de breda alléerna, där den fria människan kan gå för att bygga ett bättre samhälle.",
+        "da": "Vid, at I snarere før end senere igen vil åbne de brede alléer, hvor det frie menneske kan gå for at bygge et bedre samfund.",
+        "en": "Know that sooner rather than later you will open the great avenues again, where free people will walk to build a better society."
+      },
+      "context": {
+        "nb": "11. september 1973 gjennomførte militæret under general Pinochet et kupp i Chile. Mens presidentpalasset La Moneda ble angrepet, holdt Allende sin siste tale over Radio Magallanes. Han døde samme dag. Chile ble et militærdiktatur fram til 1990.",
+        "sv": "Den 11 september 1973 genomförde militären under general Pinochet en kupp i Chile. Medan presidentpalatset La Moneda angreps höll Allende sitt sista tal i Radio Magallanes. Han dog samma dag. Chile blev en militärdiktatur fram till 1990.",
+        "da": "Den 11. september 1973 gennemførte militæret under general Pinochet et kup i Chile. Mens præsidentpaladset La Moneda blev angrebet, holdt Allende sin sidste tale i Radio Magallanes. Han døde samme dag. Chile blev et militærdiktatur indtil 1990.",
+        "en": "On 11 September 1973 the military under General Pinochet staged a coup in Chile. As the presidential palace, La Moneda, came under attack, Allende gave his last speech on Radio Magallanes. He died the same day. Chile was a military dictatorship until 1990."
+      },
+      "gap": {
+        "word": "alamedas",
+        "wrong": [
+          "puertas",
+          "ventanas"
+        ]
+      },
+      "sources": [
+        "snl_allende",
+        "ws_allende",
+        "elmostrador_allende"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Mange avskrifter har «se abrirán», men ordet «se» høres ikke i lydopptaket (historikeren Jorge Magasich, El Mostrador 2023).",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_m_rabin_nok",
+      "kind": "ekte",
+      "person": "Yitzhak Rabin",
+      "person_info": {
+        "nb": "Israels statsminister",
+        "sv": "Israels premiärminister",
+        "da": "Israels premierminister",
+        "en": "Prime Minister of Israel"
+      },
+      "year": 1993,
+      "regions": [
+        "midtosten"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "We say to you today in a loud and a clear voice: Enough of blood and tears. Enough."
+      },
+      "translation": {
+        "nb": "Vi sier til dere i dag med høy og klar stemme: Nok blod og tårer. Nok.",
+        "sv": "Vi säger till er i dag med hög och klar röst: Nog med blod och tårar. Nog.",
+        "da": "Vi siger til jer i dag med høj og klar stemme: Nok blod og tårer. Nok."
+      },
+      "context": {
+        "nb": "Etter hemmelige forhandlinger i Norge undertegnet Israel og PLO en prinsipperklæring (Oslo-avtalen) i Washington 13. september 1993. Rabin, en tidligere general, talte direkte til palestinerne. Han og Yasir Arafat fikk Nobels fredspris i 1994. Rabin ble drept av en israelsk ekstremist i 1995.",
+        "sv": "Efter hemliga förhandlingar i Norge undertecknade Israel och PLO en principförklaring (Osloavtalet) i Washington den 13 september 1993. Rabin, en tidigare general, talade direkt till palestinierna. Han och Yasir Arafat fick Nobels fredspris 1994. Rabin mördades av en israelisk extremist 1995.",
+        "da": "Efter hemmelige forhandlinger i Norge underskrev Israel og PLO en principerklæring (Oslo-aftalen) i Washington 13. september 1993. Rabin, en tidligere general, talte direkte til palæstinenserne. Han og Yasser Arafat fik Nobels fredspris i 1994. Rabin blev dræbt af en israelsk ekstremist i 1995.",
+        "en": "After secret talks in Norway, Israel and the PLO signed a Declaration of Principles (the Oslo Accords) in Washington on 13 September 1993. Rabin, a former general, spoke directly to the Palestinians. He and Yasser Arafat won the Nobel Peace Prize in 1994. Rabin was killed by an Israeli extremist in 1995."
+      },
+      "gap": {
+        "word": "tears",
+        "wrong": [
+          "fire",
+          "fear"
+        ]
+      },
+      "sources": [
+        "snl_rabin",
+        "ecf_rabin"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_m_lindgren_niemals",
+      "kind": "ekte",
+      "person": "Astrid Lindgren",
+      "person_info": {
+        "nb": "svensk barnebokforfatter",
+        "sv": "svensk barnboksförfattare",
+        "da": "svensk børnebogsforfatter",
+        "en": "Swedish children's author"
+      },
+      "year": 1978,
+      "regions": [
+        "skandinavia",
+        "europa"
+      ],
+      "original": {
+        "lang": "de",
+        "text": "Vielleicht wäre es gut, wenn wir alle einen kleinen Stein auf das Küchenbord legten als Mahnung für uns und für die Kinder: NIEMALS GEWALT!"
+      },
+      "translation": {
+        "nb": "Kanskje det ville være bra om vi alle la en liten stein på kjøkkenhylla som en påminnelse til oss selv og til barna: ALDRI VOLD!",
+        "sv": "Kanske vore det bra om vi alla lade en liten sten på kökshyllan som en påminnelse till oss själva och till barnen: ALDRIG VÅLD!",
+        "da": "Måske ville det være godt, hvis vi alle lagde en lille sten på køkkenhylden som en påmindelse til os selv og til børnene: ALDRIG VOLD!",
+        "en": "Perhaps it would be good if we all put a small stone on the kitchen shelf as a reminder to ourselves and to the children: NEVER VIOLENCE!"
+      },
+      "context": {
+        "nb": "Da Lindgren fikk den tyske bokhandelens fredspris i Frankfurt 22. oktober 1978, talte hun mot å slå barn. Hun fortalte om en mor som la en stein på kjøkkenhylla som et løfte om aldri å slå. Året etter, i 1979, ble Sverige det første landet som forbød å slå barn.",
+        "sv": "När Lindgren fick den tyska bokhandelns fredspris i Frankfurt den 22 oktober 1978 talade hon mot att slå barn. Hon berättade om en mor som lade en sten på kökshyllan som ett löfte om att aldrig slå. Året efter, 1979, blev Sverige det första landet som förbjöd aga.",
+        "da": "Da Lindgren fik den tyske boghandels fredspris i Frankfurt 22. oktober 1978, talte hun imod at slå børn. Hun fortalte om en mor, der lagde en sten på køkkenhylden som et løfte om aldrig at slå. Året efter, i 1979, blev Sverige det første land, der forbød at slå børn.",
+        "en": "When Lindgren received the German Book Trade's Peace Prize in Frankfurt on 22 October 1978, she spoke out against hitting children. She told of a mother who put a stone on the kitchen shelf as a promise never to hit. The next year, 1979, Sweden became the first country to ban smacking children."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Astrid Lindgren, som skrev om Pippi, holdt en tale i 1978 om at voksne aldri skal slå barn. Året etter forbød Sverige det.",
+        "sv": "Astrid Lindgren, som skrev om Pippi, höll ett tal 1978 om att vuxna aldrig ska slå barn. Året efter förbjöd Sverige det.",
+        "da": "Astrid Lindgren, som skrev om Pippi, holdt en tale i 1978 om, at voksne aldrig må slå børn. Året efter forbød Sverige det.",
+        "en": "Astrid Lindgren, who wrote about Pippi, gave a speech in 1978 saying adults must never hit children. The next year Sweden banned it."
+      },
+      "gap": {
+        "word": "Stein",
+        "wrong": [
+          "Zettel",
+          "Apfel"
+        ]
+      },
+      "sources": [
+        "snl_lindgren",
+        "fpdb_lindgren"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Ordlyden er bekreftet mot Börsenvereins utgave av talen, som ble holdt på tysk. Talen er opphavsrettslig beskyttet; sitatet er kort.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_m_havel_pravda",
+      "kind": "ekte",
+      "person": "Václav Havel",
+      "person_info": {
+        "nb": "tsjekkisk forfatter og president",
+        "sv": "tjeckisk författare och president",
+        "da": "tjekkisk forfatter og præsident",
+        "en": "Czech writer and president"
+      },
+      "year": 1989,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "cs",
+        "text": "Pravda a láska musí zvítězit nad lží a nenávistí."
+      },
+      "translation": {
+        "nb": "Sannhet og kjærlighet må seire over løgn og hat.",
+        "sv": "Sanning och kärlek måste segra över lögn och hat.",
+        "da": "Sandhed og kærlighed må sejre over løgn og had.",
+        "en": "Truth and love must prevail over lies and hatred."
+      },
+      "context": {
+        "nb": "Høsten 1989 demonstrerte hundretusener mot kommunistregimet i Tsjekkoslovakia, i det som kalles fløyelsrevolusjonen fordi den skjedde uten vold. Dramatikeren Havel, som hadde sittet i fengsel for sin kamp for menneskerettigheter, ledet opposisjonen. Slagordet ble kjent i desember 1989, og samme måned ble han president.",
+        "sv": "Hösten 1989 demonstrerade hundratusentals mot kommunistregimen i Tjeckoslovakien, i den så kallade sammetsrevolutionen, som skedde utan våld. Dramatikern Havel, som suttit i fängelse för sin kamp för mänskliga rättigheter, ledde oppositionen. Slagordet blev känt i december 1989, och samma månad blev han president.",
+        "da": "I efteråret 1989 demonstrerede hundredtusinder mod kommuniststyret i Tjekkoslovakiet i den såkaldte fløjlsrevolution, der skete uden vold. Dramatikeren Havel, som havde siddet fængslet for sin kamp for menneskerettigheder, ledte oppositionen. Slagordet blev kendt i december 1989, og samme måned blev han præsident.",
+        "en": "In autumn 1989 hundreds of thousands protested against the communist regime in Czechoslovakia, in what is called the Velvet Revolution because it was non-violent. The playwright Havel, jailed for his human rights work, led the opposition. The slogan became famous in December 1989, the month he became president."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "I 1989 protesterte folk i Tsjekkoslovakia fredelig mot et strengt styre. Havel ledet dem og ble landets president samme år.",
+        "sv": "År 1989 protesterade folk i Tjeckoslovakien fredligt mot ett strängt styre. Havel ledde dem och blev landets president samma år.",
+        "da": "I 1989 protesterede folk i Tjekkoslovakiet fredeligt mod et strengt styre. Havel ledte dem og blev landets præsident samme år.",
+        "en": "In 1989 people in Czechoslovakia protested peacefully against a harsh government. Havel led them and became president that same year."
+      },
+      "gap": {
+        "word": "láska",
+        "wrong": [
+          "víra",
+          "naděje"
+        ]
+      },
+      "sources": [
+        "snl_havel",
+        "ct24_havel"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "ČT24 kaller slagordet Havels og viser til Václavplassen i desember 1989, men sier ikke når han brukte det første gang. Andre kilder er uenige om hvem som formulerte det.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_m_brandt_zusammen",
+      "kind": "ekte",
+      "person": "Willy Brandt",
+      "person_info": {
+        "nb": "vesttysk forbundskansler 1969–1974",
+        "sv": "västtysk förbundskansler 1969–1974",
+        "da": "vesttysk forbundskansler 1969–1974",
+        "en": "West German chancellor 1969–1974"
+      },
+      "year": 1989,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "de",
+        "text": "Jetzt sind wir in einer Situation, in der wieder zusammenwächst, was zusammengehört."
+      },
+      "translation": {
+        "nb": "Nå er vi i en situasjon der det som hører sammen, vokser sammen igjen.",
+        "sv": "Nu är vi i en situation där det som hör ihop växer samman igen.",
+        "da": "Nu er vi i en situation, hvor det, der hører sammen, igen vokser sammen.",
+        "en": "Now we are in a situation where what belongs together is growing together again."
+      },
+      "context": {
+        "nb": "Kvelden 9. november 1989 ble Berlinmuren åpnet. Brandt hadde vært borgermester i Vest-Berlin da muren ble bygd i 1961. Dagen etter, 10. november, kom han til byen og sa dette i et radiointervju. Kortformen «Jetzt wächst zusammen, was zusammengehört» ble et slagord for den tyske gjenforeningen i 1990.",
+        "sv": "Kvällen den 9 november 1989 öppnades Berlinmuren. Brandt hade varit borgmästare i Västberlin när muren byggdes 1961. Dagen efter, den 10 november, kom han till staden och sa detta i en radiointervju. Kortformen ”Jetzt wächst zusammen, was zusammengehört” blev ett slagord för Tysklands återförening 1990.",
+        "da": "Om aftenen 9. november 1989 blev Berlinmuren åbnet. Brandt havde været borgmester i Vestberlin, da muren blev bygget i 1961. Dagen efter, 10. november, kom han til byen og sagde dette i et radiointerview. Kortformen »Jetzt wächst zusammen, was zusammengehört« blev et slagord for Tysklands genforening i 1990.",
+        "en": "The Berlin Wall opened on the evening of 9 November 1989. Brandt had been mayor of West Berlin when the Wall was built in 1961. The next day, 10 November, he came to the city and said this in a radio interview. The short form 'Jetzt wächst zusammen, was zusammengehört' became a slogan for reunification in 1990."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Berlinmuren delte byen i to i 28 år. Da den falt i 1989, sa Brandt at det som hører sammen, nå kunne vokse sammen igjen.",
+        "sv": "Berlinmuren delade staden i två i 28 år. När den föll 1989 sa Brandt att det som hör ihop nu kunde växa samman igen.",
+        "da": "Berlinmuren delte byen i to i 28 år. Da den faldt i 1989, sagde Brandt, at det, der hører sammen, nu kunne vokse sammen igen.",
+        "en": "The Berlin Wall split the city in two for 28 years. When it fell in 1989, Brandt said that what belongs together could now grow together again."
+      },
+      "gap": {
+        "word": "zusammengehört",
+        "wrong": [
+          "zusammenpasst",
+          "zusammenhält"
+        ]
+      },
+      "sources": [
+        "snl_brandt",
+        "bwbs_heft8"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_m_wiesel_noytral",
+      "kind": "ekte",
+      "person": "Elie Wiesel",
+      "person_info": {
+        "nb": "forfatter og overlevende etter Holocaust",
+        "sv": "författare och överlevande från Förintelsen",
+        "da": "forfatter og overlevende fra Holocaust",
+        "en": "writer and Holocaust survivor"
+      },
+      "year": 1986,
+      "regions": [
+        "europa",
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "We must always take sides. Neutrality helps the oppressor, never the victim."
+      },
+      "translation": {
+        "nb": "Vi må alltid ta stilling. Nøytralitet hjelper undertrykkeren, aldri offeret.",
+        "sv": "Vi måste alltid ta ställning. Neutralitet hjälper förtryckaren, aldrig offret.",
+        "da": "Vi må altid tage stilling. Neutralitet hjælper undertrykkeren, aldrig offeret."
+      },
+      "context": {
+        "nb": "Wiesel ble født i Sighet i Romania og overlevde Auschwitz og Buchenwald som tenåring. Boken «Natten» handler om det han opplevde. Han sa disse ordene i Oslo rådhus 10. desember 1986, da han tok imot Nobels fredspris for sitt arbeid for å minnes ofrene og forsvare menneskeverd.",
+        "sv": "Wiesel föddes i Sighet i Rumänien och överlevde Auschwitz och Buchenwald som tonåring. Boken ”Natt” handlar om det han upplevde. Han sa orden i Oslo rådhus den 10 december 1986, när han tog emot Nobels fredspris för sitt arbete med att minnas offren och försvara människovärdet.",
+        "da": "Wiesel blev født i Sighet i Rumænien og overlevede Auschwitz og Buchenwald som teenager. Bogen »Natten« handler om det, han oplevede. Han sagde ordene i Oslo Rådhus 10. december 1986, da han modtog Nobels fredspris for sit arbejde med at mindes ofrene og forsvare menneskeværdet.",
+        "en": "Wiesel was born in Sighet, Romania, and survived Auschwitz and Buchenwald as a teenager. His book 'Night' tells what he went through. He said these words in Oslo City Hall on 10 December 1986, when he accepted the Nobel Peace Prize for his work to remember the victims and defend human dignity."
+      },
+      "gap": {
+        "word": "oppressor",
+        "wrong": [
+          "powerful",
+          "stranger"
+        ]
+      },
+      "sources": [
+        "snl_wiesel",
+        "nobel_wiesel",
+        "marginalian_wiesel"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_m_annan_ild",
+      "kind": "ekte",
+      "person": "Kofi Annan",
+      "person_info": {
+        "nb": "ghanesisk diplomat, FNs generalsekretær",
+        "sv": "ghanansk diplomat, FN:s generalsekreterare",
+        "da": "ghanesisk diplomat, FN's generalsekretær",
+        "en": "Ghanaian diplomat, UN Secretary-General"
+      },
+      "year": 2001,
+      "regions": [
+        "afrika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "We have entered the third millennium through a gate of fire."
+      },
+      "translation": {
+        "nb": "Vi har gått inn i det tredje årtusenet gjennom en port av ild.",
+        "sv": "Vi har gått in i det tredje årtusendet genom en port av eld.",
+        "da": "Vi er gået ind i det tredje årtusinde gennem en port af ild."
+      },
+      "context": {
+        "nb": "Annan fra Ghana var FNs generalsekretær 1997–2006. I 2001 fikk han og FN Nobels fredspris. I nobelforedraget i Oslo 10. desember 2001 sa han disse ordene. Han forklarte senere at han tenkte på terrorangrepene i USA 11. september samme år.",
+        "sv": "Annan från Ghana var FN:s generalsekreterare 1997–2006. År 2001 fick han och FN Nobels fredspris. I nobelföreläsningen i Oslo den 10 december 2001 sa han dessa ord. Han förklarade senare att han tänkte på terrorattackerna i USA den 11 september samma år.",
+        "da": "Annan fra Ghana var FN's generalsekretær 1997–2006. I 2001 fik han og FN Nobels fredspris. I nobelforelæsningen i Oslo 10. december 2001 sagde han disse ord. Han forklarede senere, at han tænkte på terrorangrebene i USA 11. september samme år.",
+        "en": "Annan, from Ghana, was UN Secretary-General from 1997 to 2006. In 2001 he and the UN won the Nobel Peace Prize. He said these words in his Nobel lecture in Oslo on 10 December 2001. He later explained he was thinking of the terrorist attacks in the US on 11 September that year."
+      },
+      "gap": {
+        "word": "fire",
+        "wrong": [
+          "gold",
+          "glass"
+        ]
+      },
+      "sources": [
+        "snl_annan",
+        "un_annan_2001",
+        "nobel_annan"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_m_jobs_revolusjon",
+      "kind": "ekte",
+      "person": "Steve Jobs",
+      "person_info": {
+        "nb": "amerikansk gründer, Apple",
+        "sv": "amerikansk entreprenör, Apple",
+        "da": "amerikansk iværksætter, Apple",
+        "en": "American entrepreneur, Apple"
+      },
+      "year": 2007,
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "Every once in a while, a revolutionary product comes along that changes everything."
+      },
+      "translation": {
+        "nb": "En gang iblant kommer det et revolusjonerende produkt som forandrer alt.",
+        "sv": "Någon gång ibland kommer en revolutionerande produkt som förändrar allt.",
+        "da": "En gang imellem kommer der et revolutionerende produkt, som ændrer alt."
+      },
+      "context": {
+        "nb": "Jobs startet Apple sammen med Steve Wozniak i 1976. På messen Macworld i San Francisco 9. januar 2007 innledet han med disse ordene før han viste fram den første iPhonen. Smarttelefoner med berøringsskjerm forandret snart hvordan folk over hele verden bruker internett.",
+        "sv": "Jobs startade Apple tillsammans med Steve Wozniak 1976. På mässan Macworld i San Francisco den 9 januari 2007 inledde han med dessa ord innan han visade den första iPhonen. Smarta telefoner med pekskärm förändrade snart hur människor världen över använder internet.",
+        "da": "Jobs startede Apple sammen med Steve Wozniak i 1976. På messen Macworld i San Francisco 9. januar 2007 indledte han med disse ord, før han viste den første iPhone frem. Smartphones med berøringsskærm ændrede snart, hvordan folk i hele verden bruger internettet.",
+        "en": "Jobs founded Apple with Steve Wozniak in 1976. At the Macworld expo in San Francisco on 9 January 2007 he opened with these words before unveiling the first iPhone. Touchscreen smartphones soon changed how people all over the world use the internet."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Steve Jobs sa dette i 2007, rett før han viste fram den første iPhonen. Nå har nesten alle en smarttelefon.",
+        "sv": "Steve Jobs sa detta 2007, precis innan han visade den första iPhonen. Nu har nästan alla en smart telefon.",
+        "da": "Steve Jobs sagde dette i 2007, lige før han viste den første iPhone frem. Nu har næsten alle en smartphone.",
+        "en": "Steve Jobs said this in 2007, right before he showed the first iPhone. Today almost everyone has a smartphone."
+      },
+      "gap": {
+        "word": "revolutionary",
+        "wrong": [
+          "beautiful",
+          "expensive"
+        ]
+      },
+      "sources": [
+        "snl_jobs",
+        "macworld_jobs"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_m_obama_change",
+      "kind": "ekte",
+      "person": "Barack Obama",
+      "person_info": {
+        "nb": "USAs president 2009–2017",
+        "sv": "USA:s president 2009–2017",
+        "da": "USA's præsident 2009–2017",
+        "en": "US President 2009–2017"
+      },
+      "year": 2008,
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "…at this defining moment, change has come to America."
+      },
+      "translation": {
+        "nb": "… i dette avgjørende øyeblikket har forandringen kommet til Amerika.",
+        "sv": "… i detta avgörande ögonblick har förändringen kommit till Amerika.",
+        "da": "… i dette afgørende øjeblik er forandringen kommet til Amerika."
+      },
+      "context": {
+        "nb": "Natt til 5. november 2008 vant Obama presidentvalget i USA og ble den første svarte presidenten i landets historie. Han holdt seierstalen for over 100 000 mennesker i Grant Park i Chicago. Mindre enn 50 år tidligere hadde mange svarte i sørstatene ikke fått lov til å stemme.",
+        "sv": "Natten till den 5 november 2008 vann Obama presidentvalet i USA och blev den förste svarte presidenten i landets historia. Han höll segertalet för över 100 000 människor i Grant Park i Chicago. Mindre än 50 år tidigare hade många svarta i sydstaterna inte fått rösta.",
+        "da": "Natten til 5. november 2008 vandt Obama præsidentvalget i USA og blev den første sorte præsident i landets historie. Han holdt sejrstalen for over 100.000 mennesker i Grant Park i Chicago. Mindre end 50 år tidligere havde mange sorte i sydstaterne ikke måttet stemme.",
+        "en": "On election night, 4 November 2008, Obama won the US presidential election and became the first Black president in the country's history. He gave his victory speech to more than 100,000 people in Grant Park, Chicago. Less than 50 years earlier, many Black people in the South had been kept from voting."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Obama sa dette da han vant valget i 2008. Han ble den første svarte presidenten i USA.",
+        "sv": "Obama sa detta när han vann valet 2008. Han blev den förste svarte presidenten i USA.",
+        "da": "Obama sagde dette, da han vandt valget i 2008. Han blev den første sorte præsident i USA.",
+        "en": "Obama said this when he won the election in 2008. He became the first Black president of the United States."
+      },
+      "gap": {
+        "word": "change",
+        "wrong": [
+          "hope",
+          "peace"
+        ]
+      },
+      "sources": [
+        "snl_obama",
+        "abc_obama_2008"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "ABC gjengir talen slik den var forberedt. Antall tilhørere varierer i kildene (125 000–240 000), derfor «over 100 000».",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_m_gore_planet",
+      "kind": "ekte",
+      "person": "Al Gore",
+      "person_info": {
+        "nb": "amerikansk visepresident og klimaforkjemper",
+        "sv": "amerikansk vicepresident och klimatkämpe",
+        "da": "amerikansk vicepræsident og klimaforkæmper",
+        "en": "US vice president and climate campaigner"
+      },
+      "year": 2007,
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "We, the human species, are confronting a planetary emergency."
+      },
+      "translation": {
+        "nb": "Vi, menneskeslekten, står overfor en nødsituasjon for hele planeten.",
+        "sv": "Vi, människosläktet, står inför ett nödläge för hela planeten.",
+        "da": "Vi, menneskeslægten, står over for en nødsituation for hele planeten."
+      },
+      "context": {
+        "nb": "Gore var USAs visepresident 1993–2001 og laget senere klimafilmen «En ubehagelig sannhet». I 2007 delte han Nobels fredspris med FNs klimapanel. Dette sa han tidlig i nobelforedraget i Oslo 10. desember 2007, der han ba de store landene om å kutte utslipp.",
+        "sv": "Gore var USA:s vicepresident 1993–2001 och gjorde senare klimatfilmen ”En obekväm sanning”. År 2007 delade han Nobels fredspris med FN:s klimatpanel. Detta sa han tidigt i nobelföreläsningen i Oslo den 10 december 2007, där han uppmanade de stora länderna att minska utsläppen.",
+        "da": "Gore var USA's vicepræsident 1993–2001 og lavede senere klimafilmen »En ubekvem sandhed«. I 2007 delte han Nobels fredspris med FN's klimapanel. Dette sagde han tidligt i nobelforelæsningen i Oslo 10. december 2007, hvor han opfordrede de store lande til at skære ned på udledningerne.",
+        "en": "Gore was US vice president from 1993 to 2001 and later made the climate film 'An Inconvenient Truth'. In 2007 he shared the Nobel Peace Prize with the UN climate panel (IPCC). He said this early in his Nobel lecture in Oslo on 10 December 2007, urging the big nations to cut emissions."
+      },
+      "gap": {
+        "word": "planetary",
+        "wrong": [
+          "financial",
+          "political"
+        ]
+      },
+      "sources": [
+        "snl_gore",
+        "cbs_gore"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_m_merkel_schaffen",
+      "kind": "ekte",
+      "person": "Angela Merkel",
+      "person_info": {
+        "nb": "Tysklands forbundskansler 2005–2021",
+        "sv": "Tysklands förbundskansler 2005–2021",
+        "da": "Tysklands forbundskansler 2005–2021",
+        "en": "German chancellor 2005–2021"
+      },
+      "year": 2015,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "de",
+        "text": "Wir haben so vieles geschafft – wir schaffen das!"
+      },
+      "translation": {
+        "nb": "Vi har klart så mye – vi klarer dette!",
+        "sv": "Vi har klarat så mycket – vi klarar det här!",
+        "da": "Vi har klaret så meget – vi klarer det!",
+        "en": "We have managed so much – we can do this!"
+      },
+      "context": {
+        "nb": "Sommeren 2015 flyktet hundretusener fra krigen i Syria og andre land til Europa. På sin årlige sommerpressekonferanse 31. august 2015 sa Merkel at Tyskland var sterkt nok til å ta imot dem. Ordene ble både rost og sterkt kritisert, og flyktningpolitikken preget resten av hennes tid som kansler.",
+        "sv": "Sommaren 2015 flydde hundratusentals från kriget i Syrien och andra länder till Europa. På sin årliga sommarpresskonferens den 31 augusti 2015 sa Merkel att Tyskland var starkt nog att ta emot dem. Orden både hyllades och kritiserades hårt, och flyktingpolitiken präglade resten av hennes tid som kansler.",
+        "da": "I sommeren 2015 flygtede hundredtusinder fra krigen i Syrien og andre lande til Europa. På sit årlige sommerpressemøde 31. august 2015 sagde Merkel, at Tyskland var stærkt nok til at tage imod dem. Ordene blev både rost og stærkt kritiseret, og flygtningepolitikken prægede resten af hendes tid som kansler.",
+        "en": "In summer 2015 hundreds of thousands fled the war in Syria and other countries to Europe. At her annual summer press conference on 31 August 2015, Merkel said Germany was strong enough to take them in. The words were both praised and fiercely criticised, and refugee policy shaped the rest of her time as chancellor."
+      },
+      "gap": {
+        "word": "schaffen",
+        "wrong": [
+          "können",
+          "wollen"
+        ]
+      },
+      "sources": [
+        "snl_merkel",
+        "breg_merkel_2015"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_m_murad_siste",
+      "kind": "ekte",
+      "person": "Nadia Murad",
+      "person_info": {
+        "nb": "jesidisk menneskerettsforkjemper fra Irak",
+        "sv": "yazidisk människorättskämpe från Irak",
+        "da": "yazidisk menneskeretsforkæmper fra Irak",
+        "en": "Yazidi human rights activist from Iraq"
+      },
+      "year": 2017,
+      "regions": [
+        "midtosten"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "I want to be the last girl in the world with a story like mine."
+      },
+      "translation": {
+        "nb": "Jeg vil være den siste jenta i verden med en historie som min.",
+        "sv": "Jag vill vara den sista flickan i världen med en historia som min.",
+        "da": "Jeg vil være den sidste pige i verden med en historie som min."
+      },
+      "context": {
+        "nb": "I 2014 angrep terrorgruppen IS jesidiene i Sinjar i Nord-Irak. Murad ble tatt til fange og holdt som slave, men klarte å flykte. Siden har hun fortalt verden om overgrepene. Setningen avslutter boken hennes «The Last Girl» (2017). I 2018 fikk hun Nobels fredspris sammen med Denis Mukwege.",
+        "sv": "År 2014 angrep terrorgruppen IS yazidierna i Sinjar i norra Irak. Murad togs till fånga och hölls som slav men lyckades fly. Sedan dess har hon berättat för världen om övergreppen. Meningen avslutar hennes bok ”The Last Girl” (2017). År 2018 fick hon Nobels fredspris tillsammans med Denis Mukwege.",
+        "da": "I 2014 angreb terrorgruppen IS yaziderne i Sinjar i det nordlige Irak. Murad blev taget til fange og holdt som slave, men det lykkedes hende at flygte. Siden har hun fortalt verden om overgrebene. Sætningen afslutter hendes bog »The Last Girl« (2017). I 2018 fik hun Nobels fredspris sammen med Denis Mukwege.",
+        "en": "In 2014 the terrorist group IS attacked the Yazidis of Sinjar in northern Iraq. Murad was captured and held as a slave but managed to escape. Since then she has told the world about the abuses. The sentence ends her book 'The Last Girl' (2017). In 2018 she shared the Nobel Peace Prize with Denis Mukwege."
+      },
+      "gap": {
+        "word": "last",
+        "wrong": [
+          "first",
+          "only"
+        ]
+      },
+      "sources": [
+        "snl_murad",
+        "nadias_initiative",
+        "bs_murad"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Flere omtaler bekrefter at setningen avslutter «The Last Girl» (2017); selve boken er ikke sjekket, og hun kan ha brukt setningen i taler tidligere. Boken er opphavsrettslig beskyttet; sitatet er kort.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_m_solberg_fredstid",
+      "kind": "ekte",
+      "person": "Erna Solberg",
+      "person_info": {
+        "nb": "Norges statsminister 2013–2021",
+        "sv": "Norges statsminister 2013–2021",
+        "da": "Norges statsminister 2013–2021",
+        "en": "Prime Minister of Norway 2013–2021"
+      },
+      "year": 2020,
+      "regions": [
+        "skandinavia"
+      ],
+      "original": {
+        "lang": "nb",
+        "text": "I dag kommer regjeringen med de sterkeste og mest inngripende tiltakene vi har hatt i Norge i fredstid."
+      },
+      "translation": {
+        "sv": "I dag kommer regeringen med de starkaste och mest ingripande åtgärderna vi har haft i Norge i fredstid.",
+        "da": "I dag kommer regeringen med de stærkeste og mest indgribende tiltag, vi har haft i Norge i fredstid.",
+        "en": "Today the government is introducing the strongest and most far-reaching measures we have had in Norway in peacetime."
+      },
+      "context": {
+        "nb": "Koronaviruset spredte seg over hele verden tidlig i 2020. 12. mars 2020 holdt Solberg en pressekonferanse der regjeringen stengte skoler, barnehager og mange arbeidsplasser for å bremse smitten. Danmark hadde innført lignende tiltak dagen før.",
+        "sv": "Coronaviruset spreds över hela världen i början av 2020. Den 12 mars 2020 höll Solberg en presskonferens där regeringen stängde skolor, förskolor och många arbetsplatser för att bromsa smittan. Danmark hade infört liknande åtgärder dagen innan.",
+        "da": "Coronavirusset spredte sig over hele verden i begyndelsen af 2020. Den 12. marts 2020 holdt Solberg et pressemøde, hvor regeringen lukkede skoler, børnehaver og mange arbejdspladser for at bremse smitten. Danmark havde indført lignende tiltag dagen før.",
+        "en": "The coronavirus spread around the world in early 2020. On 12 March 2020 Solberg held a press conference at which the government closed schools, kindergartens and many workplaces to slow the infection. Denmark had brought in similar measures the day before."
+      },
+      "gap": {
+        "word": "fredstid",
+        "wrong": [
+          "krigstid",
+          "vintertid"
+        ]
+      },
+      "sources": [
+        "snl_solberg",
+        "regj_korona_2020"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_m_churchill_helvete",
+      "kind": "feiltilskrevet",
+      "person": "Winston Churchill",
+      "person_info": {
+        "nb": "britisk statsminister under krigen",
+        "sv": "brittisk premiärminister under kriget",
+        "da": "britisk premierminister under krigen",
+        "en": "British wartime prime minister"
+      },
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "If you're going through hell, keep going."
+      },
+      "translation": {
+        "nb": "Hvis du går gjennom et helvete, så fortsett å gå.",
+        "sv": "Om du går genom helvetet, fortsätt att gå.",
+        "da": "Hvis du går gennem helvede, så bliv ved med at gå."
+      },
+      "context": {
+        "nb": "Churchill ledet Storbritannia gjennom andre verdenskrig og er kjent for mange slagkraftige taler. Dette «Churchill-sitatet» deles ofte som et råd om å holde ut når livet er tungt.",
+        "sv": "Churchill ledde Storbritannien genom andra världskriget och är känd för många slagkraftiga tal. Detta ”Churchillcitat” delas ofta som ett råd att hålla ut när livet är tungt.",
+        "da": "Churchill førte Storbritannien gennem anden verdenskrig og er kendt for mange slagkraftige taler. Dette »Churchill-citat« deles ofte som et råd om at holde ud, når livet er svært.",
+        "en": "Churchill led Britain through the Second World War and is known for many powerful speeches. This 'Churchill quote' is often shared as advice to keep going when life is hard."
+      },
+      "truth": {
+        "nb": "Ingen har funnet ordene i Churchills taler eller skrifter. Det eldste kjente eksemplet er en anonym samtale i et amerikansk kirkeblad fra 1943. Først rundt 1995, tretti år etter Churchills død, begynte folk å knytte ordtaket til ham.",
+        "sv": "Ingen har hittat orden i Churchills tal eller skrifter. Det äldsta kända exemplet är ett anonymt samtal i en amerikansk kyrklig tidskrift från 1943. Först runt 1995, trettio år efter Churchills död, började man knyta talesättet till honom.",
+        "da": "Ingen har fundet ordene i Churchills taler eller skrifter. Det ældste kendte eksempel er en anonym samtale i et amerikansk kirkeblad fra 1943. Først omkring 1995, tredive år efter Churchills død, begyndte folk at knytte talemåden til ham.",
+        "en": "No one has found the words in Churchill's speeches or writings. The earliest known example is an anonymous dialogue in an American church magazine from 1943. Only around 1995, thirty years after Churchill's death, did people start linking the saying to him."
+      },
+      "sources": [
+        "qi_keep_going",
+        "churchill_falsely"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_m_gandhi_ignorerer",
+      "kind": "feiltilskrevet",
+      "person": "Mahatma Gandhi",
+      "person_info": {
+        "nb": "leder i Indias frihetskamp",
+        "sv": "ledare i Indiens frihetskamp",
+        "da": "leder af Indiens frihedskamp",
+        "en": "leader of India's freedom struggle"
+      },
+      "regions": [
+        "asia"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "First they ignore you, then they laugh at you, then they fight you, then you win."
+      },
+      "translation": {
+        "nb": "Først overser de deg, så ler de av deg, så kjemper de mot deg, og så vinner du.",
+        "sv": "Först ignorerar de dig, sedan skrattar de åt dig, sedan bekämpar de dig, och sedan vinner du.",
+        "da": "Først overser de dig, så griner de af dig, så bekæmper de dig, og så vinder du."
+      },
+      "context": {
+        "nb": "Gandhi ledet Indias ikkevoldelige kamp for frihet fra Storbritannia. Dette sitatet brukes ofte av folkebevegelser og politikere som vil vise at motstand bare er et tegn på at de er i ferd med å lykkes.",
+        "sv": "Gandhi ledde Indiens ickevåldskamp för frihet från Storbritannien. Citatet används ofta av folkrörelser och politiker som vill visa att motstånd bara är ett tecken på att de håller på att lyckas.",
+        "da": "Gandhi ledte Indiens ikkevoldelige kamp for frihed fra Storbritannien. Citatet bruges ofte af folkebevægelser og politikere, der vil vise, at modstand blot er et tegn på, at de er ved at lykkes.",
+        "en": "Gandhi led India's non-violent struggle for freedom from Britain. This quote is often used by movements and politicians to show that opposition is just a sign they are about to succeed."
+      },
+      "truth": {
+        "nb": "Ordene finnes ikke i Gandhis skrifter, og de ble først knyttet til ham i 1982, over 30 år etter hans død. Den nærmeste kilden er en tale av den amerikanske fagforeningsmannen Nicholas Klein i 1918, om en bevegelse som først blir oversett, så latterliggjort, angrepet og til slutt hedret.",
+        "sv": "Orden finns inte i Gandhis skrifter, och de knöts till honom först 1982, över 30 år efter hans död. Den närmaste källan är ett tal av den amerikanske fackföreningsmannen Nicholas Klein 1918, om en rörelse som först förbises, sedan förlöjligas, angrips och till sist hedras.",
+        "da": "Ordene findes ikke i Gandhis skrifter, og de blev først knyttet til ham i 1982, over 30 år efter hans død. Den nærmeste kilde er en tale af den amerikanske fagforeningsmand Nicholas Klein i 1918 om en bevægelse, der først overses, så latterliggøres, angribes og til sidst hædres.",
+        "en": "The words are not in Gandhi's writings, and were first linked to him in 1982, over 30 years after his death. The closest source is a 1918 speech by American trade unionist Nicholas Klein, about a movement that is first ignored, then ridiculed, attacked and finally honoured."
+      },
+      "sources": [
+        "qi_stages"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_m_mandela_frykt",
+      "kind": "feiltilskrevet",
+      "person": "Nelson Mandela",
+      "person_info": {
+        "nb": "Sør-Afrikas president 1994–1999",
+        "sv": "Sydafrikas president 1994–1999",
+        "da": "Sydafrikas præsident 1994–1999",
+        "en": "President of South Africa 1994–1999"
+      },
+      "regions": [
+        "afrika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "Our deepest fear is not that we are inadequate. Our deepest fear is that we are powerful beyond measure."
+      },
+      "translation": {
+        "nb": "Vår dypeste frykt er ikke at vi ikke strekker til. Vår dypeste frykt er at vi er sterkere enn vi kan måle.",
+        "sv": "Vår djupaste rädsla är inte att vi är otillräckliga. Vår djupaste rädsla är att vi är mäktiga bortom alla mått.",
+        "da": "Vores dybeste frygt er ikke, at vi er utilstrækkelige. Vores dybeste frygt er, at vi er stærke uden mål."
+      },
+      "context": {
+        "nb": "Mandela satt 27 år i fengsel for kampen mot apartheid og ble Sør-Afrikas første svarte president i 1994. Mange tror at disse ordene var en del av innsettelsestalen hans i mai 1994.",
+        "sv": "Mandela satt 27 år i fängelse för kampen mot apartheid och blev Sydafrikas förste svarte president 1994. Många tror att orden var en del av hans installationstal i maj 1994.",
+        "da": "Mandela sad 27 år i fængsel for kampen mod apartheid og blev Sydafrikas første sorte præsident i 1994. Mange tror, at ordene var en del af hans tiltrædelsestale i maj 1994.",
+        "en": "Mandela spent 27 years in prison for fighting apartheid and became South Africa's first Black president in 1994. Many believe these words were part of his inauguration speech in May 1994."
+      },
+      "truth": {
+        "nb": "Teksten er skrevet av den amerikanske forfatteren Marianne Williamson i boken «A Return to Love» (1992). Mandela brukte den aldri i talene sine, og Nelson Mandela-stiftelsen har selv rettet feilen. Den ble første gang knyttet til ham i en avisspalte i 1996.",
+        "sv": "Texten skrevs av den amerikanska författaren Marianne Williamson i boken ”A Return to Love” (1992). Mandela använde den aldrig i sina tal, och Nelson Mandela-stiftelsen har själv rättat felet. Den knöts till honom första gången i en tidningskolumn 1996.",
+        "da": "Teksten er skrevet af den amerikanske forfatter Marianne Williamson i bogen »A Return to Love« (1992). Mandela brugte den aldrig i sine taler, og Nelson Mandela-fonden har selv rettet fejlen. Den blev første gang knyttet til ham i en avisklumme i 1996.",
+        "en": "The passage was written by American author Marianne Williamson in her book 'A Return to Love' (1992). Mandela never used it in his speeches, and the Nelson Mandela Foundation has corrected the error itself. It was first linked to him in a newspaper column in 1996."
+      },
+      "sources": [
+        "qi_deepest"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Williamsons bok er opphavsrettslig beskyttet; sitatet er kort (to setninger).",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_m_picasso_stjele",
+      "kind": "feiltilskrevet",
+      "person": "Pablo Picasso",
+      "person_info": {
+        "nb": "spansk kunstmaler",
+        "sv": "spansk konstnär",
+        "da": "spansk kunstmaler",
+        "en": "Spanish painter"
+      },
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "Good artists copy, great artists steal."
+      },
+      "translation": {
+        "nb": "Gode kunstnere kopierer, store kunstnere stjeler.",
+        "sv": "Bra konstnärer kopierar, stora konstnärer stjäl.",
+        "da": "Gode kunstnere kopierer, store kunstnere stjæler."
+      },
+      "context": {
+        "nb": "Picasso (1881–1973) var en av 1900-tallets mest berømte kunstnere og var med på å skape kubismen. Sitatet brukes ofte i teknologi og design for å si at det er lov å la seg inspirere av andre.",
+        "sv": "Picasso (1881–1973) var en av 1900-talets mest berömda konstnärer och var med och skapade kubismen. Citatet används ofta inom teknik och design för att säga att man får låta sig inspireras av andra.",
+        "da": "Picasso (1881–1973) var en af 1900-tallets mest berømte kunstnere og var med til at skabe kubismen. Citatet bruges ofte inden for teknologi og design for at sige, at man godt må lade sig inspirere af andre.",
+        "en": "Picasso (1881–1973) was one of the most famous artists of the 20th century and helped create Cubism. The quote is often used in technology and design to say that it is fine to be inspired by others."
+      },
+      "truth": {
+        "nb": "Det finnes ingen bevis for at Picasso sa det. Steve Jobs gjorde sitatet kjent og ga Picasso æren i en TV-dokumentar i 1996. Ideen er eldre: Poeten T.S. Eliot skrev i 1920 at umodne poeter etterligner, mens modne poeter stjeler.",
+        "sv": "Det finns inga belägg för att Picasso sa det. Steve Jobs gjorde citatet känt och gav Picasso äran i en tv-dokumentär 1996. Idén är äldre: poeten T.S. Eliot skrev 1920 att omogna poeter härmar medan mogna poeter stjäl.",
+        "da": "Der er intet bevis for, at Picasso sagde det. Steve Jobs gjorde citatet kendt og gav Picasso æren i en tv-dokumentar i 1996. Idéen er ældre: Digteren T.S. Eliot skrev i 1920, at umodne digtere efterligner, mens modne digtere stjæler.",
+        "en": "There is no evidence that Picasso said it. Steve Jobs made the quote famous and credited Picasso in a 1996 TV documentary. The idea is older: in 1920 the poet T.S. Eliot wrote that immature poets imitate, while mature poets steal."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Mange tror maleren Picasso sa dette, men det finnes ingen bevis. Steve Jobs fra Apple gjorde sitatet kjent.",
+        "sv": "Många tror att målaren Picasso sa detta, men det finns inga belägg. Steve Jobs från Apple gjorde citatet känt.",
+        "da": "Mange tror, at maleren Picasso sagde dette, men der er intet bevis. Steve Jobs fra Apple gjorde citatet kendt.",
+        "en": "Many think the painter Picasso said this, but there is no proof. Steve Jobs of Apple made the quote famous."
+      },
+      "sources": [
+        "qi_artists_steal",
+        "snl_picasso"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_m_chavez_sisepuede",
+      "kind": "feiltilskrevet",
+      "person": "César Chávez",
+      "person_info": {
+        "nb": "amerikansk fagforeningsleder for gårdsarbeidere",
+        "sv": "amerikansk fackledare för lantarbetare",
+        "da": "amerikansk fagforeningsleder for landarbejdere",
+        "en": "US farmworkers' union leader"
+      },
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "es",
+        "text": "¡Sí, se puede!"
+      },
+      "translation": {
+        "nb": "Ja, det går an!",
+        "sv": "Ja, det går!",
+        "da": "Ja, det kan lade sig gøre!",
+        "en": "Yes, it can be done!"
+      },
+      "context": {
+        "nb": "Chávez organiserte meksikanskamerikanske gårdsarbeidere i fagforeningen United Farm Workers fra 1960-tallet. Slagordet blir ofte kalt hans, og det ble senere kjent på engelsk som «Yes, we can».",
+        "sv": "Chávez organiserade mexikansk-amerikanska lantarbetare i facket United Farm Workers från 1960-talet. Slagordet kallas ofta hans, och det blev senare känt på engelska som ”Yes, we can”.",
+        "da": "Chávez organiserede mexicansk-amerikanske landarbejdere i fagforeningen United Farm Workers fra 1960'erne. Slagordet kaldes ofte hans, og det blev senere kendt på engelsk som »Yes, we can«.",
+        "en": "Chávez organised Mexican-American farmworkers in the United Farm Workers union from the 1960s. The slogan is often called his, and it later became famous in English as 'Yes, we can'."
+      },
+      "truth": {
+        "nb": "Det var Dolores Huerta, Chávez' medarbeider i fagforeningen, som laget slagordet. Det skjedde i Arizona i 1972, mens Chávez sultestreiket mot en lov som skulle hindre gårdsarbeidere i å organisere seg. Hun svarte dem som sa «no se puede» (det går ikke).",
+        "sv": "Det var Dolores Huerta, Chávez medarbetare i facket, som skapade slagordet. Det skedde i Arizona 1972, medan Chávez hungerstrejkade mot en lag som skulle hindra lantarbetare från att organisera sig. Hon svarade dem som sa ”no se puede” (det går inte).",
+        "da": "Det var Dolores Huerta, Chávez' medarbejder i fagforeningen, der fandt på slagordet. Det skete i Arizona i 1972, mens Chávez sultestrejkede mod en lov, der skulle forhindre landarbejdere i at organisere sig. Hun svarede dem, der sagde »no se puede« (det kan ikke lade sig gøre).",
+        "en": "It was Dolores Huerta, Chávez's fellow union leader, who coined the slogan. It happened in Arizona in 1972, while Chávez was fasting in protest against a law meant to stop farmworkers from organising. She was answering those who said 'no se puede' (it can't be done)."
+      },
+      "sources": [
+        "nara_huerta",
+        "npr_huerta",
+        "kjzz_huerta"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "At hun svarte dem som sa «no se puede», bygger på Huertas egen fortelling (KJZZ 2022).",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_m_lovell_houston",
+      "kind": "feiltilskrevet",
+      "person": "Jim Lovell",
+      "person_info": {
+        "nb": "amerikansk astronaut, sjef på Apollo 13",
+        "sv": "amerikansk astronaut, befälhavare på Apollo 13",
+        "da": "amerikansk astronaut, chef på Apollo 13",
+        "en": "US astronaut, commander of Apollo 13"
+      },
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "Houston, we have a problem."
+      },
+      "translation": {
+        "nb": "Houston, vi har et problem.",
+        "sv": "Houston, vi har ett problem.",
+        "da": "Houston, vi har et problem."
+      },
+      "context": {
+        "nb": "I april 1970 eksploderte en oksygentank på vei mot månen i romfartøyet Apollo 13. Mannskapet måtte avbryte månelandingen, men kom seg trygt hjem. Lovell var sjef om bord, og replikken er blitt et uttrykk over hele verden.",
+        "sv": "I april 1970 exploderade en syrgastank på väg mot månen i rymdfarkosten Apollo 13. Besättningen fick avbryta månlandningen men kom tryggt hem. Lovell var befälhavare ombord, och repliken har blivit ett uttryck över hela världen.",
+        "da": "I april 1970 eksploderede en ilttank på vej mod månen i rumfartøjet Apollo 13. Besætningen måtte opgive månelandingen, men kom sikkert hjem. Lovell var chef om bord, og replikken er blevet et udtryk i hele verden.",
+        "en": "In April 1970 an oxygen tank exploded on the Apollo 13 spacecraft on its way to the Moon. The crew had to abort the landing but returned home safely. Lovell was the commander, and the line has become a saying all over the world."
+      },
+      "truth": {
+        "nb": "Ifølge NASAs utskrift sa Jack Swigert først «we've had a problem here», og så gjentok Lovell: «Houston, we've had a problem» – i fortid, «vi har hatt et problem». Formen «we have a problem» ble særlig kjent gjennom filmen «Apollo 13» i 1995.",
+        "sv": "Enligt NASA:s utskrift sa Jack Swigert först ”we've had a problem here”, och sedan upprepade Lovell: ”Houston, we've had a problem” – i dåtid, ”vi har haft ett problem”. Formen ”we have a problem” blev särskilt känd genom filmen ”Apollo 13” 1995.",
+        "da": "Ifølge NASA's udskrift sagde Jack Swigert først »we've had a problem here«, og så gentog Lovell: »Houston, we've had a problem« – i datid, »vi har haft et problem«. Formen »we have a problem« blev især kendt gennem filmen »Apollo 13« i 1995.",
+        "en": "According to NASA's transcript, Jack Swigert first said 'we've had a problem here', and Lovell then repeated: 'Houston, we've had a problem' – in the past tense. The form 'we have a problem' became especially famous through the 1995 film 'Apollo 13'."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "På vei til månen i 1970 gikk noe galt i romskipet Apollo 13. Astronautene sa egentlig «vi har hatt et problem», ikke «vi har et problem».",
+        "sv": "På väg till månen 1970 gick något fel i rymdskeppet Apollo 13. Astronauterna sa egentligen ”vi har haft ett problem”, inte ”vi har ett problem”.",
+        "da": "På vej til månen i 1970 gik noget galt i rumskibet Apollo 13. Astronauterne sagde egentlig »vi har haft et problem«, ikke »vi har et problem«.",
+        "en": "On the way to the Moon in 1970, something went wrong on Apollo 13. The astronauts actually said 'we've had a problem', not 'we have a problem'."
+      },
+      "sources": [
+        "afj_apollo13"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    }
+  ]
+}

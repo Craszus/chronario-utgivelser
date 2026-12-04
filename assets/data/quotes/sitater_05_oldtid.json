@@ -1,0 +1,1968 @@
+{
+  "pack": "sitater_05_oldtid",
+  "free": false,
+  "title": {
+    "nb": "Oldtid og middelalder",
+    "sv": "Antiken och medeltiden",
+    "da": "Oldtid og middelalder",
+    "en": "Antiquity and the Middle Ages"
+  },
+  "sources": [
+    {
+      "id": "wikisource_lunyu_15",
+      "title": "論語 · 衛靈公第十五 (Konfutses samtaler, bok 15)",
+      "publisher": "Wikisource (kinesisk)",
+      "url": "https://zh.wikisource.org/wiki/論語/衛靈公第十五",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_konfutse",
+      "title": "Konfutse",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Konfutse",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "wikisource_daodejing",
+      "title": "道德經 (王弼本), kapittel 64",
+      "publisher": "Wikisource (kinesisk)",
+      "url": "https://zh.wikisource.org/wiki/道德經_(王弼本)",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_laozi",
+      "title": "Laozi",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Laozi",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_tao_te_ching",
+      "title": "Tao te ching",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Tao_te_ching",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "wikisource_sunzi",
+      "title": "孫子兵法 · 謀攻第三",
+      "publisher": "Wikisource (kinesisk)",
+      "url": "https://zh.wikisource.org/wiki/孫子兵法",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_sunzi",
+      "title": "Sunzi",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Sunzi",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "sc_dhammapada",
+      "title": "Dhammapada 1–20 (pali)",
+      "publisher": "SuttaCentral",
+      "url": "https://suttacentral.net/dhp1-20/pli/ms",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_dhammapada",
+      "title": "Dhammapada",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Dhammapada",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_buddha",
+      "title": "Buddha",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Buddha",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "qi_buddha_coal",
+      "title": "Anger Is Like Grasping a Hot Coal To Strike Another; You Are the One Who Is Burned",
+      "publisher": "Quote Investigator",
+      "url": "https://quoteinvestigator.com/2018/06/18/hot/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "fbq_hot_coal",
+      "title": "Holding on to anger is like grasping a hot coal …",
+      "publisher": "Fake Buddha Quotes",
+      "url": "https://fakebuddhaquotes.com/holding-on-to-anger-is-like-grasping-a-hot-coal-with-the-intent-of-harming-another-you-end-up-getting-burned/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "soas_hammurabi",
+      "title": "The Codex Hammurabi, part of the Prologue (akkadisk tekst og oversettelse)",
+      "publisher": "SOAS, University of London (BAPLAR)",
+      "url": "https://www.soas.ac.uk/baplar/recordings/codex-hammurabi-part-prologue-read-albert-naccache",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_hammurabi",
+      "title": "Hammurabi",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Hammurabi",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "perseus_hdt_1_87",
+      "title": "Herodot: Historier 1.87 (gresk tekst)",
+      "publisher": "Perseus Digital Library, Tufts University",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0125:book=1:chapter=87",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_herodot",
+      "title": "Herodot",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Herodot",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "perseus_thuk_2_40",
+      "title": "Thukydid: Peloponneserkrigen 2.40 (gresk tekst)",
+      "publisher": "Perseus Digital Library, Tufts University",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0199:book=2:chapter=40",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_perikles",
+      "title": "Perikles",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Perikles",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_thukydid",
+      "title": "Thukydid",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Thukydid",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "perseus_platon_staten",
+      "title": "Platon: Staten 377a (gresk tekst)",
+      "publisher": "Perseus Digital Library, Tufts University",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0167:book=2:page=377",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_platon",
+      "title": "Platon",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Platon",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "suzanne_platon_dead",
+      "title": "Did Plato write: \"Only the dead have seen the end of war\"?",
+      "publisher": "Bernard Suzanne, plato-dialogues.org",
+      "url": "https://plato-dialogues.org/faq/faq008.htm",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "perseus_aristoteles_politikk",
+      "title": "Aristoteles: Politikken 1253a (gresk tekst)",
+      "publisher": "Perseus Digital Library, Tufts University",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0057:book=1:section=1253a",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_aristoteles",
+      "title": "Aristoteles",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Aristoteles",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "wiki_story_of_philosophy",
+      "title": "The Story of Philosophy",
+      "publisher": "Wikipedia (engelsk)",
+      "url": "https://en.wikipedia.org/wiki/The_Story_of_Philosophy",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "perseus_plutark_aleksander",
+      "title": "Plutark: Aleksanders liv 14 (gresk tekst)",
+      "publisher": "Perseus Digital Library, Tufts University",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:2008.01.0129:chapter=14",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_diogenes",
+      "title": "Diogenes fra Sinope",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Diogenes_fra_Sinope",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_aleksander",
+      "title": "Aleksander den store",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Aleksander_den_store",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "latlib_cicero_cat1",
+      "title": "Cicero: In Catilinam I",
+      "publisher": "The Latin Library",
+      "url": "https://www.thelatinlibrary.com/cicero/cat1.shtml",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_cicero",
+      "title": "Cicero",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Marcus_Tullius_Cicero",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "latlib_suetonius_augustus",
+      "title": "Suetonius: Divus Augustus (kap. 25)",
+      "publisher": "The Latin Library",
+      "url": "https://www.thelatinlibrary.com/suetonius/suet.aug.html",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_augustus",
+      "title": "Augustus – første romerske keiser",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Augustus_-_f%C3%B8rste_romerske_keiser",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "latlib_seneca_ep_bok1",
+      "title": "Seneca: Epistulae morales, bok 1 (brev 7)",
+      "publisher": "The Latin Library",
+      "url": "https://www.thelatinlibrary.com/sen/seneca.ep1.shtml",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "latlib_seneca_ep_bok17",
+      "title": "Seneca: Epistulae morales, bok 17–18 (brev 106)",
+      "publisher": "The Latin Library",
+      "url": "https://www.thelatinlibrary.com/sen/seneca.ep17-18.shtml",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_seneca",
+      "title": "Seneca – den yngre",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Seneca_-_den_yngre",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "latlib_suetonius_nero",
+      "title": "Suetonius: Nero (kap. 49)",
+      "publisher": "The Latin Library",
+      "url": "https://www.thelatinlibrary.com/suetonius/suet.nero.html",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_nero",
+      "title": "Nero",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Nero",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "latlib_tacitus_agricola",
+      "title": "Tacitus: Agricola (kap. 30)",
+      "publisher": "The Latin Library",
+      "url": "https://www.thelatinlibrary.com/tacitus/tac.agri.shtml",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_tacitus",
+      "title": "Publius Cornelius Tacitus",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Publius_Cornelius_Tacitus",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "perseus_marcus_4_3",
+      "title": "Marcus Aurelius: Til seg selv 4.3 (gresk tekst)",
+      "publisher": "Perseus Digital Library, Tufts University",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:2008.01.0641:book=4:chapter=3",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_marcus_aurelius",
+      "title": "Marcus Aurelius",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Marcus_Aurelius",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "latlib_augustin_conf1",
+      "title": "Augustin: Confessiones, bok 1",
+      "publisher": "The Latin Library",
+      "url": "https://www.thelatinlibrary.com/augustine/conf1.shtml",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_augustin",
+      "title": "Augustin av Hippo",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Augustin_av_Hippo",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "ganjoor_masnavi",
+      "title": "مثنوی معنوی · دفتر اول · بخش ۱ (Masnavi, bok 1, del 1)",
+      "publisher": "Ganjoor",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh1",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_rumi",
+      "title": "Jalal al-Din Rumi",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Jalal_al-Din_Rumi",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "archive_muqaddimah",
+      "title": "مقدمة ابن خلدون, bind 1 (arabisk tekst, skannet utgave)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/MuqaddamatuIbniKhaldunAl-JuzUl-AwwalArabi/ibnkhaldun1_djvu.txt",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_ibn_khaldun",
+      "title": "Ibn Khaldun",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Ibn_Khaldun",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "wikisource_inferno_3",
+      "title": "Divina Commedia/Inferno/Canto III",
+      "publisher": "Wikisource (italiensk)",
+      "url": "https://it.wikisource.org/wiki/Divina_Commedia/Inferno/Canto_III",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_dante",
+      "title": "Dante Alighieri",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Dante_Alighieri",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "wiki_jelling",
+      "title": "Jelling stones (DR 42, normalisert tekst)",
+      "publisher": "Wikipedia (engelsk)",
+      "url": "https://en.wikipedia.org/wiki/Jelling_stones",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "lex_jellingstenene",
+      "title": "Jellingstenene",
+      "publisher": "Lex.dk (Den Store Danske)",
+      "url": "https://lex.dk/Jellingstenene",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "ku_jyske_lov",
+      "title": "Law manuscripts (AM 4 4to, f. 1r, Jyske Lov)",
+      "publisher": "Den Arnamagnæanske Samling, Københavns Universitet",
+      "url": "https://manuscript.ku.dk/manuscript_types/law_manuscripts",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "lex_jyske_lov",
+      "title": "Jyske Lov",
+      "publisher": "Lex.dk (Den Store Danske)",
+      "url": "https://lex.dk/Jyske_Lov",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_jyske_lov",
+      "title": "Jyske lov",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Jyske_lov",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_valdemar",
+      "title": "Valdemar 2. Sejr",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Valdemar_2_Sejr",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "latlib_tertullian_carne",
+      "title": "Tertullian: De carne Christi (kap. 5)",
+      "publisher": "The Latin Library",
+      "url": "https://www.thelatinlibrary.com/tertullian/tertullian.carne.shtml",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "wiki_credo_quia",
+      "title": "Credo quia absurdum",
+      "publisher": "Wikipedia (engelsk)",
+      "url": "https://en.wikipedia.org/wiki/Credo_quia_absurdum",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_tertullian",
+      "title": "Tertullian",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Tertullian",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "qi_job_love",
+      "title": "Choose a Job You Love, and You Will Never Have To Work a Day in Your Life",
+      "publisher": "Quote Investigator",
+      "url": "https://quoteinvestigator.com/2014/09/02/job-love/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "adsl_friends_enemies",
+      "title": "Saying: Keep your friends close but your enemies closer (Garson O'Toole, 29.9.2013)",
+      "publisher": "American Dialect Society, ADS-L",
+      "url": "https://listserv.linguistlist.org/pipermail/ads-l/2013-September/128656.html",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_frostatingslova",
+      "title": "Frostatingslova",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Frostatingslova",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wist_durant_excellence",
+      "title": "We are what we repeatedly do (Will Durant om Aristoteles)",
+      "publisher": "WIST Quotations",
+      "url": "https://wist.info/aristotle/1334",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "harrison_credo_2017",
+      "title": "Peter Harrison: «I Believe Because it is Absurd»: The Enlightenment Invention of Tertullian’s Credo, Church History 86:2 (2017)",
+      "publisher": "Cambridge University Press",
+      "url": "https://www.cambridge.org/core/journals/church-history/article/abs/i-believe-because-it-is-absurd-the-enlightenment-invention-of-tertullians-credo/69340C3AF8366E79BCF3BDD804DED82E",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "extra_people": [
+    {
+      "name": "Homer",
+      "lang": "grc",
+      "year": -750,
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "name": "Kleopatra",
+      "lang": "grc",
+      "year": -40,
+      "regions": [
+        "afrika"
+      ]
+    },
+    {
+      "name": "Sargon av Akkad",
+      "lang": "akk",
+      "year": -2300,
+      "regions": [
+        "midtosten"
+      ]
+    },
+    {
+      "name": "Qin Shi Huang",
+      "lang": "zh",
+      "year": -220,
+      "regions": [
+        "asia"
+      ]
+    },
+    {
+      "name": "Ashoka",
+      "lang": "pra",
+      "year": -250,
+      "regions": [
+        "asia"
+      ]
+    },
+    {
+      "name": "Karl den store",
+      "lang": "la",
+      "year": 800,
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "name": "Olav den hellige",
+      "lang": "non",
+      "year": 1030,
+      "regions": [
+        "skandinavia"
+      ]
+    },
+    {
+      "name": "Saladin",
+      "lang": "ar",
+      "year": 1187,
+      "regions": [
+        "midtosten"
+      ]
+    },
+    {
+      "name": "Djengis khan",
+      "lang": "mn",
+      "year": 1206,
+      "regions": [
+        "asia"
+      ]
+    },
+    {
+      "name": "Mansa Musa",
+      "lang": "ar",
+      "year": 1324,
+      "regions": [
+        "afrika"
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "id": "sit_o_hammurabi_svake",
+      "kind": "ekte",
+      "person": "Hammurabi",
+      "person_info": {
+        "nb": "babylonsk konge",
+        "sv": "babylonisk kung",
+        "da": "babylonisk konge",
+        "en": "Babylonian king"
+      },
+      "year": -1754,
+      "year_approx": true,
+      "regions": [
+        "midtosten"
+      ],
+      "original": {
+        "lang": "akk",
+        "text": "dannum enšam ana lā habālim"
+      },
+      "translation": {
+        "nb": "så den sterke ikke skal undertrykke den svake",
+        "sv": "så att den starke inte ska förtrycka den svage",
+        "da": "så den stærke ikke skal undertrykke den svage",
+        "en": "so that the strong shall not oppress the weak"
+      },
+      "context": {
+        "nb": "Fra innledningen til Hammurabis lover, hogd inn på en steinstøtte i Babylonia på 1700-tallet f.Kr. Kongen skriver at gudene ga ham makten for å skape rettferd i landet. Lovene er blant de eldste skrevne lovsamlingene vi kjenner, skrevet med kileskrift på akkadisk.",
+        "sv": "Ur inledningen till Hammurabis lagar, inhuggna på en stenstele i Babylonien på 1700-talet f.Kr. Kungen skriver att gudarna gav honom makten för att skapa rättvisa i landet. Lagarna hör till de äldsta skrivna lagsamlingar vi känner, skrivna med kilskrift på akkadiska.",
+        "da": "Fra indledningen til Hammurabis love, hugget ind på en stenstele i Babylonien i 1700-tallet f.Kr. Kongen skriver, at guderne gav ham magten for at skabe retfærdighed i landet. Lovene er blandt de ældste skrevne lovsamlinger, vi kender, skrevet med kileskrift på akkadisk.",
+        "en": "From the prologue to the Laws of Hammurabi, carved on a stone stele in Babylonia in the 18th century BC. The king writes that the gods gave him power to bring justice to the land. The laws are among the oldest written law collections known, in Akkadian cuneiform."
+      },
+      "sources": [
+        "soas_hammurabi",
+        "snl_hammurabi"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_o_krosus_krig",
+      "kind": "ekte",
+      "person": "Krøsus",
+      "person_info": {
+        "nb": "konge av Lydia",
+        "sv": "kung av Lydien",
+        "da": "konge af Lydien",
+        "en": "King of Lydia"
+      },
+      "year": -546,
+      "year_approx": true,
+      "regions": [
+        "midtosten",
+        "europa"
+      ],
+      "original": {
+        "lang": "grc",
+        "text": "οὐδεὶς γὰρ οὕτω ἀνόητος ἐστὶ ὅστις πόλεμον πρὸ εἰρήνης αἱρέεται· ἐν μὲν γὰρ τῇ οἱ παῖδες τοὺς πατέρας θάπτουσι, ἐν δὲ τῷ οἱ πατέρες τοὺς παῖδας."
+      },
+      "translation": {
+        "nb": "Ingen er så tåpelig at han velger krig framfor fred. I fred begraver sønner sine fedre, i krig begraver fedre sine sønner.",
+        "sv": "Ingen är så dåraktig att han väljer krig framför fred. I fred begraver söner sina fäder, i krig begraver fäder sina söner.",
+        "da": "Ingen er så tåbelig, at han vælger krig frem for fred. I fred begraver sønner deres fædre, i krig begraver fædre deres sønner.",
+        "en": "No one is so foolish as to choose war over peace. In peace sons bury their fathers, in war fathers bury their sons."
+      },
+      "context": {
+        "nb": "Den rike kongen Krøsus av Lydia (i dagens Tyrkia) tapte krigen mot perserkongen Kyros. Ifølge historikeren Herodot ble han spart på bålet og sa dette da Kyros spurte hvorfor han hadde gått til krig. Herodot skrev rundt 100 år senere, så ordene er hans gjengivelse.",
+        "sv": "Den rike kungen Kroisos av Lydien (i dagens Turkiet) förlorade kriget mot perserkungen Kyros. Enligt historikern Herodotos skonades han på bålet och sa detta när Kyros frågade varför han gått i krig. Herodotos skrev omkring 100 år senare, så orden är hans återgivning.",
+        "da": "Den rige kong Krøsus af Lydien (i det nuværende Tyrkiet) tabte krigen mod perserkongen Kyros. Ifølge historikeren Herodot blev han skånet på bålet og sagde dette, da Kyros spurgte, hvorfor han var gået i krig. Herodot skrev omkring 100 år senere, så ordene er hans gengivelse.",
+        "en": "The wealthy King Croesus of Lydia (in today's Turkey) lost his war against the Persian king Cyrus. According to the historian Herodotus he was spared from the pyre and said this when Cyrus asked why he had gone to war. Herodotus wrote about a century later, so the words are his version."
+      },
+      "gap": {
+        "word": "πόλεμον",
+        "wrong": [
+          "πλοῦτον",
+          "θάνατον"
+        ]
+      },
+      "sources": [
+        "perseus_hdt_1_87",
+        "snl_herodot"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Årstallet (Sardes' fall) er omtrentlig. Ordene er Herodots gjengivelse, ikke et samtidig referat.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_o_rumi_siv",
+      "kind": "ekte",
+      "person": "Rumi",
+      "person_info": {
+        "nb": "persisk dikter og sufi",
+        "sv": "persisk diktare och sufi",
+        "da": "persisk digter og sufi",
+        "en": "Persian poet and Sufi"
+      },
+      "year": 1260,
+      "year_approx": true,
+      "regions": [
+        "midtosten",
+        "asia"
+      ],
+      "original": {
+        "lang": "fa",
+        "text": "بشنو این نی چون شکایت می‌کند / از جدایی‌ها حکایت می‌کند"
+      },
+      "translation": {
+        "nb": "Lytt til sivfløyta, hør hvordan den klager / og forteller om det å bli skilt fra noe.",
+        "sv": "Lyssna på vassflöjten, hör hur den klagar / och berättar om att skiljas från något.",
+        "da": "Lyt til sivfløjten, hør, hvordan den klager / og fortæller om at blive skilt fra noget.",
+        "en": "Listen to the reed flute, how it complains / and tells the tale of separations."
+      },
+      "context": {
+        "nb": "Slik begynner «Masnavi», det store diktverket til Jalal al-Din Rumi, som levde i Konya i dagens Tyrkia på 1200-tallet. Fløyta er skåret ut av et siv og lengter tilbake dit den kom fra. Det er et bilde på sjelen som lengter etter Gud.",
+        "sv": "Så börjar ”Masnavi”, det stora diktverket av Jalal al-Din Rumi, som levde i Konya i dagens Turkiet på 1200-talet. Flöjten är skuren ur ett vassrör och längtar tillbaka dit den kom ifrån. Det är en bild av själen som längtar efter Gud.",
+        "da": "Sådan begynder »Masnavi«, det store digtværk af Jalal al-Din Rumi, der levede i Konya i det nuværende Tyrkiet i 1200-tallet. Fløjten er skåret af et siv og længes tilbage dertil, hvor den kom fra. Det er et billede på sjælen, der længes efter Gud.",
+        "en": "These lines open the \"Masnavi\", the great poem by Jalal al-Din Rumi, who lived in Konya in today's Turkey in the 13th century. The flute is cut from a reed and longs to return to where it came from: an image of the soul longing for God."
+      },
+      "sources": [
+        "ganjoor_masnavi",
+        "snl_rumi"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "SNL daterer ikke Masnavi (skrevet over mange år, ca. 1258–1273); 1260 er et anslag uten kilde.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_o_konfucius_gjor_ikke",
+      "kind": "ekte",
+      "person": "Konfucius",
+      "person_info": {
+        "nb": "kinesisk filosof",
+        "sv": "kinesisk filosof",
+        "da": "kinesisk filosof",
+        "en": "Chinese philosopher"
+      },
+      "year": -500,
+      "year_approx": true,
+      "regions": [
+        "asia"
+      ],
+      "original": {
+        "lang": "zh",
+        "text": "己所不欲，勿施於人。"
+      },
+      "translation": {
+        "nb": "Det du ikke vil at andre skal gjøre mot deg, skal du ikke gjøre mot andre.",
+        "sv": "Det du inte vill att andra ska göra mot dig, ska du inte göra mot andra.",
+        "da": "Det, du ikke vil have, at andre gør mod dig, skal du ikke gøre mod andre.",
+        "en": "What you do not want done to yourself, do not do to others."
+      },
+      "context": {
+        "nb": "Fra «Samtalene» (Lunyu), som elevene til Konfucius skrev ned etter hans død. Eleven Zigong spurte om det fantes ett ord man kunne leve etter hele livet. Konfucius svarte «gjensidighet» og forklarte det med denne setningen, en tidlig form av den gylne regel.",
+        "sv": "Ur ”Samtalen” (Lunyu), som Konfucius elever skrev ner efter hans död. Eleven Zigong frågade om det fanns ett ord man kunde leva efter hela livet. Konfucius svarade ”ömsesidighet” och förklarade det med denna mening, en tidig form av den gyllene regeln.",
+        "da": "Fra »Samtalerne« (Lunyu), som Konfucius' elever skrev ned efter hans død. Eleven Zigong spurgte, om der fandtes ét ord, man kunne leve efter hele livet. Konfucius svarede »gensidighed« og forklarede det med denne sætning, en tidlig form af den gyldne regel.",
+        "en": "From the \"Analects\" (Lunyu), written down by Confucius' students after his death. The student Zigong asked if there was one word to live by all one's life. Confucius answered \"reciprocity\" and explained it with this sentence, an early form of the Golden Rule."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Konfucius var en lærer i Kina for rundt 2500 år siden. Han sa at du ikke skal gjøre mot andre det du ikke vil at de skal gjøre mot deg.",
+        "sv": "Konfucius var en lärare i Kina för ungefär 2500 år sedan. Han sa att du inte ska göra mot andra det du inte vill att de gör mot dig.",
+        "da": "Konfucius var lærer i Kina for omkring 2500 år siden. Han sagde, at du ikke skal gøre mod andre, hvad du ikke vil have, at de gør mod dig.",
+        "en": "Confucius was a teacher in China about 2,500 years ago. He said you shouldn't do to others what you don't want them to do to you."
+      },
+      "sources": [
+        "wikisource_lunyu_15",
+        "snl_konfutse"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Avsnittet er Samtalene 15.24 i vanlig nummerering (15.23 på Wikisource). Året er omtrentlig (Konfucius levde ca. 551–479 f.Kr.).",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_o_laozi_tusen_li",
+      "kind": "ekte",
+      "person": "Laozi",
+      "person_info": {
+        "nb": "kinesisk filosof",
+        "sv": "kinesisk filosof",
+        "da": "kinesisk filosof",
+        "en": "Chinese philosopher"
+      },
+      "year": -300,
+      "year_approx": true,
+      "regions": [
+        "asia"
+      ],
+      "original": {
+        "lang": "zh",
+        "text": "千里之行，始於足下。"
+      },
+      "translation": {
+        "nb": "En reise på tusen li begynner under foten din.",
+        "sv": "En resa på tusen li börjar under din fot.",
+        "da": "En rejse på tusind li begynder under din fod.",
+        "en": "A journey of a thousand li begins beneath your feet."
+      },
+      "context": {
+        "nb": "Fra kapittel 64 i «Tao te ching», den viktigste boka i taoismen. Li er et gammelt kinesisk lengdemål. Poenget er at store ting vokser fram av små: et stort tre fra en spire, en lang reise fra ett skritt. Boka tilskrives Laozi, men vi vet lite sikkert om ham.",
+        "sv": "Ur kapitel 64 i ”Tao te ching”, taoismens viktigaste bok. Li är ett gammalt kinesiskt längdmått. Poängen är att stora saker växer fram ur små: ett stort träd ur en grodd, en lång resa ur ett steg. Boken tillskrivs Laozi, men vi vet lite säkert om honom.",
+        "da": "Fra kapitel 64 i »Tao te ching«, taoismens vigtigste bog. Li er et gammelt kinesisk længdemål. Pointen er, at store ting vokser frem af små: et stort træ af en spire, en lang rejse af ét skridt. Bogen tilskrives Laozi, men vi ved kun lidt sikkert om ham.",
+        "en": "From chapter 64 of the \"Tao Te Ching\", the central book of Taoism. A li is an old Chinese unit of length. The point is that great things grow from small ones: a big tree from a sprout, a long journey from one step. The book is attributed to Laozi, but little is known about him."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "En gammel kinesisk bok sier at selv den lengste reisen begynner med ett lite skritt. Alt stort starter smått.",
+        "sv": "En gammal kinesisk bok säger att även den längsta resan börjar med ett litet steg. Allt stort börjar smått.",
+        "da": "En gammel kinesisk bog siger, at selv den længste rejse begynder med ét lille skridt. Alt stort starter småt.",
+        "en": "An old Chinese book says that even the longest journey begins with one small step. Everything big starts small."
+      },
+      "sources": [
+        "wikisource_daodejing",
+        "snl_laozi",
+        "snl_tao_te_ching"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Året gjelder nedskrivningen (SNL: trolig 200–300 år etter at Laozi skal ha levd, rundt 500 f.Kr.). Laozi kan være en legendarisk person.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_o_sunzi_kjenn_fienden",
+      "kind": "ekte",
+      "person": "Sun Zi",
+      "person_info": {
+        "nb": "kinesisk hærfører og strateg",
+        "sv": "kinesisk härförare och strateg",
+        "da": "kinesisk hærfører og strateg",
+        "en": "Chinese general and strategist"
+      },
+      "year": -450,
+      "year_approx": true,
+      "regions": [
+        "asia"
+      ],
+      "original": {
+        "lang": "zh",
+        "text": "知彼知己，百戰不殆。"
+      },
+      "translation": {
+        "nb": "Kjenner du fienden og kjenner du deg selv, er du ikke i fare i hundre slag.",
+        "sv": "Känner du fienden och känner du dig själv är du inte i fara i hundra slag.",
+        "da": "Kender du fjenden og kender du dig selv, er du ikke i fare i hundrede slag.",
+        "en": "Know the enemy and know yourself, and in a hundred battles you will not be in danger."
+      },
+      "context": {
+        "nb": "Fra kapittel 3 i «Kunsten å krige», den mest kjente av de gamle kinesiske bøkene om krig. Boka ble trolig satt sammen på 400-tallet f.Kr. og tilskrives Sun Wu, kjent som Sun Zi. Den leses fortsatt av militære, ledere og idrettstrenere.",
+        "sv": "Ur kapitel 3 i ”Krigskonsten”, den mest kända av de gamla kinesiska böckerna om krig. Boken sattes troligen samman på 400-talet f.Kr. och tillskrivs Sun Wu, känd som Sun Zi. Den läses fortfarande av militärer, ledare och idrottstränare.",
+        "da": "Fra kapitel 3 i »Krigskunsten«, den mest kendte af de gamle kinesiske bøger om krig. Bogen blev formentlig samlet i 400-tallet f.Kr. og tilskrives Sun Wu, kendt som Sun Zi. Den læses stadig af militærfolk, ledere og sportstrænere.",
+        "en": "From chapter 3 of \"The Art of War\", the best-known ancient Chinese book on warfare. It was probably compiled in the 5th century BC and is attributed to Sun Wu, known as Sun Zi. It is still read by soldiers, business leaders and coaches."
+      },
+      "sources": [
+        "wikisource_sunzi",
+        "snl_sunzi"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Om Sun Zi var en historisk person er usikkert; året er et anslag.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_o_buddha_hat",
+      "kind": "ekte",
+      "person": "Buddha",
+      "person_info": {
+        "nb": "indisk religionsstifter",
+        "sv": "indisk religionsstiftare",
+        "da": "indisk religionsstifter",
+        "en": "Indian founder of Buddhism"
+      },
+      "year": -400,
+      "year_approx": true,
+      "regions": [
+        "asia"
+      ],
+      "original": {
+        "lang": "pi",
+        "text": "Na hi verena verāni, sammantīdha kudācanaṁ; Averena ca sammanti, esa dhammo sanantano."
+      },
+      "translation": {
+        "nb": "Hat blir aldri stilt av hat her i verden. Bare ved ikke-hat blir det stilt. Det er en evig lov.",
+        "sv": "Hat stillas aldrig av hat här i världen. Bara genom icke-hat stillas det. Det är en evig lag.",
+        "da": "Had bliver aldrig stillet af had her i verden. Kun ved ikke-had bliver det stillet. Det er en evig lov.",
+        "en": "Hatred is never calmed by hatred in this world. Only by non-hatred is it calmed. This is an eternal law."
+      },
+      "context": {
+        "nb": "Vers 5 i «Dhammapada», en samling korte vers som buddhistisk tradisjon regner som Buddhas egne ord. Buddha levde i Nord-India for rundt 2400 år siden. Versene ble overlevert muntlig og skrevet ned på pali flere hundre år senere.",
+        "sv": "Vers 5 i ”Dhammapada”, en samling korta verser som buddhistisk tradition räknar som Buddhas egna ord. Buddha levde i norra Indien för ungefär 2400 år sedan. Verserna fördes vidare muntligt och skrevs ner på pali flera hundra år senare.",
+        "da": "Vers 5 i »Dhammapada«, en samling korte vers, som buddhistisk tradition regner for Buddhas egne ord. Buddha levede i Nordindien for omkring 2400 år siden. Versene blev overleveret mundtligt og skrevet ned på pali flere hundrede år senere.",
+        "en": "Verse 5 of the \"Dhammapada\", a collection of short verses that Buddhist tradition holds to be the Buddha's own words. He lived in northern India about 2,400 years ago. The verses were passed on orally and written down in Pali centuries later."
+      },
+      "gap": {
+        "word": "Averena",
+        "wrong": [
+          "Kodhena",
+          "Balena"
+        ]
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Buddha levde i India for lenge siden. Han lærte at man ikke kan stoppe sinne med mer sinne, bare med vennlighet.",
+        "sv": "Buddha levde i Indien för länge sedan. Han lärde att man inte kan stoppa ilska med mer ilska, bara med vänlighet.",
+        "da": "Buddha levede i Indien for længe siden. Han lærte, at man ikke kan stoppe vrede med mere vrede, kun med venlighed.",
+        "en": "The Buddha lived in India long ago. He taught that you can't stop anger with more anger, only with kindness."
+      },
+      "sources": [
+        "sc_dhammapada",
+        "snl_dhammapada",
+        "snl_buddha"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Tilskrivningen bygger på buddhistisk tradisjon; vi kan ikke vite om Buddha selv sa nøyaktig dette. Buddhas leveår er omstridt.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_o_perikles_filosofi",
+      "kind": "ekte",
+      "person": "Perikles",
+      "person_info": {
+        "nb": "athensk statsmann",
+        "sv": "atensk statsman",
+        "da": "athensk statsmand",
+        "en": "Athenian statesman"
+      },
+      "year": -431,
+      "year_approx": true,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "grc",
+        "text": "φιλοκαλοῦμέν τε γὰρ μετ᾽ εὐτελείας καὶ φιλοσοφοῦμεν ἄνευ μαλακίας"
+      },
+      "translation": {
+        "nb": "Vi elsker det vakre uten å være ødsle, og vi elsker visdom uten å bli myke.",
+        "sv": "Vi älskar det sköna utan att vara slösaktiga, och vi älskar vishet utan att bli veka.",
+        "da": "Vi elsker det skønne uden at være ødsle, og vi elsker visdom uden at blive bløde.",
+        "en": "We love beauty without extravagance, and we love wisdom without becoming soft."
+      },
+      "context": {
+        "nb": "Fra gravtalen Perikles holdt over de falne athenerne etter det første året av Peloponneserkrigen. Han roste Athen og demokratiet. Talen er kjent gjennom historikeren Thukydid, som sa at han gjenga talene så nær det som ble sagt som han kunne.",
+        "sv": "Ur gravtalet som Perikles höll över de stupade atenarna efter det första året av peloponnesiska kriget. Han prisade Aten och demokratin. Talet är känt genom historikern Thukydides, som sa att han återgav talen så nära det som sades som han kunde.",
+        "da": "Fra gravtalen, som Perikles holdt over de faldne athenere efter det første år af Den Peloponnesiske Krig. Han priste Athen og demokratiet. Talen kendes gennem historikeren Thukydid, som sagde, at han gengav talerne så tæt på det sagte, som han kunne.",
+        "en": "From the funeral oration Pericles gave for the fallen Athenians after the first year of the Peloponnesian War, praising Athens and its democracy. The speech is known through the historian Thucydides, who said he kept as close as he could to what was actually said."
+      },
+      "gap": {
+        "word": "φιλοσοφοῦμεν",
+        "wrong": [
+          "πολεμοῦμεν",
+          "χορεύομεν"
+        ]
+      },
+      "sources": [
+        "perseus_thuk_2_40",
+        "snl_perikles",
+        "snl_thukydid"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Talen er Thukydids gjengivelse. Sjekk at SNL bekrefter vinteren 431/430 f.Kr. og Thukydids metode (Thuk. 1.22).",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_o_platon_begynnelsen",
+      "kind": "ekte",
+      "person": "Platon",
+      "person_info": {
+        "nb": "gresk filosof",
+        "sv": "grekisk filosof",
+        "da": "græsk filosof",
+        "en": "Greek philosopher"
+      },
+      "year": -375,
+      "year_approx": true,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "grc",
+        "text": "ἀρχὴ παντὸς ἔργου μέγιστον"
+      },
+      "translation": {
+        "nb": "Begynnelsen er det viktigste i ethvert arbeid.",
+        "sv": "Början är det viktigaste i varje arbete.",
+        "da": "Begyndelsen er det vigtigste i ethvert arbejde.",
+        "en": "The beginning is the most important part of any work."
+      },
+      "context": {
+        "nb": "Fra Platons dialog «Staten», der Sokrates drøfter hvordan barn bør oppdras. Han sier at begynnelsen betyr mest, særlig for de unge, fordi de da formes lettest. Derfor må man passe på hvilke fortellinger barn får høre. Ordtaket er i dag kjent på mange språk.",
+        "sv": "Ur Platons dialog ”Staten”, där Sokrates diskuterar hur barn bör uppfostras. Han säger att början betyder mest, särskilt för de unga, eftersom de då formas lättast. Därför måste man se upp med vilka berättelser barn får höra. Ordspråket är i dag känt på många språk.",
+        "da": "Fra Platons dialog »Staten«, hvor Sokrates drøfter, hvordan børn bør opdrages. Han siger, at begyndelsen betyder mest, især for de unge, fordi de da formes lettest. Derfor må man passe på, hvilke fortællinger børn får at høre. Ordsproget kendes i dag på mange sprog.",
+        "en": "From Plato's dialogue \"The Republic\", where Socrates discusses how children should be raised. He says the beginning matters most, especially for the young, since they are most easily shaped then, so one must care about which stories children hear. Today the proverb is known in many languages."
+      },
+      "gap": {
+        "word": "ἀρχὴ",
+        "wrong": [
+          "τέλος",
+          "μέσον"
+        ]
+      },
+      "sources": [
+        "perseus_platon_staten",
+        "snl_platon"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Ordene legges i munnen på Sokrates i dialogen, men er skrevet av Platon. Året for «Staten» er omtrentlig.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_o_aristoteles_politisk",
+      "kind": "ekte",
+      "person": "Aristoteles",
+      "person_info": {
+        "nb": "gresk filosof",
+        "sv": "grekisk filosof",
+        "da": "græsk filosof",
+        "en": "Greek philosopher"
+      },
+      "year": -330,
+      "year_approx": true,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "grc",
+        "text": "ὁ ἄνθρωπος φύσει πολιτικὸν ζῷον"
+      },
+      "translation": {
+        "nb": "Mennesket er av natur et samfunnsvesen.",
+        "sv": "Människan är av naturen en samhällsvarelse.",
+        "da": "Mennesket er af natur et samfundsvæsen.",
+        "en": "Man is by nature a political animal."
+      },
+      "context": {
+        "nb": "Fra første bok av Aristoteles' «Politikken». Han mener at mennesket hører hjemme i en bystat, en polis, og bare der kan leve et fullt liv. Den som klarer seg uten samfunn, er ifølge ham enten et dyr eller en gud. Han peker på at bare mennesket har språk.",
+        "sv": "Ur första boken av Aristoteles ”Politiken”. Han menar att människan hör hemma i en stadsstat, en polis, och bara där kan leva ett fullt liv. Den som klarar sig utan samhälle är enligt honom antingen ett djur eller en gud. Han påpekar att bara människan har språk.",
+        "da": "Fra første bog af Aristoteles' »Politikken«. Han mener, at mennesket hører hjemme i en bystat, en polis, og kun dér kan leve et fuldt liv. Den, der klarer sig uden fællesskab, er ifølge ham enten et dyr eller en gud. Han påpeger, at kun mennesket har sprog.",
+        "en": "From the first book of Aristotle's \"Politics\". He argues that humans belong in a city-state, a polis, and only there can live a full life. Whoever can live without society is, he says, either a beast or a god. He notes that only humans have speech."
+      },
+      "gap": {
+        "word": "πολιτικὸν",
+        "wrong": [
+          "ἄγριον",
+          "θεῖον"
+        ]
+      },
+      "sources": [
+        "perseus_aristoteles_politikk",
+        "snl_aristoteles"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "«Politikken» kan ikke dateres sikkert; året er omtrentlig.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_o_diogenes_solen",
+      "kind": "ekte",
+      "person": "Diogenes",
+      "person_info": {
+        "nb": "gresk filosof",
+        "sv": "grekisk filosof",
+        "da": "græsk filosof",
+        "en": "Greek philosopher"
+      },
+      "year": -336,
+      "year_approx": true,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "grc",
+        "text": "μικρὸν ἀπὸ τοῦ ἡλίου μετάστηθι."
+      },
+      "translation": {
+        "nb": "Flytt deg litt bort fra sola.",
+        "sv": "Flytta dig lite från solen.",
+        "da": "Flyt dig lidt væk fra solen.",
+        "en": "Stand a little out of my sun."
+      },
+      "context": {
+        "nb": "Plutark forteller at den unge kongen Aleksander oppsøkte filosofen Diogenes i Korint. Diogenes lå og solte seg. Da Aleksander spurte om han ønsket seg noe, svarte han dette. Diogenes levde med vilje fattig og brydde seg ikke om makt.",
+        "sv": "Plutarchos berättar att den unge kungen Alexander sökte upp filosofen Diogenes i Korinth. Diogenes låg och solade. När Alexander frågade om han önskade sig något svarade han så. Diogenes levde frivilligt fattigt och brydde sig inte om makt.",
+        "da": "Plutark fortæller, at den unge kong Alexander opsøgte filosoffen Diogenes i Korinth. Diogenes lå og solede sig. Da Alexander spurgte, om han ønskede sig noget, svarede han dette. Diogenes levede bevidst fattigt og var ligeglad med magt.",
+        "en": "Plutarch tells how the young King Alexander visited the philosopher Diogenes in Corinth. Diogenes was lying in the sun. When Alexander asked if he wanted anything, he gave this answer. Diogenes chose to live in poverty and cared nothing for power."
+      },
+      "gap": {
+        "word": "ἡλίου",
+        "wrong": [
+          "οἴκου",
+          "πίθου"
+        ]
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Kongen Aleksander spurte filosofen Diogenes om han ønsket seg noe. Diogenes ba bare kongen flytte seg, så han ikke skygget for sola!",
+        "sv": "Kungen Alexander frågade filosofen Diogenes om han önskade sig något. Diogenes bad bara kungen flytta sig, så att han inte skymde solen!",
+        "da": "Kong Alexander spurgte filosoffen Diogenes, om han ønskede sig noget. Diogenes bad bare kongen flytte sig, så han ikke skyggede for solen!",
+        "en": "King Alexander asked the philosopher Diogenes if he wanted anything. Diogenes just asked the king to move so he wasn't blocking the sun!"
+      },
+      "sources": [
+        "perseus_plutark_aleksander",
+        "snl_diogenes"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Anekdoten er kjent fra Plutark (ca. 100 e.Kr.), over 400 år senere, og kan være en legende. Året er omtrentlig.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_o_aleksander_diogenes",
+      "kind": "ekte",
+      "person": "Aleksander den store",
+      "person_info": {
+        "nb": "makedonsk konge og erobrer",
+        "sv": "makedonsk kung och erövrare",
+        "da": "makedonsk konge og erobrer",
+        "en": "Macedonian king and conqueror"
+      },
+      "year": -336,
+      "year_approx": true,
+      "regions": [
+        "europa",
+        "midtosten"
+      ],
+      "original": {
+        "lang": "grc",
+        "text": "εἰ μὴ Ἀλέξανδρος ἤμην, Διογένης ἂν ἤμην."
+      },
+      "translation": {
+        "nb": "Hvis jeg ikke var Aleksander, ville jeg vært Diogenes.",
+        "sv": "Om jag inte vore Alexander, skulle jag vara Diogenes.",
+        "da": "Hvis jeg ikke var Alexander, ville jeg være Diogenes.",
+        "en": "If I were not Alexander, I would be Diogenes."
+      },
+      "context": {
+        "nb": "Etter møtet med filosofen Diogenes i Korint lo følget til Aleksander av den rare mannen. Ifølge Plutark sa kongen dette. Han beundret at Diogenes ikke ville ha noe av ham. Aleksander erobret senere et rike fra Hellas til India.",
+        "sv": "Efter mötet med filosofen Diogenes i Korinth skrattade Alexanders följe åt den konstige mannen. Enligt Plutarchos sa kungen detta. Han beundrade att Diogenes inte ville ha något av honom. Alexander erövrade senare ett rike från Grekland till Indien.",
+        "da": "Efter mødet med filosoffen Diogenes i Korinth lo Alexanders følge ad den sære mand. Ifølge Plutark sagde kongen dette. Han beundrede, at Diogenes ikke ville have noget af ham. Alexander erobrede senere et rige fra Grækenland til Indien.",
+        "en": "After meeting the philosopher Diogenes in Corinth, Alexander's companions laughed at the strange man. According to Plutarch, the king said this, admiring that Diogenes wanted nothing from him. Alexander later conquered an empire from Greece to India."
+      },
+      "gap": {
+        "word": "Διογένης",
+        "wrong": [
+          "Ἀριστοτέλης",
+          "Ἀχιλλεύς"
+        ]
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Kong Aleksander likte at Diogenes ikke brydde seg om rikdom. Han sa at hvis han ikke var konge, ville han vært som Diogenes.",
+        "sv": "Kung Alexander gillade att Diogenes inte brydde sig om rikedom. Han sa att om han inte var kung, skulle han vilja vara som Diogenes.",
+        "da": "Kong Alexander kunne lide, at Diogenes var ligeglad med rigdom. Han sagde, at hvis han ikke var konge, ville han være som Diogenes.",
+        "en": "King Alexander liked that Diogenes didn't care about riches. He said that if he weren't a king, he would be like Diogenes."
+      },
+      "sources": [
+        "perseus_plutark_aleksander",
+        "snl_aleksander"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Samme anekdote som sit_o_diogenes_solen, kjent fra Plutark; kan være legende.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_o_cicero_tempora",
+      "kind": "ekte",
+      "person": "Cicero",
+      "person_info": {
+        "nb": "romersk statsmann og taler",
+        "sv": "romersk statsman och talare",
+        "da": "romersk statsmand og taler",
+        "en": "Roman statesman and orator"
+      },
+      "year": -63,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "la",
+        "text": "O tempora, o mores!"
+      },
+      "translation": {
+        "nb": "Å, for en tid! Å, for noen skikker!",
+        "sv": "O, vilka tider! O, vilka seder!",
+        "da": "Åh, hvilke tider! Åh, hvilke sæder!",
+        "en": "Oh, the times! Oh, the customs!"
+      },
+      "context": {
+        "nb": "Cicero var konsul i Roma i 63 f.Kr. og avslørte at senatoren Catilina planla et kupp. I sin første tale mot Catilina i senatet ropte han ut dette, harm over at forræderen fortsatt satt blant dem. Uttrykket brukes i dag om forfall i samfunnet.",
+        "sv": "Cicero var konsul i Rom år 63 f.Kr. och avslöjade att senatorn Catilina planerade en kupp. I sitt första tal mot Catilina i senaten ropade han ut detta, upprörd över att förrädaren fortfarande satt bland dem. Uttrycket används i dag om förfall i samhället.",
+        "da": "Cicero var konsul i Rom i 63 f.Kr. og afslørede, at senatoren Catilina planlagde et kup. I sin første tale mod Catilina i senatet udbrød han dette, harm over, at forræderen stadig sad blandt dem. Udtrykket bruges i dag om forfald i samfundet.",
+        "en": "Cicero was consul in Rome in 63 BC and exposed the senator Catiline's plot to seize power. In his first speech against Catiline in the Senate he cried out these words, outraged that the traitor still sat among them. The phrase is still used about moral decline."
+      },
+      "gap": {
+        "word": "mores",
+        "wrong": [
+          "leges",
+          "dies"
+        ]
+      },
+      "sources": [
+        "latlib_cicero_cat1",
+        "snl_cicero"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_o_augustus_skynd",
+      "kind": "ekte",
+      "person": "Augustus",
+      "person_info": {
+        "nb": "første romerske keiser",
+        "sv": "den förste romerske kejsaren",
+        "da": "første romerske kejser",
+        "en": "first Roman emperor"
+      },
+      "year": -20,
+      "year_approx": true,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "grc",
+        "text": "σπεῦδε βραδέως"
+      },
+      "translation": {
+        "nb": "Skynd deg langsomt.",
+        "sv": "Skynda långsamt.",
+        "da": "Skynd dig langsomt.",
+        "en": "Make haste slowly."
+      },
+      "context": {
+        "nb": "Historikeren Suetonius skriver at keiser Augustus ofte sa dette på gresk, fordi han mente at hastverk og dumdristighet passet dårlig for en hærfører. Uttrykket ble senere kjent på latin som «festina lente».",
+        "sv": "Historikern Suetonius skriver att kejsar Augustus ofta sa detta på grekiska, eftersom han ansåg att brådska och dumdristighet passade illa för en härförare. Uttrycket blev senare känt på latin som ”festina lente”.",
+        "da": "Historikeren Suetonius skriver, at kejser Augustus ofte sagde dette på græsk, fordi han mente, at hastværk og dumdristighed passede dårligt til en hærfører. Udtrykket blev senere kendt på latin som »festina lente«.",
+        "en": "The historian Suetonius writes that Emperor Augustus often said this in Greek, believing that haste and rashness were unfitting for a general. The phrase later became famous in Latin as \"festina lente\"."
+      },
+      "gap": {
+        "word": "βραδέως",
+        "wrong": [
+          "ταχέως",
+          "ἀεί"
+        ]
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Keiser Augustus i Roma sa ofte «skynd deg langsomt». Han mente at det går best når man tenker seg om før man gjør noe.",
+        "sv": "Kejsar Augustus i Rom sa ofta ”skynda långsamt”. Han menade att det går bäst om man tänker efter innan man gör något.",
+        "da": "Kejser Augustus i Rom sagde ofte »skynd dig langsomt«. Han mente, at det går bedst, når man tænker sig om, før man gør noget.",
+        "en": "Emperor Augustus of Rome often said \"make haste slowly\". He meant things go best when you think before you act."
+      },
+      "sources": [
+        "latlib_suetonius_augustus",
+        "snl_augustus"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Suetonius sier at Augustus sa det «ofte», uten tidspunkt. Året er bare et anslag (Augustus regjerte 27 f.Kr.–14 e.Kr.).",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_o_seneca_laerer",
+      "kind": "ekte",
+      "person": "Seneca",
+      "person_info": {
+        "nb": "romersk filosof og forfatter",
+        "sv": "romersk filosof och författare",
+        "da": "romersk filosof og forfatter",
+        "en": "Roman philosopher and writer"
+      },
+      "year": 63,
+      "year_approx": true,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "la",
+        "text": "homines dum docent discunt."
+      },
+      "translation": {
+        "nb": "Mens menneskene underviser, lærer de.",
+        "sv": "Medan människorna undervisar, lär de sig.",
+        "da": "Mens menneskene underviser, lærer de.",
+        "en": "While people teach, they learn."
+      },
+      "context": {
+        "nb": "Fra et av brevene filosofen Seneca skrev til vennen Lucilius de siste årene før han døde i 65 e.Kr. Han råder ham til å omgås folk som gjør ham bedre, og folk han selv kan gjøre bedre, fordi det virker begge veier. Senere ble tanken kjent som «docendo discimus».",
+        "sv": "Ur ett av breven som filosofen Seneca skrev till vännen Lucilius de sista åren före sin död 65 e.Kr. Han råder honom att umgås med folk som gör honom bättre och folk han själv kan göra bättre, eftersom det verkar åt båda håll. Senare blev tanken känd som ”docendo discimus”.",
+        "da": "Fra et af de breve, filosoffen Seneca skrev til vennen Lucilius i årene før sin død i 65 e.Kr. Han råder ham til at omgås folk, der gør ham bedre, og folk, han selv kan gøre bedre, for det virker begge veje. Senere blev tanken kendt som »docendo discimus«.",
+        "en": "From one of the letters the philosopher Seneca wrote to his friend Lucilius in the years before his death in AD 65. He advises him to keep company with people who make him better and people he can make better, since it works both ways. The idea later became known as \"docendo discimus\"."
+      },
+      "gap": {
+        "word": "discunt",
+        "wrong": [
+          "dormiunt",
+          "ludunt"
+        ]
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Den romerske filosofen Seneca skrev at når vi lærer bort noe til andre, lærer vi samtidig mye selv.",
+        "sv": "Den romerske filosofen Seneca skrev att när vi lär ut något till andra lär vi oss samtidigt mycket själva.",
+        "da": "Den romerske filosof Seneca skrev, at når vi lærer andre noget, lærer vi samtidig meget selv.",
+        "en": "The Roman philosopher Seneca wrote that when we teach something to others, we learn a lot ourselves."
+      },
+      "sources": [
+        "latlib_seneca_ep_bok1",
+        "snl_seneca"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Brev 7.8. Brevene er skrevet ca. 62–65 e.Kr.; året er omtrentlig.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_o_nero_kunstner",
+      "kind": "ekte",
+      "person": "Nero",
+      "person_info": {
+        "nb": "romersk keiser",
+        "sv": "romersk kejsare",
+        "da": "romersk kejser",
+        "en": "Roman emperor"
+      },
+      "year": 68,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "la",
+        "text": "Qualis artifex pereo!"
+      },
+      "translation": {
+        "nb": "For en kunstner som går tapt med meg!",
+        "sv": "Vilken konstnär som går förlorad med mig!",
+        "da": "Hvilken kunstner, der går tabt med mig!",
+        "en": "What an artist dies with me!"
+      },
+      "context": {
+        "nb": "I 68 e.Kr. flyktet keiser Nero fra Roma, og senatet erklærte ham som fiende. Ifølge Suetonius gjentok han dette gråtende mens graven hans ble gjort klar, like før han tok sitt eget liv. Nero så på seg selv som en stor sanger og skuespiller.",
+        "sv": "År 68 e.Kr. flydde kejsar Nero från Rom, och senaten förklarade honom som fiende. Enligt Suetonius upprepade han detta gråtande medan hans grav gjordes i ordning, strax innan han tog sitt liv. Nero såg sig själv som en stor sångare och skådespelare.",
+        "da": "I 68 e.Kr. flygtede kejser Nero fra Rom, og senatet erklærede ham for fjende. Ifølge Suetonius gentog han dette grædende, mens hans grav blev gjort klar, lige før han tog sit eget liv. Nero så sig selv som en stor sanger og skuespiller.",
+        "en": "In AD 68 Emperor Nero fled Rome, and the Senate declared him a public enemy. According to Suetonius, he kept repeating these words in tears while his grave was prepared, just before he took his own life. Nero saw himself as a great singer and actor."
+      },
+      "gap": {
+        "word": "artifex",
+        "wrong": [
+          "imperator",
+          "poeta"
+        ]
+      },
+      "sources": [
+        "latlib_suetonius_nero",
+        "snl_nero"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Kjent fra Suetonius, skrevet ca. 50 år senere.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_o_tacitus_fred",
+      "kind": "ekte",
+      "person": "Tacitus",
+      "person_info": {
+        "nb": "romersk historiker",
+        "sv": "romersk historiker",
+        "da": "romersk historiker",
+        "en": "Roman historian"
+      },
+      "year": 98,
+      "year_approx": true,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "la",
+        "text": "ubi solitudinem faciunt, pacem appellant."
+      },
+      "translation": {
+        "nb": "Der de skaper en ødemark, kaller de det fred.",
+        "sv": "Där de skapar en ödemark kallar de det fred.",
+        "da": "Hvor de skaber en ørken, kalder de det fred.",
+        "en": "Where they make a desert, they call it peace."
+      },
+      "context": {
+        "nb": "Fra Tacitus' bok om svigerfaren Agricola, som ledet romernes krig i Britannia. Tacitus lar høvdingen Calgacus holde en tale før et slag i Skottland og angripe Romas erobringer. Talen er trolig Tacitus' egen tekst, og den viser at han også kunne se Roma utenfra.",
+        "sv": "Ur Tacitus bok om svärfadern Agricola, som ledde romarnas krig i Britannien. Tacitus låter hövdingen Calgacus hålla ett tal före ett slag i Skottland och angripa Roms erövringar. Talet är troligen Tacitus egen text och visar att han också kunde se Rom utifrån.",
+        "da": "Fra Tacitus' bog om svigerfaderen Agricola, der ledede romernes krig i Britannien. Tacitus lader høvdingen Calgacus holde en tale før et slag i Skotland og angribe Roms erobringer. Talen er formentlig Tacitus' egen tekst og viser, at han også kunne se Rom udefra.",
+        "en": "From Tacitus' book about his father-in-law Agricola, who led Rome's war in Britain. Tacitus has the chieftain Calgacus give a speech before a battle in Scotland, attacking Rome's conquests. The speech is probably Tacitus' own writing, showing Rome from the outside."
+      },
+      "gap": {
+        "word": "pacem",
+        "wrong": [
+          "bellum",
+          "victoriam"
+        ]
+      },
+      "sources": [
+        "latlib_tacitus_agricola",
+        "snl_tacitus"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Ordene legges i munnen på Calgacus; vi tilskriver dem Tacitus som forfatter. «Agricola» dateres vanligvis til ca. 98 e.Kr.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_o_marcus_aurelius_forandring",
+      "kind": "ekte",
+      "person": "Marcus Aurelius",
+      "person_info": {
+        "nb": "romersk keiser og filosof",
+        "sv": "romersk kejsare och filosof",
+        "da": "romersk kejser og filosof",
+        "en": "Roman emperor and philosopher"
+      },
+      "year": 170,
+      "year_approx": true,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "grc",
+        "text": "ὁ κόσμος ἀλλοίωσις, ὁ βίος ὑπόληψις."
+      },
+      "translation": {
+        "nb": "Verden er forandring, livet er det vi mener om det.",
+        "sv": "Världen är förändring, livet är vad vi tänker om det.",
+        "da": "Verden er forandring, livet er det, vi mener om det.",
+        "en": "The world is change; life is what we think of it."
+      },
+      "context": {
+        "nb": "Fra «Til seg selv», notatene keiser Marcus Aurelius skrev på gresk til seg selv, mye av tiden mens han ledet kriger ved Donau. Som stoiker minnet han seg på at alt forandrer seg, og at det er våre egne tanker om ting som plager oss.",
+        "sv": "Ur ”Självbetraktelser”, anteckningarna som kejsar Marcus Aurelius skrev på grekiska till sig själv, mycket av tiden medan han ledde krig vid Donau. Som stoiker påminde han sig om att allt förändras och att det är våra egna tankar om saker som plågar oss.",
+        "da": "Fra »Selvbetragtninger«, de noter, kejser Marcus Aurelius skrev på græsk til sig selv, meget af tiden, mens han ledede krige ved Donau. Som stoiker mindede han sig selv om, at alt forandrer sig, og at det er vores egne tanker om tingene, der plager os.",
+        "en": "From the \"Meditations\", the notes Emperor Marcus Aurelius wrote to himself in Greek, much of it while leading wars on the Danube. As a Stoic he reminded himself that everything changes and that it is our own opinions about things that trouble us."
+      },
+      "gap": {
+        "word": "ὑπόληψις",
+        "wrong": [
+          "ὄνειρος",
+          "ἀγών"
+        ]
+      },
+      "sources": [
+        "perseus_marcus_4_3",
+        "snl_marcus_aurelius"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Bok 4.3. Notatene ble skrevet ca. 170–180 e.Kr.; året er omtrentlig.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_o_augustin_hjerte",
+      "kind": "ekte",
+      "person": "Augustin",
+      "person_info": {
+        "nb": "kirkefar fra Nord-Afrika",
+        "sv": "kyrkofader från Nordafrika",
+        "da": "kirkefader fra Nordafrika",
+        "en": "Church Father from North Africa"
+      },
+      "year": 397,
+      "year_approx": true,
+      "regions": [
+        "afrika",
+        "europa"
+      ],
+      "original": {
+        "lang": "la",
+        "text": "fecisti nos ad te et inquietum est cor nostrum donec requiescat in te."
+      },
+      "translation": {
+        "nb": "Du har skapt oss for deg, og vårt hjerte er urolig til det finner hvile i deg.",
+        "sv": "Du har skapat oss för dig, och vårt hjärta är oroligt tills det finner vila i dig.",
+        "da": "Du har skabt os til dig, og vort hjerte er uroligt, indtil det finder hvile i dig.",
+        "en": "You have made us for yourself, and our heart is restless until it rests in you."
+      },
+      "context": {
+        "nb": "Fra begynnelsen av «Bekjennelser», der Augustin forteller om livet sitt og veien til kristendommen. Han var biskop i Hippo i dagens Algerie, og boka regnes som en av de første selvbiografiene. Ordene er skrevet som en bønn til Gud.",
+        "sv": "Ur början av ”Bekännelser”, där Augustinus berättar om sitt liv och vägen till kristendomen. Han var biskop i Hippo i dagens Algeriet, och boken räknas som en av de första självbiografierna. Orden är skrivna som en bön till Gud.",
+        "da": "Fra begyndelsen af »Bekendelser«, hvor Augustin fortæller om sit liv og vejen til kristendommen. Han var biskop i Hippo i det nuværende Algeriet, og bogen regnes for en af de første selvbiografier. Ordene er skrevet som en bøn til Gud.",
+        "en": "From the opening of the \"Confessions\", where Augustine tells the story of his life and his path to Christianity. He was bishop of Hippo in today's Algeria, and the book is regarded as one of the first autobiographies. The words are a prayer to God."
+      },
+      "gap": {
+        "word": "cor",
+        "wrong": [
+          "corpus",
+          "caput"
+        ]
+      },
+      "sources": [
+        "latlib_augustin_conf1",
+        "snl_augustin"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "«Bekjennelser» ble skrevet ca. 397–400; året er omtrentlig.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_o_ibn_khaldun_samfunn",
+      "kind": "ekte",
+      "person": "Ibn Khaldun",
+      "person_info": {
+        "nb": "nordafrikansk historiker",
+        "sv": "nordafrikansk historiker",
+        "da": "nordafrikansk historiker",
+        "en": "North African historian"
+      },
+      "year": 1377,
+      "year_approx": true,
+      "regions": [
+        "afrika",
+        "midtosten"
+      ],
+      "original": {
+        "lang": "ar",
+        "text": "الاجتماع الإنساني ضروري، ويعبر الحكماء عن هذا بقولهم: الإنسان مدني بالطبع"
+      },
+      "translation": {
+        "nb": "Menneskelig fellesskap er nødvendig. De vise sier det slik: Mennesket er av natur et samfunnsvesen.",
+        "sv": "Mänsklig gemenskap är nödvändig. De visa säger det så: Människan är av naturen en samhällsvarelse.",
+        "da": "Menneskeligt fællesskab er nødvendigt. De vise siger det sådan: Mennesket er af natur et samfundsvæsen.",
+        "en": "Human social organisation is necessary. The philosophers express this by saying: man is by nature social."
+      },
+      "context": {
+        "nb": "Fra «Muqaddimah», innledningen Ibn Khaldun fra Tunis skrev til sin verdenshistorie i 1377. Han ville finne lovene bak hvordan samfunn og riker vokser og forfaller, og regnes som en forløper for sosiologien. «De vise» viser blant annet til Aristoteles.",
+        "sv": "Ur ”Muqaddimah”, inledningen som Ibn Khaldun från Tunis skrev till sin världshistoria 1377. Han ville finna lagarna bakom hur samhällen och riken växer och förfaller och räknas som en föregångare till sociologin. ”De visa” syftar bland annat på Aristoteles.",
+        "da": "Fra »Muqaddimah«, den indledning, Ibn Khaldun fra Tunis skrev til sin verdenshistorie i 1377. Han ville finde lovene bag, hvordan samfund og riger vokser og forfalder, og regnes for en forløber for sociologien. »De vise« henviser blandt andet til Aristoteles.",
+        "en": "From the \"Muqaddimah\", the introduction Ibn Khaldun of Tunis wrote to his world history in 1377. He sought the laws behind how societies and empires rise and decline, and is seen as a forerunner of sociology. \"The philosophers\" include Aristotle."
+      },
+      "gap": {
+        "word": "مدني",
+        "wrong": [
+          "وحشي",
+          "فردي"
+        ]
+      },
+      "sources": [
+        "archive_muqaddimah",
+        "snl_ibn_khaldun"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Den arabiske ordlyden er ikke kontrollert mot en trykt utgave (bok 1, kap. 1, første premiss). Henvisningen til Aristoteles er en tolkning.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_o_dante_hap",
+      "kind": "ekte",
+      "person": "Dante Alighieri",
+      "person_info": {
+        "nb": "italiensk dikter",
+        "sv": "italiensk diktare",
+        "da": "italiensk digter",
+        "en": "Italian poet"
+      },
+      "year": 1314,
+      "year_approx": true,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "it",
+        "text": "Lasciate ogne speranza, voi ch’intrate"
+      },
+      "translation": {
+        "nb": "Gi opp alt håp, dere som går inn.",
+        "sv": "Lämna allt hopp, ni som träder in.",
+        "da": "Opgiv alt håb, I som træder ind.",
+        "en": "Abandon all hope, you who enter."
+      },
+      "context": {
+        "nb": "Fra tredje sang av «Inferno», første del av Dantes «Den guddommelige komedie». Ordene står skrevet over porten til helvete, som Dante går gjennom sammen med dikteren Vergil. Verket er skrevet på italiensk i stedet for latin og har formet det italienske språket.",
+        "sv": "Ur tredje sången av ”Inferno”, första delen av Dantes ”Den gudomliga komedin”. Orden står skrivna över porten till helvetet, som Dante går igenom tillsammans med diktaren Vergilius. Verket är skrivet på italienska i stället för latin och har format det italienska språket.",
+        "da": "Fra tredje sang af »Inferno«, første del af Dantes »Den guddommelige komedie«. Ordene står skrevet over porten til helvede, som Dante går igennem sammen med digteren Vergil. Værket er skrevet på italiensk i stedet for latin og har formet det italienske sprog.",
+        "en": "From the third canto of \"Inferno\", the first part of Dante's \"Divine Comedy\". The words are written above the gate of Hell, which Dante passes through with the poet Virgil. The work was written in Italian instead of Latin and helped shape the Italian language."
+      },
+      "gap": {
+        "word": "speranza",
+        "wrong": [
+          "paura",
+          "ricchezza"
+        ]
+      },
+      "sources": [
+        "wikisource_inferno_3",
+        "snl_dante"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "«Inferno» ble skrevet ca. 1306–1314; året er omtrentlig.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_o_harald_blatand_jelling",
+      "kind": "ekte",
+      "person": "Harald Blåtand",
+      "person_info": {
+        "nb": "dansk vikingkonge",
+        "sv": "dansk vikingakung",
+        "da": "dansk vikingekonge",
+        "en": "Danish Viking king"
+      },
+      "year": 965,
+      "year_approx": true,
+      "regions": [
+        "skandinavia"
+      ],
+      "original": {
+        "lang": "non",
+        "text": "sa Haraldr æs seʀ wan Danmork alla ok Norwæg ok dani gærþi kristna."
+      },
+      "translation": {
+        "nb": "den Harald som vant seg hele Danmark og Norge og gjorde danene kristne.",
+        "sv": "den Harald som vann sig hela Danmark och Norge och gjorde danerna kristna.",
+        "da": "den Harald, som vandt sig hele Danmark og Norge og gjorde danerne kristne.",
+        "en": "that Harald who won for himself all of Denmark and Norway and made the Danes Christian."
+      },
+      "context": {
+        "nb": "Fra den store runesteinen i Jelling på Jylland, som kong Harald Blåtand lot reise etter foreldrene Gorm og Tyra. Steinen er laget etter at Harald ble døpt på 960-tallet, og kalles Danmarks dåpsattest. Teksten er her gjengitt i normalisert gammeldansk.",
+        "sv": "Från den stora runstenen i Jelling på Jylland, som kung Harald Blåtand lät resa efter föräldrarna Gorm och Tyra. Stenen restes efter att Harald döptes på 960-talet och kallas Danmarks dopattest. Texten återges här på normaliserad forndanska.",
+        "da": "Fra den store runesten i Jelling i Jylland, som kong Harald Blåtand lod rejse efter forældrene Gorm og Thyra. Stenen er lavet efter Haralds dåb i 960'erne og kaldes Danmarks dåbsattest. Teksten er her gengivet på normaliseret gammeldansk.",
+        "en": "From the great runestone at Jelling in Jutland, raised by King Harald Bluetooth in memory of his parents Gorm and Thyra. It dates from after Harald's baptism in the 960s and is called Denmark's baptismal certificate. The text is given here in normalised Old Danish."
+      },
+      "gap": {
+        "word": "kristna",
+        "wrong": [
+          "rika",
+          "glaþa"
+        ]
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Kong Harald Blåtand lot hogge en stor runestein i Danmark. Der skrev han stolt at han hadde gjort danene kristne.",
+        "sv": "Kung Harald Blåtand lät hugga en stor runsten i Danmark. Där skrev han stolt att han hade gjort danerna kristna.",
+        "da": "Kong Harald Blåtand lod hugge en stor runesten i Danmark. Der skrev han stolt, at han havde gjort danerne kristne.",
+        "en": "King Harald Bluetooth had a big runestone carved in Denmark. On it he proudly wrote that he had made the Danes Christian."
+      },
+      "sources": [
+        "wiki_jelling",
+        "lex_jellingstenene"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Steinen dateres til mellom ca. 965 og Haralds død (senest 987). Normaliseringen (østnordisk) er hentet fra Wikipedia; sjekk mot Danske Runeindskrifter (DR 42). «Hvem sa det?»: teksten er en innskrift Harald lot lage, ikke en tale.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_o_valdemar_lov",
+      "kind": "ekte",
+      "person": "Valdemar Sejr",
+      "person_info": {
+        "nb": "dansk konge",
+        "sv": "dansk kung",
+        "da": "dansk konge",
+        "en": "Danish king"
+      },
+      "year": 1241,
+      "regions": [
+        "skandinavia"
+      ],
+      "original": {
+        "lang": "non",
+        "text": "Mæt logh scal land byggæs."
+      },
+      "translation": {
+        "nb": "Med lov skal land bygges.",
+        "sv": "Med lag ska land byggas.",
+        "da": "Med lov skal land bygges.",
+        "en": "With law shall the land be built."
+      },
+      "context": {
+        "nb": "Slik begynner fortalen til Jyske lov, som ble gitt av kong Valdemar 2. Sejr på et riksmøte i Vordingborg i 1241. Ordene finnes også i norske og islandske lover og sagaer. I dag står de over døren til salen i Folketinget.",
+        "sv": "Så börjar förordet till Jyske lov, som gavs av kung Valdemar II Sejr vid ett riksmöte i Vordingborg 1241. Orden finns också i norska och isländska lagar och sagor. I dag står de över dörren till plenisalen i Folketinget.",
+        "da": "Sådan begynder fortalen til Jyske Lov, som blev givet af kong Valdemar 2. Sejr på et rigsmøde i Vordingborg i 1241. Ordene findes også i norske og islandske love og sagaer. I dag står de over døren til Folketingssalen.",
+        "en": "So begins the preface to the Jutland Code, issued by King Valdemar II the Victorious at an assembly in Vordingborg in 1241. Similar words appear in Norwegian and Icelandic laws and sagas. Today they stand above the door of the Danish parliament chamber."
+      },
+      "gap": {
+        "word": "logh",
+        "wrong": [
+          "swærth",
+          "guld"
+        ]
+      },
+      "sources": [
+        "ku_jyske_lov",
+        "lex_jyske_lov",
+        "snl_jyske_lov",
+        "snl_valdemar",
+        "snl_frostatingslova"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Stavemåten varierer mellom håndskriftene (f.eks. «Mæth logh skal land byggæs»); her etter AM 4 4to (ca. 1300) slik KU gjengir den. Språkkoden «non» er brukt for gammeldansk. At fortalen skyldes Valdemar selv, bygger på fortalen; lex.dk peker på kirkerettslige forbilder.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_o_seneca_skolen",
+      "kind": "feiltilskrevet",
+      "person": "Seneca",
+      "person_info": {
+        "nb": "romersk filosof og forfatter",
+        "sv": "romersk filosof och författare",
+        "da": "romersk filosof og forfatter",
+        "en": "Roman philosopher and writer"
+      },
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "la",
+        "text": "Non scholae sed vitae discimus."
+      },
+      "translation": {
+        "nb": "Vi lærer ikke for skolen, men for livet.",
+        "sv": "Vi lär oss inte för skolan utan för livet.",
+        "da": "Vi lærer ikke for skolen, men for livet.",
+        "en": "We learn not for school but for life."
+      },
+      "context": {
+        "nb": "Ordtaket står over mange skoleporter og blir nesten alltid tilskrevet den romerske filosofen Seneca.",
+        "sv": "Ordspråket står över många skolportar och tillskrivs nästan alltid den romerske filosofen Seneca.",
+        "da": "Ordsproget står over mange skoleporte og tilskrives næsten altid den romerske filosof Seneca.",
+        "en": "The saying is carved above many school gates and is almost always credited to the Roman philosopher Seneca."
+      },
+      "truth": {
+        "nb": "Seneca skrev det motsatte! I brev 106 klaget han: «Non vitae sed scholae discimus» – vi lærer ikke for livet, men for skolen. Han mente filosofene brukte tiden på unyttige spissfindigheter. Senere snudde noen setningen til et godt råd, og slik ble den kjent.",
+        "sv": "Seneca skrev det motsatta! I brev 106 klagade han: ”Non vitae sed scholae discimus” – vi lär oss inte för livet utan för skolan. Han menade att filosoferna ägnade sig åt onyttiga spetsfundigheter. Senare vände någon på meningen till ett gott råd, och så blev den känd.",
+        "da": "Seneca skrev det modsatte! I brev 106 klagede han: »Non vitae sed scholae discimus« – vi lærer ikke for livet, men for skolen. Han mente, filosofferne spildte tiden på unyttige spidsfindigheder. Senere vendte nogen sætningen om til et godt råd, og sådan blev den kendt.",
+        "en": "Seneca wrote the opposite! In Letter 106 he complained: \"Non vitae sed scholae discimus\" – we learn not for life but for school. He felt philosophers wasted time on useless hair-splitting. Later the sentence was turned around into good advice, and that is how it became known."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Seneca skrev faktisk det motsatte: at folk lærte for skolen og ikke for livet. Han klaget over det. Senere snudde noen på ordene.",
+        "sv": "Seneca skrev faktiskt det motsatta: att folk lärde sig för skolan och inte för livet. Han klagade på det. Senare vände någon på orden.",
+        "da": "Seneca skrev faktisk det modsatte: at folk lærte for skolen og ikke for livet. Han klagede over det. Senere vendte nogen ordene om.",
+        "en": "Seneca actually wrote the opposite: that people learned for school, not for life. He was complaining. Later someone flipped the words."
+      },
+      "sources": [
+        "latlib_seneca_ep_bok17",
+        "snl_seneca"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Strengt tatt en omvendt gjengivelse av et ekte Seneca-sitat. Hvem som først snudde det, er ikke dokumentert her.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_o_platon_krigens_slutt",
+      "kind": "feiltilskrevet",
+      "person": "Platon",
+      "person_info": {
+        "nb": "gresk filosof",
+        "sv": "grekisk filosof",
+        "da": "græsk filosof",
+        "en": "Greek philosopher"
+      },
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "Only the dead have seen the end of war."
+      },
+      "translation": {
+        "nb": "Bare de døde har sett slutten på krigen.",
+        "sv": "Bara de döda har sett krigets slut.",
+        "da": "Kun de døde har set krigens afslutning."
+      },
+      "context": {
+        "nb": "Sitatet står tilskrevet Platon på en vegg i Imperial War Museum i London, og general Douglas MacArthur siterte det som Platons ord i en kjent tale i 1962.",
+        "sv": "Citatet står tillskrivet Platon på en vägg i Imperial War Museum i London, och general Douglas MacArthur citerade det som Platons ord i ett känt tal 1962.",
+        "da": "Citatet står tilskrevet Platon på en væg i Imperial War Museum i London, og general Douglas MacArthur citerede det som Platons ord i en kendt tale i 1962.",
+        "en": "The quote is credited to Plato on a wall of the Imperial War Museum in London, and General Douglas MacArthur quoted it as Plato's words in a famous 1962 speech."
+      },
+      "truth": {
+        "nb": "Ingen har funnet setningen hos Platon. Den står i «Soliloquies in England» av den spansk-amerikanske filosofen George Santayana, skrevet like etter første verdenskrig. Santayana sa ikke at han siterte noen.",
+        "sv": "Ingen har hittat meningen hos Platon. Den står i ”Soliloquies in England” av den spansk-amerikanske filosofen George Santayana, skriven strax efter första världskriget. Santayana sa inte att han citerade någon.",
+        "da": "Ingen har fundet sætningen hos Platon. Den står i »Soliloquies in England« af den spansk-amerikanske filosof George Santayana, skrevet lige efter Første Verdenskrig. Santayana sagde ikke, at han citerede nogen.",
+        "en": "No one has found the line in Plato. It appears in \"Soliloquies in England\" by the Spanish-American philosopher George Santayana, written just after the First World War. Santayana did not say he was quoting anyone."
+      },
+      "sources": [
+        "suzanne_platon_dead",
+        "snl_platon"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_o_aristoteles_vane",
+      "kind": "feiltilskrevet",
+      "person": "Aristoteles",
+      "person_info": {
+        "nb": "gresk filosof",
+        "sv": "grekisk filosof",
+        "da": "græsk filosof",
+        "en": "Greek philosopher"
+      },
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "We are what we repeatedly do. Excellence, then, is not an act, but a habit."
+      },
+      "translation": {
+        "nb": "Vi er det vi gjør gang på gang. Fortreffelighet er altså ikke en handling, men en vane.",
+        "sv": "Vi är det vi gör gång på gång. Förträfflighet är alltså inte en handling utan en vana.",
+        "da": "Vi er det, vi gør igen og igen. Fortræffelighed er altså ikke en handling, men en vane."
+      },
+      "context": {
+        "nb": "Sitatet er populært i bøker om selvutvikling og trening, nesten alltid med Aristoteles som opphav.",
+        "sv": "Citatet är populärt i böcker om självutveckling och träning, nästan alltid med Aristoteles som upphov.",
+        "da": "Citatet er populært i bøger om selvudvikling og træning, næsten altid med Aristoteles som ophav.",
+        "en": "The quote is popular in self-help and sports books, nearly always credited to Aristotle."
+      },
+      "truth": {
+        "nb": "Ordene er den amerikanske forfatteren Will Durants oppsummering av Aristoteles' etikk i boka «The Story of Philosophy» (1926). Tanken bygger på Aristoteles, men formuleringen er Durants, og senere ble den sitert som om Aristoteles sa det selv.",
+        "sv": "Orden är den amerikanske författaren Will Durants sammanfattning av Aristoteles etik i boken ”The Story of Philosophy” (1926). Tanken bygger på Aristoteles, men formuleringen är Durants, och senare citerades den som om Aristoteles sagt det själv.",
+        "da": "Ordene er den amerikanske forfatter Will Durants opsummering af Aristoteles' etik i bogen »The Story of Philosophy« (1926). Tanken bygger på Aristoteles, men formuleringen er Durants, og senere blev den citeret, som om Aristoteles selv havde sagt det.",
+        "en": "The words are the American writer Will Durant's summary of Aristotle's ethics in \"The Story of Philosophy\" (1926). The idea is Aristotle's, but the wording is Durant's, and it was later quoted as if Aristotle had said it himself."
+      },
+      "sources": [
+        "wiki_story_of_philosophy",
+        "snl_aristoteles",
+        "wist_durant_excellence"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_o_konfucius_jobb",
+      "kind": "feiltilskrevet",
+      "person": "Konfucius",
+      "person_info": {
+        "nb": "kinesisk filosof",
+        "sv": "kinesisk filosof",
+        "da": "kinesisk filosof",
+        "en": "Chinese philosopher"
+      },
+      "regions": [
+        "asia"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "Choose a job you love, and you will never have to work a day in your life."
+      },
+      "translation": {
+        "nb": "Velg en jobb du elsker, så slipper du å jobbe en eneste dag i livet.",
+        "sv": "Välj ett jobb du älskar, så behöver du aldrig arbeta en enda dag i ditt liv.",
+        "da": "Vælg et job, du elsker, så skal du aldrig arbejde en eneste dag i dit liv."
+      },
+      "context": {
+        "nb": "Sitatet deles ofte på nettet og i jobbannonser som en gammel visdom fra Konfucius.",
+        "sv": "Citatet delas ofta på nätet och i jobbannonser som en gammal visdom från Konfucius.",
+        "da": "Citatet deles ofte på nettet og i jobannoncer som en gammel visdom fra Konfucius.",
+        "en": "The quote is often shared online and in job adverts as ancient wisdom from Confucius."
+      },
+      "truth": {
+        "nb": "Det finnes ikke i Konfucius' skrifter. Det eldste kjente sporet er fra 1982, da en amerikansk professor gjenga det som noe en «gammel kar» hadde sagt. I 1985 ble det for første gang trykt med Konfucius som opphav.",
+        "sv": "Det finns inte i Konfucius skrifter. Det äldsta kända spåret är från 1982, då en amerikansk professor återgav det som något en ”gammal karl” hade sagt. 1985 trycktes det för första gången med Konfucius som upphov.",
+        "da": "Det findes ikke i Konfucius' skrifter. Det ældste kendte spor er fra 1982, da en amerikansk professor gengav det som noget, en »gammel fyr« havde sagt. I 1985 blev det for første gang trykt med Konfucius som ophav.",
+        "en": "It is not found in Confucius' writings. The earliest known trace is from 1982, when an American professor repeated it as something an \"old-timer\" had said. In 1985 it was first printed with Confucius named as the author."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Konfucius sa aldri dette. Det dukket opp i USA for rundt 40 år siden, mer enn 2000 år etter at Konfucius levde.",
+        "sv": "Konfucius sa aldrig detta. Det dök upp i USA för ungefär 40 år sedan, mer än 2000 år efter att Konfucius levde.",
+        "da": "Konfucius sagde aldrig dette. Det dukkede op i USA for omkring 40 år siden, mere end 2000 år efter Konfucius' tid.",
+        "en": "Confucius never said this. It turned up in the USA about 40 years ago, more than 2,000 years after Confucius lived."
+      },
+      "sources": [
+        "qi_job_love",
+        "snl_konfutse"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_o_sunzi_fiender_naer",
+      "kind": "feiltilskrevet",
+      "person": "Sun Zi",
+      "person_info": {
+        "nb": "kinesisk hærfører og strateg",
+        "sv": "kinesisk härförare och strateg",
+        "da": "kinesisk hærfører og strateg",
+        "en": "Chinese general and strategist"
+      },
+      "regions": [
+        "asia"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "Keep your friends close, but your enemies closer."
+      },
+      "translation": {
+        "nb": "Hold vennene dine nær, men fiendene dine enda nærmere.",
+        "sv": "Håll dina vänner nära, men dina fiender ännu närmare.",
+        "da": "Hold dine venner tæt, men dine fjender endnu tættere."
+      },
+      "context": {
+        "nb": "Rådet blir ofte presentert som gammel krigskunst fra Sun Zi, og noen ganger som et råd fra Machiavelli.",
+        "sv": "Rådet presenteras ofta som gammal krigskonst från Sun Zi, och ibland som ett råd från Machiavelli.",
+        "da": "Rådet præsenteres ofte som gammel krigskunst fra Sun Zi og nogle gange som et råd fra Machiavelli.",
+        "en": "The advice is often presented as ancient military wisdom from Sun Zi, and sometimes as advice from Machiavelli."
+      },
+      "truth": {
+        "nb": "Setningen står ikke i «Kunsten å krige». Det eldste kjente belegget er filmen «Gudfaren del II» fra 1974, der mafiasjefen Michael Corleone sier den. Sitatforskere har ikke funnet den på trykk før filmen.",
+        "sv": "Meningen står inte i ”Krigskonsten”. Det äldsta kända belägget är filmen ”Gudfadern del II” från 1974, där maffiabossen Michael Corleone säger den. Citatforskare har inte hittat den i tryck före filmen.",
+        "da": "Sætningen står ikke i »Krigskunsten«. Det ældste kendte belæg er filmen »Godfather II« fra 1974, hvor mafiabossen Michael Corleone siger den. Citatforskere har ikke fundet den på tryk før filmen.",
+        "en": "The line is not in \"The Art of War\". The earliest known source is the 1974 film \"The Godfather Part II\", where the mob boss Michael Corleone says it. Quotation researchers have not found it in print before the film."
+      },
+      "sources": [
+        "adsl_friends_enemies",
+        "wikisource_sunzi"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "ADS-L-innlegget viser at Yale Book of Quotations har filmen som første belegg, men drøfter ikke Sun Zi direkte. At setningen mangler i Sunzi, er sjekket mot teksten på Wikisource (kap. 3); hele verket bør gjennomgås.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_o_tertullian_absurd",
+      "kind": "feiltilskrevet",
+      "person": "Tertullian",
+      "person_info": {
+        "nb": "kirkefar fra Karthago",
+        "sv": "kyrkofader från Karthago",
+        "da": "kirkefader fra Karthago",
+        "en": "Church Father from Carthage"
+      },
+      "regions": [
+        "afrika",
+        "europa"
+      ],
+      "original": {
+        "lang": "la",
+        "text": "Credo quia absurdum."
+      },
+      "translation": {
+        "nb": "Jeg tror fordi det er absurd.",
+        "sv": "Jag tror eftersom det är absurt.",
+        "da": "Jeg tror, fordi det er absurd.",
+        "en": "I believe because it is absurd."
+      },
+      "context": {
+        "nb": "Uttrykket blir ofte brukt om blind tro, og tilskrives nesten alltid kirkefaren Tertullian fra Karthago (ca. 160–220).",
+        "sv": "Uttrycket används ofta om blind tro och tillskrivs nästan alltid kyrkofadern Tertullianus från Karthago (ca 160–220).",
+        "da": "Udtrykket bruges ofte om blind tro og tilskrives næsten altid kirkefaderen Tertullian fra Karthago (ca. 160–220).",
+        "en": "The phrase is often used about blind faith and is almost always credited to the Church Father Tertullian of Carthage (c. 160–220)."
+      },
+      "truth": {
+        "nb": "Tertullian skrev ikke dette. I «Om Kristi kjød» skrev han om oppstandelsen: «certum est, quia impossibile» – det er sikkert fordi det er umulig. Den kortere formen dukker trolig først opp på 1600-tallet, og Voltaire spredte varianten «fordi det er absurd».",
+        "sv": "Tertullianus skrev inte detta. I ”Om Kristi kött” skrev han om uppståndelsen: ”certum est, quia impossibile” – det är säkert eftersom det är omöjligt. Den kortare formen dyker troligen upp först på 1600-talet, och Voltaire spred varianten ”eftersom det är absurt”.",
+        "da": "Tertullian skrev ikke dette. I »Om Kristi kød« skrev han om opstandelsen: »certum est, quia impossibile« – det er sikkert, fordi det er umuligt. Den kortere form dukker nok først op i 1600-tallet, og Voltaire spredte varianten »fordi det er absurd«.",
+        "en": "Tertullian did not write this. In \"On the Flesh of Christ\" he wrote of the resurrection: \"certum est, quia impossibile\" – it is certain because it is impossible. The short form probably first appeared in the 1600s, and Voltaire spread the \"because it is absurd\" version."
+      },
+      "sources": [
+        "latlib_tertullian_carne",
+        "wiki_credo_quia",
+        "snl_tertullian",
+        "harrison_credo_2017"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_o_buddha_glo",
+      "kind": "feiltilskrevet",
+      "person": "Buddha",
+      "person_info": {
+        "nb": "indisk religionsstifter",
+        "sv": "indisk religionsstiftare",
+        "da": "indisk religionsstifter",
+        "en": "Indian founder of Buddhism"
+      },
+      "regions": [
+        "asia"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "Holding on to anger is like grasping a hot coal with the intent of throwing it at someone else; you are the one who gets burned."
+      },
+      "translation": {
+        "nb": "Å holde fast på sinne er som å gripe et glødende kull for å kaste det på en annen. Det er du som blir brent.",
+        "sv": "Att hålla fast vid ilska är som att greppa ett glödande kol för att kasta det på någon annan. Det är du som blir bränd.",
+        "da": "At holde fast i vrede er som at gribe et glødende kul for at kaste det på en anden. Det er dig, der bliver brændt."
+      },
+      "context": {
+        "nb": "Sitatet er et av de mest delte «Buddha-sitatene» på nettet og på plakater.",
+        "sv": "Citatet är ett av de mest delade ”Buddhacitaten” på nätet och på affischer.",
+        "da": "Citatet er et af de mest delte »Buddha-citater« på nettet og på plakater.",
+        "en": "This is one of the most widely shared \"Buddha quotes\" online and on posters."
+      },
+      "truth": {
+        "nb": "Buddha sa det ikke. Bildet kommer fra «Visuddhimagga», skrevet av munken Buddhaghosa på Sri Lanka på 400-tallet e.Kr., nesten tusen år etter Buddha. Formuleringen med Buddha som opphav finnes først i en amerikansk selvhjelpsbok fra 1980-tallet.",
+        "sv": "Buddha sa det inte. Bilden kommer från ”Visuddhimagga”, skriven av munken Buddhaghosa på Sri Lanka på 400-talet e.Kr., nästan tusen år efter Buddha. Formuleringen med Buddha som upphov finns först i en amerikansk självhjälpsbok från 1980-talet.",
+        "da": "Buddha sagde det ikke. Billedet kommer fra »Visuddhimagga«, skrevet af munken Buddhaghosa på Sri Lanka i 400-tallet e.Kr., næsten tusind år efter Buddha. Formuleringen med Buddha som ophav findes først i en amerikansk selvhjælpsbog fra 1980'erne.",
+        "en": "The Buddha didn't say it. The image comes from the \"Visuddhimagga\", written by the monk Buddhaghosa in Sri Lanka in the 5th century AD, nearly a thousand years after the Buddha. Crediting it to the Buddha first appears in an American self-help book from the 1980s."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Mange tror Buddha sa dette, men det var en munk som levde nesten tusen år senere som brukte bildet med det glødende kullet.",
+        "sv": "Många tror att Buddha sa detta, men det var en munk som levde nästan tusen år senare som använde bilden med det glödande kolet.",
+        "da": "Mange tror, Buddha sagde dette, men det var en munk, der levede næsten tusind år senere, som brugte billedet med det glødende kul.",
+        "en": "Many think the Buddha said this, but it was a monk living almost a thousand years later who used the picture of the hot coal."
+      },
+      "sources": [
+        "qi_buddha_coal",
+        "fbq_hot_coal"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    }
+  ]
+}

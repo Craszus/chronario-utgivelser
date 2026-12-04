@@ -1,0 +1,1923 @@
+{
+  "pack": "sitater_03_kvinner",
+  "free": false,
+  "title": {
+    "nb": "Kvinner i historien",
+    "sv": "Kvinnor i historien",
+    "da": "Kvinder i historien",
+    "en": "Women in history"
+  },
+  "sources": [
+    {
+      "id": "snl_sapfo",
+      "title": "Sapfo",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Sapfo",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "sa_sapfo_16",
+      "title": "Sappho, fragment 16 (gresk tekst og oversettelse)",
+      "publisher": "Sententiae Antiquae",
+      "url": "https://sententiaeantiquae.com/2020/02/14/the-one-you-love-the-best-song/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "brit_pillow_book",
+      "title": "Pillow Book",
+      "publisher": "Encyclopædia Britannica",
+      "url": "https://www.britannica.com/topic/Pillow-Book",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "whe_pillow_book",
+      "title": "The Pillow Book",
+      "publisher": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/The_Pillow_Book/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "herodote_jeanne",
+      "title": "30 mai 1431: Jeanne d'Arc meurt sur le bûcher",
+      "publisher": "Hérodote.net",
+      "url": "https://www.herodote.net/histoire/evenement.php?jour=14310530",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "brit_jeanne_rettssak",
+      "title": "Saint Joan of Arc: Capture, trial, and execution",
+      "publisher": "Encyclopædia Britannica",
+      "url": "https://www.britannica.com/biography/Saint-Joan-of-Arc/Capture-trial-and-execution",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "mhs_adams_1776",
+      "title": "Abigail Adams to John Adams, 31 March – 5 April 1776",
+      "publisher": "Massachusetts Historical Society (Adams Family Papers)",
+      "url": "https://www.masshist.org/digitaladams/archive/doc?id=L17760331aa",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "skbl_lenngren",
+      "title": "Anna Maria Lenngren",
+      "publisher": "Svenskt kvinnobiografiskt lexikon",
+      "url": "https://skbl.se/sv/artikel/AnnaMariaLenngren",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "runeberg_lenngren_pojkarne",
+      "title": "Anna Maria Lenngren: Samlade skaldeförsök, «Pojkarne»",
+      "publisher": "Projekt Runeberg",
+      "url": "https://runeberg.org/lenngren/1_04.html",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "se_wollstonecraft_4",
+      "title": "Mary Wollstonecraft: A Vindication of the Rights of Woman, kapittel 4",
+      "publisher": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/mary-wollstonecraft/a-vindication-of-the-rights-of-woman/text/chapter-4",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "brit_pride_prejudice",
+      "title": "Pride and Prejudice",
+      "publisher": "Encyclopædia Britannica",
+      "url": "https://www.britannica.com/topic/Pride-and-Prejudice",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "fourmilab_lovelace_notes",
+      "title": "Menabrea: Sketch of the Analytical Engine, with notes by the translator (A. A. L., 1843)",
+      "publisher": "Fourmilab",
+      "url": "https://www.fourmilab.ch/babbage/sketch.html",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "nps_sentiments",
+      "title": "Declaration of Sentiments",
+      "publisher": "National Park Service (Women's Rights NHP)",
+      "url": "https://www.nps.gov/wori/learn/historyculture/declaration-of-sentiments.htm",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "brit_stanton",
+      "title": "Elizabeth Cady Stanton",
+      "publisher": "Encyclopædia Britannica",
+      "url": "https://www.britannica.com/biography/Elizabeth-Cady-Stanton",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "guelph_nightingale",
+      "title": "Florence Nightingale's radical approach to public health care",
+      "publisher": "Collected Works of Florence Nightingale, University of Guelph",
+      "url": "https://cwfn.uoguelph.ca/nursing-health-care/fn-radical-approach-public-health-care",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "brit_nightingale",
+      "title": "Florence Nightingale",
+      "publisher": "Encyclopædia Britannica",
+      "url": "https://www.britannica.com/biography/Florence-Nightingale",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "rpo_dickinson_hope",
+      "title": "Emily Dickinson: \"Hope\" is the thing with feathers",
+      "publisher": "Representative Poetry Online, University of Toronto",
+      "url": "https://rpo.library.utoronto.ca/content/hope-thing-feathers-254",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "dpla_dickinson_hope",
+      "title": "The Poetry of Emily Dickinson: manuskript av «Hope» is the thing with feathers",
+      "publisher": "Digital Public Library of America",
+      "url": "https://dp.la/primary-source-sets/the-poetry-of-emily-dickinson/sources/829",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "fordham_anthony_1873",
+      "title": "Susan B. Anthony: On Women's Right to Vote (1873)",
+      "publisher": "Internet Modern History Sourcebook, Fordham University",
+      "url": "https://sourcebooks.web.fordham.edu/mod/1873anthony.asp",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "umd_anthony_1873",
+      "title": "Susan B. Anthony, «Is It a Crime for a U.S. Citizen to Vote?» (3 April 1873)",
+      "publisher": "Voices of Democracy, University of Maryland",
+      "url": "https://voicesofdemocracy.umd.edu/anthony-is-it-a-crime-speech-text/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "loc_truth_tale",
+      "title": "Sojourner Truth's Most Famous Speech",
+      "publisher": "Library of Congress (Headlines and Heroes)",
+      "url": "https://blogs.loc.gov/headlinesandheroes/2021/04/sojourner-truths-most-famous-speech/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "nps_truth",
+      "title": "Sojourner Truth: Ain't I A Woman?",
+      "publisher": "National Park Service",
+      "url": "https://www.nps.gov/articles/sojourner-truth.htm",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "politifact_tubman",
+      "title": "Harriet Tubman never said she could have freed more slaves 'if only they knew they were slaves'",
+      "publisher": "PolitiFact",
+      "url": "https://www.politifact.com/factchecks/2019/apr/02/facebook-posts/harriet-tubman-never-said-she-could-have-freed-mor/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "wikisource_hubbard_hypatia",
+      "title": "Elbert Hubbard: Little Journeys to the Homes of Great Teachers (1908), «Hypatia»",
+      "publisher": "Wikisource",
+      "url": "https://en.wikisource.org/wiki/Little_Journeys_to_the_Homes_of_Great_Teachers",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "brit_hypatia",
+      "title": "Hypatia",
+      "publisher": "Encyclopædia Britannica",
+      "url": "https://www.britannica.com/biography/Hypatia",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "parl_wspu",
+      "title": "Start of the suffragette movement",
+      "publisher": "UK Parliament",
+      "url": "https://www.parliament.uk/about/living-heritage/transformingsociety/electionsvoting/womenvote/overview/startsuffragette-/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "brit_pankhurst",
+      "title": "Emmeline Pankhurst",
+      "publisher": "Encyclopædia Britannica",
+      "url": "https://www.britannica.com/biography/Emmeline-Pankhurst",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "brit_parks",
+      "title": "Rosa Parks",
+      "publisher": "Encyclopædia Britannica",
+      "url": "https://www.britannica.com/biography/Rosa-Parks",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "bok_parks_mystory",
+      "title": "Rosa Parks: My Story (Dial Books, 1992), s. 116",
+      "author": "Rosa Parks og Jim Haskins",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_beauvoir",
+      "title": "Simone de Beauvoir",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Simone_de_Beauvoir",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "brit_second_sex",
+      "title": "The Second Sex",
+      "publisher": "Encyclopædia Britannica",
+      "url": "https://www.britannica.com/topic/The-Second-Sex",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "carnegie_inyourhands",
+      "title": "\"In Your Hands: A Guide for Community Action\" (Eleanor Roosevelt, 1958)",
+      "publisher": "Carnegie Council for Ethics in International Affairs",
+      "url": "https://www.carnegiecouncil.org/media/series/100-for-100/in-your-hands-a-guide-for-community-action",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "mtf_1980",
+      "title": "Speech to Conservative Party Conference, Brighton, 10 October 1980",
+      "publisher": "Margaret Thatcher Foundation",
+      "url": "https://www.margaretthatcher.org/document/104431",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_thatcher",
+      "title": "Margaret Thatcher",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Margaret_Thatcher",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_tereskova",
+      "title": "Valentina Teresjkova",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Valentina_Vladimirovna_Teresjkova",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "brit_tereshkova",
+      "title": "Valentina Tereshkova",
+      "publisher": "Encyclopædia Britannica",
+      "url": "https://www.britannica.com/biography/Valentina-Tereshkova",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "nobel_maathai_lecture",
+      "title": "Wangari Maathai – Nobel Lecture, Oslo, 10 December 2004",
+      "publisher": "Nobelprize.org",
+      "url": "https://www.nobelprize.org/prizes/peace/2004/maathai/lecture/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_maathai",
+      "title": "Wangari Maathai",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Wangari_Maathai",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "un_malala",
+      "title": "At UN, Malala Yousafzai rallies youth to stand up for universal education",
+      "publisher": "UN News",
+      "url": "https://news.un.org/en/story/2013/07/444472",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "nobel_malala",
+      "title": "Malala Yousafzai – Facts",
+      "publisher": "Nobelprize.org",
+      "url": "https://www.nobelprize.org/prizes/peace/2014/yousafzai/facts/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_kahlo",
+      "title": "Frida Kahlo",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Frida_Kahlo",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "gac_kahlo_diario",
+      "title": "Un vistazo al diario de Frida",
+      "publisher": "Museo Frida Kahlo / Google Arts & Culture",
+      "url": "https://artsandculture.google.com/exhibit/un-vistazo-al-diario-de-frida/sAKymDksayhmJA",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "bok_herrera_frida",
+      "title": "Frida: A Biography of Frida Kahlo (Harper & Row, 1983)",
+      "author": "Hayden Herrera",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "purdue_earhart",
+      "title": "Note from Amelia Earhart to George Palmer Putnam, ca. 1937",
+      "publisher": "Purdue University Libraries, George Palmer Putnam Collection of Amelia Earhart Papers",
+      "url": "https://digital.library.in.gov/Record/PU_earhart-266",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "loc_earhart",
+      "title": "The Sky's the Limit: Amelia Earhart and the National Woman's Party",
+      "publisher": "Library of Congress (blogg)",
+      "url": "https://blogs.loc.gov/bibliomania/2024/03/06/the-skys-the-limit-amelia-earhart-and-the-national-womans-party/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "nobel_suukyi",
+      "title": "Aung San Suu Kyi – Facts",
+      "publisher": "Nobelprize.org",
+      "url": "https://www.nobelprize.org/prizes/peace/1991/kyi/facts/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "csm_suukyi_1991",
+      "title": "Burmese Champion of Freedom (12. juli 1991)",
+      "publisher": "The Christian Science Monitor",
+      "url": "https://www.csmonitor.com/1991/0712/12181.html",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "npr_obama_2016",
+      "title": "Transcript: Michelle Obama's Speech At The Democratic National Convention",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2016/07/25/487426056/transcript-michelle-obamas-speech-at-the-democratic-national-convention",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "brit_michelle_obama",
+      "title": "Michelle Obama",
+      "publisher": "Encyclopædia Britannica",
+      "url": "https://www.britannica.com/biography/Michelle-Obama",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "qi_well_behaved",
+      "title": "Quote Origin: Well-Behaved Women Seldom Make History",
+      "publisher": "Quote Investigator",
+      "url": "https://quoteinvestigator.com/2012/11/03/well-behaved-women/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snopes_well_behaved",
+      "title": "Did Marilyn Monroe Say, 'Well-Behaved Women Seldom Make History'?",
+      "publisher": "Snopes",
+      "url": "https://www.snopes.com/fact-check/marilyn-monroe-well-behaved-women/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "qi_anyway",
+      "title": "Quote Origin: Do Good Anyway. The Paradoxical Commandments",
+      "publisher": "Quote Investigator",
+      "url": "https://quoteinvestigator.com/2012/05/18/do-good-anyway/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "keith_teresa",
+      "title": "The Mother Teresa Connection",
+      "publisher": "Kent M. Keith (paradoxicalcommandments.com)",
+      "url": "https://www.paradoxicalcommandments.com/motherteresaconnection",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "qi_breaths",
+      "title": "Quote Origin: Life Is Not Measured By the Number of Breaths We Take, But By the Moments That Take Our Breath Away",
+      "publisher": "Quote Investigator",
+      "url": "https://quoteinvestigator.com/2013/12/17/breaths/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "brit_angelou",
+      "title": "Maya Angelou",
+      "publisher": "Encyclopædia Britannica",
+      "url": "https://www.britannica.com/biography/Maya-Angelou",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "malala_un_speech",
+      "title": "Malala Yousafzai's speech at the Youth Takeover of the United Nations",
+      "publisher": "Malala Fund",
+      "url": "https://malala.org/newsroom/malala-un-speech",
+      "accessed": "2026-11-27"
+    }
+  ],
+  "extra_people": [
+    {
+      "name": "Hildegard av Bingen",
+      "lang": "la",
+      "year": 1150,
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "name": "Christine de Pizan",
+      "lang": "fr",
+      "year": 1405,
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "name": "Murasaki Shikibu",
+      "lang": "ja",
+      "year": 1008,
+      "regions": [
+        "asia"
+      ]
+    },
+    {
+      "name": "Katarina den store",
+      "lang": "ru",
+      "year": 1770,
+      "regions": [
+        "europa",
+        "asia"
+      ]
+    },
+    {
+      "name": "Fredrika Bremer",
+      "lang": "sv",
+      "year": 1856,
+      "regions": [
+        "skandinavia"
+      ]
+    },
+    {
+      "name": "Camilla Collett",
+      "lang": "nb",
+      "year": 1855,
+      "regions": [
+        "skandinavia"
+      ]
+    },
+    {
+      "name": "Harriet Beecher Stowe",
+      "lang": "en",
+      "year": 1852,
+      "regions": [
+        "amerika"
+      ]
+    },
+    {
+      "name": "Dronning Victoria",
+      "lang": "en",
+      "year": 1880,
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "name": "Indira Gandhi",
+      "lang": "hi",
+      "year": 1975,
+      "regions": [
+        "asia"
+      ]
+    },
+    {
+      "name": "Golda Meir",
+      "lang": "he",
+      "year": 1970,
+      "regions": [
+        "midtosten"
+      ]
+    },
+    {
+      "name": "Marie Curie",
+      "lang": "fr",
+      "year": 1911,
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "name": "Gabriela Mistral",
+      "lang": "es",
+      "year": 1945,
+      "regions": [
+        "amerika"
+      ]
+    },
+    {
+      "name": "Anna Akhmatova",
+      "lang": "ru",
+      "year": 1940,
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "name": "Toni Morrison",
+      "lang": "en",
+      "year": 1993,
+      "regions": [
+        "amerika"
+      ]
+    },
+    {
+      "name": "Ellen Johnson Sirleaf",
+      "lang": "en",
+      "year": 2006,
+      "regions": [
+        "afrika"
+      ]
+    },
+    {
+      "name": "Benazir Bhutto",
+      "lang": "en",
+      "year": 1988,
+      "regions": [
+        "asia"
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "id": "sit_k_sapfo_elsker",
+      "kind": "ekte",
+      "person": "Sapfo",
+      "person_info": {
+        "nb": "gresk lyriker fra Lesbos",
+        "sv": "grekisk lyriker från Lesbos",
+        "da": "græsk lyriker fra Lesbos",
+        "en": "Greek lyric poet from Lesbos"
+      },
+      "year": -600,
+      "year_approx": true,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "grc",
+        "text": "ἐγὼ δὲ κῆν’ ὄττω τις ἔραται"
+      },
+      "translation": {
+        "nb": "men jeg sier: det er det man elsker",
+        "sv": "men jag säger: det är det man älskar",
+        "da": "men jeg siger: det er det, man elsker",
+        "en": "but I say it is whatever one loves"
+      },
+      "context": {
+        "nb": "Sapfo levde på øya Lesbos rundt 600 f.Kr. og er en av de første kvinnelige diktere vi kjenner. I fragment 16 sier hun at noen mener en hær av ryttere, fotsoldater eller skip er det vakreste på jorden. Selv mener hun det er det man elsker. Diktet er bevart på en papyrus fra Oxyrhynchus i Egypt.",
+        "sv": "Sapfo levde på ön Lesbos omkring 600 f.Kr. och är en av de första kvinnliga diktare vi känner till. I fragment 16 säger hon att vissa anser att en här av ryttare, fotsoldater eller skepp är det vackraste på jorden. Själv anser hon att det är det man älskar. Dikten är bevarad på en papyrus från Oxyrhynchus i Egypten.",
+        "da": "Sapfo levede på øen Lesbos omkring 600 f.Kr. og er en af de første kvindelige digtere, vi kender. I fragment 16 siger hun, at nogle mener, at en hær af ryttere, fodfolk eller skibe er det smukkeste på jorden. Selv mener hun, det er det, man elsker. Digtet er bevaret på en papyrus fra Oxyrhynchos i Egypten.",
+        "en": "Sappho lived on the island of Lesbos around 600 BC and is one of the earliest women poets we know. In fragment 16 she says some think an army of horsemen, foot soldiers or ships is the most beautiful thing on earth, but she says it is whatever one loves. The poem survives on a papyrus from Oxyrhynchus in Egypt."
+      },
+      "sources": [
+        "snl_sapfo",
+        "sa_sapfo_16"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_k_sei_shonagon_varen",
+      "kind": "ekte",
+      "person": "Sei Shōnagon",
+      "person_info": {
+        "nb": "japansk hoffdame og forfatter",
+        "sv": "japansk hovdam och författare",
+        "da": "japansk hofdame og forfatter",
+        "en": "Japanese court lady and writer"
+      },
+      "year": 1000,
+      "year_approx": true,
+      "regions": [
+        "asia"
+      ],
+      "original": {
+        "lang": "ja",
+        "text": "春はあけぼの。"
+      },
+      "translation": {
+        "nb": "Om våren: daggryet.",
+        "sv": "På våren: gryningen.",
+        "da": "Om foråret: daggryet.",
+        "en": "In spring, the dawn."
+      },
+      "context": {
+        "nb": "Sei Shōnagon var hoffdame hos keiserinne Teishi i Heian-tidens Japan. Rundt år 1000 skrev hun «Puteboken» (Makura no sōshi), med lister, inntrykk og små fortellinger fra hoffet. Boken åpner med denne linjen, der hun forteller hvilken tid på døgnet som er vakrest i hver årstid.",
+        "sv": "Sei Shōnagon var hovdam hos kejsarinnan Teishi i Heiantidens Japan. Omkring år 1000 skrev hon ”Kuddboken” (Makura no sōshi), med listor, intryck och små berättelser från hovet. Boken inleds med denna rad, där hon berättar vilken tid på dygnet som är vackrast under varje årstid.",
+        "da": "Sei Shōnagon var hofdame hos kejserinde Teishi i Heian-tidens Japan. Omkring år 1000 skrev hun »Hovedpudebogen« (Makura no sōshi) med lister, indtryk og små fortællinger fra hoffet. Bogen åbner med denne linje, hvor hun fortæller, hvilken tid på døgnet der er smukkest i hver årstid.",
+        "en": "Sei Shōnagon was a lady-in-waiting to Empress Teishi in Heian-period Japan. Around the year 1000 she wrote \"The Pillow Book\" (Makura no sōshi), full of lists, impressions and stories from court. It opens with this line, naming the most beautiful time of day in each season."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "For over tusen år siden skrev en japansk hoffdame en bok om ting hun likte. Den starter med at det fineste om våren er når solen står opp.",
+        "sv": "För över tusen år sedan skrev en japansk hovdam en bok om saker hon tyckte om. Den börjar med att det finaste på våren är när solen går upp.",
+        "da": "For over tusind år siden skrev en japansk hofdame en bog om ting, hun kunne lide. Den starter med, at det fineste om foråret er, når solen står op.",
+        "en": "Over a thousand years ago a Japanese court lady wrote a book about things she liked. It begins by saying the best part of spring is the sunrise."
+      },
+      "sources": [
+        "brit_pillow_book",
+        "whe_pillow_book"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_k_jeanne_darc_naade",
+      "kind": "ekte",
+      "person": "Jeanne d'Arc",
+      "person_info": {
+        "nb": "fransk bondepike og hærfører",
+        "sv": "fransk bondflicka och härförare",
+        "da": "fransk bondepige og hærfører",
+        "en": "French peasant girl and military leader"
+      },
+      "year": 1431,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "fr",
+        "text": "Si je n'y suis, Dieu m'y mette ; si j'y suis, Dieu m'y tienne !"
+      },
+      "translation": {
+        "nb": "Er jeg ikke der, må Gud sette meg der; er jeg der, må Gud holde meg der!",
+        "sv": "Är jag inte där, må Gud sätta mig där; är jag där, må Gud hålla mig kvar!",
+        "da": "Er jeg der ikke, må Gud sætte mig der; er jeg der, må Gud holde mig der!",
+        "en": "If I am not, may God put me there; if I am, may God keep me there!"
+      },
+      "context": {
+        "nb": "Jeanne d'Arc ble tatt til fange og stilt for en kirkelig domstol i Rouen i 1431. Dommeren Jean Beaupère spurte om hun visste at hun var i Guds nåde. Et ja ville vært hovmod, et nei en tilståelse. Svaret hennes står i rettsprotokollen (her i modernisert form). Hun ble brent på bålet 30. mai 1431.",
+        "sv": "Jeanne d'Arc tillfångatogs och ställdes inför en kyrklig domstol i Rouen år 1431. Domaren Jean Beaupère frågade om hon visste att hon var i Guds nåd. Ett ja hade varit högmod, ett nej en bekännelse. Hennes svar står i rättegångsprotokollet (här i moderniserad form). Hon brändes på bål den 30 maj 1431.",
+        "da": "Jeanne d'Arc blev taget til fange og stillet for en kirkelig domstol i Rouen i 1431. Dommeren Jean Beaupère spurgte, om hun vidste, at hun var i Guds nåde. Et ja ville være hovmod, et nej en tilståelse. Hendes svar står i retsprotokollen (her i moderniseret form). Hun blev brændt på bålet 30. maj 1431.",
+        "en": "Joan of Arc was captured and tried by a church court in Rouen in 1431. Judge Jean Beaupère asked whether she knew she was in God's grace. Yes would have been pride, no a confession. Her answer is in the trial record (here in modernised form). She was burned at the stake on 30 May 1431."
+      },
+      "gap": {
+        "word": "tienne",
+        "wrong": [
+          "garde",
+          "laisse"
+        ]
+      },
+      "sources": [
+        "herodote_jeanne",
+        "brit_jeanne_rettssak"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Ordlyden er modernisert fransk; protokollen har en eldre form («Dieu m'y veuille mettre …»).",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_k_abigail_adams_ladies",
+      "kind": "ekte",
+      "person": "Abigail Adams",
+      "person_info": {
+        "nb": "amerikansk brevskriver, gift med John Adams",
+        "sv": "amerikansk brevskrivare, gift med John Adams",
+        "da": "amerikansk brevskriver, gift med John Adams",
+        "en": "American letter writer, wife of John Adams"
+      },
+      "year": 1776,
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "I desire you would Remember the Ladies, and be more generous and favourable to them than your ancestors."
+      },
+      "translation": {
+        "nb": "Jeg ønsker at dere vil huske på damene og være mer rause og velvillige mot dem enn deres forfedre.",
+        "sv": "Jag önskar att ni ska komma ihåg damerna och vara mer generösa och välvilliga mot dem än era förfäder.",
+        "da": "Jeg ønsker, at I vil huske damerne og være mere gavmilde og velvillige over for dem end jeres forfædre."
+      },
+      "context": {
+        "nb": "I mars 1776 satt John Adams i kontinentalkongressen, som snart skulle erklære de amerikanske koloniene uavhengige. Hans kone Abigail skrev til ham at de nye lovene måtte ta hensyn til kvinner. Brevet er bevart i Adams-familiens papirer.",
+        "sv": "I mars 1776 satt John Adams i kontinentalkongressen, som snart skulle förklara de amerikanska kolonierna självständiga. Hans hustru Abigail skrev till honom att de nya lagarna måste ta hänsyn till kvinnor. Brevet finns bevarat i familjen Adams papper.",
+        "da": "I marts 1776 sad John Adams i kontinentalkongressen, som snart skulle erklære de amerikanske kolonier uafhængige. Hans kone Abigail skrev til ham, at de nye love måtte tage hensyn til kvinder. Brevet er bevaret i familien Adams' papirer.",
+        "en": "In March 1776 John Adams sat in the Continental Congress, which would soon declare the American colonies independent. His wife Abigail wrote to him that the new laws should take women into account. The letter survives in the Adams Family Papers."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Da USA ble grunnlagt, skrev Abigail Adams til mannen sin at han ikke måtte glemme kvinnene når de nye lovene ble laget.",
+        "sv": "När USA grundades skrev Abigail Adams till sin man att han inte fick glömma kvinnorna när de nya lagarna skrevs.",
+        "da": "Da USA blev grundlagt, skrev Abigail Adams til sin mand, at han ikke måtte glemme kvinderne, når de nye love blev lavet.",
+        "en": "When the USA was being founded, Abigail Adams wrote to her husband not to forget women when making the new laws."
+      },
+      "gap": {
+        "word": "Ladies",
+        "wrong": [
+          "Children",
+          "Farmers"
+        ]
+      },
+      "sources": [
+        "mhs_adams_1776"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_k_wollstonecraft_makt",
+      "kind": "ekte",
+      "person": "Mary Wollstonecraft",
+      "person_info": {
+        "nb": "britisk forfatter og filosof",
+        "sv": "brittisk författare och filosof",
+        "da": "britisk forfatter og filosof",
+        "en": "British writer and philosopher"
+      },
+      "year": 1792,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "I do not wish them to have power over men; but over themselves."
+      },
+      "translation": {
+        "nb": "Jeg ønsker ikke at de skal ha makt over menn, men over seg selv.",
+        "sv": "Jag önskar inte att de ska ha makt över män, utan över sig själva.",
+        "da": "Jeg ønsker ikke, at de skal have magt over mænd, men over sig selv."
+      },
+      "context": {
+        "nb": "I «Et forsvar for kvinnens rettigheter» (1792) krevde Mary Wollstonecraft at jenter skulle få samme utdanning som gutter. Rousseau hadde skrevet at jo mer kvinner lignet menn, desto mindre makt fikk de over dem. Wollstonecraft svarte med denne setningen i kapittel 4.",
+        "sv": "I ”Till försvar för kvinnans rättigheter” (1792) krävde Mary Wollstonecraft att flickor skulle få samma utbildning som pojkar. Rousseau hade skrivit att ju mer kvinnor liknade män, desto mindre makt fick de över dem. Wollstonecraft svarade med denna mening i kapitel 4.",
+        "da": "I »Et forsvar for kvindens rettigheder« (1792) krævede Mary Wollstonecraft, at piger skulle have samme uddannelse som drenge. Rousseau havde skrevet, at jo mere kvinder lignede mænd, desto mindre magt fik de over dem. Wollstonecraft svarede med denne sætning i kapitel 4.",
+        "en": "In \"A Vindication of the Rights of Woman\" (1792), Mary Wollstonecraft argued that girls should be educated like boys. Rousseau had written that the more women resembled men, the less power they would have over them. Wollstonecraft answered with this sentence in chapter 4."
+      },
+      "gap": {
+        "word": "themselves",
+        "wrong": [
+          "others",
+          "children"
+        ]
+      },
+      "sources": [
+        "se_wollstonecraft_4"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_k_lenngren_ljufva",
+      "kind": "ekte",
+      "person": "Anna Maria Lenngren",
+      "person_info": {
+        "nb": "svensk dikter",
+        "sv": "svensk skald",
+        "da": "svensk digter",
+        "en": "Swedish poet"
+      },
+      "year": 1797,
+      "regions": [
+        "skandinavia"
+      ],
+      "original": {
+        "lang": "sv",
+        "text": "Jag mins den ljufva tiden, Jag mins den som i går"
+      },
+      "translation": {
+        "nb": "Jeg minnes den søte tiden, jeg minnes den som i går",
+        "da": "Jeg mindes den søde tid, jeg mindes den som i går",
+        "en": "I remember the sweet time, I remember it like yesterday"
+      },
+      "context": {
+        "nb": "Anna Maria Lenngren var en av Sveriges mest leste diktere rundt 1800. Diktet «Pojkarne» fra 1797 åpner med disse linjene, der hun minnes barndommen da hun lekte med guttene. Diktene hennes kom ofte først anonymt i avisen Stockholms-Posten.",
+        "sv": "Anna Maria Lenngren var en av Sveriges mest lästa skalder omkring 1800. Dikten ”Pojkarne” från 1797 inleds med dessa rader, där hon minns barndomen då hon lekte med pojkarna. Hennes dikter trycktes ofta först anonymt i Stockholms-Posten.",
+        "da": "Anna Maria Lenngren var en af Sveriges mest læste digtere omkring 1800. Digtet »Pojkarne« fra 1797 åbner med disse linjer, hvor hun mindes barndommen, da hun legede med drengene. Hendes digte kom ofte først anonymt i avisen Stockholms-Posten.",
+        "en": "Anna Maria Lenngren was one of Sweden's most widely read poets around 1800. Her poem \"Pojkarne\" (The Boys) from 1797 opens with these lines, recalling her childhood games with the boys. Her poems often first appeared anonymously in the newspaper Stockholms-Posten."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "En svensk dikter skrev for over 200 år siden et dikt om da hun var liten og lekte med guttene. Hun husket det som om det var i går.",
+        "sv": "En svensk skald skrev för över 200 år sedan en dikt om när hon var liten och lekte med pojkarna. Hon mindes det som om det var i går.",
+        "da": "En svensk digter skrev for over 200 år siden et digt om, da hun var lille og legede med drengene. Hun huskede det, som om det var i går.",
+        "en": "Over 200 years ago a Swedish poet wrote about playing with the boys when she was little. She remembered it as if it were yesterday."
+      },
+      "gap": {
+        "word": "ljufva",
+        "wrong": [
+          "glada",
+          "gyllne"
+        ]
+      },
+      "sources": [
+        "skbl_lenngren",
+        "runeberg_lenngren_pojkarne"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_k_austen_sannhet",
+      "kind": "ekte",
+      "person": "Jane Austen",
+      "person_info": {
+        "nb": "engelsk romanforfatter",
+        "sv": "engelsk romanförfattare",
+        "da": "engelsk romanforfatter",
+        "en": "English novelist"
+      },
+      "year": 1813,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife."
+      },
+      "translation": {
+        "nb": "Det er en allment anerkjent sannhet at en ugift mann med en god formue må trenge en kone.",
+        "sv": "Det är en allmänt erkänd sanning att en ogift man med en god förmögenhet måste vara i behov av en hustru.",
+        "da": "Det er en almindeligt anerkendt sandhed, at en ugift mand med en god formue må mangle en hustru."
+      },
+      "context": {
+        "nb": "Slik begynner romanen «Stolthet og fordom», som kom anonymt i tre bind i 1813. Den ironiske åpningslinjen viser hvordan ekteskap og penger styrte livet til kvinner i den engelske middelklassen, og den regnes som en av de mest kjente førstesetningene i litteraturen.",
+        "sv": "Så börjar romanen ”Stolthet och fördom”, som kom ut anonymt i tre band 1813. Den ironiska inledningsraden visar hur äktenskap och pengar styrde kvinnors liv i den engelska medelklassen, och den räknas som en av litteraturens mest kända första meningar.",
+        "da": "Sådan begynder romanen »Stolthed og fordom«, som udkom anonymt i tre bind i 1813. Den ironiske åbningslinje viser, hvordan ægteskab og penge styrede kvinders liv i den engelske middelklasse, og den regnes for en af litteraturens mest kendte første sætninger.",
+        "en": "This is how \"Pride and Prejudice\" begins, published anonymously in three volumes in 1813. The ironic opening shows how marriage and money governed the lives of women in the English middle class, and it is one of the most famous first sentences in literature."
+      },
+      "gap": {
+        "word": "wife",
+        "wrong": [
+          "house",
+          "horse"
+        ]
+      },
+      "sources": [
+        "brit_pride_prejudice"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_k_lovelace_vever",
+      "kind": "ekte",
+      "person": "Ada Lovelace",
+      "person_info": {
+        "nb": "britisk matematiker",
+        "sv": "brittisk matematiker",
+        "da": "britisk matematiker",
+        "en": "British mathematician"
+      },
+      "year": 1843,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "We may say most aptly, that the Analytical Engine weaves algebraical patterns just as the Jacquard-loom weaves flowers and leaves."
+      },
+      "translation": {
+        "nb": "Vi kan si svært treffende at den analytiske maskinen vever algebraiske mønstre, akkurat som Jacquard-vevstolen vever blomster og blader.",
+        "sv": "Vi kan säga mycket träffande att den analytiska maskinen väver algebraiska mönster, precis som Jacquardvävstolen väver blommor och blad.",
+        "da": "Vi kan meget rammende sige, at den analytiske maskine væver algebraiske mønstre, ligesom Jacquard-væven væver blomster og blade."
+      },
+      "context": {
+        "nb": "Charles Babbage planla en regnemaskin, den analytiske maskinen. I 1843 oversatte Ada Lovelace en artikkel om den og la til egne noter, som var lengre enn selve artikkelen. I note A sammenlignet hun maskinen med vevstolen som styres av hullkort. Notene regnes som en tidlig beskrivelse av programmering.",
+        "sv": "Charles Babbage planerade en räknemaskin, den analytiska maskinen. År 1843 översatte Ada Lovelace en artikel om den och lade till egna noter, som var längre än själva artikeln. I not A jämförde hon maskinen med vävstolen som styrs av hålkort. Noterna räknas som en tidig beskrivning av programmering.",
+        "da": "Charles Babbage planlagde en regnemaskine, den analytiske maskine. I 1843 oversatte Ada Lovelace en artikel om den og tilføjede egne noter, som var længere end selve artiklen. I note A sammenlignede hun maskinen med væven, der styres af hulkort. Noterne regnes som en tidlig beskrivelse af programmering.",
+        "en": "Charles Babbage designed a calculating machine, the Analytical Engine. In 1843 Ada Lovelace translated an article about it and added her own notes, longer than the article itself. In Note A she compared the machine to the loom controlled by punched cards. The notes are seen as an early description of programming."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Ada Lovelace skrev om en tenkt regnemaskin for snart 200 år siden. Hun sa at den laget mønstre av tall, slik en vevstol lager mønstre i stoff.",
+        "sv": "Ada Lovelace skrev om en tänkt räknemaskin för snart 200 år sedan. Hon sa att den gjorde mönster av tal, som en vävstol gör mönster i tyg.",
+        "da": "Ada Lovelace skrev om en tænkt regnemaskine for snart 200 år siden. Hun sagde, at den lavede mønstre af tal, ligesom en væv laver mønstre i stof.",
+        "en": "Almost 200 years ago Ada Lovelace wrote about a planned calculating machine. She said it made patterns of numbers, like a loom makes patterns in cloth."
+      },
+      "gap": {
+        "word": "flowers",
+        "wrong": [
+          "ribbons",
+          "carpets"
+        ]
+      },
+      "sources": [
+        "fourmilab_lovelace_notes"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_k_stanton_like",
+      "kind": "ekte",
+      "person": "Elizabeth Cady Stanton",
+      "person_info": {
+        "nb": "amerikansk kvinnesakskvinne",
+        "sv": "amerikansk kvinnorättskämpe",
+        "da": "amerikansk kvindesagsforkæmper",
+        "en": "American women's rights leader"
+      },
+      "year": 1848,
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "We hold these truths to be self-evident; that all men and women are created equal"
+      },
+      "translation": {
+        "nb": "Vi holder disse sannhetene for selvinnlysende: at alle menn og kvinner er skapt like",
+        "sv": "Vi håller dessa sanningar för självklara: att alla män och kvinnor är skapade jämlika",
+        "da": "Vi anser disse sandheder for selvindlysende: at alle mænd og kvinder er skabt lige"
+      },
+      "context": {
+        "nb": "På det første kvinnesaksmøtet i USA, i Seneca Falls i juli 1848, la Elizabeth Cady Stanton fram «Declaration of Sentiments». Hun bygde den bevisst på uavhengighetserklæringen fra 1776, men la til ordet «kvinner». Erklæringen krevde blant annet stemmerett for kvinner.",
+        "sv": "På det första kvinnorättsmötet i USA, i Seneca Falls i juli 1848, lade Elizabeth Cady Stanton fram ”Declaration of Sentiments”. Hon byggde den medvetet på självständighetsförklaringen från 1776 men lade till ordet ”kvinnor”. Förklaringen krävde bland annat rösträtt för kvinnor.",
+        "da": "Ved det første kvindesagsmøde i USA, i Seneca Falls i juli 1848, fremlagde Elizabeth Cady Stanton »Declaration of Sentiments«. Hun byggede den bevidst på uafhængighedserklæringen fra 1776, men tilføjede ordet »kvinder«. Erklæringen krævede blandt andet valgret for kvinder.",
+        "en": "At the first women's rights convention in the United States, in Seneca Falls in July 1848, Elizabeth Cady Stanton presented the \"Declaration of Sentiments\". She deliberately modelled it on the 1776 Declaration of Independence but added the word \"women\". It demanded, among other things, votes for women."
+      },
+      "gap": {
+        "word": "women",
+        "wrong": [
+          "children",
+          "nations"
+        ]
+      },
+      "sources": [
+        "nps_sentiments",
+        "brit_stanton"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_k_nightingale_skade",
+      "kind": "ekte",
+      "person": "Florence Nightingale",
+      "person_info": {
+        "nb": "britisk sykepleier og statistiker",
+        "sv": "brittisk sjuksköterska och statistiker",
+        "da": "britisk sygeplejerske og statistiker",
+        "en": "British nurse and statistician"
+      },
+      "year": 1863,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "It may seem a strange principle to enunciate as the very first requirement in a Hospital that it should do the sick no harm."
+      },
+      "translation": {
+        "nb": "Det kan virke som et merkelig prinsipp å slå fast som det aller første kravet til et sykehus, at det ikke skal skade de syke.",
+        "sv": "Det kan verka som en märklig princip att slå fast som det allra första kravet på ett sjukhus, att det inte ska skada de sjuka.",
+        "da": "Det kan virke som et mærkeligt princip at fastslå som det allerførste krav til et hospital, at det ikke skal skade de syge."
+      },
+      "context": {
+        "nb": "Under Krimkrigen så Florence Nightingale at flere soldater døde av smitte og skitt på sykehuset enn av sårene. Hun brukte statistikk for å vise det. Setningen står i forordet til tredje utgave av «Notes on Hospitals» (1863), der hun krever at sykehus først og fremst ikke må gjøre pasientene sykere.",
+        "sv": "Under Krimkriget såg Florence Nightingale att fler soldater dog av smitta och smuts på sjukhuset än av sina sår. Hon använde statistik för att visa det. Meningen står i förordet till tredje upplagan av ”Notes on Hospitals” (1863), där hon kräver att sjukhus framför allt inte får göra patienterna sjukare.",
+        "da": "Under Krimkrigen så Florence Nightingale, at flere soldater døde af smitte og snavs på hospitalet end af deres sår. Hun brugte statistik til at vise det. Sætningen står i forordet til tredje udgave af »Notes on Hospitals« (1863), hvor hun kræver, at hospitaler først og fremmest ikke må gøre patienterne sygere.",
+        "en": "During the Crimean War, Florence Nightingale saw more soldiers die from infection and filth in hospital than from their wounds, and used statistics to prove it. The sentence is from the preface to the third edition of \"Notes on Hospitals\" (1863), where she insists hospitals must above all not make patients worse."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Florence Nightingale var sykepleier. Hun så at skitne sykehus gjorde folk sykere, og sa at det viktigste er at sykehuset ikke skader de syke.",
+        "sv": "Florence Nightingale var sjuksköterska. Hon såg att smutsiga sjukhus gjorde folk sjukare och sa att det viktigaste är att sjukhuset inte skadar de sjuka.",
+        "da": "Florence Nightingale var sygeplejerske. Hun så, at beskidte hospitaler gjorde folk sygere, og sagde, at det vigtigste er, at hospitalet ikke skader de syge.",
+        "en": "Florence Nightingale was a nurse. She saw that dirty hospitals made people sicker, and said the most important thing is that a hospital does the sick no harm."
+      },
+      "gap": {
+        "word": "harm",
+        "wrong": [
+          "wrong",
+          "damage"
+        ]
+      },
+      "sources": [
+        "guelph_nightingale",
+        "brit_nightingale"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_k_dickinson_haap",
+      "kind": "ekte",
+      "person": "Emily Dickinson",
+      "person_info": {
+        "nb": "amerikansk lyriker",
+        "sv": "amerikansk poet",
+        "da": "amerikansk lyriker",
+        "en": "American poet"
+      },
+      "year": 1861,
+      "year_approx": true,
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "“Hope” is the thing with feathers – That perches in the soul –"
+      },
+      "translation": {
+        "nb": "«Håp» er den tingen med fjær – som setter seg i sjelen –",
+        "sv": "”Hopp” är det där med fjädrar – som slår sig ner i själen –",
+        "da": "»Håb« er den ting med fjer – der sætter sig i sjælen –"
+      },
+      "context": {
+        "nb": "Emily Dickinson skrev nesten 1800 dikt i Amherst i Massachusetts, men bare noen få ble trykt mens hun levde. Dette diktet, der håpet er en fugl som synger i sjelen, finnes i hennes egen håndskrift fra rundt 1861. Det ble først trykt i 1891, fem år etter hennes død.",
+        "sv": "Emily Dickinson skrev nästan 1 800 dikter i Amherst i Massachusetts, men bara ett fåtal trycktes medan hon levde. Den här dikten, där hoppet är en fågel som sjunger i själen, finns i hennes egen handskrift från omkring 1861. Den trycktes först 1891, fem år efter hennes död.",
+        "da": "Emily Dickinson skrev næsten 1.800 digte i Amherst i Massachusetts, men kun få blev trykt, mens hun levede. Dette digt, hvor håbet er en fugl, der synger i sjælen, findes i hendes egen håndskrift fra omkring 1861. Det blev først trykt i 1891, fem år efter hendes død.",
+        "en": "Emily Dickinson wrote nearly 1,800 poems in Amherst, Massachusetts, but only a few were printed in her lifetime. This poem, in which hope is a bird singing in the soul, survives in her own handwriting from around 1861. It was first printed in 1891, five years after her death."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "I dette diktet er håpet som en liten fugl som bor inni oss og synger, selv når det stormer.",
+        "sv": "I den här dikten är hoppet som en liten fågel som bor inuti oss och sjunger, även när det stormar.",
+        "da": "I dette digt er håbet som en lille fugl, der bor inden i os og synger, selv når det stormer.",
+        "en": "In this poem, hope is like a little bird that lives inside us and keeps singing, even in a storm."
+      },
+      "gap": {
+        "word": "feathers",
+        "wrong": [
+          "wings",
+          "flowers"
+        ]
+      },
+      "sources": [
+        "rpo_dickinson_hope",
+        "dpla_dickinson_hope"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_k_anthony_folket",
+      "kind": "ekte",
+      "person": "Susan B. Anthony",
+      "person_info": {
+        "nb": "amerikansk stemmerettsforkjemper",
+        "sv": "amerikansk rösträttskämpe",
+        "da": "amerikansk valgretsforkæmper",
+        "en": "American suffragist"
+      },
+      "year": 1873,
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "It was we, the people; not we, the white male citizens; nor yet we, the male citizens; but we, the whole people, who formed the Union."
+      },
+      "translation": {
+        "nb": "Det var vi, folket – ikke vi, de hvite mannlige borgerne, heller ikke vi, de mannlige borgerne, men vi, hele folket – som dannet unionen.",
+        "sv": "Det var vi, folket – inte vi, de vita manliga medborgarna, inte heller vi, de manliga medborgarna, utan vi, hela folket – som bildade unionen.",
+        "da": "Det var vi, folket – ikke vi, de hvide mandlige borgere, heller ikke vi, de mandlige borgere, men vi, hele folket – der dannede unionen."
+      },
+      "context": {
+        "nb": "Susan B. Anthony stemte ved presidentvalget i 1872 og ble arrestert, fordi kvinner ikke hadde stemmerett. Før rettssaken i 1873 holdt hun talen «Is It a Crime for a U.S. Citizen to Vote?» mange steder. Hun viste til de første ordene i grunnloven, «We the People». Hun ble dømt til en bot hun aldri betalte.",
+        "sv": "Susan B. Anthony röstade i presidentvalet 1872 och greps, eftersom kvinnor inte hade rösträtt. Före rättegången 1873 höll hon talet ”Is It a Crime for a U.S. Citizen to Vote?” på många platser. Hon hänvisade till konstitutionens första ord, ”We the People”. Hon dömdes till böter som hon aldrig betalade.",
+        "da": "Susan B. Anthony stemte ved præsidentvalget i 1872 og blev anholdt, fordi kvinder ikke havde valgret. Før retssagen i 1873 holdt hun talen »Is It a Crime for a U.S. Citizen to Vote?« mange steder. Hun henviste til forfatningens første ord, »We the People«. Hun blev idømt en bøde, som hun aldrig betalte.",
+        "en": "Susan B. Anthony voted in the 1872 presidential election and was arrested, because women could not vote. Before her trial in 1873 she gave the speech \"Is It a Crime for a U.S. Citizen to Vote?\" in many places, citing the Constitution's opening words, \"We the People\". She was fined, and never paid."
+      },
+      "gap": {
+        "word": "Union",
+        "wrong": [
+          "nation",
+          "Congress"
+        ]
+      },
+      "sources": [
+        "fordham_anthony_1873",
+        "umd_anthony_1873"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_k_truth_woman",
+      "kind": "feiltilskrevet",
+      "person": "Sojourner Truth",
+      "person_info": {
+        "nb": "amerikansk slaverimotstander, født slave",
+        "sv": "amerikansk slaverimotståndare, född slav",
+        "da": "amerikansk slaverimodstander, født slave",
+        "en": "American abolitionist, born enslaved"
+      },
+      "year": 1851,
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "Ain't I a woman?"
+      },
+      "translation": {
+        "nb": "Er ikke jeg en kvinne?",
+        "sv": "Är inte jag en kvinna?",
+        "da": "Er jeg ikke en kvinde?"
+      },
+      "context": {
+        "nb": "Sojourner Truth ble født i slaveri i staten New York og flyktet i 1826. I mai 1851 talte hun på et kvinnesaksmøte i Akron i Ohio. Talen er kjent under navnet «Ain't I a Woman?».",
+        "sv": "Sojourner Truth föddes i slaveri i delstaten New York och flydde 1826. I maj 1851 talade hon vid ett kvinnorättsmöte i Akron i Ohio. Talet är känt under namnet ”Ain't I a Woman?”.",
+        "da": "Sojourner Truth blev født i slaveri i staten New York og flygtede i 1826. I maj 1851 talte hun ved et kvindesagsmøde i Akron i Ohio. Talen er kendt under navnet »Ain't I a Woman?«.",
+        "en": "Sojourner Truth was born into slavery in New York State and escaped in 1826. In May 1851 she spoke at a women's rights convention in Akron, Ohio. The speech is known as \"Ain't I a Woman?\"."
+      },
+      "truth": {
+        "nb": "Talen var ekte, men ordene er omstridt. Marius Robinson, som var til stede, trykte talen i juni 1851 uten dette spørsmålet. Det kommer fra Frances Gages versjon fra 1863, tolv år senere, skrevet på sørstatsdialekt som Truth ikke snakket. Hun vokste opp med nederlandsk.",
+        "sv": "Talet var äkta, men orden är omstridda. Marius Robinson, som var där, tryckte talet i juni 1851 utan denna fråga. Den kommer från Frances Gages version från 1863, tolv år senare, skriven på sydstatsdialekt som Truth inte talade. Hon växte upp med nederländska.",
+        "da": "Talen var ægte, men ordene er omstridte. Marius Robinson, der var til stede, trykte talen i juni 1851 uden dette spørgsmål. Det stammer fra Frances Gages version fra 1863, tolv år senere, skrevet på sydstatsdialekt, som Truth ikke talte. Hun voksede op med nederlandsk.",
+        "en": "The speech was real, but the words are disputed. Marius Robinson, who was there, printed the speech in June 1851 without this question. It comes from Frances Gage's version of 1863, twelve years later, written in a Southern dialect Truth did not speak. She grew up speaking Dutch."
+      },
+      "sources": [
+        "loc_truth_tale",
+        "nps_truth"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_k_tubman_tusen",
+      "kind": "feiltilskrevet",
+      "person": "Harriet Tubman",
+      "person_info": {
+        "nb": "amerikansk flukthjelper, født slave",
+        "sv": "amerikansk flykthjälpare, född slav",
+        "da": "amerikansk flugthjælper, født slave",
+        "en": "American freedom guide, born enslaved"
+      },
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "I freed a thousand slaves. I could have freed a thousand more if only they knew they were slaves."
+      },
+      "translation": {
+        "nb": "Jeg befridde tusen slaver. Jeg kunne ha befridd tusen til, hvis de bare hadde visst at de var slaver.",
+        "sv": "Jag befriade tusen slavar. Jag kunde ha befriat tusen till, om de bara hade vetat att de var slavar.",
+        "da": "Jeg befriede tusind slaver. Jeg kunne have befriet tusind til, hvis de bare havde vidst, at de var slaver."
+      },
+      "context": {
+        "nb": "Harriet Tubman flyktet fra slaveriet i Maryland i 1849. Siden dro hun tilbake mange ganger og hjalp slektninger og andre til frihet gjennom «den underjordiske jernbanen».",
+        "sv": "Harriet Tubman flydde från slaveriet i Maryland 1849. Sedan återvände hon många gånger och hjälpte släktingar och andra till frihet via ”den underjordiska järnvägen”.",
+        "da": "Harriet Tubman flygtede fra slaveriet i Maryland i 1849. Siden vendte hun tilbage mange gange og hjalp slægtninge og andre til frihed via »den underjordiske jernbane«.",
+        "en": "Harriet Tubman escaped from slavery in Maryland in 1849. She went back many times, guiding relatives and others to freedom on the Underground Railroad."
+      },
+      "truth": {
+        "nb": "Ingen kilde fra Tubmans tid har ordene. Ifølge biografen Kate Clifford Larson spredte sitatet seg først mot slutten av 1990-tallet og tidlig på 2000-tallet. Tubman ledet selv omkring 70–80 mennesker til frihet, ikke tusen.",
+        "sv": "Ingen källa från Tubmans tid har orden. Enligt biografen Kate Clifford Larson spreds citatet först mot slutet av 1990-talet och i början av 2000-talet. Tubman ledde själv omkring 70–80 människor till frihet, inte tusen.",
+        "da": "Ingen kilde fra Tubmans tid har ordene. Ifølge biografen Kate Clifford Larson spredte citatet sig først mod slutningen af 1990'erne og i starten af 2000'erne. Tubman førte selv omkring 70–80 mennesker til frihed, ikke tusind.",
+        "en": "No source from Tubman's time contains the words. According to biographer Kate Clifford Larson, the quote only spread in the late 1990s and early 2000s. Tubman herself guided some 70–80 people to freedom, not a thousand."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Harriet Tubman hjalp slaver å flykte. Men dette sitatet sa hun ikke. Det dukket opp over hundre år senere, og hun reddet rundt 70–80, ikke tusen.",
+        "sv": "Harriet Tubman hjälpte slavar att fly. Men det här citatet sa hon inte. Det dök upp över hundra år senare, och hon räddade runt 70–80, inte tusen.",
+        "da": "Harriet Tubman hjalp slaver med at flygte. Men dette citat sagde hun ikke. Det dukkede op over hundrede år senere, og hun reddede omkring 70–80, ikke tusind.",
+        "en": "Harriet Tubman helped enslaved people escape. But she never said this. It appeared over a hundred years later, and she rescued about 70–80, not a thousand."
+      },
+      "sources": [
+        "politifact_tubman"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_k_hypatia_tenke",
+      "kind": "feiltilskrevet",
+      "person": "Hypatia",
+      "person_info": {
+        "nb": "gresk matematiker og filosof i Alexandria",
+        "sv": "grekisk matematiker och filosof i Alexandria",
+        "da": "græsk matematiker og filosof i Alexandria",
+        "en": "Greek mathematician and philosopher, Alexandria"
+      },
+      "regions": [
+        "afrika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "Reserve your right to think, for even to think wrongly is better than not to think at all."
+      },
+      "translation": {
+        "nb": "Hold fast på retten din til å tenke, for selv å tenke feil er bedre enn ikke å tenke i det hele tatt.",
+        "sv": "Håll fast vid din rätt att tänka, för även att tänka fel är bättre än att inte tänka alls.",
+        "da": "Hold fast ved din ret til at tænke, for selv at tænke forkert er bedre end slet ikke at tænke."
+      },
+      "context": {
+        "nb": "Hypatia underviste i matematikk, astronomi og filosofi i Alexandria i Egypt. I 415 ble hun drept av en kristen mobb. Ingen av hennes filosofiske skrifter er bevart.",
+        "sv": "Hypatia undervisade i matematik, astronomi och filosofi i Alexandria i Egypten. År 415 dödades hon av en kristen mobb. Inga av hennes filosofiska skrifter finns bevarade.",
+        "da": "Hypatia underviste i matematik, astronomi og filosofi i Alexandria i Egypten. I 415 blev hun dræbt af en kristen pøbel. Ingen af hendes filosofiske skrifter er bevaret.",
+        "en": "Hypatia taught mathematics, astronomy and philosophy in Alexandria, Egypt. In 415 she was killed by a Christian mob. None of her philosophical writings survive."
+      },
+      "truth": {
+        "nb": "Setningen står i Elbert Hubbards bok «Little Journeys to the Homes of Great Teachers» (1908). Der er det faren Theon som sier den til Hypatia, i en fritt diktet skildring skrevet nesten 1500 år etter hennes død. Ingen eldre kilde har ordene.",
+        "sv": "Meningen finns i Elbert Hubbards bok ”Little Journeys to the Homes of Great Teachers” (1908). Där är det fadern Theon som säger den till Hypatia, i en fritt diktad skildring skriven nästan 1 500 år efter hennes död. Ingen äldre källa har orden.",
+        "da": "Sætningen står i Elbert Hubbards bog »Little Journeys to the Homes of Great Teachers« (1908). Dér er det faderen Theon, der siger den til Hypatia, i en frit digtet skildring skrevet næsten 1.500 år efter hendes død. Ingen ældre kilde har ordene.",
+        "en": "The sentence comes from Elbert Hubbard's book \"Little Journeys to the Homes of Great Teachers\" (1908). There her father Theon says it to Hypatia, in a freely invented sketch written almost 1,500 years after her death. No older source has the words."
+      },
+      "sources": [
+        "wikisource_hubbard_hypatia",
+        "brit_hypatia"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_k_pankhurst_deeds",
+      "kind": "ekte",
+      "person": "Emmeline Pankhurst",
+      "person_info": {
+        "nb": "britisk kvinnesakskvinne",
+        "sv": "brittisk kvinnorättskämpe",
+        "da": "britisk kvindesagsforkæmper",
+        "en": "British suffragette leader"
+      },
+      "year": 1903,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "Deeds, not words."
+      },
+      "translation": {
+        "nb": "Handling, ikke ord.",
+        "sv": "Handling, inte ord.",
+        "da": "Handling, ikke ord."
+      },
+      "context": {
+        "nb": "Emmeline Pankhurst grunnla Women's Social and Political Union (WSPU) i Manchester i 1903 for å kjempe for kvinners stemmerett. Bevegelsen var lei av løfter uten resultater og valgte dette som motto. Britiske kvinner fikk delvis stemmerett i 1918.",
+        "sv": "Emmeline Pankhurst grundade Women's Social and Political Union (WSPU) i Manchester 1903 för att kämpa för kvinnlig rösträtt. Rörelsen var trött på löften utan resultat och valde detta som motto. Brittiska kvinnor fick delvis rösträtt 1918.",
+        "da": "Emmeline Pankhurst grundlagde Women's Social and Political Union (WSPU) i Manchester i 1903 for at kæmpe for kvinders valgret. Bevægelsen var træt af løfter uden resultater og valgte dette som motto. Britiske kvinder fik delvis valgret i 1918.",
+        "en": "Emmeline Pankhurst founded the Women's Social and Political Union (WSPU) in Manchester in 1903 to fight for women's right to vote. Tired of promises without results, the movement chose this as its motto. British women won a partial right to vote in 1918."
+      },
+      "gap": {
+        "word": "Deeds",
+        "wrong": [
+          "Votes",
+          "Laws"
+        ]
+      },
+      "sources": [
+        "parl_wspu",
+        "brit_pankhurst"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_k_parks_tired",
+      "kind": "ekte",
+      "person": "Rosa Parks",
+      "person_info": {
+        "nb": "amerikansk borgerrettsforkjemper",
+        "sv": "amerikansk medborgarrättskämpe",
+        "da": "amerikansk borgerretsforkæmper",
+        "en": "American civil rights activist"
+      },
+      "year": 1992,
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "No, the only tired I was, was tired of giving in."
+      },
+      "translation": {
+        "nb": "Nei, det eneste jeg var lei av, var å gi etter.",
+        "sv": "Nej, det enda jag var trött på var att ge efter.",
+        "da": "Nej, det eneste, jeg var træt af, var at give efter."
+      },
+      "context": {
+        "nb": "1. desember 1955 nektet Rosa Parks å gi fra seg setet sitt til en hvit passasjer på en buss i Montgomery i Alabama, og ble arrestert. Mange trodde hun bare var sliten etter jobben. I selvbiografien «Rosa Parks: My Story» (1992) skriver hun at det ikke stemte.",
+        "sv": "Den 1 december 1955 vägrade Rosa Parks att lämna sin plats till en vit passagerare på en buss i Montgomery i Alabama och greps. Många trodde att hon bara var trött efter jobbet. I självbiografin ”Rosa Parks: My Story” (1992) skriver hon att det inte stämde.",
+        "da": "Den 1. december 1955 nægtede Rosa Parks at give sin plads til en hvid passager i en bus i Montgomery i Alabama og blev anholdt. Mange troede, at hun bare var træt efter arbejdet. I selvbiografien »Rosa Parks: My Story« (1992) skriver hun, at det ikke passede.",
+        "en": "On 1 December 1955 Rosa Parks refused to give up her bus seat to a white passenger in Montgomery, Alabama, and was arrested. Many believed she was simply tired after work. In her autobiography \"Rosa Parks: My Story\" (1992) she writes that this was not true."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Rosa Parks ville ikke reise seg fra bussetet sitt for en hvit mann. Hun var ikke trøtt i beina, hun var lei av urettferdighet.",
+        "sv": "Rosa Parks ville inte resa sig från sin bussplats för en vit man. Hon var inte trött i benen, hon var trött på orättvisor.",
+        "da": "Rosa Parks ville ikke rejse sig fra sit bussæde for en hvid mand. Hun var ikke træt i benene, hun var træt af uretfærdighed.",
+        "en": "Rosa Parks would not give up her bus seat to a white man. Her legs were not tired; she was tired of unfairness."
+      },
+      "gap": {
+        "word": "giving",
+        "wrong": [
+          "fighting",
+          "waiting"
+        ]
+      },
+      "sources": [
+        "brit_parks",
+        "bok_parks_mystory"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_k_beauvoir_femme",
+      "kind": "ekte",
+      "person": "Simone de Beauvoir",
+      "person_info": {
+        "nb": "fransk filosof og forfatter",
+        "sv": "fransk filosof och författare",
+        "da": "fransk filosof og forfatter",
+        "en": "French philosopher and writer"
+      },
+      "year": 1949,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "fr",
+        "text": "On ne naît pas femme : on le devient."
+      },
+      "translation": {
+        "nb": "Man fødes ikke som kvinne, man blir det.",
+        "sv": "Man föds inte till kvinna, man blir det.",
+        "da": "Man fødes ikke som kvinde, man bliver det.",
+        "en": "One is not born a woman: one becomes one."
+      },
+      "context": {
+        "nb": "Setningen åpner andre bind av «Det annet kjønn» (1949). Simone de Beauvoir mente at det samfunnet forventer av kvinner, ikke er medfødt, men lært gjennom oppdragelse og kultur. Boken ble et grunnverk for kvinnebevegelsen etter andre verdenskrig.",
+        "sv": "Meningen inleder andra bandet av ”Det andra könet” (1949). Simone de Beauvoir menade att det samhället väntar sig av kvinnor inte är medfött utan inlärt genom uppfostran och kultur. Boken blev ett grundverk för kvinnorörelsen efter andra världskriget.",
+        "da": "Sætningen indleder andet bind af »Det andet køn« (1949). Simone de Beauvoir mente, at det, samfundet forventer af kvinder, ikke er medfødt, men lært gennem opdragelse og kultur. Bogen blev et grundværk for kvindebevægelsen efter Anden Verdenskrig.",
+        "en": "The sentence opens the second volume of \"The Second Sex\" (1949). Simone de Beauvoir argued that what society expects of women is not innate but learned through upbringing and culture. The book became a founding text of the women's movement after the Second World War."
+      },
+      "gap": {
+        "word": "femme",
+        "wrong": [
+          "libre",
+          "mère"
+        ]
+      },
+      "sources": [
+        "snl_beauvoir",
+        "brit_second_sex"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_k_roosevelt_small",
+      "kind": "ekte",
+      "person": "Eleanor Roosevelt",
+      "person_info": {
+        "nb": "amerikansk diplomat og menneskerettsforkjemper",
+        "sv": "amerikansk diplomat och människorättskämpe",
+        "da": "amerikansk diplomat og menneskeretsforkæmper",
+        "en": "US diplomat and human rights campaigner"
+      },
+      "year": 1958,
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "Where, after all, do universal human rights begin? In small places, close to home."
+      },
+      "translation": {
+        "nb": "Hvor begynner egentlig de universelle menneskerettighetene? På små steder, nær hjemmet.",
+        "sv": "Var börjar egentligen de universella mänskliga rättigheterna? På små platser, nära hemmet.",
+        "da": "Hvor begynder de universelle menneskerettigheder egentlig? På små steder, tæt på hjemmet."
+      },
+      "context": {
+        "nb": "Eleanor Roosevelt ledet FN-kommisjonen som skrev Verdenserklæringen om menneskerettighetene (1948). I en tale i FN 27. mars 1958, før tiårsjubileet, sa hun at rettighetene begynner i nabolaget, på skolen og på arbeidsplassen.",
+        "sv": "Eleanor Roosevelt ledde FN-kommissionen som skrev den allmänna förklaringen om de mänskliga rättigheterna (1948). I ett tal i FN den 27 mars 1958, inför tioårsjubileet, sa hon att rättigheterna börjar i grannskapet, i skolan och på arbetsplatsen.",
+        "da": "Eleanor Roosevelt ledede FN-kommissionen, der skrev Verdenserklæringen om Menneskerettighederne (1948). I en tale i FN den 27. marts 1958, før tiårsjubilæet, sagde hun, at rettighederne begynder i nabolaget, i skolen og på arbejdspladsen.",
+        "en": "Eleanor Roosevelt chaired the UN commission that drafted the Universal Declaration of Human Rights (1948). In a speech at the UN on 27 March 1958, ahead of its tenth anniversary, she said that rights begin in the neighbourhood, at school and at work."
+      },
+      "gap": {
+        "word": "home",
+        "wrong": [
+          "school",
+          "work"
+        ]
+      },
+      "sources": [
+        "carnegie_inyourhands"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_k_thatcher_turning",
+      "kind": "ekte",
+      "person": "Margaret Thatcher",
+      "person_info": {
+        "nb": "britisk statsminister 1979–1990",
+        "sv": "brittisk premiärminister 1979–1990",
+        "da": "britisk premierminister 1979–1990",
+        "en": "British Prime Minister 1979–1990"
+      },
+      "year": 1980,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "You turn if you want to. The lady's not for turning."
+      },
+      "translation": {
+        "nb": "Snu dere, om dere vil. Damen snur ikke.",
+        "sv": "Vänd ni, om ni vill. Damen vänder inte.",
+        "da": "Vend I bare, hvis I vil. Damen vender ikke."
+      },
+      "context": {
+        "nb": "Høsten 1980 var arbeidsledigheten i Storbritannia høy, og mange ba Margaret Thatcher snu i den økonomiske politikken. På partilandsmøtet i Brighton 10. oktober svarte hun med et ordspill på skuespillet «The Lady's Not for Burning». Taleskriveren var Ronald Millar.",
+        "sv": "Hösten 1980 var arbetslösheten i Storbritannien hög, och många bad Margaret Thatcher att lägga om den ekonomiska politiken. På partikongressen i Brighton den 10 oktober svarade hon med en ordlek på pjäsen ”The Lady's Not for Burning”. Talskrivaren var Ronald Millar.",
+        "da": "I efteråret 1980 var arbejdsløsheden i Storbritannien høj, og mange bad Margaret Thatcher om at lægge den økonomiske politik om. På partiets landsmøde i Brighton den 10. oktober svarede hun med et ordspil på skuespillet »The Lady's Not for Burning«. Taleskriveren var Ronald Millar.",
+        "en": "In autumn 1980 unemployment in Britain was high, and many urged Margaret Thatcher to change her economic policy. At the Conservative conference in Brighton on 10 October she replied with a pun on the play \"The Lady's Not for Burning\". Her speechwriter was Ronald Millar."
+      },
+      "gap": {
+        "word": "turning",
+        "wrong": [
+          "leaving",
+          "yielding"
+        ]
+      },
+      "sources": [
+        "mtf_1980",
+        "snl_thatcher"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_k_tereskova_tsjajka",
+      "kind": "ekte",
+      "person": "Valentina Teresjkova",
+      "person_info": {
+        "nb": "sovjetisk kosmonaut",
+        "sv": "sovjetisk kosmonaut",
+        "da": "sovjetisk kosmonaut",
+        "en": "Soviet cosmonaut"
+      },
+      "year": 1963,
+      "regions": [
+        "europa",
+        "asia"
+      ],
+      "original": {
+        "lang": "ru",
+        "text": "Я — Чайка!"
+      },
+      "translation": {
+        "nb": "Jeg er Måke!",
+        "sv": "Jag är Mås!",
+        "da": "Jeg er Måge!",
+        "en": "I am Seagull!"
+      },
+      "context": {
+        "nb": "16. juni 1963 ble Valentina Teresjkova den første kvinnen i verdensrommet, med romfartøyet Vostok 6. Kallesignalet hennes var «Tsjajka» (måke), og slik meldte hun seg over radio. Hun gikk i bane rundt jorden 48 ganger på nesten tre døgn.",
+        "sv": "Den 16 juni 1963 blev Valentina Teresjkova den första kvinnan i rymden, med rymdfarkosten Vostok 6. Hennes anropssignal var ”Tjajka” (mås), och så anmälde hon sig över radion. Hon kretsade runt jorden 48 gånger på nästan tre dygn.",
+        "da": "Den 16. juni 1963 blev Valentina Teresjkova den første kvinde i rummet, med rumfartøjet Vostok 6. Hendes kaldesignal var »Tjajka« (måge), og sådan meldte hun sig over radioen. Hun kredsede om Jorden 48 gange på næsten tre døgn.",
+        "en": "On 16 June 1963 Valentina Tereshkova became the first woman in space, aboard Vostok 6. Her call sign was \"Chaika\" (Seagull), and she identified herself with it over the radio. She orbited the Earth 48 times in almost three days."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Valentina Teresjkova var den første kvinnen i verdensrommet. Over radioen kalte hun seg «Måke».",
+        "sv": "Valentina Teresjkova var den första kvinnan i rymden. Över radion kallade hon sig ”Mås”.",
+        "da": "Valentina Teresjkova var den første kvinde i rummet. Over radioen kaldte hun sig »Måge«.",
+        "en": "Valentina Tereshkova was the first woman in space. Over the radio she called herself \"Seagull\"."
+      },
+      "sources": [
+        "snl_tereskova",
+        "brit_tereshkova"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_k_maathai_consciousness",
+      "kind": "ekte",
+      "person": "Wangari Maathai",
+      "person_info": {
+        "nb": "kenyansk miljøaktivist, fredsprisvinner",
+        "sv": "kenyansk miljöaktivist, fredspristagare",
+        "da": "kenyansk miljøaktivist, fredsprismodtager",
+        "en": "Kenyan environmentalist, Nobel laureate"
+      },
+      "year": 2004,
+      "regions": [
+        "afrika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "In the course of history, there comes a time when humanity is called to shift to a new level of consciousness, to reach a higher moral ground."
+      },
+      "translation": {
+        "nb": "I historiens løp kommer det en tid da menneskeheten kalles til å løfte seg til et nytt bevissthetsnivå, til et høyere moralsk ståsted.",
+        "sv": "Under historiens gång kommer en tid då mänskligheten kallas att lyfta sig till en ny medvetandenivå, till en högre moralisk ståndpunkt.",
+        "da": "I historiens løb kommer der en tid, hvor menneskeheden kaldes til at løfte sig til et nyt bevidsthedsniveau, til et højere moralsk ståsted."
+      },
+      "context": {
+        "nb": "Wangari Maathai grunnla Green Belt Movement i Kenya i 1977, der kvinner har plantet millioner av trær. I 2004 ble hun den første afrikanske kvinnen som fikk Nobels fredspris. Ordene er fra nobelforelesningen hennes i Oslo 10. desember 2004.",
+        "sv": "Wangari Maathai grundade Green Belt Movement i Kenya 1977, där kvinnor har planterat miljontals träd. År 2004 blev hon den första afrikanska kvinnan som fick Nobels fredspris. Orden är från hennes nobelföreläsning i Oslo den 10 december 2004.",
+        "da": "Wangari Maathai grundlagde Green Belt Movement i Kenya i 1977, hvor kvinder har plantet millioner af træer. I 2004 blev hun den første afrikanske kvinde, der fik Nobels fredspris. Ordene er fra hendes nobelforelæsning i Oslo den 10. december 2004.",
+        "en": "Wangari Maathai founded the Green Belt Movement in Kenya in 1977, through which women have planted millions of trees. In 2004 she became the first African woman to receive the Nobel Peace Prize. The words come from her Nobel lecture in Oslo on 10 December 2004."
+      },
+      "gap": {
+        "word": "consciousness",
+        "wrong": [
+          "awareness",
+          "understanding"
+        ]
+      },
+      "sources": [
+        "nobel_maathai_lecture",
+        "snl_maathai"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_k_malala_pen",
+      "kind": "ekte",
+      "person": "Malala Yousafzai",
+      "person_info": {
+        "nb": "pakistansk aktivist, fredsprisvinner",
+        "sv": "pakistansk aktivist, fredspristagare",
+        "da": "pakistansk aktivist, fredsprismodtager",
+        "en": "Pakistani activist, Nobel laureate"
+      },
+      "year": 2013,
+      "regions": [
+        "asia"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "One child, one teacher, one pen and one book can change the world."
+      },
+      "translation": {
+        "nb": "Ett barn, én lærer, én penn og én bok kan forandre verden.",
+        "sv": "Ett barn, en lärare, en penna och en bok kan förändra världen.",
+        "da": "Ét barn, én lærer, én pen og én bog kan forandre verden."
+      },
+      "context": {
+        "nb": "I 2012 ble Malala Yousafzai skutt av Taliban i Pakistan fordi hun kjempet for jenters rett til skolegang. På 16-årsdagen sin, 12. juli 2013, talte hun i FN i New York. I 2014 ble hun den yngste som har fått Nobels fredspris.",
+        "sv": "År 2012 sköts Malala Yousafzai av talibaner i Pakistan eftersom hon kämpade för flickors rätt till skolgång. På sin 16-årsdag, den 12 juli 2013, talade hon i FN i New York. År 2014 blev hon den yngsta som har fått Nobels fredspris.",
+        "da": "I 2012 blev Malala Yousafzai skudt af Taliban i Pakistan, fordi hun kæmpede for pigers ret til skolegang. På sin 16-årsdag, den 12. juli 2013, talte hun i FN i New York. I 2014 blev hun den yngste, der har fået Nobels fredspris.",
+        "en": "In 2012 Malala Yousafzai was shot by the Taliban in Pakistan for campaigning for girls' right to go to school. On her 16th birthday, 12 July 2013, she spoke at the UN in New York. In 2014 she became the youngest person ever awarded the Nobel Peace Prize."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Malala kjempet for at alle jenter skal få gå på skole. På 16-årsdagen sin holdt hun en tale i FN om hvor viktig skole er.",
+        "sv": "Malala kämpade för att alla flickor ska få gå i skolan. På sin 16-årsdag höll hon ett tal i FN om hur viktig skolan är.",
+        "da": "Malala kæmpede for, at alle piger skal have lov at gå i skole. På sin 16-årsdag holdt hun en tale i FN om, hvor vigtig skolen er.",
+        "en": "Malala fought for every girl's right to go to school. On her 16th birthday she gave a speech at the UN about why school matters."
+      },
+      "gap": {
+        "word": "pen",
+        "wrong": [
+          "voice",
+          "school"
+        ]
+      },
+      "sources": [
+        "un_malala",
+        "nobel_malala",
+        "malala_un_speech"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_k_kahlo_alas",
+      "kind": "ekte",
+      "person": "Frida Kahlo",
+      "person_info": {
+        "nb": "meksikansk kunstmaler",
+        "sv": "mexikansk konstnär",
+        "da": "mexicansk kunstmaler",
+        "en": "Mexican painter"
+      },
+      "year": 1953,
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "es",
+        "text": "Pies para qué los quiero si tengo alas pa' volar."
+      },
+      "translation": {
+        "nb": "Føtter, hva skal jeg med dere når jeg har vinger å fly med?",
+        "sv": "Fötter, vad ska jag med er till när jag har vingar att flyga med?",
+        "da": "Fødder, hvad skal jeg med jer, når jeg har vinger at flyve med?",
+        "en": "Feet, what do I need you for if I have wings to fly?"
+      },
+      "context": {
+        "nb": "Frida Kahlo hadde store smerter hele livet etter polio som barn og en alvorlig bussulykke som 18-åring. I 1953 måtte høyre ben amputeres under kneet. Ordene står ved en tegning i dagboken hennes fra samme år. Hun døde i 1954.",
+        "sv": "Frida Kahlo hade svåra smärtor hela livet efter polio som barn och en allvarlig bussolycka som 18-åring. År 1953 måste hennes högra ben amputeras under knät. Orden står vid en teckning i hennes dagbok från samma år. Hon dog 1954.",
+        "da": "Frida Kahlo havde store smerter hele livet efter polio som barn og en alvorlig busulykke som 18-årig. I 1953 måtte hendes højre ben amputeres under knæet. Ordene står ved en tegning i hendes dagbog fra samme år. Hun døde i 1954.",
+        "en": "Frida Kahlo suffered great pain all her life after childhood polio and a serious bus accident at 18. In 1953 her right leg was amputated below the knee. The words appear beside a drawing in her diary from that year. She died in 1954."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Frida Kahlo var en kunstner som ofte var syk og hadde vondt i beina. I dagboken skrev hun at hun ikke trengte føtter når hun hadde vinger.",
+        "sv": "Frida Kahlo var en konstnär som ofta var sjuk och hade ont i benen. I dagboken skrev hon att hon inte behövde fötter när hon hade vingar.",
+        "da": "Frida Kahlo var en kunstner, der tit var syg og havde ondt i benene. I dagbogen skrev hun, at hun ikke havde brug for fødder, når hun havde vinger.",
+        "en": "Frida Kahlo was an artist who was often ill and had pain in her legs. In her diary she wrote that she did not need feet when she had wings."
+      },
+      "gap": {
+        "word": "alas",
+        "wrong": [
+          "ruedas",
+          "fuerzas"
+        ]
+      },
+      "sources": [
+        "snl_kahlo",
+        "gac_kahlo_diario",
+        "bok_herrera_frida"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Den spanske ordlyden er ikke belagt i en åpen kilde (Google Arts & Culture har bare engelsk). Legg til en spansk kilde (dagbokutgaven).",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_k_earhart_try",
+      "kind": "ekte",
+      "person": "Amelia Earhart",
+      "person_info": {
+        "nb": "amerikansk flyger",
+        "sv": "amerikansk flygare",
+        "da": "amerikansk flyver",
+        "en": "American aviator"
+      },
+      "year": 1937,
+      "year_approx": true,
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "Women must try to do things as men have tried."
+      },
+      "translation": {
+        "nb": "Kvinner må prøve å gjøre ting slik menn har prøvd.",
+        "sv": "Kvinnor måste försöka göra saker så som män har försökt.",
+        "da": "Kvinder må prøve at gøre ting, sådan som mænd har prøvet."
+      },
+      "context": {
+        "nb": "Amelia Earhart ble i 1932 den første kvinnen som fløy alene over Atlanterhavet. I 1937 forsvant hun over Stillehavet under et forsøk på å fly jorden rundt. Ordene står i et brev til ektemannen George Putnam, ment for ham hvis hun ikke kom tilbake.",
+        "sv": "Amelia Earhart blev 1932 den första kvinnan att flyga ensam över Atlanten. År 1937 försvann hon över Stilla havet under ett försök att flyga jorden runt. Orden står i ett brev till maken George Putnam, avsett för honom om hon inte kom tillbaka.",
+        "da": "Amelia Earhart blev i 1932 den første kvinde, der fløj alene over Atlanterhavet. I 1937 forsvandt hun over Stillehavet under et forsøg på at flyve Jorden rundt. Ordene står i et brev til ægtemanden George Putnam, tiltænkt ham, hvis hun ikke kom tilbage.",
+        "en": "In 1932 Amelia Earhart became the first woman to fly solo across the Atlantic. In 1937 she vanished over the Pacific while trying to fly around the world. The words are from a letter to her husband George Putnam, meant for him if she did not return."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Amelia Earhart var den første kvinnen som fløy alene over Atlanterhavet. Hun mente at jenter skal prøve alt det gutter prøver.",
+        "sv": "Amelia Earhart var den första kvinnan som flög ensam över Atlanten. Hon tyckte att flickor ska prova allt som pojkar provar.",
+        "da": "Amelia Earhart var den første kvinde, der fløj alene over Atlanterhavet. Hun mente, at piger skal prøve alt det, drenge prøver.",
+        "en": "Amelia Earhart was the first woman to fly alone across the Atlantic. She believed girls should try everything boys try."
+      },
+      "gap": {
+        "word": "try",
+        "wrong": [
+          "learn",
+          "dare"
+        ]
+      },
+      "sources": [
+        "purdue_earhart",
+        "loc_earhart"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_k_suukyi_fear",
+      "kind": "ekte",
+      "person": "Aung San Suu Kyi",
+      "person_info": {
+        "nb": "burmesisk politiker, fredsprisvinner",
+        "sv": "burmesisk politiker, fredspristagare",
+        "da": "burmesisk politiker, fredsprismodtager",
+        "en": "Burmese politician, Nobel laureate"
+      },
+      "year": 1991,
+      "regions": [
+        "asia"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "It is not power that corrupts but fear."
+      },
+      "translation": {
+        "nb": "Det er ikke makt som korrumperer, men frykt.",
+        "sv": "Det är inte makt som korrumperar, utan rädsla.",
+        "da": "Det er ikke magt, der korrumperer, men frygt."
+      },
+      "context": {
+        "nb": "Aung San Suu Kyi satt i husarrest i Myanmar (Burma) fra 1989 for kampen sin for demokrati. Essayet «Frihet fra frykt» ble skrevet da hun fikk Europaparlamentets Sakharov-pris for 1990, og ble offentliggjort i 1991. Samme år fikk hun Nobels fredspris.",
+        "sv": "Aung San Suu Kyi satt i husarrest i Myanmar (Burma) från 1989 för sin kamp för demokrati. Essän ”Frihet från fruktan” skrevs när hon fick Europaparlamentets Sacharovpris för 1990 och offentliggjordes 1991. Samma år fick hon Nobels fredspris.",
+        "da": "Aung San Suu Kyi sad i husarrest i Myanmar (Burma) fra 1989 for sin kamp for demokrati. Essayet »Frihed fra frygt« blev skrevet, da hun fik Europa-Parlamentets Sakharovpris for 1990, og blev offentliggjort i 1991. Samme år fik hun Nobels fredspris.",
+        "en": "Aung San Suu Kyi was under house arrest in Myanmar (Burma) from 1989 for her struggle for democracy. The essay \"Freedom from Fear\" was written when she received the European Parliament's Sakharov Prize for 1990 and was published in 1991, the year she won the Nobel Peace Prize."
+      },
+      "gap": {
+        "word": "fear",
+        "wrong": [
+          "greed",
+          "money"
+        ]
+      },
+      "sources": [
+        "nobel_suukyi",
+        "csm_suukyi_1991"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_k_obama_high",
+      "kind": "ekte",
+      "person": "Michelle Obama",
+      "person_info": {
+        "nb": "USAs førstedame 2009–2017",
+        "sv": "USA:s första dam 2009–2017",
+        "da": "USA's førstedame 2009–2017",
+        "en": "US First Lady 2009–2017"
+      },
+      "year": 2016,
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "When they go low, we go high."
+      },
+      "translation": {
+        "nb": "Når de synker lavt, hever vi oss.",
+        "sv": "När de sjunker lågt, höjer vi oss.",
+        "da": "Når de synker lavt, hæver vi os."
+      },
+      "context": {
+        "nb": "Michelle Obama talte på Det demokratiske partiets landsmøte i Philadelphia 25. juli 2016. Hun fortalte at hun og Barack Obama lærte døtrene sine å svare på hets og stygge ord med verdighet, ikke med mer av det samme.",
+        "sv": "Michelle Obama talade på Demokratiska partiets konvent i Philadelphia den 25 juli 2016. Hon berättade att hon och Barack Obama lärde sina döttrar att svara på hat och fula ord med värdighet, inte med mer av samma sak.",
+        "da": "Michelle Obama talte på Det Demokratiske Partis konvent i Philadelphia den 25. juli 2016. Hun fortalte, at hun og Barack Obama lærte deres døtre at svare på had og grimme ord med værdighed, ikke med mere af det samme.",
+        "en": "Michelle Obama spoke at the Democratic National Convention in Philadelphia on 25 July 2016. She said that she and Barack Obama taught their daughters to respond to hateful and cruel words with dignity, not with more of the same."
+      },
+      "gap": {
+        "word": "high",
+        "wrong": [
+          "home",
+          "on"
+        ]
+      },
+      "sources": [
+        "npr_obama_2016",
+        "brit_michelle_obama"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_k_monroe_wellbehaved",
+      "kind": "feiltilskrevet",
+      "person": "Marilyn Monroe",
+      "person_info": {
+        "nb": "amerikansk skuespiller",
+        "sv": "amerikansk skådespelare",
+        "da": "amerikansk skuespiller",
+        "en": "American actress"
+      },
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "Well-behaved women seldom make history."
+      },
+      "translation": {
+        "nb": "Veloppdragne kvinner skriver sjelden historie.",
+        "sv": "Väluppfostrade kvinnor skriver sällan historia.",
+        "da": "Velopdragne kvinder skriver sjældent historie."
+      },
+      "context": {
+        "nb": "Sitatet står på t-skjorter, plakater og kopper over hele verden, ofte med navnet til filmstjernen Marilyn Monroe (1926–1962), og noen ganger Eleanor Roosevelt.",
+        "sv": "Citatet finns på t-shirts, affischer och muggar över hela världen, ofta med filmstjärnan Marilyn Monroes (1926–1962) namn, och ibland Eleanor Roosevelts.",
+        "da": "Citatet står på T-shirts, plakater og krus over hele verden, ofte med filmstjernen Marilyn Monroes (1926–1962) navn og nogle gange Eleanor Roosevelts.",
+        "en": "The quote appears on T-shirts, posters and mugs around the world, often credited to film star Marilyn Monroe (1926–1962), and sometimes to Eleanor Roosevelt."
+      },
+      "truth": {
+        "nb": "Historikeren Laurel Thatcher Ulrich skrev setningen i en fagartikkel om fromme kvinner i kolonitidens New England i tidsskriftet American Quarterly i 1976. Ifølge Quote Investigator ble den knyttet til Monroe i en bok fra 2002. Ulrich ga i 2007 ut en bok med samme tittel.",
+        "sv": "Historikern Laurel Thatcher Ulrich skrev meningen i en vetenskaplig artikel om fromma kvinnor i kolonitidens New England i tidskriften American Quarterly 1976. Enligt Quote Investigator kopplades den till Monroe i en bok från 2002. Ulrich gav 2007 ut en bok med samma titel.",
+        "da": "Historikeren Laurel Thatcher Ulrich skrev sætningen i en fagartikel om fromme kvinder i kolonitidens New England i tidsskriftet American Quarterly i 1976. Ifølge Quote Investigator blev den knyttet til Monroe i en bog fra 2002. Ulrich udgav i 2007 en bog med samme titel.",
+        "en": "Historian Laurel Thatcher Ulrich wrote the sentence in a 1976 academic article in American Quarterly about pious women in colonial New England. According to Quote Investigator, a 2002 book credited it to Monroe. In 2007 Ulrich published a book with the same title."
+      },
+      "sources": [
+        "qi_well_behaved",
+        "snopes_well_behaved"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_k_teresa_anyway",
+      "kind": "feiltilskrevet",
+      "person": "Mor Teresa",
+      "person_info": {
+        "nb": "katolsk nonne og misjonær i India",
+        "sv": "katolsk nunna och missionär i Indien",
+        "da": "katolsk nonne og missionær i Indien",
+        "en": "Catholic nun and missionary in India"
+      },
+      "regions": [
+        "asia"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "People are illogical, unreasonable, and self-centered. Love them anyway."
+      },
+      "translation": {
+        "nb": "Folk er ulogiske, urimelige og selvopptatte. Elsk dem likevel.",
+        "sv": "Människor är ologiska, orimliga och självupptagna. Älska dem ändå.",
+        "da": "Folk er ulogiske, urimelige og selvoptagede. Elsk dem alligevel."
+      },
+      "context": {
+        "nb": "Ordene deles ofte som Mor Teresas, særlig i diktet «Anyway» (likevel). En versjon hang på veggen i barnehjemmet Shishu Bhavan i Calcutta, som søstrene hennes drev.",
+        "sv": "Orden delas ofta som Moder Teresas, särskilt i dikten ”Anyway” (ändå). En version hängde på väggen i barnhemmet Shishu Bhavan i Calcutta, som hennes systrar drev.",
+        "da": "Ordene deles ofte som Moder Teresas, især i digtet »Anyway« (alligevel). En version hang på væggen i børnehjemmet Shishu Bhavan i Calcutta, som hendes søstre drev.",
+        "en": "The words are often shared as Mother Teresa's, especially in the poem \"Anyway\". A version hung on the wall of Shishu Bhavan, the children's home her sisters ran in Calcutta."
+      },
+      "truth": {
+        "nb": "Ordene er fra «The Paradoxical Commandments», som Kent M. Keith skrev som 19 år gammel student ved Harvard i 1968, i et hefte for elevledere. En omarbeidet versjon hang i Shishu Bhavan, og derfor ble teksten tilskrevet Mor Teresa.",
+        "sv": "Orden kommer från ”The Paradoxical Commandments”, som Kent M. Keith skrev som 19-årig student vid Harvard 1968, i ett häfte för elevledare. En omarbetad version hängde i Shishu Bhavan, och därför tillskrevs texten Moder Teresa.",
+        "da": "Ordene stammer fra »The Paradoxical Commandments«, som Kent M. Keith skrev som 19-årig student ved Harvard i 1968, i et hæfte for elevledere. En omarbejdet version hang i Shishu Bhavan, og derfor blev teksten tilskrevet Moder Teresa.",
+        "en": "The words come from \"The Paradoxical Commandments\", written in 1968 by Kent M. Keith, then a 19-year-old Harvard student, in a booklet for student leaders. A reworked version hung in Shishu Bhavan, so the text was credited to Mother Teresa."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Mange tror Mor Teresa skrev dette, fordi det hang på veggen i et barnehjem hun hadde. Men det var en student i USA som skrev det i 1968.",
+        "sv": "Många tror att Moder Teresa skrev detta, eftersom det hängde på väggen i ett av hennes barnhem. Men det var en student i USA som skrev det 1968.",
+        "da": "Mange tror, at Moder Teresa skrev dette, fordi det hang på væggen i et af hendes børnehjem. Men det var en student i USA, der skrev det i 1968.",
+        "en": "Many think Mother Teresa wrote this because it hung on the wall of one of her children's homes. But a student in the USA wrote it in 1968."
+      },
+      "sources": [
+        "qi_anyway",
+        "keith_teresa"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_k_angelou_breaths",
+      "kind": "feiltilskrevet",
+      "person": "Maya Angelou",
+      "person_info": {
+        "nb": "amerikansk forfatter og poet",
+        "sv": "amerikansk författare och poet",
+        "da": "amerikansk forfatter og digter",
+        "en": "American writer and poet"
+      },
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "Life is not measured by the number of breaths we take, but by the moments that take our breath away."
+      },
+      "translation": {
+        "nb": "Livet måles ikke i antall åndedrag vi tar, men i øyeblikkene som tar pusten fra oss.",
+        "sv": "Livet mäts inte i antalet andetag vi tar, utan i ögonblicken som tar andan ur oss.",
+        "da": "Livet måles ikke i antallet af åndedrag, vi tager, men i de øjeblikke, der tager pusten fra os."
+      },
+      "context": {
+        "nb": "Sitatet deles mye på nett, i taler og på veggplater med navnet til forfatteren Maya Angelou (1928–2014), kjent for selvbiografien «I Know Why the Caged Bird Sings» (1969).",
+        "sv": "Citatet sprids mycket på nätet, i tal och på väggskyltar med författaren Maya Angelous (1928–2014) namn. Hon är känd för självbiografin ”I Know Why the Caged Bird Sings” (1969).",
+        "da": "Citatet deles meget på nettet, i taler og på vægskilte med forfatteren Maya Angelous (1928–2014) navn. Hun er kendt for selvbiografien »I Know Why the Caged Bird Sings« (1969).",
+        "en": "The quote is widely shared online, in speeches and on wall plaques under the name of writer Maya Angelou (1928–2014), known for her autobiography \"I Know Why the Caged Bird Sings\" (1969)."
+      },
+      "truth": {
+        "nb": "Quote Investigator har ikke funnet ordene hos Angelou. Det eldste kjente sporet er et hefte for dansere, «Tahitian Choreographies» av Vicki Corona (1989). Først rundt 2008 ble sitatet knyttet til Angelou.",
+        "sv": "Quote Investigator har inte hittat orden hos Angelou. Det äldsta kända spåret är ett häfte för dansare, ”Tahitian Choreographies” av Vicki Corona (1989). Först runt 2008 kopplades citatet till Angelou.",
+        "da": "Quote Investigator har ikke fundet ordene hos Angelou. Det ældste kendte spor er et hæfte for dansere, »Tahitian Choreographies« af Vicki Corona (1989). Først omkring 2008 blev citatet knyttet til Angelou.",
+        "en": "Quote Investigator has found no evidence that Angelou said or wrote it. The earliest known trace is a booklet for dancers, \"Tahitian Choreographies\" by Vicki Corona (1989). The link to Angelou appears only around 2008."
+      },
+      "sources": [
+        "qi_breaths",
+        "brit_angelou"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    }
+  ]
+}

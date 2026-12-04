@@ -1,0 +1,3031 @@
+{
+  "pack": "personer_02",
+  "people": [
+    {
+      "id": "per_mansa_musa",
+      "name": {
+        "nb": "Mansa Musa",
+        "sv": "Mansa Musa",
+        "da": "Mansa Musa",
+        "en": "Mansa Musa"
+      },
+      "born": 1312,
+      "died": 1337,
+      "dates": "reign",
+      "era": "middelalderen",
+      "regions": [
+        "afrika"
+      ],
+      "free": true,
+      "child": true,
+      "role": {
+        "nb": "hersker over Maliriket",
+        "sv": "härskare över Maliriket",
+        "da": "hersker over Maliriget",
+        "en": "ruler of the Mali Empire"
+      },
+      "image": {
+        "file": "assets/media/mansa_musa_atlas.jpg",
+        "alt": {
+          "nb": "Mansa Musa med krone og gullklump, tegnet på et kart fra 1375",
+          "sv": "Mansa Musa med krona och guldklump, tecknad på en karta från 1375",
+          "da": "Mansa Musa med krone og guldklump, tegnet på et kort fra 1375",
+          "en": "Mansa Musa with a crown and a gold nugget, drawn on a map from 1375"
+        },
+        "license": "PD",
+        "author": "Abraham Cresques (tilskrevet)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Catalan_Atlas_BNF_Sheet_6_Mansa_Musa_(cropped).jpg"
+      },
+      "facts": [
+        {
+          "nb": "Musa styrte Maliriket i Vest-Afrika i rikets glanstid, fra 1312 til 1337.",
+          "sv": "Musa styrde Maliriket i Västafrika under dess storhetstid, från 1312 till 1337.",
+          "da": "Musa styrede Maliriget i Vestafrika i rigets storhedstid, fra 1312 til 1337.",
+          "en": "Musa ruled the Mali Empire in West Africa at its height, from 1312 to 1337."
+        },
+        {
+          "nb": "I 1324–1325 dro han på pilegrimsferd til Mekka med en enorm karavane og store mengder gull.",
+          "sv": "Åren 1324–1325 vallfärdade han till Mekka med en enorm karavan och stora mängder guld.",
+          "da": "I 1324–1325 drog han på pilgrimsrejse til Mekka med en enorm karavane og store mængder guld.",
+          "en": "In 1324–1325 he made the pilgrimage to Mecca with a huge caravan and great amounts of gold."
+        },
+        {
+          "nb": "Ifølge beretningene ga han bort så mye gull i Kairo at gullprisen der falt.",
+          "sv": "Enligt berättelserna gav han bort så mycket guld i Kairo att guldpriset där föll.",
+          "da": "Ifølge beretningerne gav han så meget guld væk i Kairo, at guldprisen dér faldt.",
+          "en": "According to the accounts, he gave away so much gold in Cairo that the price of gold fell there."
+        }
+      ],
+      "clues": [
+        {
+          "nb": "Jeg levde på 1300-tallet og var muslim.",
+          "sv": "Jag levde på 1300-talet och var muslim.",
+          "da": "Jeg levede i 1300-tallet og var muslim.",
+          "en": "I lived in the 1300s and was a Muslim."
+        },
+        {
+          "nb": "Riket mitt strakte seg fra Atlanterhavet langt inn i Vest-Afrika.",
+          "sv": "Mitt rike sträckte sig från Atlanten långt in i Västafrika.",
+          "da": "Mit rige strakte sig fra Atlanterhavet langt ind i Vestafrika.",
+          "en": "My empire stretched from the Atlantic far into West Africa."
+        },
+        {
+          "nb": "Byen Timbuktu ble et kjent lærested i min tid.",
+          "sv": "Staden Timbuktu blev ett känt lärosäte under min tid.",
+          "da": "Byen Timbuktu blev et kendt lærested i min tid.",
+          "en": "The city of Timbuktu became a famous place of learning in my time."
+        },
+        {
+          "nb": "Jeg reiste til Mekka med tusenvis av mennesker og kameler.",
+          "sv": "Jag reste till Mekka med tusentals människor och kameler.",
+          "da": "Jeg rejste til Mekka med tusindvis af mennesker og kameler.",
+          "en": "I travelled to Mecca with thousands of people and camels."
+        },
+        {
+          "nb": "Jeg var mansa, konge, av Mali og hadde så mye gull at prisen falt i Kairo.",
+          "sv": "Jag var mansa, kung, av Mali och hade så mycket guld att priset föll i Kairo.",
+          "da": "Jeg var mansa, konge, af Mali og havde så meget guld, at prisen faldt i Kairo.",
+          "en": "I was mansa, king, of Mali and had so much gold that its price fell in Cairo."
+        }
+      ],
+      "interview": [
+        {
+          "q": {
+            "nb": "Hvorfor ble reisen din til Mekka så berømt?",
+            "sv": "Varför blev din resa till Mekka så berömd?",
+            "da": "Hvorfor blev din rejse til Mekka så berømt?",
+            "en": "Why did your journey to Mecca become so famous?"
+          },
+          "a": {
+            "nb": "Karavanen min var trolig den største og rikeste som noen gang hadde kommet til Kairo. Krøniken fra Timbuktu forteller om 60 000 tjenere og slaver, og vi hadde med oss så mye gull at prisen i Kairo falt.",
+            "sv": "Min karavan var troligen den största och rikaste som någonsin kommit till Kairo. Krönikan från Timbuktu berättar om 60 000 tjänare och slavar, och vi hade så mycket guld med oss att priset i Kairo föll.",
+            "da": "Min karavane var formentlig den største og rigeste, der nogensinde var nået til Kairo. Krøniken fra Timbuktu fortæller om 60.000 tjenere og slaver, og vi havde så meget guld med, at prisen i Kairo faldt.",
+            "en": "My caravan was probably the largest and richest ever to reach Cairo. The chronicle from Timbuktu tells of 60,000 servants and slaves, and we brought so much gold that its price fell in Cairo."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hvor kom rikdommen fra?",
+            "sv": "Var kom rikedomen ifrån?",
+            "da": "Hvor kom rigdommen fra?",
+            "en": "Where did the wealth come from?"
+          },
+          "a": {
+            "nb": "Mali bygde på godt jordbruk og på kontroll over handelen med gull og andre varer over Sahara. Riket var også kjent for fred innenfor grensene og for høyt nivå på undervisning og vitenskap.",
+            "sv": "Mali byggde på gott jordbruk och på kontroll över handeln med guld och andra varor över Sahara. Riket var också känt för fred inom gränserna och för hög nivå på undervisning och vetenskap.",
+            "da": "Mali byggede på godt landbrug og på kontrol over handelen med guld og andre varer over Sahara. Riget var også kendt for fred inden for grænserne og et højt niveau inden for undervisning og videnskab.",
+            "en": "Mali was built on good farming and on control of the trade in gold and other goods across the Sahara. It was also known for peace within its borders and a high level of learning and science."
+          }
+        },
+        {
+          "q": {
+            "nb": "Var du den viktigste kongen i Mali?",
+            "sv": "Var du den viktigaste kungen i Mali?",
+            "da": "Var du den vigtigste konge i Mali?",
+            "en": "Were you Mali's most important king?"
+          },
+          "a": {
+            "nb": "I Europa er det meg man husker, på grunn av gullet. Men i malisk muntlig tradisjon er Sundjata Keita, som grunnla riket, viktigere enn meg.",
+            "sv": "I Europa är det mig man minns, på grund av guldet. Men i malisk muntlig tradition är Sundjata Keita, som grundade riket, viktigare än jag.",
+            "da": "I Europa er det mig, man husker, på grund af guldet. Men i malisk mundtlig tradition er Sundjata Keita, der grundlagde riget, vigtigere end mig.",
+            "en": "In Europe I am the one remembered, because of the gold. But in Malian oral tradition Sundjata Keita, who founded the empire, matters more than I do."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hva gjorde du i Timbuktu?",
+            "sv": "Vad gjorde du i Timbuktu?",
+            "da": "Hvad gjorde du i Timbuktu?",
+            "en": "What did you do in Timbuktu?"
+          },
+          "a": {
+            "nb": "Ifølge kildene erobret jeg Timbuktu på hjemveien fra Mekka og fikk reist Djinguereber-moskeen. Den er i dag byens eldste bygning.",
+            "sv": "Enligt källorna erövrade jag Timbuktu på hemvägen från Mekka och lät bygga Djinguereber-moskén. Den är i dag stadens äldsta byggnad.",
+            "da": "Ifølge kilderne erobrede jeg Timbuktu på hjemvejen fra Mekka og fik opført Djinguereber-moskeen. Den er i dag byens ældste bygning.",
+            "en": "According to the sources, I took Timbuktu on my way home from Mecca and had the Djinguereber Mosque built. It is the city's oldest building today."
+          }
+        }
+      ],
+      "lessons": [
+        "mid_b07_mansa_musa",
+        "mid_v07_mali"
+      ],
+      "sources": [
+        {
+          "title": "Musa – hersker",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Musa_-_hersker"
+        },
+        {
+          "title": "Maliriket",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Maliriket"
+        }
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Årene på kortet er regjeringstiden, fordi fødselsåret er ukjent eller omstridt.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "per_plinius_den_yngre",
+      "name": {
+        "nb": "Plinius den yngre",
+        "sv": "Plinius den yngre",
+        "da": "Plinius den Yngre",
+        "en": "Pliny the Younger"
+      },
+      "born": 61,
+      "died": 112,
+      "approx": true,
+      "era": "oldtiden",
+      "regions": [
+        "europa"
+      ],
+      "free": true,
+      "child": true,
+      "role": {
+        "nb": "romersk forfatter og embetsmann",
+        "sv": "romersk författare och ämbetsman",
+        "da": "romersk forfatter og embedsmand",
+        "en": "Roman writer and official"
+      },
+      "image": {
+        "file": "assets/media/por_plinius_den_yngre.jpg",
+        "alt": {
+          "nb": "Statue av Plinius den yngre på fasaden til domkirken i Como",
+          "sv": "Staty av Plinius den yngre på fasaden till domkyrkan i Como",
+          "da": "Statue af Plinius den Yngre på facaden af domkirken i Como",
+          "en": "Statue of Pliny the Younger on the façade of Como Cathedral"
+        },
+        "license": "CC-BY-SA-4.0",
+        "author": "Daniela Manili Pessina",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Plinio_il_Giovane.jpg"
+      },
+      "facts": [
+        {
+          "nb": "Plinius beskrev utbruddet fra Vesuv i år 79 i et brev til historikeren Tacitus.",
+          "sv": "Plinius beskrev Vesuvius utbrott år 79 i ett brev till historikern Tacitus.",
+          "da": "Plinius beskrev Vesuvs udbrud i år 79 i et brev til historikeren Tacitus.",
+          "en": "Pliny described the eruption of Vesuvius in AD 79 in a letter to the historian Tacitus."
+        },
+        {
+          "nb": "Onkelen hans, Plinius den eldre, tok seg av ham og adopterte ham. Onkelen omkom under utbruddet.",
+          "sv": "Hans morbror, Plinius den äldre, tog hand om honom och adopterade honom. Morbrodern omkom vid utbrottet.",
+          "da": "Hans morbror, Plinius den Ældre, tog sig af ham og adopterede ham. Morbroderen omkom under udbruddet.",
+          "en": "His uncle, Pliny the Elder, took care of him and adopted him. The uncle died in the eruption."
+        },
+        {
+          "nb": "Ti bøker med brev er bevart. De er en viktig kilde til livet i Roma rundt år 100.",
+          "sv": "Tio böcker med brev finns bevarade. De är en viktig källa till livet i Rom omkring år 100.",
+          "da": "Ti bøger med breve er bevaret. De er en vigtig kilde til livet i Rom omkring år 100.",
+          "en": "Ten books of his letters survive. They are an important source on life in Rome around AD 100."
+        }
+      ],
+      "clues": [
+        {
+          "nb": "Jeg levde i Romerriket for nesten 2000 år siden.",
+          "sv": "Jag levde i Romarriket för nästan 2000 år sedan.",
+          "da": "Jeg levede i Romerriget for næsten 2000 år siden.",
+          "en": "I lived in the Roman Empire almost 2,000 years ago."
+        },
+        {
+          "nb": "Keiser Trajan sendte meg som guvernør til Bithynia.",
+          "sv": "Kejsar Trajanus skickade mig som guvernör till Bithynien.",
+          "da": "Kejser Trajan sendte mig som guvernør til Bithynien.",
+          "en": "Emperor Trajan sent me to Bithynia as governor."
+        },
+        {
+          "nb": "Jeg er mest kjent for brevene mine, som jeg selv ga ut.",
+          "sv": "Jag är mest känd för mina brev, som jag själv gav ut.",
+          "da": "Jeg er mest kendt for mine breve, som jeg selv udgav.",
+          "en": "I am best known for my letters, which I published myself."
+        },
+        {
+          "nb": "Jeg så et stort vulkanutbrudd og skrev om det til en venn.",
+          "sv": "Jag såg ett stort vulkanutbrott och skrev om det till en vän.",
+          "da": "Jeg så et stort vulkanudbrud og skrev om det til en ven.",
+          "en": "I saw a great volcanic eruption and wrote about it to a friend."
+        },
+        {
+          "nb": "Jeg har samme navn som onkelen min, men jeg er den yngste av oss.",
+          "sv": "Jag har samma namn som min morbror, men jag är den yngre av oss.",
+          "da": "Jeg har samme navn som min morbror, men jeg er den yngste af os.",
+          "en": "I share my uncle's name, but I am the younger of us."
+        }
+      ],
+      "interview": [
+        {
+          "q": {
+            "nb": "Hvorfor er brevet ditt om Vesuv så viktig?",
+            "sv": "Varför är ditt brev om Vesuvius så viktigt?",
+            "da": "Hvorfor er dit brev om Vesuv så vigtigt?",
+            "en": "Why is your letter about Vesuvius so important?"
+          },
+          "a": {
+            "nb": "Det er en av de bevarte tekstene som har gjort det mulig å rekonstruere hva som skjedde under utbruddet. Datoen 24. august bygger på brevet mitt, men nye funn får enkelte forskere til å mene at det var i oktober.",
+            "sv": "Det är en av de bevarade texterna som har gjort det möjligt att rekonstruera vad som hände vid utbrottet. Datumet 24 augusti bygger på mitt brev, men nya fynd får vissa forskare att tro att det var i oktober.",
+            "da": "Det er en af de bevarede tekster, der har gjort det muligt at rekonstruere, hvad der skete under udbruddet. Datoen 24. august bygger på mit brev, men nye fund får visse forskere til at mene, at det var i oktober.",
+            "en": "It is one of the surviving texts that made it possible to reconstruct what happened in the eruption. The date of 24 August comes from my letter, but new finds make some scholars think it was in October."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hva skjedde med onkelen din?",
+            "sv": "Vad hände med din morbror?",
+            "da": "Hvad skete der med din morbror?",
+            "en": "What happened to your uncle?"
+          },
+          "a": {
+            "nb": "Plinius den eldre var forfatter og tok seg av meg. Han seilte ut for å se på utbruddet og hjelpe folk i nød, og omkom der.",
+            "sv": "Plinius den äldre var författare och tog hand om mig. Han seglade ut för att se utbrottet och hjälpa människor i nöd, och omkom där.",
+            "da": "Plinius den Ældre var forfatter og tog sig af mig. Han sejlede ud for at se udbruddet og hjælpe folk i nød, og omkom der.",
+            "en": "Pliny the Elder was a writer and took care of me. He sailed out to see the eruption and help people in danger, and died there."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hva skrev du om ellers?",
+            "sv": "Vad skrev du om annars?",
+            "da": "Hvad skrev du ellers om?",
+            "en": "What else did you write about?"
+          },
+          "a": {
+            "nb": "De fleste brevene skrev jeg til venner, om aktuelle emner, og med tanke på at de skulle utgis. Den tiende boken er brevene mellom meg og keiser Trajan da jeg var guvernør i Bithynia, blant annet om de kristne der.",
+            "sv": "De flesta breven skrev jag till vänner, om aktuella ämnen, och med tanke på att de skulle ges ut. Den tionde boken är breven mellan mig och kejsar Trajanus när jag var guvernör i Bithynien, bland annat om de kristna där.",
+            "da": "De fleste breve skrev jeg til venner, om aktuelle emner og med tanke på udgivelse. Den tiende bog er brevene mellem mig og kejser Trajan, da jeg var guvernør i Bithynien, blandt andet om de kristne dér.",
+            "en": "Most of my letters were to friends, about current topics, and written to be published. The tenth book is my correspondence with Emperor Trajan as governor of Bithynia, including about the Christians there."
+          }
+        }
+      ],
+      "lessons": [
+        "old_v07_pompeii"
+      ],
+      "sources": [
+        {
+          "title": "Plinius den yngre",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Plinius_den_yngre"
+        },
+        {
+          "title": "Pompeii",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Pompeii"
+        },
+        {
+          "title": "Vesuv",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Vesuv"
+        },
+        {
+          "title": "Plinius den eldre",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Plinius_den_eldre"
+        }
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Dødsåret er omtrentlig (SNL). Datoen for utbruddet er omdiskutert (august eller oktober 79).",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "per_moctezuma_2",
+      "name": {
+        "nb": "Moctezuma 2.",
+        "sv": "Moctezuma II",
+        "da": "Moctezuma 2.",
+        "en": "Moctezuma II"
+      },
+      "born": 1466,
+      "died": 1520,
+      "approx": true,
+      "era": "renessansen",
+      "regions": [
+        "amerika"
+      ],
+      "free": true,
+      "child": false,
+      "role": {
+        "nb": "aztekernes hersker",
+        "sv": "aztekernas härskare",
+        "da": "aztekernes hersker",
+        "en": "ruler of the Aztecs"
+      },
+      "image": {
+        "file": "assets/media/por_moctezuma_2.jpg",
+        "alt": {
+          "nb": "Stålstikk av Moctezuma 2., laget flere hundre år etter hans tid",
+          "sv": "Stålstick av Moctezuma II, gjort flera hundra år efter hans tid",
+          "da": "Stålstik af Moctezuma 2., lavet flere hundrede år efter hans tid",
+          "en": "Steel engraving of Moctezuma II, made centuries after his time"
+        },
+        "license": "PD",
+        "author": "Ukjent kunstner (før 1879)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Moctezuma_Xocoyotzin_Newberry.jpg"
+      },
+      "facts": [
+        {
+          "nb": "Moctezuma ble valgt til tlatoani, aztekernes øverste hersker, i 1502.",
+          "sv": "Moctezuma valdes till tlatoani, aztekernas högste härskare, år 1502.",
+          "da": "Moctezuma blev valgt til tlatoani, aztekernes øverste hersker, i 1502.",
+          "en": "Moctezuma was chosen as tlatoani, the supreme ruler of the Aztecs, in 1502."
+        },
+        {
+          "nb": "I november 1519 tok han imot Hernán Cortés i Tenochtitlán med kostbare gaver.",
+          "sv": "I november 1519 tog han emot Hernán Cortés i Tenochtitlán med dyrbara gåvor.",
+          "da": "I november 1519 tog han imod Hernán Cortés i Tenochtitlán med kostbare gaver.",
+          "en": "In November 1519 he welcomed Hernán Cortés into Tenochtitlán with costly gifts."
+        },
+        {
+          "nb": "Spanjolene tok ham som gissel. Han døde under et opprør i 1520, men hvem som drepte ham, er uvisst.",
+          "sv": "Spanjorerna tog honom som gisslan. Han dog under ett uppror 1520, men vem som dödade honom är oklart.",
+          "da": "Spanierne tog ham som gidsel. Han døde under et oprør i 1520, men hvem der dræbte ham, er uvist.",
+          "en": "The Spanish took him hostage. He died during an uprising in 1520, but who killed him is uncertain."
+        }
+      ],
+      "clues": [
+        {
+          "nb": "Jeg levde på slutten av 1400-tallet og begynnelsen av 1500-tallet.",
+          "sv": "Jag levde i slutet av 1400-talet och början av 1500-talet.",
+          "da": "Jeg levede i slutningen af 1400-tallet og begyndelsen af 1500-tallet.",
+          "en": "I lived in the late 1400s and early 1500s."
+        },
+        {
+          "nb": "En hersker før meg i samme slekt hadde samme navn som meg.",
+          "sv": "En härskare före mig i samma släkt hade samma namn som jag.",
+          "da": "En hersker før mig i samme slægt havde samme navn som mig.",
+          "en": "An earlier ruler in my family had the same name as me."
+        },
+        {
+          "nb": "Jeg var hærfører før jeg ble valgt til øverste hersker i 1502.",
+          "sv": "Jag var härförare innan jag valdes till högste härskare 1502.",
+          "da": "Jeg var hærfører, før jeg blev valgt til øverste hersker i 1502.",
+          "en": "I was a war leader before I was chosen as supreme ruler in 1502."
+        },
+        {
+          "nb": "Byen min lå i en innsjø, og der tok jeg imot fremmede soldater fra Spania.",
+          "sv": "Min stad låg i en sjö, och där tog jag emot främmande soldater från Spanien.",
+          "da": "Min by lå i en sø, og dér tog jeg imod fremmede soldater fra Spanien.",
+          "en": "My city stood in a lake, and there I received foreign soldiers from Spain."
+        },
+        {
+          "nb": "Jeg var aztekernes hersker i Tenochtitlán da Cortés kom.",
+          "sv": "Jag var aztekernas härskare i Tenochtitlán när Cortés kom.",
+          "da": "Jeg var aztekernes hersker i Tenochtitlán, da Cortés kom.",
+          "en": "I was ruler of the Aztecs in Tenochtitlán when Cortés arrived."
+        }
+      ],
+      "interview": [
+        {
+          "q": {
+            "nb": "Hvorfor slapp du spanjolene inn i byen?",
+            "sv": "Varför släppte du in spanjorerna i staden?",
+            "da": "Hvorfor lukkede du spanierne ind i byen?",
+            "en": "Why did you let the Spanish into the city?"
+          },
+          "a": {
+            "nb": "Det vet ingen sikkert, og det får vi trolig aldri vite. Cortés skrev til kongen sin at vi trodde han var guden Quetzalcóatl, men historikere mener det er gode grunner til å tvile på det.",
+            "sv": "Det vet ingen säkert, och det får vi troligen aldrig veta. Cortés skrev till sin kung att vi trodde att han var guden Quetzalcóatl, men historiker menar att det finns goda skäl att tvivla på det.",
+            "da": "Det ved ingen med sikkerhed, og det får vi formentlig aldrig at vide. Cortés skrev til sin konge, at vi troede, han var guden Quetzalcóatl, men historikere mener, at der er gode grunde til at tvivle på det.",
+            "en": "No one knows for sure, and we probably never will. Cortés wrote to his king that we thought he was the god Quetzalcóatl, but historians say there are good reasons to doubt that."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hva skjedde etter at de kom?",
+            "sv": "Vad hände efter att de kom?",
+            "da": "Hvad skete der, efter de kom?",
+            "en": "What happened after they arrived?"
+          },
+          "a": {
+            "nb": "Cortés tok meg til fange og holdt meg som gissel. Han ville at jeg skulle godta den spanske kongen som min herre.",
+            "sv": "Cortés tog mig till fånga och höll mig som gisslan. Han ville att jag skulle godta den spanske kungen som min herre.",
+            "da": "Cortés tog mig til fange og holdt mig som gidsel. Han ville have mig til at anerkende den spanske konge som min herre.",
+            "en": "Cortés took me prisoner and held me hostage. He wanted me to accept the Spanish king as my lord."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hvordan endte det?",
+            "sv": "Hur slutade det?",
+            "da": "Hvordan endte det?",
+            "en": "How did it end?"
+          },
+          "a": {
+            "nb": "Sommeren 1520 brøt det ut opprør i Tenochtitlán, og jeg ble drept. Om det var mine egne eller spanjolene som drepte meg, er uvisst.",
+            "sv": "Sommaren 1520 bröt ett uppror ut i Tenochtitlán, och jag dödades. Om det var mitt eget folk eller spanjorerna som dödade mig är oklart.",
+            "da": "I sommeren 1520 brød der oprør ud i Tenochtitlán, og jeg blev dræbt. Om det var mine egne eller spanierne, der dræbte mig, er uvist.",
+            "en": "In the summer of 1520 an uprising broke out in Tenochtitlán, and I was killed. Whether my own people or the Spanish killed me is uncertain."
+          }
+        }
+      ],
+      "lessons": [
+        "ren_v07_aztekerne"
+      ],
+      "sources": [
+        {
+          "title": "Moctezuma 2.",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Moctezuma_2."
+        },
+        {
+          "title": "Hernán Cortés",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Hern%C3%A1n_Cort%C3%A9s"
+        }
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Fødselsåret (1466) er omtrentlig. SNL-artikkelen om Moctezuma sier «sannsynligvis steinet av sine egne», artikkelen om Cortés sier at det er uvisst; kortet følger den forsiktige varianten.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "per_hernan_cortes",
+      "name": {
+        "nb": "Hernán Cortés",
+        "sv": "Hernán Cortés",
+        "da": "Hernán Cortés",
+        "en": "Hernán Cortés"
+      },
+      "born": 1485,
+      "died": 1547,
+      "era": "renessansen",
+      "regions": [
+        "amerika",
+        "europa"
+      ],
+      "free": true,
+      "child": true,
+      "role": {
+        "nb": "spansk erobrer av Mexico",
+        "sv": "spansk erövrare av Mexiko",
+        "da": "spansk erobrer af Mexico",
+        "en": "Spanish conqueror of Mexico"
+      },
+      "image": {
+        "file": "assets/media/por_hernan_cortes.jpg",
+        "alt": {
+          "nb": "Malt portrett av Hernán Cortés fra 1700-tallet",
+          "sv": "Målat porträtt av Hernán Cortés från 1700-talet",
+          "da": "Malet portræt af Hernán Cortés fra 1700-tallet",
+          "en": "Painted portrait of Hernán Cortés from the 1700s"
+        },
+        "license": "PD",
+        "author": "Ukjent kunstner (1700-tallet)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Retrato_de_Hern%C3%A1n_Cort%C3%A9s.jpg"
+      },
+      "facts": [
+        {
+          "nb": "I februar 1519 seilte Cortés fra Cuba mot Mexico med rundt 11 skip, 500 mann og 13 hester.",
+          "sv": "I februari 1519 seglade Cortés från Kuba mot Mexiko med omkring 11 skepp, 500 man och 13 hästar.",
+          "da": "I februar 1519 sejlede Cortés fra Cuba mod Mexico med omkring 11 skibe, 500 mand og 13 heste.",
+          "en": "In February 1519 Cortés sailed from Cuba for Mexico with about 11 ships, 500 men and 13 horses."
+        },
+        {
+          "nb": "Mange folk var misfornøyde med aztekernes styre, og flertallet i hæren hans var lokale allierte.",
+          "sv": "Många folk var missnöjda med aztekernas styre, och de flesta i hans armé var lokala allierade.",
+          "da": "Mange folk var utilfredse med aztekernes styre, og flertallet i hans hær var lokale allierede.",
+          "en": "Many peoples resented Aztec rule, and most of his army were local allies."
+        },
+        {
+          "nb": "Etter 75 dagers beleiring falt Tenochtitlán i 1521, og Mexico by ble bygd på ruinene.",
+          "sv": "Efter 75 dagars belägring föll Tenochtitlán 1521, och Mexico City byggdes på ruinerna.",
+          "da": "Efter 75 dages belejring faldt Tenochtitlán i 1521, og Mexico City blev bygget på ruinerne.",
+          "en": "After a 75-day siege Tenochtitlán fell in 1521, and Mexico City was built on its ruins."
+        }
+      ],
+      "clues": [
+        {
+          "nb": "Jeg kom fra en fattig lavadelsfamilie i Spania.",
+          "sv": "Jag kom från en fattig lågadlig familj i Spanien.",
+          "da": "Jeg kom fra en fattig lavadelig familie i Spanien.",
+          "en": "I came from a poor family of minor nobles in Spain."
+        },
+        {
+          "nb": "Som 18-åring dro jeg til øya Hispaniola i Karibia.",
+          "sv": "Som 18-åring reste jag till ön Hispaniola i Karibien.",
+          "da": "Som 18-årig rejste jeg til øen Hispaniola i Caribien.",
+          "en": "At 18 I went to the island of Hispaniola in the Caribbean."
+        },
+        {
+          "nb": "Jeg seilte av gårde selv om sjefen min på Cuba hadde avlyst ekspedisjonen.",
+          "sv": "Jag seglade iväg fast min chef på Kuba hade ställt in expeditionen.",
+          "da": "Jeg sejlede af sted, selvom min chef på Cuba havde aflyst ekspeditionen.",
+          "en": "I set sail even though my boss in Cuba had called off the expedition."
+        },
+        {
+          "nb": "Kvinnen Malintzin var tolken min.",
+          "sv": "Kvinnan Malintzin var min tolk.",
+          "da": "Kvinden Malintzin var min tolk.",
+          "en": "A woman called Malintzin was my interpreter."
+        },
+        {
+          "nb": "Jeg er conquistadoren som erobret aztekerriket og Tenochtitlán.",
+          "sv": "Jag är conquistadoren som erövrade aztekriket och Tenochtitlán.",
+          "da": "Jeg er conquistadoren, der erobrede aztekerriget og Tenochtitlán.",
+          "en": "I am the conquistador who conquered the Aztec Empire and Tenochtitlán."
+        }
+      ],
+      "interview": [
+        {
+          "q": {
+            "nb": "Brente du skipene dine?",
+            "sv": "Brände du dina skepp?",
+            "da": "Brændte du dine skibe?",
+            "en": "Did you burn your ships?"
+          },
+          "a": {
+            "nb": "Den kjente fortellingen er trolig ikke sann. Kildene tyder heller på at jeg lot være å ankre skipene skikkelig så de sank, eller at jeg senket dem med vilje.",
+            "sv": "Den kända berättelsen är troligen inte sann. Källorna tyder snarare på att jag lät bli att ankra skeppen ordentligt så att de sjönk, eller att jag sänkte dem med flit.",
+            "da": "Den kendte fortælling er formentlig ikke sand. Kilderne tyder snarere på, at jeg undlod at ankre skibene ordentligt, så de sank, eller at jeg sænkede dem med vilje.",
+            "en": "The famous story is probably not true. The sources suggest instead that I failed to anchor the ships properly so they sank, or that I sank them on purpose."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hvordan kunne så få spanjoler vinne?",
+            "sv": "Hur kunde så få spanjorer vinna?",
+            "da": "Hvordan kunne så få spaniere vinde?",
+            "en": "How could so few Spaniards win?"
+          },
+          "a": {
+            "nb": "Mange bystater var misfornøyde med aztekernes styre og gikk i allianse med meg. Da jeg kom til Tenochtitlán, var flertallet i hæren min fra den lokale befolkningen.",
+            "sv": "Många stadsstater var missnöjda med aztekernas styre och slöt förbund med mig. När jag kom till Tenochtitlán var de flesta i min armé från den lokala befolkningen.",
+            "da": "Mange bystater var utilfredse med aztekernes styre og indgik alliance med mig. Da jeg kom til Tenochtitlán, var flertallet i min hær fra den lokale befolkning.",
+            "en": "Many city-states resented Aztec rule and allied with me. When I reached Tenochtitlán, most of my army came from the local population."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hvordan blir du sett på i dag?",
+            "sv": "Hur ser man på dig i dag?",
+            "da": "Hvordan ser man på dig i dag?",
+            "en": "How are you seen today?"
+          },
+          "a": {
+            "nb": "Jeg behandlet folket svært brutalt, og mange uskyldige ble drept. Derfor ser mange på meg som en hard erobrer, ikke som en helt.",
+            "sv": "Jag behandlade folket mycket brutalt, och många oskyldiga dödades. Därför ser många mig som en hård erövrare, inte som en hjälte.",
+            "da": "Jeg behandlede folket meget brutalt, og mange uskyldige blev dræbt. Derfor ser mange mig som en hård erobrer, ikke som en helt.",
+            "en": "I treated the people very brutally, and many innocent people were killed. That is why many see me as a harsh conqueror, not a hero."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hva skjedde med deg etterpå?",
+            "sv": "Vad hände med dig efteråt?",
+            "da": "Hvad skete der med dig bagefter?",
+            "en": "What happened to you afterwards?"
+          },
+          "a": {
+            "nb": "Den spanske kronen syntes jeg var for egenrådig og begrenset makten min. Jeg ble avsatt som guvernør, fikk tittelen marki og døde i Spania i 1547.",
+            "sv": "Den spanska kronan tyckte att jag var för egenmäktig och begränsade min makt. Jag avsattes som guvernör, fick titeln markis och dog i Spanien 1547.",
+            "da": "Den spanske krone syntes, jeg var for egenrådig, og begrænsede min magt. Jeg blev afsat som guvernør, fik titlen markis og døde i Spanien i 1547.",
+            "en": "The Spanish crown found me too headstrong and limited my power. I was removed as governor, made a marquis, and died in Spain in 1547."
+          }
+        }
+      ],
+      "lessons": [
+        "ren_b07_aztekerne",
+        "ren_v07_aztekerne"
+      ],
+      "sources": [
+        {
+          "title": "Hernán Cortés",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Hern%C3%A1n_Cort%C3%A9s"
+        }
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "child er true (Jons valg 2026-12-03). Svaret om ettermælet er mildnet og nevner ikke Cholula.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "per_elizabeth_1",
+      "name": {
+        "nb": "Elizabeth 1.",
+        "sv": "Elisabet I",
+        "da": "Elizabeth 1.",
+        "en": "Elizabeth I"
+      },
+      "born": 1533,
+      "died": 1603,
+      "era": "renessansen",
+      "regions": [
+        "europa"
+      ],
+      "free": true,
+      "child": true,
+      "role": {
+        "nb": "dronning av England",
+        "sv": "drottning av England",
+        "da": "dronning af England",
+        "en": "Queen of England"
+      },
+      "image": {
+        "file": "assets/media/elizabeth_armada.jpg",
+        "alt": {
+          "nb": "Dronning Elizabeth 1. i en praktfull kjole med perler",
+          "sv": "Drottning Elisabet I i en praktfull klänning med pärlor",
+          "da": "Dronning Elizabeth 1. i en pragtfuld kjole med perler",
+          "en": "Queen Elizabeth I in a splendid dress with pearls"
+        },
+        "license": "PD",
+        "author": "Ukjent kunstner (tidligere tilskrevet George Gower)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Elizabeth_I_(Armada_Portrait).jpg"
+      },
+      "facts": [
+        {
+          "nb": "Elizabeth var dronning av England fra 1558 til 1603. Hun var datter av Henrik 8. og Anne Boleyn.",
+          "sv": "Elisabet var drottning av England från 1558 till 1603. Hon var dotter till Henrik VIII och Anne Boleyn.",
+          "da": "Elizabeth var dronning af England fra 1558 til 1603. Hun var datter af Henrik 8. og Anne Boleyn.",
+          "en": "Elizabeth was Queen of England from 1558 to 1603, daughter of Henry VIII and Anne Boleyn."
+        },
+        {
+          "nb": "I 1588 ble den spanske armadaen slått, og England ble en stormakt på havet.",
+          "sv": "År 1588 besegrades den spanska armadan, och England blev en stormakt till sjöss.",
+          "da": "I 1588 blev den spanske armada slået, og England blev en stormagt på havet.",
+          "en": "In 1588 the Spanish Armada was defeated, and England became a great sea power."
+        },
+        {
+          "nb": "Hun giftet seg aldri og ble kalt «jomfrudronningen». Hun var den siste Tudor på tronen.",
+          "sv": "Hon gifte sig aldrig och kallades ”jungfrudrottningen”. Hon var den sista Tudorn på tronen.",
+          "da": "Hun giftede sig aldrig og blev kaldt »jomfrudronningen«. Hun var den sidste Tudor på tronen.",
+          "en": "She never married and was called 'the Virgin Queen'. She was the last Tudor on the throne."
+        }
+      ],
+      "clues": [
+        {
+          "nb": "Moren min ble henrettet da jeg var to år gammel.",
+          "sv": "Min mor avrättades när jag var två år gammal.",
+          "da": "Min mor blev henrettet, da jeg var to år gammel.",
+          "en": "My mother was executed when I was two years old."
+        },
+        {
+          "nb": "Jeg lærte gresk og latin og var glad i språk og historie.",
+          "sv": "Jag lärde mig grekiska och latin och tyckte om språk och historia.",
+          "da": "Jeg lærte græsk og latin og holdt af sprog og historie.",
+          "en": "I learned Greek and Latin and loved languages and history."
+        },
+        {
+          "nb": "Søsteren min satte meg en tid i fengsel i Tower of London.",
+          "sv": "Min syster satte mig en tid i fängelse i Towern i London.",
+          "da": "Min søster satte mig en tid i fængsel i Tower of London.",
+          "en": "My sister had me imprisoned in the Tower of London for a time."
+        },
+        {
+          "nb": "I min tid skrev Shakespeare skuespill, og Spanias armada ble slått.",
+          "sv": "Under min tid skrev Shakespeare pjäser, och Spaniens armada besegrades.",
+          "da": "I min tid skrev Shakespeare skuespil, og Spaniens armada blev slået.",
+          "en": "In my time Shakespeare wrote plays and Spain's Armada was defeated."
+        },
+        {
+          "nb": "Jeg var Englands «jomfrudronning», datter av Henrik 8.",
+          "sv": "Jag var Englands ”jungfrudrottning”, dotter till Henrik VIII.",
+          "da": "Jeg var Englands »jomfrudronning«, datter af Henrik 8.",
+          "en": "I was England's 'Virgin Queen', daughter of Henry VIII."
+        }
+      ],
+      "interview": [
+        {
+          "q": {
+            "nb": "Hvorfor giftet du deg aldri?",
+            "sv": "Varför gifte du dig aldrig?",
+            "da": "Hvorfor blev du aldrig gift?",
+            "en": "Why did you never marry?"
+          },
+          "a": {
+            "nb": "Jeg hadde mange friere, blant dem Filip 2. av Spania. Jeg trakk saken ut og brukte frieriene til å vinne fordeler for landet. Derfor ble jeg kalt jomfrudronningen.",
+            "sv": "Jag hade många friare, bland dem Filip II av Spanien. Jag drog ut på saken och använde frierierna för att vinna fördelar för landet. Därför kallades jag jungfrudrottningen.",
+            "da": "Jeg havde mange bejlere, blandt dem Filip 2. af Spanien. Jeg trak tiden ud og brugte frierierne til at vinde fordele for landet. Derfor blev jeg kaldt jomfrudronningen.",
+            "en": "I had many suitors, among them Philip II of Spain. I played for time and used the proposals to win advantages for my country. That is why I was called the Virgin Queen."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hvordan var England i din tid?",
+            "sv": "Hur var England under din tid?",
+            "da": "Hvordan var England i din tid?",
+            "en": "What was England like in your time?"
+          },
+          "a": {
+            "nb": "England ble en økonomisk stormakt med en blomstrende renessansekultur. Teateret hadde en storhetstid med Shakespeare og Marlowe. Mange kaller tiden en gullalder.",
+            "sv": "England blev en ekonomisk stormakt med en blomstrande renässanskultur. Teatern hade en storhetstid med Shakespeare och Marlowe. Många kallar tiden en guldålder.",
+            "da": "England blev en økonomisk stormagt med en blomstrende renæssancekultur. Teatret havde en storhedstid med Shakespeare og Marlowe. Mange kalder tiden en guldalder.",
+            "en": "England became an economic power with a flourishing Renaissance culture. Theatre had a golden age with Shakespeare and Marlowe. Many call it a golden age."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hvorfor angrep Spania?",
+            "sv": "Varför anföll Spanien?",
+            "da": "Hvorfor angreb Spanien?",
+            "en": "Why did Spain attack?"
+          },
+          "a": {
+            "nb": "Det var strid mellom det protestantiske England og det katolske Europa. Henrettelsen av den skotske dronningen Maria Stuart var den direkte grunnen. Men armadaen ble slått i 1588.",
+            "sv": "Det var strid mellan det protestantiska England och det katolska Europa. Avrättningen av den skotska drottningen Maria Stuart var den direkta orsaken. Men armadan besegrades 1588.",
+            "da": "Der var strid mellem det protestantiske England og det katolske Europa. Henrettelsen af den skotske dronning Maria Stuart var den direkte anledning. Men armadaen blev slået i 1588.",
+            "en": "There was conflict between Protestant England and Catholic Europe. The execution of Mary, Queen of Scots, was the direct cause. But the Armada was defeated in 1588."
+          }
+        }
+      ],
+      "lessons": [
+        "ren_b08_shakespeare",
+        "ren_v08_elizabeth"
+      ],
+      "sources": [
+        {
+          "title": "Elizabeth 1.",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Elizabeth_1."
+        }
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "per_william_shakespeare",
+      "name": {
+        "nb": "William Shakespeare",
+        "sv": "William Shakespeare",
+        "da": "William Shakespeare",
+        "en": "William Shakespeare"
+      },
+      "born": 1564,
+      "died": 1616,
+      "era": "renessansen",
+      "regions": [
+        "europa"
+      ],
+      "free": true,
+      "child": true,
+      "role": {
+        "nb": "engelsk dramatiker og skuespiller",
+        "sv": "engelsk dramatiker och skådespelare",
+        "da": "engelsk dramatiker og skuespiller",
+        "en": "English playwright and actor"
+      },
+      "image": {
+        "file": "assets/media/shakespeare_chandos.jpg",
+        "alt": {
+          "nb": "Maleri som skal forestille William Shakespeare",
+          "sv": "Målning som ska föreställa William Shakespeare",
+          "da": "Maleri, der skal forestille William Shakespeare",
+          "en": "Painting believed to show William Shakespeare"
+        },
+        "license": "PD",
+        "author": "John Taylor (tilskrevet)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Shakespeare.jpg"
+      },
+      "facts": [
+        {
+          "nb": "Shakespeare ble født i Stratford-upon-Avon i 1564 og døde der 23. april 1616.",
+          "sv": "Shakespeare föddes i Stratford-upon-Avon 1564 och dog där den 23 april 1616.",
+          "da": "Shakespeare blev født i Stratford-upon-Avon i 1564 og døde dér den 23. april 1616.",
+          "en": "Shakespeare was born in Stratford-upon-Avon in 1564 and died there on 23 April 1616."
+        },
+        {
+          "nb": "Han skrev nærmere 40 skuespill, delvis med andre, to lange dikt og 154 sonetter.",
+          "sv": "Han skrev närmare 40 pjäser, delvis tillsammans med andra, två långa dikter och 154 sonetter.",
+          "da": "Han skrev næsten 40 skuespil, delvis sammen med andre, to lange digte og 154 sonetter.",
+          "en": "He wrote nearly 40 plays, some with others, two long poems and 154 sonnets."
+        },
+        {
+          "nb": "Teatertruppen hans bygde i 1599 sitt eget teater i London: The Globe.",
+          "sv": "Hans teatertrupp byggde 1599 en egen teater i London: The Globe.",
+          "da": "Hans teatertrup byggede i 1599 sit eget teater i London: The Globe.",
+          "en": "In 1599 his acting company built its own theatre in London: the Globe."
+        }
+      ],
+      "clues": [
+        {
+          "nb": "Faren min var hanskemaker og ble borgermester i byen vår.",
+          "sv": "Min far var handskmakare och blev borgmästare i vår stad.",
+          "da": "Min far var handskemager og blev borgmester i vores by.",
+          "en": "My father was a glove-maker and became mayor of our town."
+        },
+        {
+          "nb": "Om noen år av livet mitt vet ingen noe sikkert. De kalles «de tapte årene».",
+          "sv": "Om några år av mitt liv vet ingen något säkert. De kallas ”de förlorade åren”.",
+          "da": "Om nogle år af mit liv ved ingen noget sikkert. De kaldes »de tabte år«.",
+          "en": "No one knows anything certain about some years of my life: 'the lost years'."
+        },
+        {
+          "nb": "Jeg var skuespiller i truppen «the Lord Chamberlain's Men».",
+          "sv": "Jag var skådespelare i truppen ”the Lord Chamberlain's Men”.",
+          "da": "Jeg var skuespiller i truppen »the Lord Chamberlain's Men«.",
+          "en": "I was an actor in the company called the Lord Chamberlain's Men."
+        },
+        {
+          "nb": "Jeg skrev om en dansk prins som heter Hamlet.",
+          "sv": "Jag skrev om en dansk prins som heter Hamlet.",
+          "da": "Jeg skrev om en dansk prins, der hedder Hamlet.",
+          "en": "I wrote about a Danish prince called Hamlet."
+        },
+        {
+          "nb": "Jeg skrev «Romeo og Julie» og spilte på teateret The Globe.",
+          "sv": "Jag skrev ”Romeo och Julia” och spelade på teatern The Globe.",
+          "da": "Jeg skrev »Romeo og Julie« og spillede på teatret The Globe.",
+          "en": "I wrote Romeo and Juliet and acted at the Globe theatre."
+        }
+      ],
+      "interview": [
+        {
+          "q": {
+            "nb": "Hvilke stykker er du mest kjent for?",
+            "sv": "Vilka pjäser är du mest känd för?",
+            "da": "Hvilke stykker er du mest kendt for?",
+            "en": "Which plays are you best known for?"
+          },
+          "a": {
+            "nb": "Blant annet «Hamlet», «Macbeth», «Othello», «Romeo og Julie» og komedien «En midtsommernatts drøm», der feer og alver bruker magi. De spilles fortsatt på scener over hele verden.",
+            "sv": "Bland annat ”Hamlet”, ”Macbeth”, ”Othello”, ”Romeo och Julia” och komedin ”En midsommarnattsdröm”, där feer och alver använder magi. De spelas fortfarande över hela världen.",
+            "da": "Blandt andet »Hamlet«, »Macbeth«, »Othello«, »Romeo og Julie« og komedien »En skærsommernatsdrøm«, hvor feer og alfer bruger magi. De spilles stadig på scener over hele verden.",
+            "en": "Among others Hamlet, Macbeth, Othello, Romeo and Juliet and the comedy A Midsummer Night's Dream, where fairies use magic. They are still performed all over the world."
+          }
+        },
+        {
+          "q": {
+            "nb": "Var du også skuespiller?",
+            "sv": "Var du också skådespelare?",
+            "da": "Var du også skuespiller?",
+            "en": "Were you an actor too?"
+          },
+          "a": {
+            "nb": "Ja, jeg spilte i egne og andres stykker fram til 1603, men kanskje helst i mindre roller. Jeg skrev bare for min egen trupp, og fra 1599 var jeg også medeier i teateret.",
+            "sv": "Ja, jag spelade i egna och andras pjäser fram till 1603, men kanske mest i mindre roller. Jag skrev bara för min egen trupp, och från 1599 var jag också delägare i teatern.",
+            "da": "Ja, jeg spillede i mine egne og andres stykker frem til 1603, men måske helst i mindre roller. Jeg skrev kun for min egen trup, og fra 1599 var jeg også medejer af teatret.",
+            "en": "Yes, I acted in my own and others' plays until 1603, though perhaps mostly in small parts. I wrote only for my own company, and from 1599 I was also a shareholder in the theatre."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hvor mye vet vi om livet ditt?",
+            "sv": "Hur mycket vet vi om ditt liv?",
+            "da": "Hvor meget ved vi om dit liv?",
+            "en": "How much do we know about your life?"
+          },
+          "a": {
+            "nb": "Noe vet vi: Jeg giftet meg med Anne Hathaway i 1582 og fikk tre barn. Men om årene 1585–1592 vet ingen noe sikkert.",
+            "sv": "En del vet vi: Jag gifte mig med Anne Hathaway 1582 och fick tre barn. Men om åren 1585–1592 vet ingen något säkert.",
+            "da": "Noget ved vi: Jeg giftede mig med Anne Hathaway i 1582 og fik tre børn. Men om årene 1585–1592 ved ingen noget sikkert.",
+            "en": "Some things we know: I married Anne Hathaway in 1582 and had three children. But nobody knows anything certain about the years 1585–1592."
+          }
+        }
+      ],
+      "lessons": [
+        "ren_b08_shakespeare",
+        "ren_v08_elizabeth"
+      ],
+      "sources": [
+        {
+          "title": "William Shakespeare",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/William_Shakespeare"
+        },
+        {
+          "title": "Elizabeth 1.",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Elizabeth_1."
+        }
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Fødselsdatoen er ukjent (døpt i april 1564). Det er usikkert om Chandos-portrettet viser Shakespeare (alt-teksten sier «skal forestille»).",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "per_hans_egede",
+      "name": {
+        "nb": "Hans Egede",
+        "sv": "Hans Egede",
+        "da": "Hans Egede",
+        "en": "Hans Egede"
+      },
+      "born": 1686,
+      "died": 1758,
+      "era": "tidlig_moderne",
+      "regions": [
+        "skandinavia"
+      ],
+      "free": true,
+      "child": true,
+      "role": {
+        "nb": "prest og misjonær på Grønland",
+        "sv": "präst och missionär på Grönland",
+        "da": "præst og missionær i Grønland",
+        "en": "priest and missionary in Greenland"
+      },
+      "image": {
+        "file": "assets/media/hans_egede_horner.jpg",
+        "alt": {
+          "nb": "Maleri av Hans Egede med hvit parykk og svart prestekjole",
+          "sv": "Målning av Hans Egede med vit peruk och svart prästrock",
+          "da": "Maleri af Hans Egede med hvid paryk og sort præstekjole",
+          "en": "Painting of Hans Egede in a white wig and black clerical robe"
+        },
+        "license": "PD",
+        "author": "Johan Hörner",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Hans_Poulsen_Egede.jpg"
+      },
+      "facts": [
+        {
+          "nb": "I mai 1721 seilte Egede med tre skip og rundt 40 personer for å starte misjon på Grønland.",
+          "sv": "I maj 1721 seglade Egede med tre skepp och omkring 40 personer för att starta mission på Grönland.",
+          "da": "I maj 1721 sejlede Egede med tre skibe og omkring 40 personer for at starte mission i Grønland.",
+          "en": "In May 1721 Egede sailed with three ships and about 40 people to start a mission in Greenland."
+        },
+        {
+          "nb": "Han grunnla kolonien Godthåb, som i dag heter Nuuk.",
+          "sv": "Han grundade kolonin Godthåb, som i dag heter Nuuk.",
+          "da": "Han grundlagde kolonien Godthåb, som i dag hedder Nuuk.",
+          "en": "He founded the colony of Godthåb, which is called Nuuk today."
+        },
+        {
+          "nb": "Misjonen ble også starten på den dansk-norske koloniseringen av Grønland.",
+          "sv": "Missionen blev också början på den dansk-norska koloniseringen av Grönland.",
+          "da": "Missionen blev også begyndelsen på den dansk-norske kolonisering af Grønland.",
+          "en": "The mission was also the start of the Danish-Norwegian colonisation of Greenland."
+        }
+      ],
+      "clues": [
+        {
+          "nb": "Jeg vokste opp i Nord-Norge og var prest i Lofoten.",
+          "sv": "Jag växte upp i Nordnorge och var präst i Lofoten.",
+          "da": "Jeg voksede op i Nordnorge og var præst i Lofoten.",
+          "en": "I grew up in northern Norway and was a priest in Lofoten."
+        },
+        {
+          "nb": "Jeg håpet å finne etterkommere etter de norrøne bosetningene fra middelalderen.",
+          "sv": "Jag hoppades hitta ättlingar till de nordiska bosättningarna från medeltiden.",
+          "da": "Jeg håbede at finde efterkommere af de nordiske bosættelser fra middelalderen.",
+          "en": "I hoped to find descendants of the medieval Norse settlements."
+        },
+        {
+          "nb": "Sønnene mine lærte språket fortere enn meg og ble tolkene mine.",
+          "sv": "Mina söner lärde sig språket fortare än jag och blev mina tolkar.",
+          "da": "Mine sønner lærte sproget hurtigere end mig og blev mine tolke.",
+          "en": "My sons learned the language faster than me and became my interpreters."
+        },
+        {
+          "nb": "I 1721 seilte jeg med tre skip mot en stor, kald øy i vest.",
+          "sv": "År 1721 seglade jag med tre skepp mot en stor, kall ö i väster.",
+          "da": "I 1721 sejlede jeg med tre skibe mod en stor, kold ø i vest.",
+          "en": "In 1721 I sailed with three ships towards a big, cold island in the west."
+        },
+        {
+          "nb": "Jeg kalles «Grønlands apostel» og grunnla Godthåb, nå Nuuk.",
+          "sv": "Jag kallas ”Grönlands apostel” och grundade Godthåb, nu Nuuk.",
+          "da": "Jeg kaldes »Grønlands apostel« og grundlagde Godthåb, nu Nuuk.",
+          "en": "I am called 'the Apostle of Greenland' and founded Godthåb, now Nuuk."
+        }
+      ],
+      "interview": [
+        {
+          "q": {
+            "nb": "Hvorfor ville du til Grønland?",
+            "sv": "Varför ville du till Grönland?",
+            "da": "Hvorfor ville du til Grønland?",
+            "en": "Why did you want to go to Greenland?"
+          },
+          "a": {
+            "nb": "Jeg ville finne etterkommere etter de norske bosetningene fra middelalderen, og det håpet ga jeg aldri opp. Jeg hørte også at det bodde folk på vestkysten som ikke kjente kristendommen.",
+            "sv": "Jag ville hitta ättlingar till de norska bosättningarna från medeltiden, och det hoppet gav jag aldrig upp. Jag hörde också att det bodde folk på västkusten som inte kände kristendomen.",
+            "da": "Jeg ville finde efterkommere af de norske bosættelser fra middelalderen, og det håb opgav jeg aldrig. Jeg hørte også, at der boede folk på vestkysten, som ikke kendte kristendommen.",
+            "en": "I wanted to find descendants of the medieval Norse settlements, and I never gave up that hope. I also heard that people on the west coast did not know Christianity."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hvordan snakket du med folket der?",
+            "sv": "Hur pratade du med folket där?",
+            "da": "Hvordan talte du med folket dér?",
+            "en": "How did you talk to the people there?"
+          },
+          "a": {
+            "nb": "Først hadde jeg bare et par gamle ordbøker med 200–300 ord. Sønnene mine lærte språket raskt og underviste meg, men flytende ble jeg aldri. Sønnen min Poul tegnet bilder fra Bibelen som vi forklarte med.",
+            "sv": "Först hade jag bara ett par gamla ordböcker med 200–300 ord. Mina söner lärde sig språket snabbt och undervisade mig, men flytande blev jag aldrig. Min son Poul tecknade bilder ur Bibeln som vi förklarade med.",
+            "da": "Først havde jeg kun et par gamle ordbøger med 200–300 ord. Mine sønner lærte hurtigt sproget og underviste mig, men flydende blev jeg aldrig. Min søn Poul tegnede billeder fra Bibelen, som vi forklarede med.",
+            "en": "At first I only had a couple of old word lists with 200–300 words. My sons learned the language quickly and taught me, but I never became fluent. My son Poul drew Bible pictures that we used to explain things."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hva var det tyngste?",
+            "sv": "Vad var det tyngsta?",
+            "da": "Hvad var det tungeste?",
+            "en": "What was the hardest part?"
+          },
+          "a": {
+            "nb": "I 1733–1734 kom en koppeepidemi fra Danmark, og den nesten halverte befolkningen. Kona mi, Gertrud, og jeg pleiet syke og tok oss av foreldreløse barn. Hun døde av utmattelse i 1735.",
+            "sv": "1733–1734 kom en smittkoppsepidemi från Danmark, och den nästan halverade befolkningen. Min fru Gertrud och jag vårdade sjuka och tog hand om föräldralösa barn. Hon dog av utmattning 1735.",
+            "da": "I 1733–1734 kom en koppeepidemi fra Danmark, og den næsten halverede befolkningen. Min kone Gertrud og jeg plejede syge og tog os af forældreløse børn. Hun døde af udmattelse i 1735.",
+            "en": "In 1733–1734 a smallpox epidemic came from Denmark and almost halved the population. My wife Gertrud and I nursed the sick and cared for orphans. She died, worn out, in 1735."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hvordan blir du sett på i dag?",
+            "sv": "Hur ser man på dig i dag?",
+            "da": "Hvordan ser man på dig i dag?",
+            "en": "How are you seen today?"
+          },
+          "a": {
+            "nb": "Både som misjonær og som kolonisator. Misjonen jeg startet, ble også begynnelsen på at Danmark-Norge koloniserte Grønland.",
+            "sv": "Både som missionär och som kolonisatör. Missionen jag startade blev också början på att Danmark-Norge koloniserade Grönland.",
+            "da": "Både som missionær og som kolonisator. Missionen, jeg startede, blev også begyndelsen på, at Danmark-Norge koloniserede Grønland.",
+            "en": "Both as a missionary and as a coloniser. The mission I started was also the beginning of Denmark-Norway's colonisation of Greenland."
+          }
+        }
+      ],
+      "lessons": [
+        "tid_b08_hans_egede",
+        "tid_v08_gronland"
+      ],
+      "sources": [
+        {
+          "title": "Hans Egede",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Hans_Egede"
+        }
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "per_florence_nightingale",
+      "name": {
+        "nb": "Florence Nightingale",
+        "sv": "Florence Nightingale",
+        "da": "Florence Nightingale",
+        "en": "Florence Nightingale"
+      },
+      "born": 1820,
+      "died": 1910,
+      "era": "1800-tallet",
+      "regions": [
+        "europa"
+      ],
+      "free": true,
+      "child": true,
+      "role": {
+        "nb": "sykepleier og samfunnsreformator",
+        "sv": "sjuksköterska och samhällsreformator",
+        "da": "sygeplejerske og samfundsreformator",
+        "en": "nurse and social reformer"
+      },
+      "image": {
+        "file": "assets/media/nightingale_hering.jpg",
+        "alt": {
+          "nb": "Fotografi av Florence Nightingale i mørk kjole",
+          "sv": "Fotografi av Florence Nightingale i mörk klänning",
+          "da": "Fotografi af Florence Nightingale i mørk kjole",
+          "en": "Photograph of Florence Nightingale in a dark dress"
+        },
+        "license": "PD",
+        "author": "Henry Hering",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Florence_Nightingale_by_Henry_Hering,_1858.jpg"
+      },
+      "facts": [
+        {
+          "nb": "Nightingale regnes som grunnleggeren av moderne sykepleie.",
+          "sv": "Nightingale räknas som grundaren av modern omvårdnad.",
+          "da": "Nightingale regnes som grundlæggeren af moderne sygepleje.",
+          "en": "Nightingale is regarded as the founder of modern nursing."
+        },
+        {
+          "nb": "Under Krimkrigen innførte hun håndvask med såpe, rent sengetøy og bedre mat på et feltsykehus.",
+          "sv": "Under Krimkriget införde hon handtvätt med tvål, rena sängkläder och bättre mat på ett fältsjukhus.",
+          "da": "Under Krimkrigen indførte hun håndvask med sæbe, rent sengetøj og bedre mad på et felthospital.",
+          "en": "During the Crimean War she brought in handwashing with soap, clean bedding and better food at a field hospital."
+        },
+        {
+          "nb": "Hun brukte diagrammer og ble i 1858 første kvinnelige medlem av Royal Statistical Society.",
+          "sv": "Hon använde diagram och blev 1858 första kvinnliga ledamot av Royal Statistical Society.",
+          "da": "Hun brugte diagrammer og blev i 1858 første kvindelige medlem af Royal Statistical Society.",
+          "en": "She used diagrams and in 1858 became the first woman member of the Royal Statistical Society."
+        }
+      ],
+      "clues": [
+        {
+          "nb": "Foreldrene mine ville at jeg skulle gifte meg godt, ikke ta et vanlig yrke.",
+          "sv": "Mina föräldrar ville att jag skulle gifta mig väl, inte ta ett vanligt yrke.",
+          "da": "Mine forældre ville have, at jeg skulle gifte mig godt, ikke tage et almindeligt erhverv.",
+          "en": "My parents wanted me to marry well, not take up an ordinary job."
+        },
+        {
+          "nb": "Jeg tegnet diagrammer som viste at flere soldater døde av sykdom enn av sår.",
+          "sv": "Jag ritade diagram som visade att fler soldater dog av sjukdom än av sår.",
+          "da": "Jeg tegnede diagrammer, der viste, at flere soldater døde af sygdom end af sår.",
+          "en": "I drew diagrams showing that more soldiers died of disease than of wounds."
+        },
+        {
+          "nb": "I 1854 kom jeg med 38 sykepleiere til et overfylt sykehus ved Istanbul.",
+          "sv": "År 1854 kom jag med 38 sjuksköterskor till ett överfullt sjukhus vid Istanbul.",
+          "da": "I 1854 kom jeg med 38 sygeplejersker til et overfyldt hospital ved Istanbul.",
+          "en": "In 1854 I arrived with 38 nurses at an overcrowded hospital near Istanbul."
+        },
+        {
+          "nb": "Den internasjonale sykepleierdagen feires på bursdagen min, 12. mai.",
+          "sv": "Internationella sjuksköterskedagen firas på min födelsedag, den 12 maj.",
+          "da": "Den internationale sygeplejerskedag fejres på min fødselsdag, den 12. maj.",
+          "en": "International Nurses Day is held on my birthday, 12 May."
+        },
+        {
+          "nb": "Soldatene kalte meg «kvinnen med lampen».",
+          "sv": "Soldaterna kallade mig ”damen med lampan”.",
+          "da": "Soldaterne kaldte mig »damen med lampen«.",
+          "en": "The soldiers called me 'the Lady with the Lamp'."
+        }
+      ],
+      "interview": [
+        {
+          "q": {
+            "nb": "Hva møtte dere på sykehuset i Skutari?",
+            "sv": "Vad mötte ni på sjukhuset i Skutari?",
+            "da": "Hvad mødte I på hospitalet i Skutari?",
+            "en": "What did you find at the hospital in Scutari?"
+          },
+          "a": {
+            "nb": "Over 2000 sårede og syke soldater lå i skitne og overfylte saler. Den første vinteren døde rundt 4000. Jeg så at flere døde av sykdommer som tyfus og kolera enn av sår fra kampene.",
+            "sv": "Över 2000 sårade och sjuka soldater låg i smutsiga och överfulla salar. Den första vintern dog omkring 4000. Jag såg att fler dog av sjukdomar som tyfus och kolera än av sår från striderna.",
+            "da": "Over 2000 sårede og syge soldater lå i beskidte og overfyldte sale. Den første vinter døde omkring 4000. Jeg så, at flere døde af sygdomme som tyfus og kolera end af sår fra kampene.",
+            "en": "Over 2,000 wounded and sick soldiers lay in dirty, overcrowded wards. About 4,000 died that first winter. I saw that more died of diseases like typhus and cholera than of battle wounds."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hva gjorde du med det?",
+            "sv": "Vad gjorde du åt det?",
+            "da": "Hvad gjorde du ved det?",
+            "en": "What did you do about it?"
+          },
+          "a": {
+            "nb": "Jeg fikk avdelingene vasket og innførte håndvask med såpe, bading, nok mat og vask av sengetøy. En kommisjon fra regjeringen bedret kloakk og lufting, og våren 1855 sank dødeligheten kraftig.",
+            "sv": "Jag lät skura avdelningarna och införde handtvätt med tvål, bad, tillräckligt med mat och tvätt av sängkläder. En kommission från regeringen förbättrade avlopp och ventilation, och våren 1855 sjönk dödligheten kraftigt.",
+            "da": "Jeg fik afdelingerne gjort rene og indførte håndvask med sæbe, badning, nok mad og vask af sengetøj. En kommission fra regeringen forbedrede kloak og ventilation, og i foråret 1855 faldt dødeligheden kraftigt.",
+            "en": "I had the wards cleaned and brought in handwashing with soap, bathing, enough food and washing of bedding. A government commission improved drains and ventilation, and in spring 1855 deaths fell sharply."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hvorfor kalte de deg kvinnen med lampen?",
+            "sv": "Varför kallade de dig damen med lampan?",
+            "da": "Hvorfor kaldte de dig damen med lampen?",
+            "en": "Why did they call you the Lady with the Lamp?"
+          },
+          "a": {
+            "nb": "Fordi jeg gikk inspeksjonsrunder hver natt med en parafinlampe. Jeg hjalp også soldatene med å skrive brev hjem.",
+            "sv": "För att jag gick inspektionsrundor varje natt med en fotogenlampa. Jag hjälpte också soldaterna att skriva brev hem.",
+            "da": "Fordi jeg gik inspektionsrunder hver nat med en petroleumslampe. Jeg hjalp også soldaterne med at skrive breve hjem.",
+            "en": "Because I made inspection rounds every night with an oil lamp. I also helped the soldiers write letters home."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hva gjorde du etter krigen?",
+            "sv": "Vad gjorde du efter kriget?",
+            "da": "Hvad gjorde du efter krigen?",
+            "en": "What did you do after the war?"
+          },
+          "a": {
+            "nb": "Pengene folk samlet inn til meg, gikk til et fond. Med det åpnet vi i 1860 en sykepleierskole ved St. Thomas' Hospital i London. Boka mi «Notes on Nursing» regnes som en klassiker.",
+            "sv": "Pengarna som folk samlade in till mig gick till en fond. Med den öppnade vi 1860 en sjuksköterskeskola vid St. Thomas' Hospital i London. Min bok ”Notes on Nursing” räknas som en klassiker.",
+            "da": "Pengene, folk samlede ind til mig, gik til en fond. Med den åbnede vi i 1860 en sygeplejeskole ved St. Thomas' Hospital i London. Min bog »Notes on Nursing« regnes for en klassiker.",
+            "en": "The money people collected for me went into a fund. With it we opened a nursing school at St Thomas' Hospital in London in 1860. My book Notes on Nursing is seen as a classic."
+          }
+        }
+      ],
+      "lessons": [
+        "nas_b07_florence_nightingale",
+        "nas_v07_medisinen"
+      ],
+      "sources": [
+        {
+          "title": "Florence Nightingale",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Florence_Nightingale"
+        }
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "per_ignaz_semmelweis",
+      "name": {
+        "nb": "Ignaz Semmelweis",
+        "sv": "Ignaz Semmelweis",
+        "da": "Ignaz Semmelweis",
+        "en": "Ignaz Semmelweis"
+      },
+      "born": 1818,
+      "died": 1865,
+      "era": "1800-tallet",
+      "regions": [
+        "europa"
+      ],
+      "free": true,
+      "child": true,
+      "role": {
+        "nb": "ungarsk lege",
+        "sv": "ungersk läkare",
+        "da": "ungarsk læge",
+        "en": "Hungarian doctor"
+      },
+      "image": {
+        "file": "assets/media/por_ignaz_semmelweis.jpg",
+        "alt": {
+          "nb": "Fotografi av Ignaz Semmelweis fra 1860",
+          "sv": "Fotografi av Ignaz Semmelweis från 1860",
+          "da": "Fotografi af Ignaz Semmelweis fra 1860",
+          "en": "Photograph of Ignaz Semmelweis from 1860"
+        },
+        "license": "PD",
+        "author": "József Borsos og Albert Doctor",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Borsos_%26_Doctor_Semmelweis_Ign%C3%A1c_cropped.jpg"
+      },
+      "facts": [
+        {
+          "nb": "Semmelweis studerte barselfeber ved et stort sykehus i Wien fra 1846.",
+          "sv": "Semmelweis studerade barnsängsfeber vid ett stort sjukhus i Wien från 1846.",
+          "da": "Semmelweis studerede barselsfeber ved et stort hospital i Wien fra 1846.",
+          "en": "From 1846 Semmelweis studied childbed fever at a large hospital in Vienna."
+        },
+        {
+          "nb": "Han fikk legestudentene til å vaske hendene med klorkalk før fødsler, og dødeligheten falt.",
+          "sv": "Han lät läkarstudenterna tvätta händerna med klorkalk före förlossningar, och dödligheten sjönk.",
+          "da": "Han fik lægestuderende til at vaske hænder med klorkalk før fødsler, og dødeligheden faldt.",
+          "en": "He made medical students wash their hands in chlorinated lime before births, and deaths fell."
+        },
+        {
+          "nb": "Teorien hans var omstridt til han døde i 1865, men metoden ble tatt i bruk mange steder.",
+          "sv": "Hans teori var omstridd ända till hans död 1865, men metoden togs i bruk på många ställen.",
+          "da": "Hans teori var omstridt, til han døde i 1865, men metoden blev taget i brug mange steder.",
+          "en": "His theory was disputed until his death in 1865, but his method was taken up in many places."
+        }
+      ],
+      "clues": [
+        {
+          "nb": "Jeg ble født i 1818 og utdannet meg i Wien og Pest.",
+          "sv": "Jag föddes 1818 och utbildade mig i Wien och Pest.",
+          "da": "Jeg blev født i 1818 og uddannede mig i Wien og Pest.",
+          "en": "I was born in 1818 and trained in Vienna and Pest."
+        },
+        {
+          "nb": "Sykehuset mitt hadde to fødeavdelinger, og på den ene døde langt flere mødre.",
+          "sv": "Mitt sjukhus hade två förlossningsavdelningar, och på den ena dog betydligt fler mödrar.",
+          "da": "Mit hospital havde to fødeafdelinger, og på den ene døde langt flere mødre.",
+          "en": "My hospital had two maternity wards, and far more mothers died on one of them."
+        },
+        {
+          "nb": "Jeg trodde at studentene bar med seg et «likstoff» fra obduksjonene.",
+          "sv": "Jag trodde att studenterna bar med sig ett ”likämne” från obduktionerna.",
+          "da": "Jeg troede, at de studerende bar et »ligstof« med sig fra obduktionerne.",
+          "en": "I believed the students carried 'cadaverous matter' from the autopsies."
+        },
+        {
+          "nb": "Jeg ble professor i fødselsmedisin i Pest i Ungarn.",
+          "sv": "Jag blev professor i förlossningsmedicin i Pest i Ungern.",
+          "da": "Jeg blev professor i fødselsmedicin i Pest i Ungarn.",
+          "en": "I became professor of obstetrics in Pest, Hungary."
+        },
+        {
+          "nb": "Jeg er legen som fikk innført håndvask for å stoppe barselfeber.",
+          "sv": "Jag är läkaren som införde handtvätt för att stoppa barnsängsfeber.",
+          "da": "Jeg er lægen, der fik indført håndvask for at stoppe barselsfeber.",
+          "en": "I am the doctor who brought in handwashing to stop childbed fever."
+        }
+      ],
+      "interview": [
+        {
+          "q": {
+            "nb": "Hva la du merke til på sykehuset i Wien?",
+            "sv": "Vad lade du märke till på sjukhuset i Wien?",
+            "da": "Hvad lagde du mærke til på hospitalet i Wien?",
+            "en": "What did you notice at the hospital in Vienna?"
+          },
+          "a": {
+            "nb": "Avdelingen der medisinstudentene lærte, hadde mye høyere dødelighet av barselfeber enn avdelingen for jordmorstudenter. Medisinstudentene var også med på obduksjoner.",
+            "sv": "Avdelningen där läkarstudenterna lärde sig hade mycket högre dödlighet i barnsängsfeber än avdelningen för barnmorskestudenter. Läkarstudenterna var också med på obduktioner.",
+            "da": "Afdelingen, hvor de lægestuderende lærte, havde langt højere dødelighed af barselsfeber end afdelingen for jordemoderstuderende. De lægestuderende var også med ved obduktioner.",
+            "en": "The ward where medical students trained had far more deaths from childbed fever than the ward for student midwives. The medical students also took part in autopsies."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hva gjorde du da?",
+            "sv": "Vad gjorde du då?",
+            "da": "Hvad gjorde du så?",
+            "en": "What did you do then?"
+          },
+          "a": {
+            "nb": "Jeg fikk innført at studentene måtte vaske hendene med klorkalk før de hjalp til ved en fødsel. Etterpå falt dødeligheten på avdelingen markant.",
+            "sv": "Jag fick det infört att studenterna måste tvätta händerna med klorkalk innan de hjälpte till vid en förlossning. Efteråt sjönk dödligheten på avdelningen markant.",
+            "da": "Jeg fik indført, at de studerende skulle vaske hænder med klorkalk, før de hjalp ved en fødsel. Derefter faldt dødeligheden på afdelingen markant.",
+            "en": "I had students wash their hands in chlorinated lime before they helped at a birth. Afterwards the death rate on the ward fell markedly."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hvorfor trodde ikke alle på deg?",
+            "sv": "Varför trodde inte alla på dig?",
+            "da": "Hvorfor troede ikke alle på dig?",
+            "en": "Why didn't everyone believe you?"
+          },
+          "a": {
+            "nb": "Jeg kunne ikke forklare hva «likstoffet» egentlig var, og boka mi var svært polemisk. Men jeg var ikke helt alene: Ungarn tok i bruk metoden min, og senere ga Pasteur og Lister resultatene mine ny mening.",
+            "sv": "Jag kunde inte förklara vad ”likämnet” egentligen var, och min bok var mycket polemisk. Men jag var inte helt ensam: Ungern tog metoden i bruk, och senare gav Pasteur och Lister mina resultat ny mening.",
+            "da": "Jeg kunne ikke forklare, hvad »ligstoffet« egentlig var, og min bog var meget polemisk. Men jeg var ikke helt alene: Ungarn tog min metode i brug, og senere gav Pasteur og Lister mine resultater ny mening.",
+            "en": "I could not explain what the 'cadaverous matter' really was, and my book was very polemical. But I was not alone: Hungary used my method, and later Pasteur and Lister gave my results new meaning."
+          }
+        }
+      ],
+      "lessons": [
+        "nas_v07_medisinen"
+      ],
+      "sources": [
+        {
+          "title": "Ignaz Semmelweis",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Ignaz_Semmelweis"
+        }
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "per_gerhard_armauer_hansen",
+      "name": {
+        "nb": "Gerhard Armauer Hansen",
+        "sv": "Gerhard Armauer Hansen",
+        "da": "Gerhard Armauer Hansen",
+        "en": "Gerhard Armauer Hansen"
+      },
+      "born": 1841,
+      "died": 1912,
+      "era": "1800-tallet",
+      "regions": [
+        "skandinavia"
+      ],
+      "free": true,
+      "child": true,
+      "role": {
+        "nb": "norsk lege og bakteriolog",
+        "sv": "norsk läkare och bakteriolog",
+        "da": "norsk læge og bakteriolog",
+        "en": "Norwegian doctor and bacteriologist"
+      },
+      "image": {
+        "file": "assets/media/por_gerhard_armauer_hansen.jpg",
+        "alt": {
+          "nb": "Portrettfoto av Gerhard Armauer Hansen med skjegg",
+          "sv": "Porträttfoto av Gerhard Armauer Hansen med skägg",
+          "da": "Portrætfoto af Gerhard Armauer Hansen med skæg",
+          "en": "Portrait photograph of Gerhard Armauer Hansen with a beard"
+        },
+        "license": "PD",
+        "author": "Ukjent fotograf",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Gerhard_Henrik_Armauer_Hansen.jpg"
+      },
+      "facts": [
+        {
+          "nb": "I 1873 fant Hansen bakterien som gir sykdommen lepra (spedalskhet).",
+          "sv": "År 1873 hittade Hansen bakterien som orsakar sjukdomen lepra (spetälska).",
+          "da": "I 1873 fandt Hansen bakterien, der giver sygdommen lepra (spedalskhed).",
+          "en": "In 1873 Hansen found the bacterium that causes leprosy."
+        },
+        {
+          "nb": "Det var første gang noen viste at en bakterie kunne gi en kronisk sykdom hos mennesker.",
+          "sv": "Det var första gången någon visade att en bakterie kunde ge en kronisk sjukdom hos människor.",
+          "da": "Det var første gang, nogen viste, at en bakterie kunne give en kronisk sygdom hos mennesker.",
+          "en": "It was the first time anyone showed that a bacterium could cause a chronic disease in humans."
+        },
+        {
+          "nb": "I 1880 mistet han legestillingen ved Pleiestiftelsen fordi han hadde gjort et forsøk på en pasient uten samtykke.",
+          "sv": "År 1880 förlorade han läkartjänsten vid Pleiestiftelsen för ett försök på en patient utan samtycke.",
+          "da": "I 1880 mistede han lægestillingen ved Pleiestiftelsen for et forsøg på en patient uden samtykke.",
+          "en": "In 1880 he lost his post at the leprosy hospital for an experiment on a patient without consent."
+        }
+      ],
+      "clues": [
+        {
+          "nb": "Jeg ble født i Bergen, rett bak Bryggen, som nummer åtte av 16 barn.",
+          "sv": "Jag föddes i Bergen, strax bakom Bryggen, som nummer åtta av 16 barn.",
+          "da": "Jeg blev født i Bergen, lige bag Bryggen, som nummer otte af 16 børn.",
+          "en": "I was born in Bergen, just behind Bryggen, the eighth of 16 children."
+        },
+        {
+          "nb": "Sjefen min trodde sykdommen gikk i arv. Jeg trodde den smittet.",
+          "sv": "Min chef trodde att sjukdomen var ärftlig. Jag trodde att den smittade.",
+          "da": "Min chef troede, sygdommen var arvelig. Jeg troede, den smittede.",
+          "en": "My boss thought the disease was inherited. I thought it was contagious."
+        },
+        {
+          "nb": "En februarkveld så jeg stavformede små legemer i mikroskopet.",
+          "sv": "En februarikväll såg jag stavformade små kroppar i mikroskopet.",
+          "da": "En februaraften så jeg stavformede små legemer i mikroskopet.",
+          "en": "One February evening I saw tiny rod-shaped bodies in my microscope."
+        },
+        {
+          "nb": "En tysk forsker prøvde å få æren for oppdagelsen min.",
+          "sv": "En tysk forskare försökte få äran för min upptäckt.",
+          "da": "En tysk forsker forsøgte at få æren for min opdagelse.",
+          "en": "A German researcher tried to take the credit for my discovery."
+        },
+        {
+          "nb": "Leprabakterien kalles ofte opp etter meg: Hansens basill.",
+          "sv": "Leprabakterien är ofta uppkallad efter mig: Hansens bacill.",
+          "da": "Leprabakterien er ofte opkaldt efter mig: Hansens bacille.",
+          "en": "The leprosy bacterium is often named after me: Hansen's bacillus."
+        }
+      ],
+      "interview": [
+        {
+          "q": {
+            "nb": "Hvordan fant du leprabakterien?",
+            "sv": "Hur hittade du leprabakterien?",
+            "da": "Hvordan fandt du leprabakterien?",
+            "en": "How did you find the leprosy bacterium?"
+          },
+          "a": {
+            "nb": "Jeg reiste rundt og undersøkte pasienter, og alle hadde vært i kontakt med andre syke. Så det var trolig smitte. En februarkveld i 1873 så jeg stavformede bakterier i materiale fra en pasient.",
+            "sv": "Jag reste runt och undersökte patienter, och alla hade varit i kontakt med andra sjuka. Så det var troligen smitta. En februarikväll 1873 såg jag stavformade bakterier i material från en patient.",
+            "da": "Jeg rejste rundt og undersøgte patienter, og alle havde været i kontakt med andre syge. Så det var sandsynligvis smitte. En februaraften i 1873 så jeg stavformede bakterier i materiale fra en patient.",
+            "en": "I travelled around examining patients, and all had been in contact with other sufferers, so it was probably contagious. One February evening in 1873 I saw rod-shaped bacteria in a patient's sample."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hvorfor ble det strid om oppdagelsen?",
+            "sv": "Varför blev det strid om upptäckten?",
+            "da": "Hvorfor blev der strid om opdagelsen?",
+            "en": "Why was there a dispute over the discovery?"
+          },
+          "a": {
+            "nb": "Den tyske forskeren Albert Neisser fikk preparater av meg, farget bakteriene og publiserte uten å nevne meg. Etter en grundig gjennomgang mente Rudolf Virchow at æren var min.",
+            "sv": "Den tyske forskaren Albert Neisser fick preparat av mig, färgade bakterierna och publicerade utan att nämna mig. Efter en grundlig genomgång ansåg Rudolf Virchow att äran var min.",
+            "da": "Den tyske forsker Albert Neisser fik præparater af mig, farvede bakterierne og publicerede uden at nævne mig. Efter en grundig gennemgang mente Rudolf Virchow, at æren var min.",
+            "en": "The German researcher Albert Neisser got samples from me, stained the bacteria and published without naming me. After a thorough review, Rudolf Virchow concluded the credit was mine."
+          }
+        },
+        {
+          "q": {
+            "nb": "Gjorde du noe galt?",
+            "sv": "Gjorde du något fel?",
+            "da": "Gjorde du noget forkert?",
+            "en": "Did you do anything wrong?"
+          },
+          "a": {
+            "nb": "Ja. For å bevise smitte overførte jeg materiale til en kvinnelig pasient uten hennes samtykke. Hun klaget, og i 1880 mistet jeg stillingen ved Pleiestiftelsen. Dommen var med på å verne pasienter.",
+            "sv": "Ja. För att bevisa smitta överförde jag material till en kvinnlig patient utan hennes samtycke. Hon klagade, och 1880 förlorade jag tjänsten vid Pleiestiftelsen. Domen bidrog till att skydda patienter.",
+            "da": "Ja. For at bevise smitte overførte jeg materiale til en kvindelig patient uden hendes samtykke. Hun klagede, og i 1880 mistede jeg stillingen ved Pleiestiftelsen. Dommen var med til at beskytte patienter.",
+            "en": "Yes. To prove contagion I transferred material to a woman patient without her consent. She complained, and in 1880 I lost my post at the hospital. The ruling helped protect patients."
+          }
+        }
+      ],
+      "lessons": [
+        "nas_v07_medisinen"
+      ],
+      "sources": [
+        {
+          "title": "Gerhard Armauer Hansen",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Gerhard_Armauer_Hansen"
+        }
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "per_thomas_edison",
+      "name": {
+        "nb": "Thomas Edison",
+        "sv": "Thomas Edison",
+        "da": "Thomas Edison",
+        "en": "Thomas Edison"
+      },
+      "born": 1847,
+      "died": 1931,
+      "era": "1800-tallet",
+      "regions": [
+        "amerika"
+      ],
+      "free": true,
+      "child": true,
+      "role": {
+        "nb": "amerikansk oppfinner",
+        "sv": "amerikansk uppfinnare",
+        "da": "amerikansk opfinder",
+        "en": "American inventor"
+      },
+      "image": {
+        "file": "assets/media/por_thomas_edison.jpg",
+        "alt": {
+          "nb": "Portrettfoto av Thomas Edison som sitter",
+          "sv": "Porträttfoto av Thomas Edison som sitter",
+          "da": "Portrætfoto af Thomas Edison, der sidder",
+          "en": "Portrait photograph of Thomas Edison, seated"
+        },
+        "license": "PD",
+        "author": "Louis Bachrach, Bachrach Studios",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Thomas_Edison2.jpg"
+      },
+      "facts": [
+        {
+          "nb": "Edison hadde 1093 patenter bare i USA, blant annet på glødelampen og fonografen.",
+          "sv": "Edison hade 1093 patent bara i USA, bland annat på glödlampan och fonografen.",
+          "da": "Edison havde 1093 patenter alene i USA, blandt andet på glødelampen og fonografen.",
+          "en": "Edison held 1,093 patents in the USA alone, including for the light bulb and the phonograph."
+        },
+        {
+          "nb": "I 1882 bygde han det første elektriske kraftverket i New York, for 2000 lamper.",
+          "sv": "År 1882 byggde han det första elkraftverket i New York, för 2000 lampor.",
+          "da": "I 1882 byggede han det første elektriske kraftværk i New York, til 2000 lamper.",
+          "en": "In 1882 he built the first electric power station in New York City, for 2,000 lamps."
+        },
+        {
+          "nb": "Mange oppfinnelser laget han sammen med de ansatte i laboratoriet i Menlo Park.",
+          "sv": "Många uppfinningar gjorde han tillsammans med de anställda i laboratoriet i Menlo Park.",
+          "da": "Mange opfindelser lavede han sammen med de ansatte i laboratoriet i Menlo Park.",
+          "en": "He made many inventions together with the staff of his laboratory at Menlo Park."
+        }
+      ],
+      "clues": [
+        {
+          "nb": "Jeg gikk bare tre måneder på skole. Mamma underviste meg hjemme.",
+          "sv": "Jag gick bara tre månader i skolan. Mamma undervisade mig hemma.",
+          "da": "Jeg gik kun tre måneder i skole. Min mor underviste mig hjemme.",
+          "en": "I only went to school for three months. My mother taught me at home."
+        },
+        {
+          "nb": "Som ung solgte jeg aviser på toget og ble telegrafist.",
+          "sv": "Som ung sålde jag tidningar på tåget och blev telegrafist.",
+          "da": "Som ung solgte jeg aviser i toget og blev telegrafist.",
+          "en": "As a boy I sold newspapers on trains and became a telegraph operator."
+        },
+        {
+          "nb": "Jeg laget en maskin som kunne ta opp og spille av lyd.",
+          "sv": "Jag byggde en maskin som kunde spela in och spela upp ljud.",
+          "da": "Jeg lavede en maskine, der kunne optage og afspille lyd.",
+          "en": "I made a machine that could record and play back sound."
+        },
+        {
+          "nb": "Laboratoriet mitt lå i Menlo Park i New Jersey.",
+          "sv": "Mitt laboratorium låg i Menlo Park i New Jersey.",
+          "da": "Mit laboratorium lå i Menlo Park i New Jersey.",
+          "en": "My laboratory was at Menlo Park in New Jersey."
+        },
+        {
+          "nb": "Jeg er kjent for glødelampen og hadde over tusen patenter.",
+          "sv": "Jag är känd för glödlampan och hade över tusen patent.",
+          "da": "Jeg er kendt for glødelampen og havde over tusind patenter.",
+          "en": "I am famous for the light bulb and held over a thousand patents."
+        }
+      ],
+      "interview": [
+        {
+          "q": {
+            "nb": "Oppfant du lyspæren alene?",
+            "sv": "Uppfann du glödlampan ensam?",
+            "da": "Opfandt du glødepæren alene?",
+            "en": "Did you invent the light bulb alone?"
+          },
+          "a": {
+            "nb": "Nei. Flere arbeidet med samme idé, og briten Joseph Swan patenterte en glødelampe året før min ble ferdig i 1879. Men jeg bygde også kraftverk og ledninger, så lampene kunne brukes og selges.",
+            "sv": "Nej. Flera arbetade med samma idé, och britten Joseph Swan patenterade en glödlampa året innan min blev klar 1879. Men jag byggde också kraftverk och ledningar så att lamporna kunde användas och säljas.",
+            "da": "Nej. Flere arbejdede med samme idé, og briten Joseph Swan patenterede en glødelampe året før min blev færdig i 1879. Men jeg byggede også kraftværker og ledninger, så lamperne kunne bruges og sælges.",
+            "en": "No. Several people worked on the same idea, and the Briton Joseph Swan patented a light bulb a year before mine was finished in 1879. But I also built power stations and wiring, so the lamps could be used and sold."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hvordan ble du telegrafist?",
+            "sv": "Hur blev du telegrafist?",
+            "da": "Hvordan blev du telegrafist?",
+            "en": "How did you become a telegraph operator?"
+          },
+          "a": {
+            "nb": "Som femtenåring reddet jeg en treåring fra å bli påkjørt av toget. Faren hans takket meg ved å lære meg å bli telegrafist. Flere av de første oppfinnelsene mine handlet om telegrafen.",
+            "sv": "Som femtonåring räddade jag en treåring från att bli påkörd av tåget. Hans far tackade mig genom att lära mig bli telegrafist. Flera av mina första uppfinningar handlade om telegrafen.",
+            "da": "Som femtenårig reddede jeg en treårig dreng fra at blive kørt over af toget. Hans far takkede mig ved at lære mig at blive telegrafist. Flere af mine første opfindelser handlede om telegrafen.",
+            "en": "At fifteen I saved a three-year-old from being hit by a train. His father thanked me by training me as a telegraph operator. Several of my first inventions were about the telegraph."
+          }
+        },
+        {
+          "q": {
+            "nb": "Fikk du æren for alt?",
+            "sv": "Fick du äran för allt?",
+            "da": "Fik du æren for det hele?",
+            "en": "Did you get credit for everything?"
+          },
+          "a": {
+            "nb": "Mye laget jeg sammen med de ansatte, men ofte var det bare jeg som fikk patentet og æren. Jeg holdt også for lenge fast ved likestrøm, som tapte for vekselstrømmen.",
+            "sv": "Mycket gjorde jag tillsammans med de anställda, men ofta var det bara jag som fick patentet och äran. Jag höll också för länge fast vid likström, som förlorade mot växelströmmen.",
+            "da": "Meget lavede jeg sammen med de ansatte, men ofte var det kun mig, der fik patentet og æren. Jeg holdt også for længe fast ved jævnstrøm, som tabte til vekselstrømmen.",
+            "en": "Much was made together with my staff, but often only I got the patent and the credit. I also clung too long to direct current, which lost out to alternating current."
+          }
+        }
+      ],
+      "lessons": [
+        "nas_b08_oppfinnelser",
+        "nas_v08_elektrisiteten"
+      ],
+      "sources": [
+        {
+          "title": "Thomas Alva Edison",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Thomas_Alva_Edison"
+        }
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "per_gina_krog",
+      "name": {
+        "nb": "Gina Krog",
+        "sv": "Gina Krog",
+        "da": "Gina Krog",
+        "en": "Gina Krog"
+      },
+      "born": 1847,
+      "died": 1916,
+      "era": "1900-tallet",
+      "regions": [
+        "skandinavia"
+      ],
+      "free": true,
+      "child": true,
+      "role": {
+        "nb": "kvinnesaksforkjemper",
+        "sv": "kvinnorättskämpe",
+        "da": "kvindesagsforkæmper",
+        "en": "campaigner for women's rights"
+      },
+      "image": {
+        "file": "assets/media/gina_krog.jpg",
+        "alt": {
+          "nb": "Fotografi av Gina Krog med oppsatt hår og mørk kjole",
+          "sv": "Fotografi av Gina Krog med uppsatt hår och mörk klänning",
+          "da": "Fotografi af Gina Krog med opsat hår og mørk kjole",
+          "en": "Photograph of Gina Krog with her hair up and a dark dress"
+        },
+        "license": "PD",
+        "author": "Eivind Enger",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Portrett_av_Gina_Krog_(6276081582)_-_Restoration.jpg"
+      },
+      "facts": [
+        {
+          "nb": "Gina Krog var den fremste lederen i kampen for kvinners stemmerett i Norge.",
+          "sv": "Gina Krog var den främsta ledaren i kampen för kvinnlig rösträtt i Norge.",
+          "da": "Gina Krog var den fremmeste leder i kampen for kvinders valgret i Norge.",
+          "en": "Gina Krog was the foremost leader of the fight for women's right to vote in Norway."
+        },
+        {
+          "nb": "Hun var med og startet fire kvinneorganisasjoner, blant dem Norsk Kvinnesaksforening i 1884.",
+          "sv": "Hon var med och startade fyra kvinnoorganisationer, bland dem Norsk Kvinnesaksforening 1884.",
+          "da": "Hun var med til at starte fire kvindeorganisationer, blandt dem Norsk Kvinnesaksforening i 1884.",
+          "en": "She helped found four women's organisations, among them the Norwegian Association for Women's Rights in 1884."
+        },
+        {
+          "nb": "Da hun døde i 1916, ble hun som første kvinne gravlagt på statens bekostning.",
+          "sv": "När hon dog 1916 blev hon som första kvinna begravd på statens bekostnad.",
+          "da": "Da hun døde i 1916, blev hun som første kvinde begravet på statens regning.",
+          "en": "When she died in 1916, she was the first woman to be given a state-funded burial in Norway."
+        }
+      ],
+      "clues": [
+        {
+          "nb": "Jeg ble født noen måneder etter at faren min døde, og flyttet til Christiania da jeg var åtte.",
+          "sv": "Jag föddes några månader efter att min far dog och flyttade till Kristiania när jag var åtta.",
+          "da": "Jeg blev født nogle måneder efter min fars død og flyttede til Christiania, da jeg var otte.",
+          "en": "I was born a few months after my father died and moved to Christiania when I was eight."
+        },
+        {
+          "nb": "Jeg var en av de første kvinnene som gikk i Jotunheimen og besteg tinder.",
+          "sv": "Jag var en av de första kvinnorna som vandrade i Jotunheimen och besteg toppar.",
+          "da": "Jeg var en af de første kvinder, der gik i Jotunheimen og besteg tinder.",
+          "en": "I was one of the first women to hike in Jotunheimen and climb its peaks."
+        },
+        {
+          "nb": "Jeg var redaktør av bladet Nylænde fra første nummer i 1887.",
+          "sv": "Jag var redaktör för tidskriften Nylænde från första numret 1887.",
+          "da": "Jeg var redaktør af bladet Nylænde fra første nummer i 1887.",
+          "en": "I edited the magazine Nylænde from its first issue in 1887."
+        },
+        {
+          "nb": "Et oljefelt i Nordsjøen har fått navnet mitt.",
+          "sv": "Ett oljefält i Nordsjön har fått mitt namn.",
+          "da": "Et oliefelt i Nordsøen har fået mit navn.",
+          "en": "An oil field in the North Sea is named after me."
+        },
+        {
+          "nb": "Jeg ledet kampen for at kvinner i Norge skulle få stemmerett.",
+          "sv": "Jag ledde kampen för att kvinnor i Norge skulle få rösträtt.",
+          "da": "Jeg ledede kampen for, at kvinder i Norge skulle få valgret.",
+          "en": "I led the fight for women in Norway to get the vote."
+        }
+      ],
+      "interview": [
+        {
+          "q": {
+            "nb": "Hva var den store kampsaken din?",
+            "sv": "Vad var din stora kampfråga?",
+            "da": "Hvad var din store mærkesag?",
+            "en": "What was your great cause?"
+          },
+          "a": {
+            "nb": "Stemmerett for kvinner på samme vilkår som for menn. Der ga jeg meg ikke. Jeg mente at kvinner og menn skulle ha helt like rettigheter, også politiske.",
+            "sv": "Rösträtt för kvinnor på samma villkor som för män. Där gav jag mig inte. Jag menade att kvinnor och män skulle ha helt lika rättigheter, också politiska.",
+            "da": "Valgret for kvinder på samme vilkår som for mænd. Dér gav jeg mig ikke. Jeg mente, at kvinder og mænd skulle have helt lige rettigheder, også politiske.",
+            "en": "The vote for women on the same terms as men. I would not give way on that. I believed women and men should have fully equal rights, political ones too."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hvorfor startet du en egen stemmerettsforening?",
+            "sv": "Varför startade du en egen rösträttsförening?",
+            "da": "Hvorfor startede du en egen valgretsforening?",
+            "en": "Why did you start your own suffrage society?"
+          },
+          "a": {
+            "nb": "I 1885 stiftet jeg Kvinnestemmerettsforeningen sammen med ti andre kvinner. Der kunne ikke menn være medlemmer, for den politiske frigjøringen skulle være kvinnenes eget verk.",
+            "sv": "År 1885 grundade jag Kvinnestemmerettsforeningen tillsammans med tio andra kvinnor. Där fick män inte vara medlemmar, för den politiska frigörelsen skulle vara kvinnornas eget verk.",
+            "da": "I 1885 stiftede jeg Kvinnestemmerettsforeningen sammen med ti andre kvinder. Dér kunne mænd ikke være medlemmer, for den politiske frigørelse skulle være kvindernes eget værk.",
+            "en": "In 1885 I founded the Women's Suffrage Society with ten other women. Men could not join, because political freedom was to be women's own work."
+          }
+        },
+        {
+          "q": {
+            "nb": "Når vant dere fram?",
+            "sv": "När vann ni?",
+            "da": "Hvornår nåede I målet?",
+            "en": "When did you win?"
+          },
+          "a": {
+            "nb": "Stemmerett for kvinner kom på den politiske dagsordenen i 1885 og ble der til seieren var vunnet i 1913.",
+            "sv": "Rösträtt för kvinnor kom upp på den politiska dagordningen 1885 och stannade där tills segern var vunnen 1913.",
+            "da": "Valgret for kvinder kom på den politiske dagsorden i 1885 og blev der, til sejren var vundet i 1913.",
+            "en": "Votes for women reached the political agenda in 1885 and stayed there until victory was won in 1913."
+          }
+        }
+      ],
+      "lessons": [
+        "mod_b07_stemmerett",
+        "mod_v07_stemmeretten",
+        "nas_v06_demokrati"
+      ],
+      "sources": [
+        {
+          "title": "Gina Krog",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Gina_Krog"
+        }
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "per_emmeline_pankhurst",
+      "name": {
+        "nb": "Emmeline Pankhurst",
+        "sv": "Emmeline Pankhurst",
+        "da": "Emmeline Pankhurst",
+        "en": "Emmeline Pankhurst"
+      },
+      "born": 1858,
+      "died": 1928,
+      "era": "1900-tallet",
+      "regions": [
+        "europa"
+      ],
+      "free": true,
+      "child": false,
+      "role": {
+        "nb": "leder for suffragettene",
+        "sv": "ledare för suffragetterna",
+        "da": "leder af suffragetterne",
+        "en": "leader of the suffragettes"
+      },
+      "image": {
+        "file": "assets/media/por_emmeline_pankhurst.jpg",
+        "alt": {
+          "nb": "Fotografi av Emmeline Pankhurst som sitter i en stol",
+          "sv": "Fotografi av Emmeline Pankhurst som sitter i en stol",
+          "da": "Fotografi af Emmeline Pankhurst, der sidder i en stol",
+          "en": "Photograph of Emmeline Pankhurst seated in a chair"
+        },
+        "license": "PD",
+        "author": "Ukjent fotograf (Library of Congress), restaurert av Adam Cuerden",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Emmeline_Pankhurst,_seated_(1913).jpg"
+      },
+      "facts": [
+        {
+          "nb": "I 1903 stiftet Pankhurst og datteren Christabel WSPU. Medlemmene ble de første som ble kalt suffragetter.",
+          "sv": "År 1903 grundade Pankhurst och dottern Christabel WSPU. Medlemmarna blev de första som kallades suffragetter.",
+          "da": "I 1903 stiftede Pankhurst og datteren Christabel WSPU. Medlemmerne blev de første, der blev kaldt suffragetter.",
+          "en": "In 1903 Pankhurst and her daughter Christabel founded the WSPU, whose members were the first called suffragettes."
+        },
+        {
+          "nb": "Mottoet var «Handlinger, ikke ord!», og hun ble arrestert og fengslet mange ganger.",
+          "sv": "Mottot var ”Handling, inte ord!”, och hon greps och fängslades många gånger.",
+          "da": "Mottoet var »Handling, ikke ord!«, og hun blev arresteret og fængslet mange gange.",
+          "en": "The motto was 'Deeds, not words!', and she was arrested and imprisoned many times."
+        },
+        {
+          "nb": "Hun døde i 1928, rett før britiske kvinner fikk stemmerett på like vilkår som menn.",
+          "sv": "Hon dog 1928, strax innan brittiska kvinnor fick rösträtt på samma villkor som män.",
+          "da": "Hun døde i 1928, lige før britiske kvinder fik valgret på lige vilkår med mænd.",
+          "en": "She died in 1928, just before British women won the vote on equal terms with men."
+        }
+      ],
+      "clues": [
+        {
+          "nb": "Jeg vokste opp ved Manchester i en familie som var imot slaveri.",
+          "sv": "Jag växte upp vid Manchester i en familj som var emot slaveri.",
+          "da": "Jeg voksede op ved Manchester i en familie, der var imod slaveri.",
+          "en": "I grew up near Manchester in a family that opposed slavery."
+        },
+        {
+          "nb": "14 år gammel ble jeg med moren min på et møte om stemmerett.",
+          "sv": "14 år gammal följde jag med min mor på ett möte om rösträtt.",
+          "da": "14 år gammel tog jeg med min mor til et møde om valgret.",
+          "en": "At 14 I went with my mother to a meeting about the vote."
+        },
+        {
+          "nb": "Døtrene mine Christabel og Sylvia kjempet sammen med meg.",
+          "sv": "Mina döttrar Christabel och Sylvia kämpade tillsammans med mig.",
+          "da": "Mine døtre Christabel og Sylvia kæmpede sammen med mig.",
+          "en": "My daughters Christabel and Sylvia fought alongside me."
+        },
+        {
+          "nb": "Vi knuste vinduer og sultestreiket i fengsel.",
+          "sv": "Vi krossade fönster och hungerstrejkade i fängelset.",
+          "da": "Vi smadrede ruder og sultestrejkede i fængslet.",
+          "en": "We smashed windows and went on hunger strike in prison."
+        },
+        {
+          "nb": "Jeg ledet de britiske suffragettene. Mottoet vårt var «Handlinger, ikke ord!».",
+          "sv": "Jag ledde de brittiska suffragetterna. Vårt motto var ”Handling, inte ord!”.",
+          "da": "Jeg ledede de britiske suffragetter. Vores motto var »Handling, ikke ord!«.",
+          "en": "I led the British suffragettes. Our motto was 'Deeds, not words!'."
+        }
+      ],
+      "interview": [
+        {
+          "q": {
+            "nb": "Hvorfor tok dere i bruk så harde metoder?",
+            "sv": "Varför använde ni så hårda metoder?",
+            "da": "Hvorfor tog I så hårde metoder i brug?",
+            "en": "Why did you use such harsh methods?"
+          },
+          "a": {
+            "nb": "Jeg var opprørt over at stemmerettssaken sto stille. Fra 1904 knuste vi vinduer og satte fyr på postkasser og tomme bygninger. Vi sa at aksjonene gjaldt eiendom, ikke mennesker. Men noen ble skadet, og noen døde.",
+            "sv": "Jag var upprörd över att rösträttsfrågan stod still. Från 1904 krossade vi fönster och tände eld på brevlådor och tomma byggnader. Vi sa att aktionerna gällde egendom, inte människor. Men några skadades, och några dog.",
+            "da": "Jeg var oprørt over, at valgretssagen stod stille. Fra 1904 smadrede vi ruder og satte ild til postkasser og tomme bygninger. Vi sagde, at aktionerne gjaldt ejendom, ikke mennesker. Men nogle blev såret, og nogle døde.",
+            "en": "I was outraged that the cause was getting nowhere. From 1904 we smashed windows and set fire to postboxes and empty buildings. We said we targeted property, not people. But some were hurt, and some died."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hva sa du i retten i 1908?",
+            "sv": "Vad sa du i rätten 1908?",
+            "da": "Hvad sagde du i retten i 1908?",
+            "en": "What did you say in court in 1908?"
+          },
+          "a": {
+            "nb": "Jeg sa: «We are here, not because we are law-breakers; we are here in our efforts to become law-makers.» Vi var der fordi vi ville bli dem som lager lovene.",
+            "sv": "Jag sa: ”We are here, not because we are law-breakers; we are here in our efforts to become law-makers.” Vi var där för att vi ville bli de som stiftar lagarna.",
+            "da": "Jeg sagde: »We are here, not because we are law-breakers; we are here in our efforts to become law-makers.« Vi var der, fordi vi ville være dem, der laver lovene.",
+            "en": "I said: 'We are here, not because we are law-breakers; we are here in our efforts to become law-makers.'"
+          }
+        },
+        {
+          "q": {
+            "nb": "Hva skjedde under første verdenskrig?",
+            "sv": "Vad hände under första världskriget?",
+            "da": "Hvad skete der under første verdenskrig?",
+            "en": "What happened during the First World War?"
+          },
+          "a": {
+            "nb": "Vi la stemmerettskampen på is. I 1918 fikk kvinner over 30 stemmerett hvis de eller mannen eide nok. Etter krigen fortsatte jeg uten vold. Full stemmerett kom i 1928, rett etter at jeg døde.",
+            "sv": "Vi lade rösträttskampen på is. 1918 fick kvinnor över 30 rösträtt om de eller maken ägde tillräckligt. Efter kriget fortsatte jag utan våld. Full rösträtt kom 1928, strax efter min död.",
+            "da": "Vi lagde valgretskampen på is. I 1918 fik kvinder over 30 valgret, hvis de eller manden ejede nok. Efter krigen fortsatte jeg uden vold. Fuld valgret kom i 1928, lige efter min død.",
+            "en": "We put the campaign on hold. In 1918 women over 30 got the vote if they or their husband owned enough property. After the war I carried on without violence. Equal voting rights came in 1928, just after my death."
+          }
+        }
+      ],
+      "lessons": [
+        "mod_v07_stemmeretten"
+      ],
+      "sources": [
+        {
+          "title": "Emmeline Pankhurst",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Emmeline_Pankhurst"
+        },
+        {
+          "title": "Suffragette bombing and arson campaign",
+          "publisher": "Wikipedia (engelsk)",
+          "url": "https://en.wikipedia.org/wiki/Suffragette_bombing_and_arson_campaign"
+        }
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "child er false på grunn av de militante aksjonene (brann, bomber). Sitatet fra 1908 står i SNL; sjekk ordlyden mot en primærkilde.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "per_nelson_mandela",
+      "name": {
+        "nb": "Nelson Mandela",
+        "sv": "Nelson Mandela",
+        "da": "Nelson Mandela",
+        "en": "Nelson Mandela"
+      },
+      "born": 1918,
+      "died": 2013,
+      "era": "1900-tallet",
+      "regions": [
+        "afrika"
+      ],
+      "free": true,
+      "child": true,
+      "role": {
+        "nb": "Sør-Afrikas første demokratiske president",
+        "sv": "Sydafrikas förste demokratiska president",
+        "da": "Sydafrikas første demokratiske præsident",
+        "en": "South Africa's first democratic president"
+      },
+      "image": {
+        "file": "assets/media/mandela_1994.jpg",
+        "alt": {
+          "nb": "Nelson Mandela smiler og vinker i 1994",
+          "sv": "Nelson Mandela ler och vinkar 1994",
+          "da": "Nelson Mandela smiler og vinker i 1994",
+          "en": "Nelson Mandela smiling and waving in 1994"
+        },
+        "license": "CC-BY-SA-2.0",
+        "author": "Kingkongphoto & www.celebrity-photos.com",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Nelson_Mandela_1994.jpg"
+      },
+      "facts": [
+        {
+          "nb": "Mandela satt over 27 år i fengsel for kampen mot apartheid, 18 av dem på Robben Island.",
+          "sv": "Mandela satt över 27 år i fängelse för kampen mot apartheid, 18 av dem på Robben Island.",
+          "da": "Mandela sad over 27 år i fængsel for kampen mod apartheid, 18 af dem på Robben Island.",
+          "en": "Mandela spent over 27 years in prison for fighting apartheid, 18 of them on Robben Island."
+        },
+        {
+          "nb": "I 1993 fikk han Nobels fredspris sammen med president F. W. de Klerk.",
+          "sv": "År 1993 fick han Nobels fredspris tillsammans med president F. W. de Klerk.",
+          "da": "I 1993 fik han Nobels fredspris sammen med præsident F. W. de Klerk.",
+          "en": "In 1993 he was awarded the Nobel Peace Prize together with President F. W. de Klerk."
+        },
+        {
+          "nb": "Etter de første frie valgene i 1994 ble han Sør-Afrikas president, fram til 1999.",
+          "sv": "Efter de första fria valen 1994 blev han Sydafrikas president, fram till 1999.",
+          "da": "Efter de første frie valg i 1994 blev han Sydafrikas præsident, frem til 1999.",
+          "en": "After the first free elections in 1994 he became South Africa's president, until 1999."
+        }
+      ],
+      "clues": [
+        {
+          "nb": "Morsmålet mitt var xhosa, og faren min var høvding.",
+          "sv": "Mitt modersmål var xhosa, och min far var hövding.",
+          "da": "Mit modersmål var xhosa, og min far var høvding.",
+          "en": "My mother tongue was Xhosa, and my father was a chief."
+        },
+        {
+          "nb": "Jeg startet det første advokatkontoret i Afrika med bare svarte advokater.",
+          "sv": "Jag startade Afrikas första advokatbyrå med bara svarta advokater.",
+          "da": "Jeg startede Afrikas første advokatkontor med kun sorte advokater.",
+          "en": "I started Africa's first law firm with only Black lawyers."
+        },
+        {
+          "nb": "Jeg satt i fengsel på en fangeøy i 18 år.",
+          "sv": "Jag satt i fängelse på en fångö i 18 år.",
+          "da": "Jeg sad i fængsel på en fængselsø i 18 år.",
+          "en": "I was held in an island prison for 18 years."
+        },
+        {
+          "nb": "Etter at jeg ble løslatt i 1990, forhandlet jeg fram slutten på apartheid.",
+          "sv": "Efter att jag släpptes 1990 förhandlade jag fram slutet på apartheid.",
+          "da": "Efter jeg blev løsladt i 1990, forhandlede jeg afslutningen på apartheid frem.",
+          "en": "After my release in 1990 I negotiated the end of apartheid."
+        },
+        {
+          "nb": "Jeg ble Sør-Afrikas første president valgt av hele folket.",
+          "sv": "Jag blev Sydafrikas förste president vald av hela folket.",
+          "da": "Jeg blev Sydafrikas første præsident valgt af hele folket.",
+          "en": "I became South Africa's first president elected by all its people."
+        }
+      ],
+      "interview": [
+        {
+          "q": {
+            "nb": "Hva var apartheid?",
+            "sv": "Vad var apartheid?",
+            "da": "Hvad var apartheid?",
+            "en": "What was apartheid?"
+          },
+          "a": {
+            "nb": "Et system som ble lovfestet i 1948, der folkegruppene skulle holdes atskilt. Svarte ble holdt utenfor all makt og hadde verken stemmerett eller andre demokratiske rettigheter.",
+            "sv": "Ett system som lagstadgades 1948, där folkgrupperna skulle hållas åtskilda. Svarta hölls utanför all makt och hade varken rösträtt eller andra demokratiska rättigheter.",
+            "da": "Et system, der blev lovfæstet i 1948, hvor befolkningsgrupperne skulle holdes adskilt. Sorte blev holdt uden for al magt og havde hverken valgret eller andre demokratiske rettigheder.",
+            "en": "A system made law in 1948 that kept the population groups apart. Black people were shut out of all power and had neither the vote nor other democratic rights."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hvorfor havnet du i fengsel?",
+            "sv": "Varför hamnade du i fängelse?",
+            "da": "Hvorfor kom du i fængsel?",
+            "en": "Why did you end up in prison?"
+          },
+          "a": {
+            "nb": "Etter at ANC ble forbudt, ledet jeg den væpnede fløyen. Jeg ble arrestert i 1962, og i 1964 ble jeg dømt til livsvarig fengsel sammen med blant andre Walter Sisulu.",
+            "sv": "Efter att ANC förbjöds ledde jag den väpnade grenen. Jag greps 1962, och 1964 dömdes jag till livstids fängelse tillsammans med bland andra Walter Sisulu.",
+            "da": "Efter at ANC blev forbudt, ledede jeg den væbnede fløj. Jeg blev arresteret i 1962, og i 1964 blev jeg idømt livsvarigt fængsel sammen med blandt andre Walter Sisulu.",
+            "en": "After the ANC was banned, I led its armed wing. I was arrested in 1962, and in 1964 I was sentenced to life imprisonment along with Walter Sisulu and others."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hvorfor fikk du fredsprisen?",
+            "sv": "Varför fick du fredspriset?",
+            "da": "Hvorfor fik du fredsprisen?",
+            "en": "Why did you get the Peace Prize?"
+          },
+          "a": {
+            "nb": "De Klerk og jeg fikk den i 1993 fordi vi sammen fikk til en fredelig overgang fra apartheid til demokrati. Jeg ønsket sterkt å forsone folkegruppene i Sør-Afrika.",
+            "sv": "De Klerk och jag fick det 1993 för att vi tillsammans åstadkom en fredlig övergång från apartheid till demokrati. Jag ville verkligen försona folkgrupperna i Sydafrika.",
+            "da": "De Klerk og jeg fik den i 1993, fordi vi sammen skabte en fredelig overgang fra apartheid til demokrati. Jeg ønskede stærkt at forsone befolkningsgrupperne i Sydafrika.",
+            "en": "De Klerk and I received it in 1993 because together we achieved a peaceful transition from apartheid to democracy. I strongly wished to reconcile South Africa's peoples."
+          }
+        }
+      ],
+      "lessons": [
+        "mod_b08_mandela",
+        "mod_v08_apartheid"
+      ],
+      "sources": [
+        {
+          "title": "Nelson Mandela",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Nelson_Mandela"
+        }
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "per_ingolv_ornsson",
+      "name": {
+        "nb": "Ingolv Ørnsson",
+        "sv": "Ingolf Arnarson",
+        "da": "Ingolf Arnarson",
+        "en": "Ingólfr Arnarson"
+      },
+      "born": 845,
+      "died": 900,
+      "approx": true,
+      "dates": "born",
+      "era": "vikingtiden",
+      "regions": [
+        "skandinavia",
+        "europa"
+      ],
+      "free": true,
+      "child": true,
+      "role": {
+        "nb": "landnåmsmann på Island",
+        "sv": "landnamsman på Island",
+        "da": "landnamsmand på Island",
+        "en": "settler of Iceland"
+      },
+      "image": {
+        "file": "assets/media/vik_ingolf_raadsig.jpg",
+        "alt": {
+          "nb": "Et maleri av vikinger som reiser høye trestolper ved kysten",
+          "sv": "En målning av vikingar som reser höga trästolpar vid kusten",
+          "da": "Et maleri af vikinger, der rejser høje træstolper ved kysten",
+          "en": "A painting of Vikings raising tall wooden pillars on the shore"
+        },
+        "license": "PD",
+        "author": "Johan Peter Raadsig",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ingolf_by_Raadsig.jpg"
+      },
+      "facts": [
+        {
+          "nb": "Ifølge sagatradisjonen var Ingolv den første fra Norge som slo seg ned for godt på Island.",
+          "sv": "Enligt sagatraditionen var Ingolf den förste från Norge som bosatte sig för gott på Island.",
+          "da": "Ifølge sagatraditionen var Ingolf den første fra Norge, der bosatte sig for altid på Island.",
+          "en": "According to saga tradition, Ingólfr was the first from Norway to settle permanently in Iceland."
+        },
+        {
+          "nb": "Are Frode daterer landnåmet hans til 870, Landnåmabok til 874.",
+          "sv": "Are frode daterar hans landnam till 870, Landnamsboken till 874.",
+          "da": "Are Frode daterer hans landnam til 870, Landnamsbogen til 874.",
+          "en": "Ari the Learned dates his settlement to 870, the Book of Settlements to 874."
+        },
+        {
+          "nb": "Han slo seg ned der Reykjavík ligger i dag. Det står en stor statue av ham i byen.",
+          "sv": "Han bosatte sig där Reykjavík ligger i dag. Det står en stor staty av honom i staden.",
+          "da": "Han bosatte sig, hvor Reykjavík ligger i dag. Der står en stor statue af ham i byen.",
+          "en": "He settled where Reykjavík stands today. There is a large statue of him in the city."
+        }
+      ],
+      "clues": [
+        {
+          "nb": "Jeg levde i vikingtiden og kom trolig fra Vestlandet i Norge.",
+          "sv": "Jag levde under vikingatiden och kom troligen från Vestlandet i Norge.",
+          "da": "Jeg levede i vikingetiden og kom formentlig fra Vestlandet i Norge.",
+          "en": "I lived in the Viking Age and probably came from western Norway."
+        },
+        {
+          "nb": "Fostbroren min ble drept av trellene sine i et nytt land.",
+          "sv": "Min fosterbror dödades av sina trälar i ett nytt land.",
+          "da": "Min fostbror blev dræbt af sine trælle i et nyt land.",
+          "en": "My foster brother was killed by his slaves in a new land."
+        },
+        {
+          "nb": "Jeg kastet høysetestolpene mine på sjøen og lovet å bo der de drev i land.",
+          "sv": "Jag kastade mina högsätesstolpar i havet och lovade att bo där de flöt i land.",
+          "da": "Jeg kastede mine højsædestolper i havet og lovede at bo, hvor de drev i land.",
+          "en": "I threw my high-seat pillars into the sea and vowed to live where they washed up."
+        },
+        {
+          "nb": "Etter noen år fant trellene mine stolpene i en vik.",
+          "sv": "Efter några år hittade mina trälar stolparna i en vik.",
+          "da": "Efter nogle år fandt mine trælle stolperne i en vig.",
+          "en": "After some years my slaves found the pillars in a bay."
+        },
+        {
+          "nb": "Jeg regnes som den første nybyggeren på Island og bosatte meg i Reykjavík.",
+          "sv": "Jag räknas som den förste nybyggaren på Island och bosatte mig i Reykjavík.",
+          "da": "Jeg regnes som den første nybygger på Island og bosatte mig i Reykjavík.",
+          "en": "I am seen as the first settler of Iceland and made my home in Reykjavík."
+        }
+      ],
+      "interview": [
+        {
+          "q": {
+            "nb": "Hvorfor dro du til Island?",
+            "sv": "Varför reste du till Island?",
+            "da": "Hvorfor tog du til Island?",
+            "en": "Why did you go to Iceland?"
+          },
+          "a": {
+            "nb": "Ifølge Landnåmabok kom fostbroren min Leiv og jeg i strid med sønnene til jarlen Atle. Vi drepte to av dem og måtte betale bot med alt vi eide. Etter det søkte vi til Island.",
+            "sv": "Enligt Landnamsboken hamnade min fosterbror Leif och jag i strid med jarlen Atles söner. Vi dödade två av dem och fick betala böter med allt vi ägde. Sedan sökte vi oss till Island.",
+            "da": "Ifølge Landnamsbogen kom min fostbror Leif og jeg i strid med jarlen Atles sønner. Vi dræbte to af dem og måtte bøde med alt, hvad vi ejede. Derefter søgte vi til Island.",
+            "en": "According to the Book of Settlements, my foster brother Leif and I fought the sons of Earl Atli. We killed two of them and had to pay with all we owned. After that we went to Iceland."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hva er historien om høysetestolpene?",
+            "sv": "Vad är historien om högsätesstolparna?",
+            "da": "Hvad er historien om højsædestolperne?",
+            "en": "What is the story of the high-seat pillars?"
+          },
+          "a": {
+            "nb": "Da vi nærmet oss land, kastet jeg stolpene overbord og sa at jeg ville bo der de drev i land. Trellene mine lette lenge, og etter noen år fant de dem i Reykjavík. Der slo jeg meg ned.",
+            "sv": "När vi närmade oss land kastade jag stolparna överbord och sa att jag ville bo där de flöt i land. Mina trälar letade länge, och efter några år hittade de dem i Reykjavík. Där bosatte jag mig.",
+            "da": "Da vi nærmede os land, kastede jeg stolperne over bord og sagde, at jeg ville bo, hvor de drev i land. Mine trælle ledte længe, og efter nogle år fandt de dem i Reykjavík. Dér bosatte jeg mig.",
+            "en": "As we neared land, I threw the pillars overboard and said I would live where they washed ashore. My slaves searched for a long time, and some years later found them at Reykjavík. I settled there."
+          }
+        },
+        {
+          "q": {
+            "nb": "Stemmer historiene om deg?",
+            "sv": "Stämmer historierna om dig?",
+            "da": "Passer historierne om dig?",
+            "en": "Are the stories about you true?"
+          },
+          "a": {
+            "nb": "De ble skrevet ned flere hundre år etter meg og kan ikke brukes ukritisk. Men arkeologer har funnet svært gamle hustufter i Reykjavík, under et askelag fra et utbrudd rundt 898.",
+            "sv": "De skrevs ned flera hundra år efter mig och kan inte användas okritiskt. Men arkeologer har hittat mycket gamla husgrunder i Reykjavík, under ett asklager från ett utbrott omkring 898.",
+            "da": "De blev skrevet ned flere hundrede år efter mig og kan ikke bruges ukritisk. Men arkæologer har fundet meget gamle hustomter i Reykjavík under et asklag fra et udbrud omkring 898.",
+            "en": "They were written down centuries after me and cannot be trusted blindly. But archaeologists have found very old house remains in Reykjavík, under an ash layer from an eruption around 898."
+          }
+        }
+      ],
+      "lessons": [
+        "vik_b10_island",
+        "vik_v10_landnamet"
+      ],
+      "sources": [
+        {
+          "title": "Ingolv Ørnsson",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Ingolv_%C3%98rnsson"
+        }
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Fødselsåret er «trolig rundt 845» (SNL), og dødsåret er ukjent. 900 brukes bare til lengden på tidslinjen.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "per_rollo",
+      "name": {
+        "nb": "Rollo",
+        "sv": "Rollo",
+        "da": "Rollo",
+        "en": "Rollo"
+      },
+      "born": 846,
+      "died": 932,
+      "approx": true,
+      "era": "vikingtiden",
+      "regions": [
+        "skandinavia",
+        "europa"
+      ],
+      "free": true,
+      "child": true,
+      "role": {
+        "nb": "vikinghøvding i Normandie",
+        "sv": "vikingahövding i Normandie",
+        "da": "vikingehøvding i Normandiet",
+        "en": "Viking leader in Normandy"
+      },
+      "image": {
+        "file": "assets/media/vik_rollo_rouen.jpg",
+        "alt": {
+          "nb": "En statue av en viking med sverd",
+          "sv": "En staty av en viking med svärd",
+          "da": "En statue af en viking med sværd",
+          "en": "A statue of a Viking with a sword"
+        },
+        "license": "PD",
+        "author": "Man vyi",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rollo_of_Normandy_statue_Rouen_a.jpg"
+      },
+      "facts": [
+        {
+          "nb": "I 911 fikk Rollo land ved utløpet av Seinen av den franske kongen, mot å verge det mot andre vikinger.",
+          "sv": "År 911 fick Rollo land vid Seines mynning av den franske kungen, mot att försvara det mot andra vikingar.",
+          "da": "I 911 fik Rollo land ved Seinens udløb af den franske konge mod at forsvare det mod andre vikinger.",
+          "en": "In 911 the French king gave Rollo land at the mouth of the Seine, in return for defending it against other Vikings."
+        },
+        {
+          "nb": "Han ble døpt i 912. Hans etterkommer Vilhelm Erobreren ble konge i England i 1066.",
+          "sv": "Han döptes 912. Hans ättling Vilhelm Erövraren blev kung av England 1066.",
+          "da": "Han blev døbt i 912. Hans efterkommer Vilhelm Erobreren blev konge i England i 1066.",
+          "en": "He was baptised in 912. His descendant William the Conqueror became King of England in 1066."
+        },
+        {
+          "nb": "Norrøne kilder sier at han var nordmannen Gange-Rolv. Den franske skriveren Dudo sier at han var dansk.",
+          "sv": "Nordiska källor säger att han var norrmannen Gånge-Rolf. Den franske krönikören Dudo säger att han var dansk.",
+          "da": "Nordiske kilder siger, at han var nordmanden Gange-Rolf. Den franske krønikeskriver Dudo siger, at han var dansk.",
+          "en": "Norse sources say he was the Norwegian Ganger-Hrolf. The French chronicler Dudo says he was Danish."
+        }
+      ],
+      "clues": [
+        {
+          "nb": "Jeg levde rundt år 900 og var på mange vikingtokt.",
+          "sv": "Jag levde omkring år 900 och var på många vikingatåg.",
+          "da": "Jeg levede omkring år 900 og var på mange vikingetogter.",
+          "en": "I lived around 900 and went on many Viking raids."
+        },
+        {
+          "nb": "Ifølge sagaene var jeg så stor at ingen hest kunne bære meg.",
+          "sv": "Enligt sagorna var jag så stor att ingen häst kunde bära mig.",
+          "da": "Ifølge sagaerne var jeg så stor, at ingen hest kunne bære mig.",
+          "en": "According to the sagas, I was so big that no horse could carry me."
+        },
+        {
+          "nb": "Norske og danske historikere har kranglet om hvor jeg kom fra.",
+          "sv": "Norska och danska historiker har grälat om var jag kom ifrån.",
+          "da": "Norske og danske historikere har skændtes om, hvor jeg kom fra.",
+          "en": "Norwegian and Danish historians have argued about where I came from."
+        },
+        {
+          "nb": "Den franske kongen ga meg land ved elva Seinen i 911.",
+          "sv": "Den franske kungen gav mig land vid floden Seine 911.",
+          "da": "Den franske konge gav mig land ved floden Seinen i 911.",
+          "en": "The French king gave me land by the river Seine in 911."
+        },
+        {
+          "nb": "Jeg ble den første herskeren i Normandie, og Vilhelm Erobreren stammet fra meg.",
+          "sv": "Jag blev den förste härskaren i Normandie, och Vilhelm Erövraren härstammade från mig.",
+          "da": "Jeg blev den første hersker i Normandiet, og Vilhelm Erobreren nedstammede fra mig.",
+          "en": "I became the first ruler of Normandy, and William the Conqueror descended from me."
+        }
+      ],
+      "interview": [
+        {
+          "q": {
+            "nb": "Hva gikk avtalen fra 911 ut på?",
+            "sv": "Vad gick avtalet från 911 ut på?",
+            "da": "Hvad gik aftalen fra 911 ud på?",
+            "en": "What was the agreement of 911?"
+          },
+          "a": {
+            "nb": "Kong Karl den enfoldige lot meg og mennene mine slå oss ned rundt utløpet av Seinen. Til gjengjeld skulle vi verge landet mot andre vikinger. Året etter ble jeg døpt.",
+            "sv": "Kung Karl den enfaldige lät mig och mina män slå oss ned kring Seines mynning. I gengäld skulle vi försvara landet mot andra vikingar. Året efter döptes jag.",
+            "da": "Kong Karl den Enfoldige lod mig og mine mænd slå os ned omkring Seinens udløb. Til gengæld skulle vi forsvare landet mod andre vikinger. Året efter blev jeg døbt.",
+            "en": "King Charles the Simple let my men and me settle around the mouth of the Seine. In return we were to defend the land against other Vikings. The next year I was baptised."
+          }
+        },
+        {
+          "q": {
+            "nb": "Var du norsk eller dansk?",
+            "sv": "Var du norsk eller dansk?",
+            "da": "Var du norsk eller dansk?",
+            "en": "Were you Norwegian or Danish?"
+          },
+          "a": {
+            "nb": "Det vet ingen sikkert. Norske og islandske kilder, fra Historia Norvegiæ til Snorre, sier at jeg var Gange-Rolv, sønn av Ragnvald Mørejarl. Dudo, som skrev tidlig på 1000-tallet, kalte meg dansk. Spørsmålet er ikke løst.",
+            "sv": "Det vet ingen säkert. Norska och isländska källor, från Historia Norvegiæ till Snorre, säger att jag var Gånge-Rolf, son till Ragnvald Mörejarl. Dudo, som skrev tidigt på 1000-talet, kallade mig dansk. Frågan är olöst.",
+            "da": "Det ved ingen med sikkerhed. Norske og islandske kilder, fra Historia Norvegiæ til Snorre, siger, at jeg var Gange-Rolf, søn af Ragnvald Mørejarl. Dudo, der skrev tidligt i 1000-tallet, kaldte mig dansk. Spørgsmålet er uløst.",
+            "en": "No one knows for sure. Norwegian and Icelandic sources, from Historia Norvegiæ to Snorri, say I was Ganger-Hrolf, son of Ragnvald, Earl of Møre. Dudo, writing in the early 1000s, called me Danish. The question is unsolved."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hvorfor kalles du Gange-Rolv?",
+            "sv": "Varför kallas du Gånge-Rolf?",
+            "da": "Hvorfor kaldes du Gange-Rolf?",
+            "en": "Why are you called Ganger-Hrolf?"
+          },
+          "a": {
+            "nb": "Sagaene sier at jeg var så stor at jeg ikke kunne sitte på en hest. Derfor måtte jeg gå, og navnet betyr «Rolv som går».",
+            "sv": "Sagorna säger att jag var så stor att jag inte kunde sitta på en häst. Därför fick jag gå, och namnet betyder ”Rolf som går”.",
+            "da": "Sagaerne siger, at jeg var så stor, at jeg ikke kunne sidde på en hest. Derfor måtte jeg gå, og navnet betyder »Rolf, der går«.",
+            "en": "The sagas say I was so big that I could not sit on a horse. So I had to walk, and the name means 'Hrolf who walks'."
+          }
+        }
+      ],
+      "lessons": [
+        "vik_b12_vikinger_i_vest",
+        "vik_v12_vesterveg"
+      ],
+      "sources": [
+        {
+          "title": "Gange-Rolv",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Gange-Rolv"
+        },
+        {
+          "title": "Rollo",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Rollo"
+        }
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Fødselsåret 846 er omtrentlig (SNL). SNL (Rollo) sier at de fleste historikere godtar 932–933 som dødsår; Gange-Rolv-artikkelen sier 928–932.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "per_konfutse",
+      "name": {
+        "nb": "Konfutse",
+        "sv": "Konfucius",
+        "da": "Konfucius",
+        "en": "Confucius"
+      },
+      "born": -551,
+      "died": -479,
+      "era": "oldtiden",
+      "regions": [
+        "asia"
+      ],
+      "free": false,
+      "child": true,
+      "role": {
+        "nb": "kinesisk filosof",
+        "sv": "kinesisk filosof",
+        "da": "kinesisk filosof",
+        "en": "Chinese philosopher"
+      },
+      "image": {
+        "file": "assets/media/asi_konfutse_kano.jpg",
+        "alt": {
+          "nb": "Konfutse i lang kjortel, malt i Japan på 1700-tallet",
+          "sv": "Konfucius i lång dräkt, målad i Japan på 1700-talet",
+          "da": "Konfucius i lang kjortel, malet i Japan i 1700-tallet",
+          "en": "Confucius in a long robe, painted in Japan in the 1700s"
+        },
+        "license": "PD",
+        "author": "Kano Michinobu",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Confucius_by_Michinobu_Kano.jpg"
+      },
+      "facts": [
+        {
+          "nb": "Konfutse levde fra 551 til 479 f.Kr. og regnes som opphavet til konfutsianismen.",
+          "sv": "Konfucius levde 551–479 f.Kr. och räknas som upphovet till konfucianismen.",
+          "da": "Konfucius levede fra 551 til 479 f.Kr. og regnes som ophavet til konfucianismen.",
+          "en": "Confucius lived from 551 to 479 BC and is regarded as the founder of Confucianism."
+        },
+        {
+          "nb": "Grunndyden for ham var jen: godhet, velvilje og fellesskapsfølelse.",
+          "sv": "Grunddygden för honom var jen: godhet, välvilja och gemenskapskänsla.",
+          "da": "Grunddyden for ham var jen: godhed, velvilje og fællesskabsfølelse.",
+          "en": "His basic virtue was ren: goodness, kindness and fellow-feeling."
+        },
+        {
+          "nb": "Disiplene hans skrev ned ordene hans. Boka «Samtalene» er en viktig kilde til livet hans.",
+          "sv": "Hans lärjungar skrev ned hans ord. Boken ”Samtalen” är en viktig källa till hans liv.",
+          "da": "Hans disciple skrev hans ord ned. Bogen »Samtalerne« er en vigtig kilde til hans liv.",
+          "en": "His disciples wrote down his words. The book known as the Analects is a key source on his life."
+        }
+      ],
+      "clues": [
+        {
+          "nb": "Jeg ble født i riket Lu for over 2500 år siden.",
+          "sv": "Jag föddes i riket Lu för över 2500 år sedan.",
+          "da": "Jeg blev født i riget Lu for over 2500 år siden.",
+          "en": "I was born in the state of Lu over 2,500 years ago."
+        },
+        {
+          "nb": "Faren min døde da jeg var tre år, og moren min oppdro meg.",
+          "sv": "Min far dog när jag var tre år, och min mor uppfostrade mig.",
+          "da": "Min far døde, da jeg var tre år, og min mor opdrog mig.",
+          "en": "My father died when I was three, and my mother brought me up."
+        },
+        {
+          "nb": "Jeg reiste rundt i 13 år, men ingen fyrste ville følge læren min.",
+          "sv": "Jag reste runt i 13 år, men ingen furste ville följa min lära.",
+          "da": "Jeg rejste rundt i 13 år, men ingen fyrste ville følge min lære.",
+          "en": "I travelled for 13 years, but no ruler would follow my teaching."
+        },
+        {
+          "nb": "Jeg lærte bort «de fem forhold», som far–sønn og venn–venn.",
+          "sv": "Jag lärde ut ”de fem förhållandena”, som far–son och vän–vän.",
+          "da": "Jeg lærte »de fem forhold« fra mig, som far–søn og ven–ven.",
+          "en": "I taught 'the five relationships', such as father–son and friend–friend."
+        },
+        {
+          "nb": "Jeg er Kinas mest kjente filosof, og en hel lære er oppkalt etter meg.",
+          "sv": "Jag är Kinas mest kända filosof, och en hel lära är uppkallad efter mig.",
+          "da": "Jeg er Kinas mest kendte filosof, og en hel lære er opkaldt efter mig.",
+          "en": "I am China's best-known philosopher, and a whole tradition is named after me."
+        }
+      ],
+      "interview": [
+        {
+          "q": {
+            "nb": "Hva er det viktigste du lærte bort?",
+            "sv": "Vad är det viktigaste du lärde ut?",
+            "da": "Hvad er det vigtigste, du lærte fra dig?",
+            "en": "What is the most important thing you taught?"
+          },
+          "a": {
+            "nb": "Godhet, velvilje og fellesskapsfølelse. Det gode livet blir virkelig i «de fem forhold»: fyrste og minister, far og sønn, mann og hustru, eldre og yngre bror, venn og venn. Hver har sine plikter.",
+            "sv": "Godhet, välvilja och gemenskapskänsla. Det goda livet förverkligas i ”de fem förhållandena”: furste och minister, far och son, man och hustru, äldre och yngre bror, vän och vän. Var och en har sina plikter.",
+            "da": "Godhed, velvilje og fællesskabsfølelse. Det gode liv virkeliggøres i »de fem forhold«: fyrste og minister, far og søn, mand og hustru, ældre og yngre bror, ven og ven. Hver har sine pligter.",
+            "en": "Goodness, kindness and fellow-feeling. The good life is lived in 'the five relationships': ruler and minister, father and son, husband and wife, elder and younger brother, friend and friend. Each has duties."
+          }
+        },
+        {
+          "q": {
+            "nb": "Fikk du makt i ditt eget liv?",
+            "sv": "Fick du makt under ditt liv?",
+            "da": "Fik du magt i dit liv?",
+            "en": "Did you gain power in your lifetime?"
+          },
+          "a": {
+            "nb": "Ikke mye. Jeg var embetsmann en stund og reiste rundt i 13 år. Fyrstene ville gjerne diskutere med meg, men ingen ville følge læren min. Først etter min død begynte de styrende å anerkjenne meg.",
+            "sv": "Inte mycket. Jag var ämbetsman en tid och reste runt i 13 år. Furstarna diskuterade gärna med mig, men ingen ville följa min lära. Först efter min död började makthavarna erkänna mig.",
+            "da": "Ikke meget. Jeg var embedsmand en tid og rejste rundt i 13 år. Fyrsterne diskuterede gerne med mig, men ingen ville følge min lære. Først efter min død begyndte magthaverne at anerkende mig.",
+            "en": "Not much. I was an official for a while and travelled for 13 years. Rulers liked to debate with me, but none would follow my teaching. Only after my death did those in power start to honour me."
+          }
+        },
+        {
+          "q": {
+            "nb": "Laget du et filosofisk system?",
+            "sv": "Skapade du ett filosofiskt system?",
+            "da": "Lavede du et filosofisk system?",
+            "en": "Did you create a philosophical system?"
+          },
+          "a": {
+            "nb": "Nei. Jeg ga først og fremst praktiske råd for hvordan mennesker skal leve sammen. Men jeg mente at orden i riket bare kommer gjennom orden i tanke og tale.",
+            "sv": "Nej. Jag gav framför allt praktiska råd om hur människor ska leva tillsammans. Men jag menade att ordning i riket bara kommer genom ordning i tanke och tal.",
+            "da": "Nej. Jeg gav først og fremmest praktiske råd om, hvordan mennesker skal leve sammen. Men jeg mente, at orden i riget kun kommer gennem orden i tanke og tale.",
+            "en": "No. Above all I gave practical advice on how people should live together. But I believed order in the state comes only through order in thought and speech."
+          }
+        }
+      ],
+      "lessons": [
+        "asi_b01_konfutse",
+        "asi_v01_han_silkeveien"
+      ],
+      "sources": [
+        {
+          "title": "Konfutse",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Konfutse"
+        }
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Årstallene 551–479 f.Kr. er de tradisjonelle.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "per_akbar",
+      "name": {
+        "nb": "Akbar den store",
+        "sv": "Akbar den store",
+        "da": "Akbar den Store",
+        "en": "Akbar the Great"
+      },
+      "born": 1542,
+      "died": 1605,
+      "era": "tidlig_moderne",
+      "regions": [
+        "asia"
+      ],
+      "free": false,
+      "child": true,
+      "role": {
+        "nb": "stormogul i India",
+        "sv": "stormogul i Indien",
+        "da": "stormogul i Indien",
+        "en": "Mughal emperor of India"
+      },
+      "image": {
+        "file": "assets/media/asi_akbar_lowe.jpg",
+        "alt": {
+          "nb": "Mogulmaleri av en hersker med glorie som står ved en løve og en kalv",
+          "sv": "Mogulmålning av en härskare med gloria som står vid ett lejon och en kalv",
+          "da": "Mogulmaleri af en hersker med glorie, der står ved en løve og en kalv",
+          "en": "Mughal painting of a haloed ruler standing by a lion and a calf"
+        },
+        "license": "PD",
+        "author": "Govardhan",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Govardhan._Akbar_With_Lion_and_Calf_ca._1630,_Metmuseum.jpg"
+      },
+      "facts": [
+        {
+          "nb": "Akbar etterfulgte faren Humayun som stormogul i 1556 og erobret land fra Kabul til Bengalbukta.",
+          "sv": "Akbar efterträdde sin far Humayun som stormogul 1556 och erövrade land från Kabul till Bengaliska viken.",
+          "da": "Akbar efterfulgte sin far Humayun som stormogul i 1556 og erobrede land fra Kabul til Den Bengalske Bugt.",
+          "en": "Akbar succeeded his father Humayun as Mughal emperor in 1556 and conquered land from Kabul to the Bay of Bengal."
+        },
+        {
+          "nb": "Han ville samle et uensartet folk med toleranse og fikk tilnavnet «den store».",
+          "sv": "Han ville ena ett brokigt folk med tolerans och fick tillnamnet ”den store”.",
+          "da": "Han ville samle et uensartet folk med tolerance og fik tilnavnet »den Store«.",
+          "en": "He sought to unite a diverse people through tolerance and was given the name 'the Great'."
+        },
+        {
+          "nb": "Han stiftet en ny religion, din ilahi, bygd på flere religioner, men den varte ikke.",
+          "sv": "Han grundade en ny religion, din ilahi, byggd på flera religioner, men den bestod inte.",
+          "da": "Han stiftede en ny religion, din ilahi, bygget på flere religioner, men den holdt ikke.",
+          "en": "He founded a new faith, din ilahi, based on several religions, but it did not last."
+        }
+      ],
+      "clues": [
+        {
+          "nb": "Jeg ble hersker som 13-åring, i 1556.",
+          "sv": "Jag blev härskare som 13-åring, år 1556.",
+          "da": "Jeg blev hersker som 13-årig, i 1556.",
+          "en": "I became ruler at the age of 13, in 1556."
+        },
+        {
+          "nb": "Faren min het Humayun, og bestefaren min grunnla riket.",
+          "sv": "Min far hette Humayun, och min farfar grundade riket.",
+          "da": "Min far hed Humayun, og min farfar grundlagde riget.",
+          "en": "My father was Humayun, and my grandfather founded the empire."
+        },
+        {
+          "nb": "Ved hoffet mitt virket diktere, musikere og kunstnere.",
+          "sv": "Vid mitt hov verkade diktare, musiker och konstnärer.",
+          "da": "Ved mit hof virkede digtere, musikere og kunstnere.",
+          "en": "Poets, musicians and artists worked at my court."
+        },
+        {
+          "nb": "Jeg prøvde å samle folk av mange religioner gjennom toleranse.",
+          "sv": "Jag försökte ena folk av många religioner genom tolerans.",
+          "da": "Jeg prøvede at samle folk af mange religioner gennem tolerance.",
+          "en": "I tried to unite people of many religions through tolerance."
+        },
+        {
+          "nb": "Jeg var den store stormogulen i India, kalt «den store».",
+          "sv": "Jag var den store stormogulen i Indien, kallad ”den store”.",
+          "da": "Jeg var den store stormogul i Indien, kaldt »den Store«.",
+          "en": "I was the great Mughal emperor of India, called 'the Great'."
+        }
+      ],
+      "interview": [
+        {
+          "q": {
+            "nb": "Hvordan styrte du et så stort rike?",
+            "sv": "Hur styrde du ett så stort rike?",
+            "da": "Hvordan styrede du så stort et rige?",
+            "en": "How did you rule such a large empire?"
+          },
+          "a": {
+            "nb": "Jeg brukte førti år på å befeste makten og erobre land fra Kabul til Bengalbukta. Jeg ble kjent som en dyktig administrator, og jeg hadde gode medhjelpere som Todar Mal og Abu-l Fazl.",
+            "sv": "Jag ägnade fyrtio år åt att befästa makten och erövra land från Kabul till Bengaliska viken. Jag blev känd som en skicklig administratör och hade goda medhjälpare som Todar Mal och Abu-l Fazl.",
+            "da": "Jeg brugte fyrre år på at befæste magten og erobre land fra Kabul til Den Bengalske Bugt. Jeg blev kendt som en dygtig administrator og havde gode medhjælpere som Todar Mal og Abu-l Fazl.",
+            "en": "I spent forty years securing power and conquering land from Kabul to the Bay of Bengal. I was known as an able administrator and had good helpers such as Todar Mal and Abu-l Fazl."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hvorfor var toleranse så viktig for deg?",
+            "sv": "Varför var tolerans så viktigt för dig?",
+            "da": "Hvorfor var tolerance så vigtig for dig?",
+            "en": "Why was tolerance so important to you?"
+          },
+          "a": {
+            "nb": "Folket i riket mitt var svært uensartet. Politikken min gikk ut på å smelte det sammen gjennom toleranse. Selv var jeg mystiker og stiftet en ny religion, din ilahi, men den fikk ingen varige resultater.",
+            "sv": "Folket i mitt rike var mycket brokigt. Min politik gick ut på att smälta samman det genom tolerans. Själv var jag mystiker och grundade en ny religion, din ilahi, men den fick inga bestående resultat.",
+            "da": "Folket i mit rige var meget uensartet. Min politik gik ud på at smelte det sammen gennem tolerance. Selv var jeg mystiker og stiftede en ny religion, din ilahi, men den fik ingen varige resultater.",
+            "en": "The people of my empire were very diverse. My policy was to bind them together through tolerance. I was a mystic myself and founded a new faith, din ilahi, but it had no lasting results."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hvem skrev om livet ditt?",
+            "sv": "Vem skrev om ditt liv?",
+            "da": "Hvem skrev om dit liv?",
+            "en": "Who wrote about your life?"
+          },
+          "a": {
+            "nb": "Rådgiveren min Abu-l Fazl skrev biografien min på persisk.",
+            "sv": "Min rådgivare Abu-l Fazl skrev min biografi på persiska.",
+            "da": "Min rådgiver Abu-l Fazl skrev min biografi på persisk.",
+            "en": "My adviser Abu-l Fazl wrote my biography in Persian."
+          }
+        }
+      ],
+      "lessons": [
+        "asi_b03_taj_mahal",
+        "asi_v03_mogulriket"
+      ],
+      "sources": [
+        {
+          "title": "Akbar",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Akbar"
+        }
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "SNL sier bare at Akbar etterfulgte faren i 1556; «13-åring» er regnet ut fra fødselsdatoen 15.10.1542. At bestefaren (Babur) grunnla riket, står i leksjonen asi_v03 med SNL «Mogulriket» som kilde.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "per_mahatma_gandhi",
+      "name": {
+        "nb": "Mahatma Gandhi",
+        "sv": "Mahatma Gandhi",
+        "da": "Mahatma Gandhi",
+        "en": "Mahatma Gandhi"
+      },
+      "born": 1869,
+      "died": 1948,
+      "era": "1900-tallet",
+      "regions": [
+        "asia"
+      ],
+      "free": false,
+      "child": true,
+      "role": {
+        "nb": "leder for Indias frigjøringskamp",
+        "sv": "ledare för Indiens frihetskamp",
+        "da": "leder af Indiens frihedskamp",
+        "en": "leader of India's independence struggle"
+      },
+      "image": {
+        "file": "assets/media/por_mahatma_gandhi.jpg",
+        "alt": {
+          "nb": "Portrettfoto av Mahatma Gandhi med briller, tatt i London i 1931",
+          "sv": "Porträttfoto av Mahatma Gandhi med glasögon, taget i London 1931",
+          "da": "Portrætfoto af Mahatma Gandhi med briller, taget i London i 1931",
+          "en": "Portrait photograph of Mahatma Gandhi with glasses, taken in London in 1931"
+        },
+        "license": "PD",
+        "author": "Elliott & Fry",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mahatma-Gandhi,_studio,_1931.jpg"
+      },
+      "facts": [
+        {
+          "nb": "Gandhi ledet kampen mot det britiske styret i India og ble kjent for ikkevold.",
+          "sv": "Gandhi ledde kampen mot det brittiska styret i Indien och blev känd för icke-våld.",
+          "da": "Gandhi ledede kampen mod det britiske styre i Indien og blev kendt for ikkevold.",
+          "en": "Gandhi led the struggle against British rule in India and became known for non-violence."
+        },
+        {
+          "nb": "I 1930 gikk han i spissen for å bryte britenes saltmonopol, og 60 000 tilhengere ble arrestert.",
+          "sv": "År 1930 gick han i spetsen för att bryta britternas saltmonopol, och 60 000 anhängare greps.",
+          "da": "I 1930 gik han i spidsen for at bryde briternes saltmonopol, og 60.000 tilhængere blev arresteret.",
+          "en": "In 1930 he led the breaking of the British salt monopoly, and 60,000 of his followers were arrested."
+        },
+        {
+          "nb": "Mahatma betyr «stor sjel». Han ble drept i Delhi i 1948, året etter at India ble fritt.",
+          "sv": "Mahatma betyder ”stor själ”. Han mördades i Delhi 1948, året efter att Indien blev fritt.",
+          "da": "Mahatma betyder »stor sjæl«. Han blev dræbt i Delhi i 1948, året efter at Indien blev frit.",
+          "en": "Mahatma means 'great soul'. He was killed in Delhi in 1948, the year after India became free."
+        }
+      ],
+      "clues": [
+        {
+          "nb": "Jeg studerte juss i England og ble advokat.",
+          "sv": "Jag studerade juridik i England och blev advokat.",
+          "da": "Jeg studerede jura i England og blev advokat.",
+          "en": "I studied law in England and became a lawyer."
+        },
+        {
+          "nb": "I over 20 år bodde jeg i Sør-Afrika og kjempet mot rasediskriminering.",
+          "sv": "I över 20 år bodde jag i Sydafrika och kämpade mot rasdiskriminering.",
+          "da": "I over 20 år boede jeg i Sydafrika og kæmpede mod racediskrimination.",
+          "en": "For over 20 years I lived in South Africa and fought racial discrimination."
+        },
+        {
+          "nb": "Jeg spant tråd på en rokk og ville at folk skulle leve enkelt.",
+          "sv": "Jag spann tråd på en spinnrock och ville att folk skulle leva enkelt.",
+          "da": "Jeg spandt tråd på en rok og ville have folk til at leve enkelt.",
+          "en": "I spun thread on a spinning wheel and wanted people to live simply."
+        },
+        {
+          "nb": "I 1930 brøt jeg loven ved å lage salt.",
+          "sv": "År 1930 bröt jag mot lagen genom att göra salt.",
+          "da": "I 1930 brød jeg loven ved at lave salt.",
+          "en": "In 1930 I broke the law by making salt."
+        },
+        {
+          "nb": "Jeg ledet Indias kamp for frihet uten vold og ble kalt «stor sjel».",
+          "sv": "Jag ledde Indiens frihetskamp utan våld och kallades ”stor själ”.",
+          "da": "Jeg ledede Indiens frihedskamp uden vold og blev kaldt »stor sjæl«.",
+          "en": "I led India's fight for freedom without violence and was called 'great soul'."
+        }
+      ],
+      "interview": [
+        {
+          "q": {
+            "nb": "Hva betyr satyagraha?",
+            "sv": "Vad betyder satyagraha?",
+            "da": "Hvad betyder satyagraha?",
+            "en": "What does satyagraha mean?"
+          },
+          "a": {
+            "nb": "Det betyr «å holde fast ved sannheten». I praksis er det aktiv, uredd ikkevold. Det er et ideal med dype røtter i India.",
+            "sv": "Det betyder ”att hålla fast vid sanningen”. I praktiken är det aktivt och modigt icke-våld. Det är ett ideal med djupa rötter i Indien.",
+            "da": "Det betyder »at holde fast ved sandheden«. I praksis er det aktiv, uforfærdet ikkevold. Det er et ideal med dybe rødder i Indien.",
+            "en": "It means 'holding firmly to truth'. In practice it is active, fearless non-violence, an ideal with deep roots in India."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hvorfor ble du sjokkert i Sør-Afrika?",
+            "sv": "Varför blev du chockad i Sydafrika?",
+            "da": "Hvorfor blev du chokeret i Sydafrika?",
+            "en": "Why were you shocked in South Africa?"
+          },
+          "a": {
+            "nb": "Jeg kom dit i 1893 og ble sjokkert over rasediskrimineringen. Jeg organiserte indere der til passiv motstand mot urettferdige lover, og ble der til 1914.",
+            "sv": "Jag kom dit 1893 och blev chockad över rasdiskrimineringen. Jag organiserade indierna där till passivt motstånd mot orättfärdiga lagar och stannade till 1914.",
+            "da": "Jeg kom dertil i 1893 og blev chokeret over racediskriminationen. Jeg organiserede inderne dér til passiv modstand mod uretfærdige love og blev der til 1914.",
+            "en": "I arrived in 1893 and was shocked by the racial discrimination. I organised the Indians there in passive resistance to unjust laws, and stayed until 1914."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hva skjedde med salt i 1930?",
+            "sv": "Vad hände med saltet 1930?",
+            "da": "Hvad skete der med saltet i 1930?",
+            "en": "What happened with salt in 1930?"
+          },
+          "a": {
+            "nb": "Jeg gikk i spissen for å bryte britenes monopol på salt. Ulydigheten spredte seg, og 60 000 av tilhengerne mine ble arrestert det året. Jeg ble selv arrestert flere ganger.",
+            "sv": "Jag gick i spetsen för att bryta britternas monopol på salt. Olydnaden spred sig, och 60 000 av mina anhängare greps det året. Själv greps jag flera gånger.",
+            "da": "Jeg gik i spidsen for at bryde briternes monopol på salt. Ulydigheden bredte sig, og 60.000 af mine tilhængere blev arresteret det år. Selv blev jeg arresteret flere gange.",
+            "en": "I led the breaking of the British salt monopoly. The disobedience spread, and 60,000 of my followers were arrested that year. I was arrested several times myself."
+          }
+        },
+        {
+          "q": {
+            "nb": "Var du fornøyd da India ble fritt?",
+            "sv": "Var du nöjd när Indien blev fritt?",
+            "da": "Var du tilfreds, da Indien blev frit?",
+            "en": "Were you happy when India became free?"
+          },
+          "a": {
+            "nb": "Jeg var med i forhandlingene i 1947. Motvillig gikk jeg med på delingen i India og Pakistan, og etterpå brukte jeg all min autoritet på å dempe striden mellom hinduer og muslimer.",
+            "sv": "Jag var med i förhandlingarna 1947. Motvilligt gick jag med på delningen i Indien och Pakistan, och sedan använde jag all min auktoritet för att dämpa striden mellan hinduer och muslimer.",
+            "da": "Jeg var med i forhandlingerne i 1947. Modvilligt gik jeg med til delingen i Indien og Pakistan, og bagefter brugte jeg al min autoritet på at dæmpe striden mellem hinduer og muslimer.",
+            "en": "I took part in the 1947 negotiations. I reluctantly accepted the partition into India and Pakistan, then used all my authority to calm the conflict between Hindus and Muslims."
+          }
+        }
+      ],
+      "lessons": [
+        "asi_b05_gandhi",
+        "asi_v05_indias_uavhengighet"
+      ],
+      "sources": [
+        {
+          "title": "Mahatma Gandhi",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Mahatma_Gandhi"
+        }
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "per_alan_turing",
+      "name": {
+        "nb": "Alan Turing",
+        "sv": "Alan Turing",
+        "da": "Alan Turing",
+        "en": "Alan Turing"
+      },
+      "born": 1912,
+      "died": 1954,
+      "era": "1900-tallet",
+      "regions": [
+        "europa"
+      ],
+      "free": false,
+      "child": true,
+      "role": {
+        "nb": "britisk matematiker og datapioner",
+        "sv": "brittisk matematiker och datorpionjär",
+        "da": "britisk matematiker og datapioner",
+        "en": "British mathematician and computer pioneer"
+      },
+      "image": {
+        "file": "assets/media/alan_turing_16.jpg",
+        "alt": {
+          "nb": "Alan Turing som 16-åring",
+          "sv": "Alan Turing som 16-åring",
+          "da": "Alan Turing som 16-årig",
+          "en": "Alan Turing aged 16"
+        },
+        "license": "PD",
+        "author": "Trolig Arthur Reginald Chaffin",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Alan_Turing_Aged_16.jpg"
+      },
+      "facts": [
+        {
+          "nb": "I 1936 beskrev Turing en tenkt maskin, Turing-maskinen, som ble grunnlaget for programmerbare datamaskiner.",
+          "sv": "År 1936 beskrev Turing en tänkt maskin, Turingmaskinen, som blev grunden för programmerbara datorer.",
+          "da": "I 1936 beskrev Turing en tænkt maskine, Turing-maskinen, der blev grundlaget for programmerbare computere.",
+          "en": "In 1936 Turing described an imagined machine, the Turing machine, which became the basis of programmable computers."
+        },
+        {
+          "nb": "Under andre verdenskrig hjalp han britene med å knekke de tyske kodemaskinene, blant dem Enigma.",
+          "sv": "Under andra världskriget hjälpte han britterna att knäcka de tyska kodmaskinerna, bland dem Enigma.",
+          "da": "Under Anden Verdenskrig hjalp han briterne med at knække de tyske kodemaskiner, blandt dem Enigma.",
+          "en": "During the Second World War he helped the British break German code machines, among them Enigma."
+        },
+        {
+          "nb": "I 1950 beskrev han Turing-testen: Kan en maskin skrive så godt at vi ikke skiller den fra et menneske?",
+          "sv": "År 1950 beskrev han Turingtestet: Kan en maskin skriva så bra att vi inte skiljer den från en människa?",
+          "da": "I 1950 beskrev han Turing-testen: Kan en maskine skrive så godt, at vi ikke kan skelne den fra et menneske?",
+          "en": "In 1950 he described the Turing test: can a machine write so well we cannot tell it from a human?"
+        }
+      ],
+      "clues": [
+        {
+          "nb": "Jeg studerte matematikk ved King's College i Cambridge.",
+          "sv": "Jag studerade matematik vid King's College i Cambridge.",
+          "da": "Jeg studerede matematik ved King's College i Cambridge.",
+          "en": "I studied mathematics at King's College, Cambridge."
+        },
+        {
+          "nb": "Under krigen arbeidet jeg i hemmelighet med koder.",
+          "sv": "Under kriget arbetade jag i hemlighet med koder.",
+          "da": "Under krigen arbejdede jeg i hemmelighed med koder.",
+          "en": "During the war I worked in secret on codes."
+        },
+        {
+          "nb": "Jeg hjalp til med å knekke den tyske kodemaskinen Enigma.",
+          "sv": "Jag hjälpte till att knäcka den tyska kodmaskinen Enigma.",
+          "da": "Jeg hjalp med at knække den tyske kodemaskine Enigma.",
+          "en": "I helped break the German code machine Enigma."
+        },
+        {
+          "nb": "Filmen «The Imitation Game» fra 2014 handler om meg.",
+          "sv": "Filmen ”The Imitation Game” från 2014 handlar om mig.",
+          "da": "Filmen »The Imitation Game« fra 2014 handler om mig.",
+          "en": "The 2014 film The Imitation Game is about me."
+        },
+        {
+          "nb": "En test for om en maskin kan tenke, har navnet mitt.",
+          "sv": "Ett test av om en maskin kan tänka bär mitt namn.",
+          "da": "En test af, om en maskine kan tænke, bærer mit navn.",
+          "en": "A test of whether a machine can think bears my name."
+        }
+      ],
+      "interview": [
+        {
+          "q": {
+            "nb": "Hva er Turing-testen?",
+            "sv": "Vad är Turingtestet?",
+            "da": "Hvad er Turing-testen?",
+            "en": "What is the Turing test?"
+          },
+          "a": {
+            "nb": "En person skriver med både en datamaskin og et menneske uten å se dem. Klarer ikke personen å skille maskinen fra mennesket, kan vi kalle maskinen intelligent. Jeg beskrev den i 1950.",
+            "sv": "En person skriver med både en dator och en människa utan att se dem. Kan personen inte skilja maskinen från människan kan vi kalla maskinen intelligent. Jag beskrev testet 1950.",
+            "da": "En person skriver med både en computer og et menneske uden at se dem. Kan personen ikke skelne maskinen fra mennesket, kan vi kalde maskinen intelligent. Jeg beskrev den i 1950.",
+            "en": "A person exchanges written messages with both a computer and a human without seeing them. If the person cannot tell which is the machine, we may call it intelligent. I described it in 1950."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hva gjorde du under krigen?",
+            "sv": "Vad gjorde du under kriget?",
+            "da": "Hvad lavede du under krigen?",
+            "en": "What did you do during the war?"
+          },
+          "a": {
+            "nb": "Jeg arbeidet med koder for den britiske regjeringen og var sentral i å knekke de tyske kodemaskinene Enigma og Lorenz. Tidlig i 1942 kunne britene lese 39 000 tyske meldinger i måneden.",
+            "sv": "Jag arbetade med koder för den brittiska regeringen och var central i arbetet med att knäcka de tyska kodmaskinerna Enigma och Lorenz. Tidigt 1942 kunde britterna läsa 39 000 tyska meddelanden i månaden.",
+            "da": "Jeg arbejdede med koder for den britiske regering og var central i arbejdet med at knække de tyske kodemaskiner Enigma og Lorenz. Tidligt i 1942 kunne briterne læse 39.000 tyske meddelelser om måneden.",
+            "en": "I worked on codes for the British government and was central to breaking the German code machines Enigma and Lorenz. By early 1942 the British could read 39,000 German messages a month."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hvordan ble du behandlet etterpå?",
+            "sv": "Hur behandlades du efteråt?",
+            "da": "Hvordan blev du behandlet bagefter?",
+            "en": "How were you treated afterwards?"
+          },
+          "a": {
+            "nb": "I 1952 ble jeg dømt fordi jeg var homofil, noe som var forbudt i Storbritannia da. Jeg fikk ikke lenger arbeide med hemmelige koder. I 2013 ble jeg benådet, lenge etter at jeg var død.",
+            "sv": "År 1952 dömdes jag för att jag var homosexuell, vilket då var förbjudet i Storbritannien. Jag fick inte längre arbeta med hemliga koder. År 2013 benådades jag, långt efter min död.",
+            "da": "I 1952 blev jeg dømt, fordi jeg var homoseksuel, hvilket dengang var forbudt i Storbritannien. Jeg måtte ikke længere arbejde med hemmelige koder. I 2013 blev jeg benådet, længe efter min død.",
+            "en": "In 1952 I was convicted for being gay, which was then illegal in Britain. I was no longer allowed to work on secret codes. In 2013 I was pardoned, long after my death."
+          }
+        }
+      ],
+      "lessons": [
+        "fdy_b01_kunstig_intelligens",
+        "fdy_v01_kunstig_intelligens"
+      ],
+      "sources": [
+        {
+          "title": "Alan Turing",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Alan_Turing"
+        }
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "child er true (Jons valg 2026-12-03). Intervjuet nevner dommen i 1952, men ikke dødsårsaken.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    }
+  ]
+}

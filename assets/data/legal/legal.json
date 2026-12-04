@@ -1,0 +1,306 @@
+{
+  "updated": {
+    "nb": "4. desember 2026",
+    "sv": "4 december 2026",
+    "da": "4. december 2026",
+    "en": "4 December 2026"
+  },
+  "privacy": {
+    "title": {
+      "nb": "Personvern",
+      "sv": "Integritet",
+      "da": "Privatliv",
+      "en": "Privacy"
+    },
+    "intro": {
+      "nb": "Chronario samler inn så lite som mulig. Her står det hva appen lagrer, hvor, og hvilke rettigheter du har. Dette er en testutgave, og teksten oppdateres før appen kommer i App Store og Google Play.",
+      "sv": "Chronario samlar in så lite som möjligt. Här står vad appen sparar, var och vilka rättigheter du har. Det här är en testversion, och texten uppdateras innan appen kommer till App Store och Google Play.",
+      "da": "Chronario indsamler så lidt som muligt. Her står, hvad appen gemmer, hvor, og hvilke rettigheder du har. Dette er en testudgave, og teksten opdateres, før appen kommer i App Store og Google Play.",
+      "en": "Chronario collects as little as possible. Here is what the app stores, where, and what rights you have. This is a test version, and the text will be updated before the app is released on the App Store and Google Play."
+    },
+    "sections": [
+      {
+        "title": {
+          "nb": "Hva appen lagrer",
+          "sv": "Vad appen sparar",
+          "da": "Hvad appen gemmer",
+          "en": "What the app stores"
+        },
+        "body": {
+          "nb": "Fødselsåret du velger ved oppstart (bare for å vise riktig versjon for barn eller ungdom/voksne), språk, fremgang i læringsstien, stjerner, XP, streak, repetisjonsbunken, statistikk over svar, resultater fra dagens utfordring, om Pro-testen er slått på og hvilke annonsevalg du har gjort. Appen ber ikke om navn, e-post, telefonnummer, posisjon, kontakter eller bilder.",
+          "sv": "Födelseåret du väljer vid start (bara för att visa rätt version för barn eller unga/vuxna), språk, framsteg i lärstigen, stjärnor, XP, streak, repetitionshögen, statistik över svar, resultat från dagens utmaning, om Pro-testet är påslaget och vilka annonsval du har gjort. Appen frågar inte efter namn, e-post, telefonnummer, position, kontakter eller bilder.",
+          "da": "Fødselsåret, du vælger ved opstart (kun for at vise den rigtige version for børn eller unge/voksne), sprog, fremskridt i læringsstien, stjerner, XP, streak, repetitionsbunken, statistik over svar, resultater fra dagens udfordring, om Pro-testen er slået til, og hvilke annoncevalg du har truffet. Appen beder ikke om navn, e-mail, telefonnummer, position, kontakter eller billeder.",
+          "en": "The birth year you choose at start-up (only to show the right version for children or teens/adults), language, progress on the learning path, stars, XP, streak, the review pile, answer statistics, daily challenge results, whether the Pro test is switched on and your ad choices. The app does not ask for your name, email, phone number, location, contacts or photos."
+        }
+      },
+      {
+        "title": {
+          "nb": "Hvor dataene ligger",
+          "sv": "Var uppgifterna finns",
+          "da": "Hvor dataene ligger",
+          "en": "Where the data is kept"
+        },
+        "body": {
+          "nb": "Som standard ligger alt bare på din egen enhet, og appen sender ingen opplysninger om deg til noen server. Leksjoner, bilder og kart er lagt inn i appen, så den virker uten nett.",
+          "sv": "Som standard finns allt bara på din egen enhet, och appen skickar inga uppgifter om dig till någon server. Lektioner, bilder och kartor finns i appen, så den fungerar utan nät.",
+          "da": "Som standard ligger alt kun på din egen enhed, og appen sender ingen oplysninger om dig til nogen server. Lektioner, billeder og kort er lagt ind i appen, så den virker uden net.",
+          "en": "By default everything stays on your own device, and the app sends no information about you to any server. Lessons, pictures and maps are built into the app, so it works offline."
+        }
+      },
+      {
+        "title": {
+          "nb": "Lagre fremgangen på nett (valgfritt, fra 13 år)",
+          "sv": "Spara framstegen online (frivilligt, från 13 år)",
+          "da": "Gem fremskridt online (frivilligt, fra 13 år)",
+          "en": "Saving your progress online (optional, 13+)"
+        },
+        "body": {
+          "nb": "Er du 13 år eller eldre, kan du velge å lagre fremgangen på nett under Innstillinger. Du logger da inn anonymt, uten e-post eller passord, og velger et kallenavn. På serveren (Supabase, i EU) lagres en tilfeldig bruker-id, kallenavnet, fremgangen din (stjerner, XP, streak, repetisjon, statistikk og resultater fra dagens utfordring) og når du sist var aktiv. Med kontoen kommer du også med på rangeringen for dagens utfordring: poengsummen for hver dag lagres, og andre spillere ser kallenavnet ditt og poengene, men ikke noe annet. Landet ditt (som du kan endre i Innstillinger) lagres også, bare for de nasjonale rangeringene, og vises ikke til andre. Spiller du 1v1, lagres hvem du spiller mot, spørsmålene og poengene; motstanderen ser kallenavnet ditt og poengene. På quizkveld ser de andre i rommet kallenavnet ditt og poengene; rommet og svarene slettes etter et døgn. Fødselsåret lagres ikke på serveren. Du kan når som helst velge «Slett mine data» i Innstillinger; da slettes kontoen og alt på serveren for godt, mens fremgangen på enheten beholdes. Kontoer uten kallenavn som ikke har vært i bruk på 90 dager, slettes automatisk.",
+          "sv": "Är du 13 år eller äldre kan du välja att spara framstegen online under Inställningar. Du loggar då in anonymt, utan e-post eller lösenord, och väljer ett smeknamn. På servern (Supabase, i EU) sparas ett slumpmässigt användar-id, smeknamnet, dina framsteg (stjärnor, XP, streak, repetition, statistik och resultat från dagens utmaning) och när du senast var aktiv. Med kontot kommer du också med på topplistan för dagens utmaning: poängen för varje dag sparas, och andra spelare ser ditt smeknamn och dina poäng, men inget annat. Ditt land (som du kan ändra i Inställningar) sparas också, bara för de nationella topplistorna, och visas inte för andra. Spelar du 1v1 sparas vem du spelar mot, frågorna och poängen; motståndaren ser ditt smeknamn och dina poäng. På quizkvällen ser de andra i rummet ditt smeknamn och dina poäng; rummet och svaren raderas efter ett dygn. Födelseåret sparas inte på servern. Du kan när som helst välja ”Radera mina data” i Inställningar; då raderas kontot och allt på servern för gott, medan framstegen på enheten behålls. Konton utan smeknamn som inte har använts på 90 dagar raderas automatiskt.",
+          "da": "Er du 13 år eller ældre, kan du vælge at gemme dine fremskridt online under Indstillinger. Du logger så ind anonymt, uden e-mail eller adgangskode, og vælger et kaldenavn. På serveren (Supabase, i EU) gemmes et tilfældigt bruger-id, kaldenavnet, dine fremskridt (stjerner, XP, streak, repetition, statistik og resultater fra dagens udfordring), og hvornår du sidst var aktiv. Med kontoen kommer du også med på ranglisten for dagens udfordring: pointene for hver dag gemmes, og andre spillere ser dit kaldenavn og dine point, men intet andet. Dit land (som du kan ændre i Indstillinger) gemmes også, kun til de nationale ranglister, og vises ikke for andre. Spiller du 1v1, gemmes det, hvem du spiller mod, samt spørgsmålene og pointene; modstanderen ser dit kaldenavn og dine point. Til quizaften ser de andre i rummet dit kaldenavn og dine point; rummet og svarene slettes efter et døgn. Fødselsåret gemmes ikke på serveren. Du kan når som helst vælge »Slet mine data« i Indstillinger; så slettes kontoen og alt på serveren for altid, mens fremskridtene på enheden beholdes. Konti uden kaldenavn, som ikke har været brugt i 90 dage, slettes automatisk.",
+          "en": "If you are 13 or older, you can choose to save your progress online in Settings. You then sign in anonymously, without email or password, and choose a nickname. The server (Supabase, in the EU) stores a random user ID, your nickname, your progress (stars, XP, streak, review, statistics and daily challenge results) and when you were last active. With the account you also join the leaderboard for the daily challenge: your score for each day is stored, and other players see your nickname and points, but nothing else. Your country (which you can change in Settings) is also stored, only for the national leaderboards, and is not shown to others. If you play 1v1, who you play against, the questions and the points are stored; your opponent sees your nickname and points. At quiz night, the others in the room see your nickname and points; the room and answers are deleted after a day. Your year of birth is not stored on the server. You can choose \"Delete my data\" in Settings at any time; your account and everything on the server is then deleted for good, while the progress on your device is kept. Accounts without a nickname that have not been used for 90 days are deleted automatically."
+        }
+      },
+      {
+        "title": {
+          "nb": "Bruksstatistikk (bare med konto, kan slås av)",
+          "sv": "Användningsstatistik (endast med konto, kan stängas av)",
+          "da": "Brugsstatistik (kun med konto, kan slås fra)",
+          "en": "Usage statistics (only with an account, can be turned off)"
+        },
+        "body": {
+          "nb": "Har du konto (13+), lagrer vi hvilke funksjoner du bruker: når appen åpnes, plattform, versjon og språk, hvilke faner, leksjoner, spill og personkort du åpner, om du fullfører dem og med hvilket resultat, hvilke spørsmål du svarer feil på, og om du ser en annonse. Vi bruker det bare til å se hva som virker og hva som bør bli bedre, og ser på samlede tall, også fra fremgangen som er lagret på nett. Hendelsene er knyttet til den tilfeldige bruker-id-en, lagres hos Supabase i EU, deles ikke med andre og slettes etter 90 dager. Du kan slå bruksstatistikken av i Innstillinger → Konto; da slettes også hendelsene som er samlet inn. Uten konto og i barneversjonen samles ingenting.",
+          "sv": "Har du konto (13+) sparar vi vilka funktioner du använder: när appen öppnas, plattform, version och språk, vilka flikar, lektioner, spel och personkort du öppnar, om du slutför dem och med vilket resultat, vilka frågor du svarar fel på och om du tittar på en annons. Vi använder det bara för att se vad som fungerar och vad som bör bli bättre, och tittar på samlade siffror, även från de framsteg som sparats på nätet. Händelserna är kopplade till det slumpmässiga användar-id:t, lagras hos Supabase i EU, delas inte med andra och raderas efter 90 dagar. Du kan stänga av användningsstatistiken i Inställningar → Konto; då raderas också de händelser som har samlats in. Utan konto och i barnversionen samlas ingenting in.",
+          "da": "Har du en konto (13+), gemmer vi, hvilke funktioner du bruger: hvornår appen åbnes, platform, version og sprog, hvilke faner, lektioner, spil og personkort du åbner, om du fuldfører dem og med hvilket resultat, hvilke spørgsmål du svarer forkert på, og om du ser en annonce. Vi bruger det kun til at se, hvad der virker, og hvad der bør blive bedre, og ser på samlede tal, også fra de fremskridt, der er gemt på nettet. Hændelserne er knyttet til det tilfældige bruger-id, gemmes hos Supabase i EU, deles ikke med andre og slettes efter 90 dage. Du kan slå brugsstatistikken fra i Indstillinger → Konto; så slettes også de hændelser, der er indsamlet. Uden konto og i børneversionen indsamles intet.",
+          "en": "If you have an account (13+), we store which features you use: when the app is opened, platform, version and language, which tabs, lessons, games and person cards you open, whether you complete them and with what result, which questions you get wrong, and whether you watch an ad. We use this only to see what works and what should be improved, and we look at combined figures, including from the progress saved online. The events are linked to the random user ID, stored with Supabase in the EU, not shared with others, and deleted after 90 days. You can turn usage statistics off in Settings → Account; the events already collected are then deleted too. Without an account, and in the children's version, nothing is collected."
+        }
+      },
+      {
+        "title": {
+          "nb": "Meld feil (frivillig, fra 13 år)",
+          "sv": "Rapportera fel (frivilligt, från 13 år)",
+          "da": "Meld fejl (frivilligt, fra 13 år)",
+          "en": "Report a problem (optional, 13+)"
+        },
+        "body": {
+          "nb": "Sender du en melding med «Meld feil», lagrer vi teksten du skriver, hva den gjelder, spørsmålet du sto på hvis du melder fra en oppgave, appversjon, plattform, telefonmodell og språk. Alt som sendes, vises i skjermen før du trykker Send. Har du ikke konto, får du en tilfeldig bruker-id uten kallenavn når du sender. Meldingene ligger hos Supabase i EU, brukes bare til å rette og forbedre appen, deles ikke med andre og slettes etter 12 måneder. Velger du «Slett mine data» i Innstillinger, slettes de med en gang. Ikke skriv navn eller andre personlige opplysninger i meldingen.",
+          "sv": "Skickar du ett meddelande med ”Rapportera fel” sparar vi texten du skriver, vad den gäller, frågan du var på om du rapporterar från en uppgift, appversion, plattform, telefonmodell och språk. Allt som skickas visas på skärmen innan du trycker på Skicka. Har du inget konto får du ett slumpmässigt användar-id utan smeknamn när du skickar. Meddelandena lagras hos Supabase i EU, används bara för att rätta och förbättra appen, delas inte med andra och raderas efter 12 månader. Väljer du ”Radera mina data” i Inställningar raderas de direkt. Skriv inte namn eller andra personliga uppgifter i meddelandet.",
+          "da": "Sender du en besked med »Meld fejl«, gemmer vi teksten, du skriver, hvad den drejer sig om, spørgsmålet, du var ved, hvis du melder fra en opgave, appversion, platform, telefonmodel og sprog. Alt, der sendes, vises på skærmen, før du trykker på Send. Har du ikke en konto, får du et tilfældigt bruger-id uden kaldenavn, når du sender. Beskederne gemmes hos Supabase i EU, bruges kun til at rette og forbedre appen, deles ikke med andre og slettes efter 12 måneder. Vælger du »Slet mine data« i Indstillinger, slettes de med det samme. Skriv ikke navn eller andre personlige oplysninger i beskeden.",
+          "en": "If you send a message with \"Report a problem\", we store the text you write, what it is about, the question you were on if you report from an exercise, the app version, platform, phone model and language. Everything that is sent is shown on the screen before you press Send. If you have no account, you get a random user ID without a nickname when you send. The messages are stored with Supabase in the EU, used only to fix and improve the app, not shared with others, and deleted after 12 months. If you choose \"Delete my data\" in Settings, they are deleted straight away. Don't write your name or other personal details in the message."
+        }
+      },
+      {
+        "title": {
+          "nb": "Barn",
+          "sv": "Barn",
+          "da": "Børn",
+          "en": "Children"
+        },
+        "body": {
+          "nb": "Er du under 13 år, får du barneversjonen. Den har ingen reklame, ingen push-varsler, ingen bruksstatistikk og ingen nettfunksjoner, og kjøp ligger bak en foreldresperre. Fødselsåret lagres bare på enheten.",
+          "sv": "Är du under 13 år får du barnversionen. Den har ingen reklam, inga pushnotiser, ingen användningsstatistik och inga nätfunktioner, och köp ligger bakom ett föräldralås. Födelseåret sparas bara på enheten.",
+          "da": "Er du under 13 år, får du børneversionen. Den har ingen reklame, ingen push-beskeder, ingen brugsstatistik og ingen netfunktioner, og køb ligger bag en forældrespærre. Fødselsåret gemmes kun på enheden.",
+          "en": "If you are under 13, you get the children's version. It has no advertising, no push notifications, no usage statistics and no online features, and purchases are behind a parental gate. The birth year is only stored on the device."
+        }
+      },
+      {
+        "title": {
+          "nb": "Annonser og Pro",
+          "sv": "Annonser och Pro",
+          "da": "Annoncer og Pro",
+          "en": "Ads and Pro"
+        },
+        "body": {
+          "nb": "Annonsene i testutgaven er bare plassholdere: ingen annonseleverandør er koblet til, og ingen data deles. De er frivillige, du blir spurt første gang, og du kan slå dem av i Innstillinger. Chronario Pro er foreløpig en test uten betaling, så ingen betalingsopplysninger samles inn. Før ekte annonser eller kjøp tas i bruk, oppdaterer vi denne teksten og ber om samtykke der det kreves.",
+          "sv": "Annonserna i testversionen är bara platshållare: ingen annonsleverantör är ansluten och inga uppgifter delas. De är frivilliga, du tillfrågas första gången och du kan stänga av dem i Inställningar. Chronario Pro är tills vidare ett test utan betalning, så inga betalningsuppgifter samlas in. Innan riktiga annonser eller köp börjar användas uppdaterar vi den här texten och ber om samtycke där det krävs.",
+          "da": "Annoncerne i testudgaven er kun pladsholdere: ingen annonceudbyder er tilsluttet, og ingen data deles. De er frivillige, du bliver spurgt første gang, og du kan slå dem fra i Indstillinger. Chronario Pro er indtil videre en test uden betaling, så ingen betalingsoplysninger indsamles. Før rigtige annoncer eller køb tages i brug, opdaterer vi denne tekst og beder om samtykke, hvor det kræves.",
+          "en": "The ads in the test version are only placeholders: no ad provider is connected and no data is shared. They are optional, you are asked the first time, and you can turn them off in Settings. Chronario Pro is currently a test without payment, so no payment details are collected. Before real ads or purchases are introduced, we will update this text and ask for consent where required."
+        }
+      },
+      {
+        "title": {
+          "nb": "Varsler",
+          "sv": "Notiser",
+          "da": "Notifikationer",
+          "en": "Notifications"
+        },
+        "body": {
+          "nb": "Har du konto (13+), kan appen sende varsler når noen utfordrer deg til 1v1, og en påminnelse om dagens utfordring eller streaken (høyst én om dagen). Da lagres enhetens varsel-id på serveren, og varslene sendes via Google (Firebase Cloud Messaging). Du kan slå varsler av i Innstillinger → Konto; da slettes varsel-id-en. Barneversjonen sender aldri varsler.",
+          "sv": "Har du ett konto (13+) kan appen skicka notiser när någon utmanar dig på 1v1, och en påminnelse om dagens utmaning eller din streak (högst en om dagen). Då sparas enhetens notis-id på servern, och notiserna skickas via Google (Firebase Cloud Messaging). Du kan stänga av notiser i Inställningar → Konto; då raderas notis-id:t. Barnversionen skickar aldrig notiser.",
+          "da": "Har du en konto (13+), kan appen sende notifikationer, når nogen udfordrer dig til 1v1, og en påmindelse om dagens udfordring eller din streak (højst én om dagen). Så gemmes enhedens notifikations-id på serveren, og notifikationerne sendes via Google (Firebase Cloud Messaging). Du kan slå notifikationer fra i Indstillinger → Konto; så slettes id’et. Børneversionen sender aldrig notifikationer.",
+          "en": "If you have an account (13+), the app can send notifications when someone challenges you to a 1v1, and a reminder about the daily challenge or your streak (at most one a day). The device's notification ID is then stored on the server, and notifications are sent via Google (Firebase Cloud Messaging). You can turn notifications off in Settings → Account; the ID is then deleted. The children's version never sends notifications."
+        }
+      },
+      {
+        "title": {
+          "nb": "Bilder og kart",
+          "sv": "Bilder och kartor",
+          "da": "Billeder og kort",
+          "en": "Pictures and maps"
+        },
+        "body": {
+          "nb": "Bildene kommer fra Wikimedia Commons med fri lisens, og hvem som har laget dem, står i ⓘ-sirkelen på hvert bilde. Kartene er laget fra Natural Earth (offentlig eiendom) og krever ikke posisjonen din.",
+          "sv": "Bilderna kommer från Wikimedia Commons med fri licens, och vem som har skapat dem står i ⓘ-cirkeln på varje bild. Kartorna bygger på Natural Earth (allmän egendom) och kräver inte din position.",
+          "da": "Billederne kommer fra Wikimedia Commons med fri licens, og hvem der har lavet dem, står i ⓘ-cirklen på hvert billede. Kortene er lavet ud fra Natural Earth (offentlig ejendom) og kræver ikke din position.",
+          "en": "The pictures come from Wikimedia Commons under free licences, and who made them is shown in the ⓘ circle on each picture. The maps are made from Natural Earth (public domain) and do not need your location."
+        }
+      },
+      {
+        "title": {
+          "nb": "Deling med andre",
+          "sv": "Delning med andra",
+          "da": "Deling med andre",
+          "en": "Sharing with others"
+        },
+        "body": {
+          "nb": "Vi selger ikke data og viser ikke personrettet reklame. Velger du å lagre fremgangen på nett, lagres den hos Supabase (databehandler, servere i EU). Ellers deles ingen opplysninger med noen. Varsler sendes via Google (Firebase Cloud Messaging). Ungdom og voksne: ved oppstart spør appen GitHub om det finnes en ny versjon. Forespørselen inneholder ingen opplysninger om deg, men GitHub ser IP-adressen, som ved alle nettsider. I barneversjonen skjer dette bare når en voksen trykker «Se etter oppdatering» i «Om appen». Nettversjonen (brukt på iPhone og iPad i testfasen) lastes fra GitHub Pages, som også ser IP-adressen.",
+          "sv": "Vi säljer inte data och visar ingen personanpassad reklam. Väljer du att spara framstegen online sparas de hos Supabase (personuppgiftsbiträde, servrar i EU). Annars delas inga uppgifter med någon. Notiser skickas via Google (Firebase Cloud Messaging). Unga och vuxna: vid start frågar appen GitHub om det finns en ny version. Förfrågan innehåller inga uppgifter om dig, men GitHub ser IP-adressen, som vid alla webbplatser. I barnversionen sker detta bara när en vuxen trycker på ”Sök efter uppdatering” i ”Om appen”. Webbversionen (som används på iPhone och iPad under testfasen) laddas från GitHub Pages, som också ser IP-adressen.",
+          "da": "Vi sælger ikke data og viser ikke målrettet reklame. Vælger du at gemme dine fremskridt online, gemmes de hos Supabase (databehandler, servere i EU). Ellers deles ingen oplysninger med nogen. Notifikationer sendes via Google (Firebase Cloud Messaging). Unge og voksne: ved opstart spørger appen GitHub, om der findes en ny version. Forespørgslen indeholder ingen oplysninger om dig, men GitHub ser IP-adressen, som ved alle hjemmesider. I børneversionen sker dette kun, når en voksen trykker på »Søg efter opdatering« i »Om appen«. Webversionen (brugt på iPhone og iPad i testfasen) hentes fra GitHub Pages, som også ser IP-adressen.",
+          "en": "We do not sell data or show personalised advertising. If you choose to save your progress online, it is stored with Supabase (data processor, servers in the EU). Otherwise no information is shared with anyone. Notifications are sent via Google (Firebase Cloud Messaging). Teens and adults: at start-up the app asks GitHub whether a new version exists. The request contains no information about you, but GitHub sees the IP address, as with any website. In the children's version this only happens when an adult taps “Check for updates” in “About”. The web version (used on iPhone and iPad during testing) is loaded from GitHub Pages, which also sees the IP address."
+        }
+      },
+      {
+        "title": {
+          "nb": "Dine rettigheter",
+          "sv": "Dina rättigheter",
+          "da": "Dine rettigheder",
+          "en": "Your rights"
+        },
+        "body": {
+          "nb": "Det som ligger på enheten, fjerner du ved å slette appen. Det som ligger på serveren, sletter du med «Slett mine data» i Innstillinger. Du har rett til innsyn, retting og sletting, og til å klage til Datatilsynet.",
+          "sv": "Det som finns på enheten tar du bort genom att radera appen. Det som finns på servern raderar du med ”Radera mina data” i Inställningar. Du har rätt till insyn, rättelse och radering, och att klaga till Integritetsskyddsmyndigheten (IMY).",
+          "da": "Det, der ligger på enheden, fjerner du ved at slette appen. Det, der ligger på serveren, sletter du med »Slet mine data« i Indstillinger. Du har ret til indsigt, berigtigelse og sletning og til at klage til Datatilsynet.",
+          "en": "You remove what is on your device by deleting the app. You delete what is on the server with \"Delete my data\" in Settings. You have the right of access, rectification and erasure, and the right to complain to your data protection authority."
+        }
+      },
+      {
+        "title": {
+          "nb": "Kontakt",
+          "sv": "Kontakt",
+          "da": "Kontakt",
+          "en": "Contact"
+        },
+        "body": {
+          "nb": "Spørsmål om personvern kan sendes til utvikleren via kontaktadressen på appens side i App Store og Google Play.",
+          "sv": "Frågor om integritet kan skickas till utvecklaren via kontaktadressen på appens sida i App Store och Google Play.",
+          "da": "Spørgsmål om privatliv kan sendes til udvikleren via kontaktadressen på appens side i App Store og Google Play.",
+          "en": "Questions about privacy can be sent to the developer via the contact address on the app's page in the App Store and Google Play."
+        }
+      }
+    ]
+  },
+  "terms": {
+    "title": {
+      "nb": "Vilkår",
+      "sv": "Villkor",
+      "da": "Vilkår",
+      "en": "Terms"
+    },
+    "intro": {
+      "nb": "Ved å bruke Chronario godtar du disse vilkårene.",
+      "sv": "Genom att använda Chronario godkänner du dessa villkor.",
+      "da": "Ved at bruge Chronario accepterer du disse vilkår.",
+      "en": "By using Chronario you accept these terms."
+    },
+    "sections": [
+      {
+        "title": {
+          "nb": "Bruk av appen",
+          "sv": "Användning av appen",
+          "da": "Brug af appen",
+          "en": "Using the app"
+        },
+        "body": {
+          "nb": "Chronario er en app for å lære historie. Du kan bruke den gratis, med hele hovedstien, dagens utfordring og sitatspillene. Du må ikke forsøke å jukse, bryte deg inn i systemet eller forstyrre andre brukere.",
+          "sv": "Chronario är en app för att lära sig historia. Du kan använda den gratis, med hela huvudstigen, dagens utmaning och citatspelen. Du får inte försöka fuska, bryta dig in i systemet eller störa andra användare.",
+          "da": "Chronario er en app til at lære historie. Du kan bruge den gratis med hele hovedstien, dagens udfordring og citatspillene. Du må ikke forsøge at snyde, bryde ind i systemet eller forstyrre andre brugere.",
+          "en": "Chronario is an app for learning history. You can use it for free, including the whole main path, the daily challenge and the quote games. You must not try to cheat, break into the system or disrupt other users."
+        }
+      },
+      {
+        "title": {
+          "nb": "Innhold og riktighet",
+          "sv": "Innehåll och riktighet",
+          "da": "Indhold og korrekthed",
+          "en": "Content and accuracy"
+        },
+        "body": {
+          "nb": "Leksjoner og sitater er skrevet med kilder, og kildene vises i appen. Vi gjør vårt beste for at alt er riktig, men kan ikke love at alt er feilfritt. Innhold som ennå ikke er ferdig faktasjekket, er merket som utkast i testutgaven. Meld gjerne fra om feil.",
+          "sv": "Lektioner och citat är skrivna med källor, och källorna visas i appen. Vi gör vårt bästa för att allt ska vara rätt, men kan inte lova att allt är felfritt. Innehåll som ännu inte är helt faktagranskat är märkt som utkast i testversionen. Säg gärna till om du hittar fel.",
+          "da": "Lektioner og citater er skrevet med kilder, og kilderne vises i appen. Vi gør vores bedste for, at alt er korrekt, men kan ikke love, at alt er fejlfrit. Indhold, der endnu ikke er færdigt faktatjekket, er markeret som udkast i testudgaven. Sig gerne til, hvis du finder fejl.",
+          "en": "Lessons and quotes are written with sources, and the sources are shown in the app. We do our best to make everything correct, but cannot promise it is error-free. Content that has not yet been fully fact-checked is marked as a draft in the test version. Please tell us if you find mistakes."
+        }
+      },
+      {
+        "title": {
+          "nb": "Poeng, XP og stjerner",
+          "sv": "Poäng, XP och stjärnor",
+          "da": "Point, XP og stjerner",
+          "en": "Points, XP and stars"
+        },
+        "body": {
+          "nb": "Poeng, XP, nivåer, stjerner og streaker har ingen pengeverdi og kan ikke byttes mot noe. De kan endres hvis appen justeres.",
+          "sv": "Poäng, XP, nivåer, stjärnor och streaks har inget penningvärde och kan inte bytas mot något. De kan ändras om appen justeras.",
+          "da": "Point, XP, niveauer, stjerner og streaks har ingen pengeværdi og kan ikke byttes til noget. De kan ændres, hvis appen justeres.",
+          "en": "Points, XP, levels, stars and streaks have no monetary value and cannot be exchanged for anything. They may change if the app is adjusted."
+        }
+      },
+      {
+        "title": {
+          "nb": "Pro og annonser",
+          "sv": "Pro och annonser",
+          "da": "Pro og annoncer",
+          "en": "Pro and ads"
+        },
+        "body": {
+          "nb": "Chronario Pro gir regionpakker, flere sitatpakker og statistikk. Pro gir aldri fordeler i rangeringer eller konkurranser, og konkurransespørsmål hentes bare fra gratisinnholdet. I testutgaven er Pro gratis og annonsene bare plassholdere. Når ekte kjøp kommer, skjer de gjennom App Store eller Google Play, og i barneversjonen bak en foreldresperre.",
+          "sv": "Chronario Pro ger regionpaket, fler citatpaket och statistik. Pro ger aldrig fördelar i rankningar eller tävlingar, och tävlingsfrågor hämtas bara från gratisinnehållet. I testversionen är Pro gratis och annonserna bara platshållare. När riktiga köp kommer sker de via App Store eller Google Play, och i barnversionen bakom ett föräldralås.",
+          "da": "Chronario Pro giver regionpakker, flere citatpakker og statistik. Pro giver aldrig fordele i ranglister eller konkurrencer, og konkurrencespørgsmål hentes kun fra gratisindholdet. I testudgaven er Pro gratis, og annoncerne er kun pladsholdere. Når rigtige køb kommer, sker de via App Store eller Google Play og i børneversionen bag en forældrespærre.",
+          "en": "Chronario Pro gives region packs, more quote packs and statistics. Pro never gives an advantage in rankings or competitions, and competition questions only come from the free content. In the test version Pro is free and the ads are only placeholders. When real purchases arrive, they will go through the App Store or Google Play, and in the children's version behind a parental gate."
+        }
+      },
+      {
+        "title": {
+          "nb": "Opphavsrett",
+          "sv": "Upphovsrätt",
+          "da": "Ophavsret",
+          "en": "Copyright"
+        },
+        "body": {
+          "nb": "Tekstene i appen er skrevet for Chronario. Bildene er brukt under fri lisens fra Wikimedia Commons eller er i offentlig eie, og opphavsperson og lisens vises ved hvert bilde. Sitater er korte og brukt med kilde.",
+          "sv": "Texterna i appen är skrivna för Chronario. Bilderna används under fri licens från Wikimedia Commons eller är allmän egendom, och upphovsperson och licens visas vid varje bild. Citat är korta och används med källa.",
+          "da": "Teksterne i appen er skrevet til Chronario. Billederne bruges under fri licens fra Wikimedia Commons eller er offentlig ejendom, og ophavsperson og licens vises ved hvert billede. Citater er korte og bruges med kilde.",
+          "en": "The texts in the app are written for Chronario. The pictures are used under free licences from Wikimedia Commons or are in the public domain, and the creator and licence are shown with each picture. Quotes are short and used with a source."
+        }
+      },
+      {
+        "title": {
+          "nb": "Ansvar",
+          "sv": "Ansvar",
+          "da": "Ansvar",
+          "en": "Liability"
+        },
+        "body": {
+          "nb": "Appen leveres «som den er». Vi er ikke ansvarlige for tap som oppstår ved bruk, så langt loven tillater det.",
+          "sv": "Appen tillhandahålls ”i befintligt skick”. Vi ansvarar inte för förluster som uppstår vid användning, så långt lagen tillåter.",
+          "da": "Appen leveres »som den er«. Vi er ikke ansvarlige for tab, der opstår ved brug, i det omfang loven tillader det.",
+          "en": "The app is provided “as is”. We are not liable for any loss arising from its use, to the extent permitted by law."
+        }
+      },
+      {
+        "title": {
+          "nb": "Endringer og lovvalg",
+          "sv": "Ändringar och lagval",
+          "da": "Ændringer og lovvalg",
+          "en": "Changes and governing law"
+        },
+        "body": {
+          "nb": "Vi kan oppdatere appen og disse vilkårene. Ved vesentlige endringer varsler vi i appen. Norsk lov gjelder, uten at dette tar bort rettigheter du har som forbruker.",
+          "sv": "Vi kan uppdatera appen och dessa villkor. Vid väsentliga ändringar meddelar vi det i appen. Norsk lag gäller, utan att det tar bort rättigheter du har som konsument.",
+          "da": "Vi kan opdatere appen og disse vilkår. Ved væsentlige ændringer giver vi besked i appen. Norsk lov gælder, uden at det fjerner rettigheder, du har som forbruger.",
+          "en": "We may update the app and these terms. We will notify you in the app of significant changes. Norwegian law applies, without removing any rights you have as a consumer."
+        }
+      }
+    ]
+  }
+}

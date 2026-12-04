@@ -1,0 +1,391 @@
+{
+  "_info": "Nyheter i «Om appen», nyeste først. Én oppføring per versjonsnavn (pubspec.yaml). tools/release.py advarer hvis versjonen mangler her, og bruker de norske punktene i utgivelsesteksten.",
+  "versions": [
+    {
+      "version": "0.2.13",
+      "date": "2026-12-04",
+      "items": {
+        "nb": [
+          "Nytt: «Meld feil» i Innstillinger og ved hvert spørsmål, for deg over 13. Du trenger ikke kallenavn.",
+          "Bedre personvern på Android: appen lager ikke lenger en varsel-id ved oppstart. Det skjer bare for deg over 13 med konto.",
+          "Fanene på tidslinjen er oversatt, og skrift og ikoner er ryddet opp i."
+        ],
+        "sv": [
+          "Nytt: ”Rapportera fel” i Inställningar och vid varje fråga, för dig över 13. Du behöver inget smeknamn.",
+          "Bättre integritet på Android: appen skapar inte längre ett notis-id vid start. Det sker bara för dig över 13 med konto.",
+          "Flikarna på tidslinjen är översatta, och typsnitt och ikoner har städats upp."
+        ],
+        "da": [
+          "Nyt: »Meld fejl« i Indstillinger og ved hvert spørgsmål, for dig over 13. Du behøver ikke et kaldenavn.",
+          "Bedre privatliv på Android: Appen laver ikke længere et notifikations-id ved start. Det sker kun for dig over 13 med konto.",
+          "Fanerne på tidslinjen er oversat, og skrifttyper og ikoner er ryddet op."
+        ],
+        "en": [
+          "New: “Report a problem” in Settings and on every question, for people aged 13+. You don't need a nickname.",
+          "Better privacy on Android: the app no longer creates a notification ID at startup. That only happens for people aged 13+ with an account.",
+          "The timeline tabs are now translated, and fonts and icons have been tidied up."
+        ]
+      }
+    },
+    {
+      "version": "0.2.12",
+      "date": "2026-12-04",
+      "items": {
+        "nb": [
+          "Ny bruksstatistikk for deg over 13 med konto: vi ser hvilke leksjoner og spill som brukes, så vi kan gjøre appen bedre.",
+          "Du kan slå den av i Innstillinger → Konto. Da slettes også det som er samlet inn.",
+          "Personvernteksten er oppdatert. Barneversjonen sender aldri noe."
+        ],
+        "sv": [
+          "Ny användningsstatistik för dig över 13 med konto: vi ser vilka lektioner och spel som används, så att vi kan göra appen bättre.",
+          "Du kan stänga av den i Inställningar → Konto. Då raderas också det som har samlats in.",
+          "Integritetstexten är uppdaterad. Barnversionen skickar aldrig något."
+        ],
+        "da": [
+          "Ny brugsstatistik for dig over 13 med konto: Vi ser, hvilke lektioner og spil der bruges, så vi kan gøre appen bedre.",
+          "Du kan slå den fra i Indstillinger → Konto. Så slettes også det, der er indsamlet.",
+          "Privatlivsteksten er opdateret. Børneversionen sender aldrig noget."
+        ],
+        "en": [
+          "New usage statistics for people aged 13+ with an account: we see which lessons and games are used, so we can improve the app.",
+          "You can turn this off in Settings → Account. What has been collected is then deleted too.",
+          "The privacy text has been updated. The children's version never sends anything."
+        ]
+      }
+    },
+    {
+      "version": "0.2.11",
+      "date": "2026-12-03",
+      "items": {
+        "nb": [
+          "Svensk, dansk og engelsk er gått gjennom mot norsk, med rundt 900 små og store rettinger.",
+          "Quizspørsmål som kunne misforstås eller røpet svaret på andre språk, er rettet.",
+          "Personkort viser regjeringstid når fødselsåret er ukjent, for eksempel for Hammurabi og Harald Hårfagre."
+        ],
+        "sv": [
+          "Svenska, danska och engelska har gåtts igenom mot norskan, med omkring 900 små och stora rättelser.",
+          "Quizfrågor som kunde missförstås eller avslöjade svaret på andra språk är rättade.",
+          "Personkort visar regeringstid när födelseåret är okänt, till exempel för Hammurabi och Harald Hårfager."
+        ],
+        "da": [
+          "Svensk, dansk og engelsk er gennemgået mod norsk, med omkring 900 små og store rettelser.",
+          "Quizspørgsmål, der kunne misforstås eller afslørede svaret på andre sprog, er rettet.",
+          "Personkort viser regeringstid, når fødselsåret er ukendt, for eksempel for Hammurabi og Harald Hårfager."
+        ],
+        "en": [
+          "Swedish, Danish and English have been checked against the Norwegian text, with about 900 corrections, small and large.",
+          "Quiz questions that could be misread or gave away the answer in other languages are fixed.",
+          "Person cards show the years of reign when the year of birth is unknown, for example for Hammurabi and Harald Fairhair."
+        ]
+      }
+    },
+    {
+      "version": "0.2.10",
+      "date": "2026-12-03",
+      "items": {
+        "nb": [
+          "Innholdet er gått gjennom mot kilder: årstall, tall og forklaringer er rettet i rundt 80 leksjoner.",
+          "Noen sitater, personkort og kildelenker er også rettet.",
+          "Engelske tekster i Asia-pakken som manglet ord, er på plass igjen."
+        ],
+        "sv": [
+          "Innehållet har gåtts igenom mot källor: årtal, siffror och förklaringar är rättade i omkring 80 lektioner.",
+          "Några citat, personkort och källänkar är också rättade.",
+          "Engelska texter i Asienpaketet som saknade ord är kompletta igen."
+        ],
+        "da": [
+          "Indholdet er gennemgået mod kilder: årstal, tal og forklaringer er rettet i omkring 80 lektioner.",
+          "Nogle citater, personkort og kildelinks er også rettet.",
+          "Engelske tekster i Asien-pakken, der manglede ord, er komplette igen."
+        ],
+        "en": [
+          "The content has been checked against sources: years, figures and explanations are corrected in about 80 lessons.",
+          "Some quotes, person cards and source links are also corrected.",
+          "English texts in the Asia pack that were missing words are complete again."
+        ]
+      }
+    },
+    {
+      "version": "0.2.9",
+      "date": "2026-12-03",
+      "items": {
+        "nb": [
+          "Nytt nivå feires i fullskjerm med medalje, lysstråler og konfetti.",
+          "Nivå 8 og 9 har et større show, og nivå 10 – Legende – har sitt helt eget med fyrverkeri."
+        ],
+        "sv": [
+          "Ny nivå firas i helskärm med medalj, ljusstrålar och konfetti.",
+          "Nivå 8 och 9 har en större show, och nivå 10 – Legend – har en helt egen med fyrverkeri."
+        ],
+        "da": [
+          "Nyt niveau fejres i fuld skærm med medalje, lysstråler og konfetti.",
+          "Niveau 8 og 9 har et større show, og niveau 10 – Legende – har sit helt eget med fyrværkeri."
+        ],
+        "en": [
+          "A new level is celebrated full screen with a medal, light rays and confetti.",
+          "Levels 8 and 9 get a bigger show, and level 10 – Legend – has its very own with fireworks."
+        ]
+      }
+    },
+    {
+      "version": "0.2.8",
+      "date": "2026-12-02",
+      "items": {
+        "nb": [
+          "Ryddigere sti: leksjonene står i tidsrekkefølge i hver epoke, og årstall før Kristus vises med «f.Kr.».",
+          "Med Pro er Pro-leksjonene en naturlig del av stien; uten Pro vises bare gratisstien.",
+          "Fanene i rangeringen står på én linje."
+        ],
+        "sv": [
+          "Snyggare stig: lektionerna står i tidsordning i varje epok, och årtal före Kristus visas med ”f.Kr.”.",
+          "Med Pro är Pro-lektionerna en naturlig del av stigen; utan Pro visas bara gratisstigen.",
+          "Flikarna i rankingen står på en rad."
+        ],
+        "da": [
+          "Mere overskuelig sti: lektionerne står i tidsrækkefølge i hver epoke, og årstal før Kristus vises med »f.Kr.«.",
+          "Med Pro er Pro-lektionerne en naturlig del af stien; uden Pro vises kun gratisstien.",
+          "Fanerne i ranglisten står på én linje."
+        ],
+        "en": [
+          "Tidier path: lessons are in chronological order in every era, and years before Christ are shown with “BC”.",
+          "With Pro, Pro lessons are a natural part of the path; without Pro, only the free path is shown.",
+          "The ranking tabs fit on one line."
+        ]
+      }
+    },
+    {
+      "version": "0.2.7",
+      "date": "2026-12-02",
+      "items": {
+        "nb": [
+          "Ny fane i rangeringen: Total XP, for alle land eller ditt eget.",
+          "20 nye personkort, blant annet Mansa Musa, Elizabeth 1., Florence Nightingale, Nelson Mandela og Gandhi.",
+          "Malte bannere der hver Pro-pakke begynner i stien."
+        ],
+        "sv": [
+          "Ny flik i rankingen: Total XP, för alla länder eller ditt eget.",
+          "20 nya personkort, bland annat Mansa Musa, Elizabeth I, Florence Nightingale, Nelson Mandela och Gandhi.",
+          "Målade banderoller där varje Pro-paket börjar i stigen."
+        ],
+        "da": [
+          "Ny fane i ranglisten: Total XP, for alle lande eller dit eget.",
+          "20 nye personkort, blandt andet Mansa Musa, Elizabeth 1., Florence Nightingale, Nelson Mandela og Gandhi.",
+          "Malede bannere, hvor hver Pro-pakke begynder på stien."
+        ],
+        "en": [
+          "New tab in the rankings: Total XP, for all countries or your own.",
+          "20 new person cards, including Mansa Musa, Elizabeth I, Florence Nightingale, Nelson Mandela and Gandhi.",
+          "Painted banners where each Pro pack begins on the path."
+        ]
+      }
+    },
+    {
+      "version": "0.2.6",
+      "date": "2026-12-02",
+      "items": {
+        "nb": [
+          "54 nye leksjoner: to nye enheter i vikingtiden og en ny enhet i hver epoke, fra Pompeii og Mansa Musa til Mandela og oljefondet.",
+          "Pro: ny regionpakke Asia og fordypningsleksjoner om vår tid.",
+          "Flere typer daglige oppdrag, blant annet «Hvem er jeg?», intervjuer og «Gjett først»."
+        ],
+        "sv": [
+          "54 nya lektioner: två nya enheter i vikingatiden och en ny enhet i varje epok, från Pompeji och Mansa Musa till Mandela och oljefonden.",
+          "Pro: nytt regionpaket Asien och fördjupningslektioner om vår tid.",
+          "Fler sorters dagliga uppdrag, bland annat ”Vem är jag?”, intervjuer och ”Gissa först”."
+        ],
+        "da": [
+          "54 nye lektioner: to nye enheder i vikingetiden og en ny enhed i hver epoke, fra Pompeji og Mansa Musa til Mandela og oliefonden.",
+          "Pro: ny regionpakke Asien og fordybelseslektioner om vores tid.",
+          "Flere slags daglige opgaver, blandt andet »Hvem er jeg?«, interviews og »Gæt først«."
+        ],
+        "en": [
+          "54 new lessons: two new Viking Age units and a new unit in every era, from Pompeii and Mansa Musa to Mandela and Norway’s oil fund.",
+          "Pro: a new Asia region pack and in-depth lessons on our time.",
+          "More kinds of daily quests, including “Who am I?”, interviews and “Guess first”."
+        ]
+      }
+    },
+    {
+      "version": "0.2.5",
+      "date": "2026-12-02",
+      "items": {
+        "nb": [
+          "Dagens oppdrag: trykk på et oppdrag eller på kisten, så kommer du rett dit oppgaven kan gjøres."
+        ],
+        "sv": [
+          "Dagens uppdrag: tryck på ett uppdrag eller på kistan, så kommer du direkt dit uppgiften kan göras."
+        ],
+        "da": [
+          "Dagens opgaver: tryk på en opgave eller på kisten, så kommer du direkte derhen, hvor den kan klares."
+        ],
+        "en": [
+          "Today’s quests: tap a quest or the chest to go straight to where it can be done."
+        ]
+      }
+    },
+    {
+      "version": "0.2.4",
+      "date": "2026-12-02",
+      "items": {
+        "nb": [
+          "«Om appen» viser hvem som har laget Chronario.",
+          "Ryddigere Spill-fane: Pro-kortet for sitatpakkene vises bare når du ikke har Pro."
+        ],
+        "sv": [
+          "”Om appen” visar vem som har gjort Chronario.",
+          "Tydligare Spela-flik: Pro-kortet för citatpaketen visas bara när du inte har Pro."
+        ],
+        "da": [
+          "»Om appen« viser, hvem der har lavet Chronario.",
+          "Mere overskuelig Spil-fane: Pro-kortet for citatpakkerne vises kun, når du ikke har Pro."
+        ],
+        "en": [
+          "“About” shows who made Chronario.",
+          "A tidier Play tab: the Pro card for quote packs only shows when you don’t have Pro."
+        ]
+      }
+    },
+    {
+      "version": "0.2.3",
+      "date": "2026-12-01",
+      "items": {
+        "nb": [
+          "Lydene har nå jevn styrke og følger medievolumet.",
+          "Roligere boble over neste leksjon i stien."
+        ],
+        "sv": [
+          "Ljuden har nu jämn styrka och följer medievolymen.",
+          "Lugnare bubbla över nästa lektion i stigen."
+        ],
+        "da": [
+          "Lydene har nu jævn styrke og følger medielydstyrken.",
+          "Roligere boble over næste lektion i stien."
+        ],
+        "en": [
+          "Sounds now play at an even volume and follow the media volume.",
+          "A calmer bubble above the next lesson on the path."
+        ]
+      }
+    },
+    {
+      "version": "0.2.2",
+      "date": "2026-12-01",
+      "items": {
+        "nb": [
+          "Oppdateringer som i Ball Brain: «Oppdater» henter den nye versjonen, og etter tillatelsen fortsetter det av seg selv."
+        ],
+        "sv": [
+          "Uppdateringar som i Ball Brain: ”Uppdatera” hämtar den nya versionen, och efter tillståndet fortsätter det av sig självt."
+        ],
+        "da": [
+          "Opdateringer som i Ball Brain: »Opdatér« henter den nye version, og efter tilladelsen fortsætter det af sig selv."
+        ],
+        "en": [
+          "Updates like in Ball Brain: “Update” fetches the new version, and after permission it continues by itself."
+        ]
+      }
+    },
+    {
+      "version": "0.2.1",
+      "date": "2026-12-01",
+      "items": {
+        "nb": [
+          "Mykere lyder med jevn styrke, og en ny lyd når kisten åpnes.",
+          "Det du låser opp (nivå, personkort, museum, kiste) vises i fullskjerm med stas.",
+          "Quizkveld: velg antall spørsmål, vanskelighet og epoker.",
+          "«Hvem er jeg?»: tre feil gir ingen poeng.",
+          "Raskere oppstart, ryddigere landvalg og nye lysstråler."
+        ],
+        "sv": [
+          "Mjukare ljud med jämn styrka, och ett nytt ljud när kistan öppnas.",
+          "Det du låser upp (nivå, personkort, museum, kista) visas i helskärm med pompa och ståt.",
+          "Quizkväll: välj antal frågor, svårighet och epoker.",
+          "”Vem är jag?”: tre fel ger inga poäng.",
+          "Snabbare start, tydligare landval och nya ljusstrålar."
+        ],
+        "da": [
+          "Blødere lyde med jævn styrke og en ny lyd, når kisten åbnes.",
+          "Det, du låser op (niveau, personkort, museum, kiste), vises i fuld skærm med fest.",
+          "Quizaften: vælg antal spørgsmål, sværhedsgrad og epoker.",
+          "»Hvem er jeg?«: tre fejl giver ingen point.",
+          "Hurtigere start, mere overskueligt landevalg og nye lysstråler."
+        ],
+        "en": [
+          "Softer sounds at an even volume, and a new sound when the chest opens.",
+          "What you unlock (level, person cards, museum, chest) is shown full screen with a celebration.",
+          "Quiz night: choose the number of questions, difficulty and eras.",
+          "“Who am I?”: three wrong guesses give no points.",
+          "Faster start-up, a tidier country picker and new light rays."
+        ]
+      }
+    },
+    {
+      "version": "0.2.0",
+      "date": "2026-12-01",
+      "items": {
+        "nb": [
+          "Levende leksjoner: bilder som glir, trykkpunkter, kart over tid, «Gjett først» og «Hva ville du gjort?».",
+          "Historiske personer: «Hvem er jeg?», personkort med intervju og levetid på tidslinjen.",
+          "Mitt museum, dagens oppdrag med skattekiste, feiring, lyd og ny malt grafikk.",
+          "1v1 med VS-intro, nedtelling, live-kamp, kode til venner og venneliste.",
+          "Oppdateringer lastes ned og installeres inne i appen, og «Del appen» viser QR-koder til Android og iPhone."
+        ],
+        "sv": [
+          "Levande lektioner: bilder som glider, tryckpunkter, kartor över tid, ”Gissa först” och ”Vad skulle du ha gjort?”.",
+          "Historiska personer: ”Vem är jag?”, personkort med intervju och livstid på tidslinjen.",
+          "Mitt museum, dagens uppdrag med skattkista, firande, ljud och ny målad grafik.",
+          "1v1 med VS-intro, nedräkning, livematch, kod till vänner och vänlista.",
+          "Uppdateringar laddas ner och installeras i appen, och ”Dela appen” visar QR-koder till Android och iPhone."
+        ],
+        "da": [
+          "Levende lektioner: billeder, der glider, trykpunkter, kort over tid, »Gæt først« og »Hvad ville du have gjort?«.",
+          "Historiske personer: »Hvem er jeg?«, personkort med interview og levetid på tidslinjen.",
+          "Mit museum, dagens opgaver med skattekiste, fejring, lyd og ny malet grafik.",
+          "1v1 med VS-intro, nedtælling, livekamp, kode til venner og venneliste.",
+          "Opdateringer downloades og installeres i appen, og »Del appen« viser QR-koder til Android og iPhone."
+        ],
+        "en": [
+          "Living lessons: moving pictures, tap points, maps over time, “Guess first” and “What would you have done?”.",
+          "Historical people: “Who am I?”, person cards with interviews and lifespans on the timeline.",
+          "My museum, daily quests with a treasure chest, celebrations, sound and new painted art.",
+          "1v1 with a VS intro, countdown, live matches, codes for friends and a friends list.",
+          "Updates download and install inside the app, and “Share the app” shows QR codes for Android and iPhone."
+        ]
+      }
+    },
+    {
+      "version": "0.1.0",
+      "date": "2026-11-29",
+      "items": {
+        "nb": [
+          "Læringssti gjennom epokene med korte leksjoner, bilder og kart.",
+          "Fem oppgavetyper, stjerner, kombo, streak og repetisjon av det du svarte feil på.",
+          "Sitatmodus: «Hvem sa det?», «Fullfør sitatet» og «Sa de det egentlig?».",
+          "Dagens utfordring med rangering, 1v1 mot venner og quizkveld (13+ med kallenavn).",
+          "Varsler når du blir utfordret, og når streaken er i fare (kan slås av)."
+        ],
+        "sv": [
+          "Lärstig genom epokerna med korta lektioner, bilder och kartor.",
+          "Fem uppgiftstyper, stjärnor, kombo, streak och repetition av det du svarade fel på.",
+          "Citatläge: ”Vem sa det?”, ”Fullborda citatet” och ”Sa de det verkligen?”.",
+          "Dagens utmaning med ranking, 1v1 mot vänner och quizkväll (13+ med smeknamn).",
+          "Notiser när du blir utmanad och när din streak är i fara (kan stängas av)."
+        ],
+        "da": [
+          "Læringssti gennem epokerne med korte lektioner, billeder og kort.",
+          "Fem opgavetyper, stjerner, kombo, streak og gentagelse af det, du svarede forkert på.",
+          "Citattilstand: »Hvem sagde det?«, »Fuldfør citatet« og »Sagde de det egentlig?«.",
+          "Dagens udfordring med rangliste, 1v1 mod venner og quizaften (13+ med kaldenavn).",
+          "Notifikationer, når du bliver udfordret, og når din streak er i fare (kan slås fra)."
+        ],
+        "en": [
+          "A learning path through the eras with short lessons, pictures and maps.",
+          "Five question types, stars, combos, streaks and review of what you got wrong.",
+          "Quote mode: “Who said it?”, “Complete the quote” and “Did they really say it?”.",
+          "Daily challenge with rankings, 1v1 against friends and quiz night (13+ with a nickname).",
+          "Notifications when you are challenged and when your streak is at risk (can be turned off)."
+        ]
+      }
+    }
+  ]
+}

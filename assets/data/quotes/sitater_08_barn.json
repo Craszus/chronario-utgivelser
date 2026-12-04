@@ -1,0 +1,1828 @@
+{
+  "pack": "sitater_08_barn",
+  "free": false,
+  "title": {
+    "nb": "Sitater for barn",
+    "sv": "Citat för barn",
+    "da": "Citater for børn",
+    "en": "Quotes for kids"
+  },
+  "sources": [
+    {
+      "id": "snl_basho",
+      "title": "Basho",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Basho",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_haiku",
+      "title": "haiku",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/haiku",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_li_bai",
+      "title": "Li Bai",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Li_Bai",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "wp_quiet_night",
+      "title": "Quiet Night Thought",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Quiet_Night_Thought",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_euklid",
+      "title": "Euklid",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Euklid",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "mactutor_proclus",
+      "title": "Proclus and the history of geometry as far as Euclid",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Extras/Proclus_history_geometry",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "ws_chaperon_1697",
+      "title": "Charles Perrault: Le petit chaperon rouge (Histoires ou contes du temps passé, 1697)",
+      "publisher": "Wikisource (fransk)",
+      "url": "https://fr.wikisource.org/wiki/Histoires_ou_Contes_du_temps_pass%C3%A9_(1697)/Original/Le_petit_chaperon_rouge",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "ws_sneewittchen_1857",
+      "title": "Brüder Grimm: Sneewittchen (Kinder- und Hausmärchen, 1857)",
+      "publisher": "Wikisource (tysk)",
+      "url": "https://de.wikisource.org/wiki/Sneewittchen_(1857)",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "pg_verne_80",
+      "title": "Jules Verne: Le tour du monde en quatre-vingts jours",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/800",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "pg_pinocchio",
+      "title": "Carlo Collodi: Le avventure di Pinocchio",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/52484",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "pg_jungle_book",
+      "title": "Rudyard Kipling: The Jungle Book",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/236",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "pg_oz",
+      "title": "L. Frank Baum: The Wonderful Wizard of Oz",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/55",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "qi_edison_genius",
+      "title": "Quote Origin: Genius Is One Percent Inspiration, Ninety-Nine Percent Perspiration",
+      "publisher": "Quote Investigator",
+      "url": "https://quoteinvestigator.com/2012/12/14/genius-ratio/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "pg_optimism",
+      "title": "Helen Keller: Optimism. An Essay (1903)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/31622",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "ecu_wright_diary",
+      "title": "Milton Wright, dagbok desember 1903 (med telegrammet fra Kitty Hawk)",
+      "publisher": "East Carolina University Digital Collections",
+      "url": "https://digital.lib.ecu.edu/exhibits/wright/diaries/m3l/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "loc_wright_telegram",
+      "title": "Telegram, Orville Wright to Bishop Milton Wright announcing the first successful powered flight, 17 December 1903",
+      "publisher": "Library of Congress",
+      "url": "https://www.loc.gov/item/mcc.061/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "pg_potter",
+      "title": "A Collection of Beatrix Potter Stories (The Tale of the Flopsy Bunnies)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/582",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "pg_peter_pan",
+      "title": "J. M. Barrie: Peter Pan (Peter and Wendy)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/16",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "pg_stray_birds",
+      "title": "Rabindranath Tagore: Stray Birds (1916)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/6524",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "pg_prophet",
+      "title": "Kahlil Gibran: The Prophet (1923)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/58585",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "lex_ole_kirk",
+      "title": "Ole Kirk Christiansen",
+      "publisher": "Lex.dk (Den Store Danske)",
+      "url": "https://lex.dk/Ole_Kirk_Christiansen",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "lego_historie",
+      "title": "The beginning of the LEGO Group",
+      "publisher": "LEGO Group",
+      "url": "https://www.lego.com/en-gb/history/articles/b-the-beginning-of-the-lego-group",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_lille_prinsen",
+      "title": "Den lille prinsen",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Den_lille_prinsen",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "wq_little_prince",
+      "title": "The Little Prince (kapittel XXI, fransk tekst)",
+      "publisher": "Wikiquote",
+      "url": "https://en.wikiquote.org/wiki/The_Little_Prince",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_kardemommeloven",
+      "title": "Kardemommeloven",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Kardemommeloven",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "history_pele",
+      "title": "Pelé plays final professional soccer game",
+      "publisher": "History.com",
+      "url": "https://www.history.com/this-day-in-history/october-1/greatest-soccer-stars-pele-farewell",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "space_ride",
+      "title": "Astronaut Sally Ride: In Her Own Words",
+      "publisher": "Space.com",
+      "url": "https://www.space.com/16732-sally-ride-quotes-women-science.html",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "wa_kipchoge",
+      "title": "Kipchoge breaks two hours in Vienna",
+      "publisher": "World Athletics",
+      "url": "https://worldathletics.org/news/report/eliud-kipchoge-breaks-two-hours-vienna",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "qi_fish",
+      "title": "Quote Origin: Everybody is a Genius. But If You Judge a Fish by Its Ability to Climb a Tree …",
+      "publisher": "Quote Investigator",
+      "url": "https://quoteinvestigator.com/2013/04/06/fish-climb/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "d23_dream",
+      "title": "Ask Dave: «If you can dream it, you can do it»",
+      "publisher": "D23 (Disneys offisielle fanklubb)",
+      "url": "https://d23.com/ask-dave/krystina-avondale-arizona-2/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "qi_flight",
+      "title": "Quote Origin: Once You Have Tasted Flight You Will Walk the Earth With Your Eyes Turned Skyward",
+      "publisher": "Quote Investigator",
+      "url": "https://quoteinvestigator.com/2019/01/07/flight/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_michelangelo",
+      "title": "Michelangelo",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Michelangelo",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "qi_chip_away",
+      "title": "Quote Origin: You Just Chip Away Everything That Doesn't Look Like David",
+      "publisher": "Quote Investigator",
+      "url": "https://quoteinvestigator.com/2014/06/22/chip-away/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "qi_watson",
+      "title": "Quote Origin: Elementary, My Dear Watson",
+      "publisher": "Quote Investigator",
+      "url": "https://quoteinvestigator.com/2016/07/14/watson/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "qi_smile",
+      "title": "Quote Origin: Don't Cry Because It's Over; Smile Because It Happened",
+      "publisher": "Quote Investigator",
+      "url": "https://quoteinvestigator.com/2016/07/25/smile/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "qi_be_yourself",
+      "title": "Quote Origin: Be Yourself. Everyone Else Is Already Taken",
+      "publisher": "Quote Investigator",
+      "url": "https://quoteinvestigator.com/2014/01/20/be-yourself/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "todayinsci_ride",
+      "title": "Sally Ride Quotations",
+      "publisher": "Today in Science History",
+      "url": "https://todayinsci.com/R/Ride_Sally/RideSally-Quotations.htm",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "time_goodall_2002",
+      "title": "The Power of One (Jane Goodall, 26. august 2002)",
+      "publisher": "TIME",
+      "url": "https://time.com/archive/6667096/the-power-of-one/",
+      "accessed": "2026-11-30"
+    }
+  ],
+  "extra_people": [
+    {
+      "name": "Elsa Beskow",
+      "lang": "sv",
+      "year": 1910,
+      "regions": [
+        "skandinavia"
+      ]
+    },
+    {
+      "name": "Thor Heyerdahl",
+      "lang": "nb",
+      "year": 1947,
+      "regions": [
+        "skandinavia"
+      ]
+    },
+    {
+      "name": "Alf Prøysen",
+      "lang": "nb",
+      "year": 1957,
+      "regions": [
+        "skandinavia"
+      ]
+    },
+    {
+      "name": "Mark Twain",
+      "lang": "en",
+      "year": 1876,
+      "regions": [
+        "amerika"
+      ]
+    },
+    {
+      "name": "Lewis Carroll",
+      "lang": "en",
+      "year": 1865,
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "name": "Roald Dahl",
+      "lang": "en",
+      "year": 1964,
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "name": "Katsushika Hokusai",
+      "lang": "ja",
+      "year": 1831,
+      "regions": [
+        "asia"
+      ]
+    },
+    {
+      "name": "Du Fu",
+      "lang": "zh",
+      "year": 755,
+      "regions": [
+        "asia"
+      ]
+    },
+    {
+      "name": "Marco Polo",
+      "lang": "it",
+      "year": 1298,
+      "regions": [
+        "europa",
+        "asia"
+      ]
+    },
+    {
+      "name": "Ibn Battuta",
+      "lang": "ar",
+      "year": 1355,
+      "regions": [
+        "afrika",
+        "midtosten"
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "id": "sit_b_euklid_kongevei",
+      "kind": "ekte",
+      "person": "Euklid",
+      "person_info": {
+        "nb": "gresk matematiker i Alexandria",
+        "sv": "grekisk matematiker i Alexandria",
+        "da": "græsk matematiker i Alexandria",
+        "en": "Greek mathematician in Alexandria"
+      },
+      "year": -300,
+      "year_approx": true,
+      "regions": [
+        "afrika",
+        "europa"
+      ],
+      "original": {
+        "lang": "grc",
+        "text": "μὴ εἶναι βασιλικὴν ἀτραπὸν ἐπὶ γεωμετρίαν."
+      },
+      "translation": {
+        "nb": "Det finnes ingen kongevei til geometrien.",
+        "sv": "Det finns ingen kungsväg till geometrin.",
+        "da": "Der findes ingen kongevej til geometrien.",
+        "en": "There is no royal road to geometry."
+      },
+      "context": {
+        "nb": "Euklid underviste i Alexandria i Egypt rundt 300 f.Kr. og skrev «Elementer», verdens mest kjente lærebok i geometri. Filosofen Proklos forteller 700 år senere at kong Ptolemaios spurte om det fantes en snarvei til å lære faget. Dette var svaret.",
+        "sv": "Euklides undervisade i Alexandria i Egypten omkring 300 f.Kr. och skrev ”Elementa”, världens mest kända lärobok i geometri. Filosofen Proklos berättar 700 år senare att kung Ptolemaios frågade om det fanns en genväg till ämnet. Detta var svaret.",
+        "da": "Euklid underviste i Alexandria i Egypten omkring 300 f.Kr. og skrev »Elementer«, verdens mest kendte lærebog i geometri. Filosoffen Proklos fortæller 700 år senere, at kong Ptolemaios spurgte, om der fandtes en genvej til faget. Dette var svaret.",
+        "en": "Euclid taught in Alexandria, Egypt, around 300 BC and wrote the Elements, the world's most famous geometry textbook. The philosopher Proclus, writing 700 years later, says King Ptolemy asked for a shortcut to learning it. This was the reply."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "En konge ville lære matte uten å streve. Læreren Euklid svarte at ikke engang konger slipper unna: alle må øve.",
+        "sv": "En kung ville lära sig matte utan att slita. Läraren Euklides svarade att inte ens kungar slipper undan: alla måste öva.",
+        "da": "En konge ville lære matematik uden at slide. Læreren Euklid svarede, at ikke engang konger slipper: alle må øve sig.",
+        "en": "A king wanted to learn maths without effort. His teacher Euclid said not even kings get a shortcut: everyone has to practise."
+      },
+      "sources": [
+        "snl_euklid",
+        "mactutor_proclus"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_b_li_bai_maane",
+      "kind": "ekte",
+      "person": "Li Bai",
+      "person_info": {
+        "nb": "kinesisk dikter i Tang-tiden",
+        "sv": "kinesisk poet under Tangdynastin",
+        "da": "kinesisk digter i Tang-tiden",
+        "en": "Chinese poet of the Tang dynasty"
+      },
+      "year": 726,
+      "year_approx": true,
+      "year_shown": false,
+      "regions": [
+        "asia"
+      ],
+      "original": {
+        "lang": "zh",
+        "text": "床前明月光，疑是地上霜。舉頭望明月，低頭思故鄉。"
+      },
+      "translation": {
+        "nb": "Foran sengen skinner månen så klart – jeg tror det er rim på bakken. Jeg løfter hodet og ser på månen, jeg senker hodet og tenker på hjemmet.",
+        "sv": "Framför sängen lyser månen så klart – jag tror att det är rimfrost på marken. Jag lyfter huvudet och ser på månen, jag sänker huvudet och tänker på mitt hem.",
+        "da": "Foran sengen skinner månen så klart – jeg tror, det er rim på jorden. Jeg løfter hovedet og ser på månen, jeg sænker hovedet og tænker på mit hjem.",
+        "en": "Before my bed the moonlight is so bright – I think it is frost on the ground. I raise my head to see the moon, I lower it and think of home."
+      },
+      "context": {
+        "nb": "Li Bai (701–762) er en av Kinas mest elskede diktere. «Stille natt-tanker» er bare fire linjer langt og er trolig det mest kjente diktet i Kina. Mange kinesiske barn lærer det utenat.",
+        "sv": "Li Bai (701–762) är en av Kinas mest älskade poeter. ”Tankar en stilla natt” är bara fyra rader långt och är troligen den mest kända dikten i Kina. Många kinesiska barn lär sig den utantill.",
+        "da": "Li Bai (701–762) er en af Kinas mest elskede digtere. »Tanker en stille nat« er kun fire linjer langt og er nok det mest kendte digt i Kina. Mange kinesiske børn lærer det udenad.",
+        "en": "Li Bai (701–762) is one of China's best-loved poets. \"Quiet Night Thought\" is just four lines long and is probably the most famous poem in China. Many Chinese children learn it by heart."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Et dikt om å se på månen og savne hjemmet. Mange barn i Kina kan det utenat, selv om det er nesten 1300 år gammelt!",
+        "sv": "En dikt om att titta på månen och längta hem. Många barn i Kina kan den utantill, fast den är nästan 1300 år gammal!",
+        "da": "Et digt om at kigge på månen og savne sit hjem. Mange børn i Kina kan det udenad, selvom det er næsten 1300 år gammelt!",
+        "en": "A poem about looking at the moon and missing home. Many children in China know it by heart, even though it is almost 1,300 years old!"
+      },
+      "sources": [
+        "snl_li_bai",
+        "wp_quiet_night"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Årstallet (726) er et anslag; kilden gir ingen dato. Teksten følger «300 Tang-dikt»; eldre utgaver har 看月光 og 望山月.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_b_basho_frosken",
+      "kind": "ekte",
+      "person": "Matsuo Bashō",
+      "person_info": {
+        "nb": "japansk haikudikter",
+        "sv": "japansk haikupoet",
+        "da": "japansk haikudigter",
+        "en": "Japanese haiku poet"
+      },
+      "year": 1686,
+      "regions": [
+        "asia"
+      ],
+      "original": {
+        "lang": "ja",
+        "text": "古池や蛙飛びこむ水の音"
+      },
+      "translation": {
+        "nb": "Den gamle dammen – en frosk hopper uti – lyden av vann.",
+        "sv": "Den gamla dammen – en groda hoppar i – ljudet av vatten.",
+        "da": "Den gamle dam – en frø hopper i – lyden af vand.",
+        "en": "The old pond – a frog jumps in – the sound of water."
+      },
+      "context": {
+        "nb": "Bashō (1644–1694) gjorde haiku, korte dikt på 17 stavelser, til Japans mest populære diktform. Dette diktet fra 1686 er verdens mest kjente haiku. Det fanger et lite øyeblikk: stillhet, et plask og så stillhet igjen.",
+        "sv": "Bashō (1644–1694) gjorde haiku, korta dikter på 17 stavelser, till Japans populäraste diktform. Den här dikten från 1686 är världens mest kända haiku. Den fångar ett litet ögonblick: tystnad, ett plask och sedan tystnad igen.",
+        "da": "Bashō (1644–1694) gjorde haiku, korte digte på 17 stavelser, til Japans mest populære digtform. Dette digt fra 1686 er verdens mest kendte haiku. Det fanger et lille øjeblik: stilhed, et plask og så stilhed igen.",
+        "en": "Bashō (1644–1694) made haiku, short 17-syllable poems, Japan's most popular form of poetry. This poem from 1686 is the world's most famous haiku. It captures a tiny moment: silence, a splash, then silence again."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Verdens mest kjente haiku, et bitte lite dikt fra Japan. Bare en dam, en frosk og et plask! Prøv å lage ditt eget.",
+        "sv": "Världens mest kända haiku, en pytteliten dikt från Japan. Bara en damm, en groda och ett plask! Försök göra din egen.",
+        "da": "Verdens mest kendte haiku, et bitte lille digt fra Japan. Bare en dam, en frø og et plask! Prøv at lave dit eget.",
+        "en": "The world's most famous haiku, a tiny poem from Japan. Just a pond, a frog and a splash! Try writing your own."
+      },
+      "sources": [
+        "snl_haiku",
+        "snl_basho"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_b_perrault_chevillette",
+      "kind": "ekte",
+      "person": "Charles Perrault",
+      "person_info": {
+        "nb": "fransk forfatter av eventyr",
+        "sv": "fransk sagoförfattare",
+        "da": "fransk eventyrforfatter",
+        "en": "French writer of fairy tales"
+      },
+      "year": 1697,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "fr",
+        "text": "Tire la chevillette, la bobinette cherra."
+      },
+      "translation": {
+        "nb": "Trekk i pinnen, så faller klinken.",
+        "sv": "Dra i pinnen, så faller spärren.",
+        "da": "Træk i pinden, så falder klinken.",
+        "en": "Pull the peg, and the latch will fall."
+      },
+      "context": {
+        "nb": "Charles Perrault samlet franske folkeeventyr og ga dem ut i 1697, blant dem «Rødhette», «Askepott» og «Tornerose». I «Rødhette» forklarer bestemoren, og senere ulven, hvordan døren åpnes: Man trekker i en liten pinne, så faller klinken.",
+        "sv": "Charles Perrault samlade franska folksagor och gav ut dem 1697, bland dem ”Rödluvan”, ”Askungen” och ”Törnrosa”. I ”Rödluvan” förklarar mormor, och senare vargen, hur dörren öppnas: man drar i en liten pinne, så faller spärren.",
+        "da": "Charles Perrault samlede franske folkeeventyr og udgav dem i 1697, blandt dem »Rødhætte«, »Askepot« og »Tornerose«. I »Rødhætte« forklarer bedstemoren, og senere ulven, hvordan døren åbnes: Man trækker i en lille pind, så falder klinken.",
+        "en": "Charles Perrault collected French folk tales and published them in 1697, among them \"Little Red Riding Hood\", \"Cinderella\" and \"Sleeping Beauty\". In \"Little Red Riding Hood\" the grandmother, and later the wolf, explain how to open the door: you pull a little peg, and the latch falls."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Fra eventyret om Rødhette, skrevet ned i Frankrike for over 300 år siden. Slik åpnet man døren hos bestemor. Pass deg for ulven!",
+        "sv": "Från sagan om Rödluvan, nedskriven i Frankrike för över 300 år sedan. Så öppnade man dörren hos mormor. Akta dig för vargen!",
+        "da": "Fra eventyret om Rødhætte, skrevet ned i Frankrig for over 300 år siden. Sådan åbnede man døren hos bedstemor. Pas på ulven!",
+        "en": "From the tale of Little Red Riding Hood, written down in France over 300 years ago. That's how you opened Grandma's door. Watch out for the wolf!"
+      },
+      "sources": [
+        "ws_chaperon_1697"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_b_grimm_speil",
+      "kind": "ekte",
+      "person": "Brødrene Grimm",
+      "person_info": {
+        "nb": "tyske samlere av eventyr",
+        "sv": "tyska sagosamlare",
+        "da": "tyske eventyrsamlere",
+        "en": "German collectors of fairy tales"
+      },
+      "year": 1857,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "de",
+        "text": "Spieglein, Spieglein an der Wand, wer ist die schönste im ganzen Land?"
+      },
+      "translation": {
+        "nb": "Speil, speil på veggen der, hvem er vakrest i landet her?",
+        "sv": "Spegel, spegel på väggen där, säg vem som vackrast i landet är?",
+        "da": "Spejl, spejl på væggen der, hvem er den smukkeste i landet her?",
+        "en": "Mirror, mirror on the wall, who is the fairest of them all?"
+      },
+      "context": {
+        "nb": "Jacob og Wilhelm Grimm samlet tyske folkeeventyr og ga dem ut fra 1812. I «Snøhvit» spør dronningen sitt trolldomsspeil hvem som er vakrest i landet. Ordlyden her er fra utgaven fra 1857, den siste brødrene selv ga ut.",
+        "sv": "Jacob och Wilhelm Grimm samlade tyska folksagor och gav ut dem från 1812. I ”Snövit” frågar drottningen sin trollspegel vem som är vackrast i landet. Ordalydelsen här kommer från utgåvan 1857, den sista bröderna själva gav ut.",
+        "da": "Jacob og Wilhelm Grimm samlede tyske folkeeventyr og udgav dem fra 1812. I »Snehvide« spørger dronningen sit tryllespejl, hvem der er smukkest i landet. Ordlyden her er fra udgaven fra 1857, den sidste, brødrene selv udgav.",
+        "en": "Jacob and Wilhelm Grimm collected German folk tales and published them from 1812. In \"Snow White\" the queen asks her magic mirror who is the fairest in the land. This wording is from the 1857 edition, the last the brothers published."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "To brødre i Tyskland skrev ned eventyr som folk fortalte. I «Snøhvit» spør dronningen speilet sitt hvem som er penest.",
+        "sv": "Två bröder i Tyskland skrev ner sagor som folk berättade. I ”Snövit” frågar drottningen sin spegel vem som är vackrast.",
+        "da": "To brødre i Tyskland skrev eventyr ned, som folk fortalte. I »Snehvide« spørger dronningen sit spejl, hvem der er smukkest.",
+        "en": "Two brothers in Germany wrote down fairy tales people told. In \"Snow White\" the queen asks her mirror who is the prettiest."
+      },
+      "gap": {
+        "word": "Wand",
+        "wrong": [
+          "Tür",
+          "Decke"
+        ]
+      },
+      "sources": [
+        "ws_sneewittchen_1857"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_b_verne_veddemaal",
+      "kind": "ekte",
+      "person": "Jules Verne",
+      "person_info": {
+        "nb": "fransk forfatter av eventyrromaner",
+        "sv": "fransk författare av äventyrsromaner",
+        "da": "fransk forfatter af eventyrromaner",
+        "en": "French author of adventure novels"
+      },
+      "year": 1872,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "fr",
+        "text": "Un bon Anglais ne plaisante jamais, quand il s'agit d'une chose aussi sérieuse qu'un pari."
+      },
+      "translation": {
+        "nb": "En ordentlig engelskmann tuller aldri når det gjelder noe så alvorlig som et veddemål.",
+        "sv": "En riktig engelsman skämtar aldrig när det gäller något så allvarligt som ett vad.",
+        "da": "En ordentlig englænder spøger aldrig, når det gælder noget så alvorligt som et væddemål.",
+        "en": "A proper Englishman never jokes when it comes to something as serious as a wager."
+      },
+      "context": {
+        "nb": "I Jules Vernes roman «Jorden rundt på 80 dager» (1872) vedder Phileas Fogg 20 000 pund på at han klarer å reise rundt jorden på 80 dager. Da vennene i klubben tror han tuller, svarer han med denne setningen og legger i vei samme kveld.",
+        "sv": "I Jules Vernes roman ”Jorden runt på 80 dagar” (1872) slår Phileas Fogg vad om 20 000 pund att han kan resa jorden runt på 80 dagar. När vännerna i klubben tror att han skämtar, svarar han med denna mening och ger sig av samma kväll.",
+        "da": "I Jules Vernes roman »Jorden rundt i 80 dage« (1872) vædder Phileas Fogg 20.000 pund på, at han kan rejse jorden rundt på 80 dage. Da vennerne i klubben tror, han spøger, svarer han med denne sætning og tager af sted samme aften.",
+        "en": "In Jules Verne's novel Around the World in Eighty Days (1872), Phileas Fogg bets £20,000 that he can travel round the world in 80 days. When his club friends think he is joking, he answers with this line and sets off that evening."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Phileas Fogg vedder på at han kan reise jorden rundt på 80 dager. Vennene ler, men han mener alvor og drar samme kveld!",
+        "sv": "Phileas Fogg slår vad om att han kan resa jorden runt på 80 dagar. Vännerna skrattar, men han menar allvar och reser samma kväll!",
+        "da": "Phileas Fogg vædder på, at han kan rejse jorden rundt på 80 dage. Vennerne griner, men han mener det og tager af sted samme aften!",
+        "en": "Phileas Fogg bets he can travel round the world in 80 days. His friends laugh, but he means it and leaves that very evening!"
+      },
+      "gap": {
+        "word": "pari",
+        "wrong": [
+          "voyage",
+          "dîner"
+        ]
+      },
+      "sources": [
+        "pg_verne_80"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_b_collodi_trestykke",
+      "kind": "ekte",
+      "person": "Carlo Collodi",
+      "person_info": {
+        "nb": "italiensk forfatter, skrev «Pinocchio»",
+        "sv": "italiensk författare, skrev ”Pinocchio”",
+        "da": "italiensk forfatter, skrev »Pinocchio«",
+        "en": "Italian author of Pinocchio"
+      },
+      "year": 1883,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "it",
+        "text": "C'era una volta un pezzo di legno."
+      },
+      "translation": {
+        "nb": "Det var en gang et trestykke.",
+        "sv": "Det var en gång en träbit.",
+        "da": "Der var engang et stykke træ.",
+        "en": "Once upon a time there was a piece of wood."
+      },
+      "context": {
+        "nb": "«Pinocchios eventyr» kom som bok i 1883. Collodi lurer leserne i første kapittel: «Det var en gang … – En konge! sier mine små lesere med en gang. – Nei, barn, dere tok feil. Det var en gang et trestykke.» Av trestykket snekres dukken Pinocchio.",
+        "sv": "”Pinocchios äventyr” kom som bok 1883. Collodi lurar läsarna i första kapitlet: ”Det var en gång … – En kung! säger mina små läsare genast. – Nej, barn, ni tog fel. Det var en gång en träbit.” Av träbiten snickras dockan Pinocchio.",
+        "da": "»Pinocchios eventyr« udkom som bog i 1883. Collodi narrer læserne i første kapitel: »Der var engang … – En konge! siger mine små læsere straks. – Nej, børn, I tog fejl. Der var engang et stykke træ.« Af træet snittes dukken Pinocchio.",
+        "en": "The Adventures of Pinocchio came out as a book in 1883. Collodi teases readers in chapter one: \"Once upon a time there was… 'A king!' my little readers will say. No, children, you are wrong. Once upon a time there was a piece of wood.\" The puppet Pinocchio is carved from it."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Alle tror eventyret skal handle om en konge, men nei! Det handler om et trestykke, som blir til dukken Pinocchio.",
+        "sv": "Alla tror att sagan ska handla om en kung, men nej! Den handlar om en träbit, som blir dockan Pinocchio.",
+        "da": "Alle tror, eventyret skal handle om en konge, men nej! Det handler om et stykke træ, som bliver til dukken Pinocchio.",
+        "en": "Everyone thinks the story will be about a king, but no! It is about a piece of wood that becomes the puppet Pinocchio."
+      },
+      "gap": {
+        "word": "legno",
+        "wrong": [
+          "pane",
+          "ferro"
+        ]
+      },
+      "sources": [
+        "pg_pinocchio"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_b_kipling_blod",
+      "kind": "ekte",
+      "person": "Rudyard Kipling",
+      "person_info": {
+        "nb": "britisk forfatter, født i India",
+        "sv": "brittisk författare, född i Indien",
+        "da": "britisk forfatter, født i Indien",
+        "en": "British author, born in India"
+      },
+      "year": 1894,
+      "regions": [
+        "europa",
+        "asia"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "We be of one blood, ye and I."
+      },
+      "translation": {
+        "nb": "Vi er av samme blod, du og jeg.",
+        "sv": "Vi är av samma blod, du och jag.",
+        "da": "Vi er af samme blod, du og jeg."
+      },
+      "context": {
+        "nb": "I «Jungelboken» (1894) vokser gutten Mowgli opp blant ulver i India. Bjørnen Baloo lærer ham «mesterordene» som han kan si til dyrene i jungelen for å vise at han er en venn. Det viktigste er denne setningen.",
+        "sv": "I ”Djungelboken” (1894) växer pojken Mowgli upp bland vargar i Indien. Björnen Baloo lär honom ”mästarorden”, som han kan säga till djungelns djur för att visa att han är en vän. Det viktigaste är denna mening.",
+        "da": "I »Junglebogen« (1894) vokser drengen Mowgli op blandt ulve i Indien. Bjørnen Baloo lærer ham »mesterordene«, som han kan sige til junglens dyr for at vise, at han er en ven. Det vigtigste er denne sætning.",
+        "en": "In The Jungle Book (1894) the boy Mowgli grows up among wolves in India. Baloo the bear teaches him the \"Master Words\" he can say to the jungle animals to show he is a friend. The most important is this line."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Mowgli fra Jungelboken lærer et hemmelig passord av bjørnen Baloo. Med det kan han bli venn med alle dyrene i jungelen.",
+        "sv": "Mowgli i Djungelboken lär sig ett hemligt lösenord av björnen Baloo. Med det kan han bli vän med alla djur i djungeln.",
+        "da": "Mowgli fra Junglebogen lærer et hemmeligt løsen af bjørnen Baloo. Med det kan han blive ven med alle junglens dyr.",
+        "en": "Mowgli from The Jungle Book learns a secret password from Baloo the bear. With it he can make friends with every animal in the jungle."
+      },
+      "gap": {
+        "word": "blood",
+        "wrong": [
+          "heart",
+          "mind"
+        ]
+      },
+      "sources": [
+        "pg_jungle_book"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_b_baum_hjemme",
+      "kind": "ekte",
+      "person": "L. Frank Baum",
+      "person_info": {
+        "nb": "amerikansk forfatter, skrev om Oz",
+        "sv": "amerikansk författare, skrev om Oz",
+        "da": "amerikansk forfatter, skrev om Oz",
+        "en": "American author of the Oz books"
+      },
+      "year": 1900,
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "There is no place like home."
+      },
+      "translation": {
+        "nb": "Det finnes ikke noe sted som hjemme.",
+        "sv": "Det finns inget ställe som hemma.",
+        "da": "Der er intet sted som hjemme."
+      },
+      "context": {
+        "nb": "I «Trollmannen fra Oz» (1900) blåser en virvelvind Dorothy fra Kansas til det fargerike landet Oz. Fugleskremselet skjønner ikke hvorfor hun vil tilbake til den grå prærien. Dorothy forklarer at folk heller vil bo hjemme, uansett hvor vakkert andre steder er.",
+        "sv": "I ”Trollkarlen från Oz” (1900) blåser en virvelvind Dorothy från Kansas till det färgglada landet Oz. Fågelskrämman förstår inte varför hon vill tillbaka till den grå prärien. Dorothy förklarar att man hellre bor hemma, hur vackert det än är på andra ställen.",
+        "da": "I »Troldmanden fra Oz« (1900) blæser en hvirvelvind Dorothy fra Kansas til det farverige land Oz. Fugleskræmslet forstår ikke, hvorfor hun vil tilbage til den grå prærie. Dorothy forklarer, at man hellere vil bo hjemme, hvor smukt der end er andre steder.",
+        "en": "In The Wonderful Wizard of Oz (1900) a cyclone carries Dorothy from Kansas to the colourful Land of Oz. The Scarecrow cannot understand why she wants to go back to grey Kansas. Dorothy explains that people would rather live at home, however beautiful other places are."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Dorothy blåser bort til trollandet Oz. Der er det fargerikt og spennende, men hun vil likevel hjem igjen til Kansas.",
+        "sv": "Dorothy blåser bort till det magiska landet Oz. Där är det färgglatt och spännande, men hon vill ändå hem igen till Kansas.",
+        "da": "Dorothy blæser væk til det magiske land Oz. Der er farverigt og spændende, men hun vil alligevel hjem igen til Kansas.",
+        "en": "Dorothy is blown away to the magical Land of Oz. It is colourful and exciting, but she still wants to go home to Kansas."
+      },
+      "gap": {
+        "word": "home",
+        "wrong": [
+          "school",
+          "Kansas"
+        ]
+      },
+      "sources": [
+        "pg_oz"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_b_edison_svette",
+      "kind": "ekte",
+      "person": "Thomas Edison",
+      "person_info": {
+        "nb": "amerikansk oppfinner",
+        "sv": "amerikansk uppfinnare",
+        "da": "amerikansk opfinder",
+        "en": "American inventor"
+      },
+      "year": 1901,
+      "year_approx": true,
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "Genius is one per cent inspiration, ninety-nine per cent perspiration."
+      },
+      "translation": {
+        "nb": "Geni er én prosent inspirasjon og nittini prosent svette.",
+        "sv": "Geni är en procent inspiration och nittionio procent svett.",
+        "da": "Geni er én procent inspiration og nioghalvfems procent sved."
+      },
+      "context": {
+        "nb": "Thomas Edison fikk over tusen patenter, blant annet på fonografen og en lyspære som virket. Han mente at oppfinnelser mest kom av hardt arbeid og prøving og feiling. Han sa dette på flere måter; versjonen med 1 og 99 prosent er kjent fra 1901.",
+        "sv": "Thomas Edison fick över tusen patent, bland annat på fonografen och en glödlampa som fungerade. Han menade att uppfinningar mest kom av hårt arbete och försök och misstag. Han sa detta på flera sätt; versionen med 1 och 99 procent är känd från 1901.",
+        "da": "Thomas Edison fik over tusind patenter, blandt andet på fonografen og en elpære, der virkede. Han mente, at opfindelser mest kom af hårdt arbejde og forsøg og fejl. Han sagde det på flere måder; versionen med 1 og 99 procent kendes fra 1901.",
+        "en": "Thomas Edison received more than a thousand patents, including for the phonograph and a working light bulb. He believed inventions came mostly from hard work and trial and error. He put it several ways; the 1 and 99 per cent version is known from 1901."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Edison laget en lyspære som virket, og mye mer. Han mente at gode ideer er fint, men at det meste er hardt arbeid og å prøve igjen og igjen.",
+        "sv": "Edison gjorde en glödlampa som fungerade och mycket mer. Han menade att bra idéer är fint, men att det mesta är hårt arbete och att försöka igen och igen.",
+        "da": "Edison lavede en elpære, der virkede, og meget mere. Han mente, at gode idéer er fint, men at det meste er hårdt arbejde og at prøve igen og igen.",
+        "en": "Edison made a light bulb that worked, and much more. He said good ideas are nice, but most of it is hard work and trying again and again."
+      },
+      "gap": {
+        "word": "perspiration",
+        "wrong": [
+          "imagination",
+          "luck"
+        ]
+      },
+      "sources": [
+        "qi_edison_genius"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_b_keller_optimisme",
+      "kind": "ekte",
+      "person": "Helen Keller",
+      "person_info": {
+        "nb": "amerikansk forfatter, døv og blind",
+        "sv": "amerikansk författare, döv och blind",
+        "da": "amerikansk forfatter, døv og blind",
+        "en": "American author, deaf and blind"
+      },
+      "year": 1903,
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "Optimism is the faith that leads to achievement."
+      },
+      "translation": {
+        "nb": "Optimisme er troen som fører til at man får til ting.",
+        "sv": "Optimism är tron som leder till att man lyckas.",
+        "da": "Optimisme er troen, der fører til, at man når sine mål."
+      },
+      "context": {
+        "nb": "Helen Keller mistet syn og hørsel som baby. Med læreren Anne Sullivan lærte hun å lese, skrive og snakke, og hun tok eksamen ved et universitet. I essayet «Optimism» fra 1903 skrev hun at ingenting kan gjøres uten håp.",
+        "sv": "Helen Keller förlorade syn och hörsel som bebis. Med läraren Anne Sullivan lärde hon sig läsa, skriva och tala, och hon tog examen vid ett universitet. I essän ”Optimism” från 1903 skrev hon att ingenting kan göras utan hopp.",
+        "da": "Helen Keller mistede syn og hørelse som baby. Med læreren Anne Sullivan lærte hun at læse, skrive og tale, og hun tog eksamen fra et universitet. I essayet »Optimism« fra 1903 skrev hun, at intet kan gøres uden håb.",
+        "en": "Helen Keller lost her sight and hearing as a baby. With her teacher Anne Sullivan she learned to read, write and speak, and graduated from university. In her 1903 essay \"Optimism\" she wrote that nothing can be done without hope."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Helen Keller kunne verken se eller høre, men lærte å lese og skrive. Hun mente at hvis du tror du klarer noe, kommer du langt.",
+        "sv": "Helen Keller kunde varken se eller höra, men lärde sig läsa och skriva. Hon menade att om du tror att du klarar något, kommer du långt.",
+        "da": "Helen Keller kunne hverken se eller høre, men lærte at læse og skrive. Hun mente, at hvis du tror, du kan noget, kommer du langt.",
+        "en": "Helen Keller could neither see nor hear, but learned to read and write. She believed that if you think you can do something, you'll go far."
+      },
+      "gap": {
+        "word": "achievement",
+        "wrong": [
+          "happiness",
+          "success"
+        ]
+      },
+      "sources": [
+        "pg_optimism"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_b_wright_suksess",
+      "kind": "ekte",
+      "person": "Orville Wright",
+      "person_info": {
+        "nb": "amerikansk flypioner",
+        "sv": "amerikansk flygpionjär",
+        "da": "amerikansk flypioner",
+        "en": "American aviation pioneer"
+      },
+      "year": 1903,
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "Success four flights Thursday morning … home Christmas."
+      },
+      "translation": {
+        "nb": "Suksess fire flyturer torsdag morgen … hjemme til jul.",
+        "sv": "Succé fyra flygningar torsdag morgon … hemma till jul.",
+        "da": "Succes fire flyvninger torsdag morgen … hjemme til jul."
+      },
+      "context": {
+        "nb": "17. desember 1903 fløy brødrene Orville og Wilbur Wright verdens første motorfly ved Kitty Hawk i USA. Samme dag sendte Orville et telegram til faren. Telegrammer kostet penger per ord, så han skrev kort: fire turer, den lengste 57 sekunder, og hjem til jul.",
+        "sv": "Den 17 december 1903 flög bröderna Orville och Wilbur Wright världens första motorflygplan vid Kitty Hawk i USA. Samma dag skickade Orville ett telegram till fadern. Telegram kostade pengar per ord, så han skrev kort: fyra flygningar, den längsta 57 sekunder, och hem till jul.",
+        "da": "Den 17. december 1903 fløj brødrene Orville og Wilbur Wright verdens første motorfly ved Kitty Hawk i USA. Samme dag sendte Orville et telegram til faderen. Telegrammer kostede penge per ord, så han skrev kort: fire ture, den længste 57 sekunder, og hjem til jul.",
+        "en": "On 17 December 1903 the brothers Orville and Wilbur Wright flew the world's first powered aeroplane at Kitty Hawk, USA. That day Orville telegraphed their father. Telegrams cost money per word, so he kept it short: four flights, the longest 57 seconds, home for Christmas."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Wright-brødrene fløy det første flyet med motor! Orville sendte et kort telegram hjem til pappa: det gikk bra, og de kommer hjem til jul.",
+        "sv": "Bröderna Wright flög det första flygplanet med motor! Orville skickade ett kort telegram hem till pappa: det gick bra, och de kommer hem till jul.",
+        "da": "Wright-brødrene fløj det første fly med motor! Orville sendte et kort telegram hjem til far: det gik godt, og de kommer hjem til jul.",
+        "en": "The Wright brothers flew the first powered aeroplane! Orville sent a short telegram home to Dad: it worked, and they'd be home for Christmas."
+      },
+      "gap": {
+        "word": "Christmas",
+        "wrong": [
+          "Easter",
+          "Sunday"
+        ]
+      },
+      "sources": [
+        "ecu_wright_diary",
+        "loc_wright_telegram"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_b_potter_salat",
+      "kind": "ekte",
+      "person": "Beatrix Potter",
+      "person_info": {
+        "nb": "britisk barnebokforfatter og tegner",
+        "sv": "brittisk barnboksförfattare och tecknare",
+        "da": "britisk børnebogsforfatter og tegner",
+        "en": "British children's author and illustrator"
+      },
+      "year": 1909,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "It is said that the effect of eating too much lettuce is \"soporific.\""
+      },
+      "translation": {
+        "nb": "Det sies at det å spise for mye salat gjør deg «søvnig».",
+        "sv": "Det sägs att den som äter för mycket sallad blir ”sömnig”.",
+        "da": "Det siges, at man bliver »søvnig« af at spise for meget salat."
+      },
+      "context": {
+        "nb": "Beatrix Potter skrev og tegnet små bøker om dyr, blant dem «Historien om Peter Kanin». «Historien om Flopsy-ungene» (1909) begynner med denne setningen. Kaninungene spiser seg søvnige på salat i Mr. McGregors søppelhaug, og da blir det spennende.",
+        "sv": "Beatrix Potter skrev och tecknade små böcker om djur, bland dem ”Pelle Kanin”. ”Berättelsen om Flopsy-ungarna” (1909) börjar med denna mening. Kaninungarna äter sig sömniga på sallad i Mr. McGregors sophög, och då blir det spännande.",
+        "da": "Beatrix Potter skrev og tegnede små bøger om dyr, blandt dem »Historien om Peter Kanin«. »Historien om Flopsy-ungerne« (1909) begynder med denne sætning. Kaninungerne spiser sig søvnige i salat i Mr. McGregors affaldsbunke, og så bliver det spændende.",
+        "en": "Beatrix Potter wrote and illustrated small books about animals, including The Tale of Peter Rabbit. The Tale of the Flopsy Bunnies (1909) opens with this sentence. The bunnies eat so much lettuce from Mr. McGregor's rubbish heap that they fall asleep, and then things get exciting."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Fra en bok om kaninunger som spiser så mye salat at de sovner. Beatrix Potter brukte gjerne fine, vanskelige ord i bøkene sine.",
+        "sv": "Från en bok om kaninungar som äter så mycket sallad att de somnar. Beatrix Potter använde gärna fina, svåra ord i sina böcker.",
+        "da": "Fra en bog om kaninunger, der spiser så meget salat, at de falder i søvn. Beatrix Potter brugte gerne fine, svære ord i sine bøger.",
+        "en": "From a book about baby rabbits who eat so much lettuce they fall asleep. Beatrix Potter liked to use big, fancy words in her books."
+      },
+      "gap": {
+        "word": "lettuce",
+        "wrong": [
+          "carrots",
+          "cabbage"
+        ]
+      },
+      "sources": [
+        "pg_potter"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_b_barrie_morgen",
+      "kind": "ekte",
+      "person": "J. M. Barrie",
+      "person_info": {
+        "nb": "skotsk forfatter, skrev «Peter Pan»",
+        "sv": "skotsk författare, skrev ”Peter Pan”",
+        "da": "skotsk forfatter, skrev »Peter Pan«",
+        "en": "Scottish author of Peter Pan"
+      },
+      "year": 1911,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "Second to the right, and straight on till morning."
+      },
+      "translation": {
+        "nb": "Den andre til høyre, og så rett fram til morgenen.",
+        "sv": "Den andra till höger, och sedan rakt fram till morgonen.",
+        "da": "Den anden til højre, og så lige ud til morgenen."
+      },
+      "context": {
+        "nb": "J. M. Barrie skrev først et teaterstykke om Peter Pan (1904) og så boka «Peter og Wendy» (1911). Peter Pan, gutten som aldri vil bli voksen, flyr med Wendy og brødrene hennes fra London til Ønskeøya. Slik forklarer han veien.",
+        "sv": "J. M. Barrie skrev först en pjäs om Peter Pan (1904) och sedan boken ”Peter och Wendy” (1911). Peter Pan, pojken som aldrig vill bli vuxen, flyger med Wendy och hennes bröder från London till Landet Ingenstans. Så förklarar han vägen.",
+        "da": "J. M. Barrie skrev først et teaterstykke om Peter Pan (1904) og så bogen »Peter og Wendy« (1911). Peter Pan, drengen, der aldrig vil blive voksen, flyver med Wendy og hendes brødre fra London til Ønskeøen. Sådan forklarer han vejen.",
+        "en": "J. M. Barrie first wrote a play about Peter Pan (1904) and then the book Peter and Wendy (1911). Peter Pan, the boy who never wants to grow up, flies with Wendy and her brothers from London to Neverland. This is how he gives directions."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Peter Pan, gutten som aldri blir voksen, viser Wendy veien til Ønskeøya: den andre til høyre, og så rett fram til morgenen!",
+        "sv": "Peter Pan, pojken som aldrig blir vuxen, visar Wendy vägen till Landet Ingenstans: den andra till höger, och sedan rakt fram till morgonen!",
+        "da": "Peter Pan, drengen, der aldrig bliver voksen, viser Wendy vejen til Ønskeøen: den anden til højre, og så lige ud til morgenen!",
+        "en": "Peter Pan, the boy who never grows up, shows Wendy the way to Neverland: second to the right, then straight on till morning!"
+      },
+      "gap": {
+        "word": "morning",
+        "wrong": [
+          "midnight",
+          "Tuesday"
+        ]
+      },
+      "sources": [
+        "pg_peter_pan"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_b_tagore_barn",
+      "kind": "ekte",
+      "person": "Rabindranath Tagore",
+      "person_info": {
+        "nb": "indisk dikter, fikk Nobelprisen 1913",
+        "sv": "indisk poet, fick Nobelpriset 1913",
+        "da": "indisk digter, fik Nobelprisen 1913",
+        "en": "Indian poet, Nobel Prize 1913"
+      },
+      "year": 1916,
+      "regions": [
+        "asia"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "Every child comes with the message that God is not yet discouraged of man."
+      },
+      "translation": {
+        "nb": "Hvert barn kommer med beskjeden om at Gud ennå ikke har gitt opp menneskene.",
+        "sv": "Varje barn kommer med budskapet att Gud ännu inte har gett upp människorna.",
+        "da": "Hvert barn kommer med budskabet om, at Gud endnu ikke har opgivet menneskene."
+      },
+      "context": {
+        "nb": "Rabindranath Tagore fra Bengal i India var dikter, maler og komponist. I 1913 ble han den første fra Asia som fikk Nobelprisen i litteratur. «Stray Birds» (1916) er en samling korte tanker, som han selv skrev på engelsk. Dette er nummer 77.",
+        "sv": "Rabindranath Tagore från Bengalen i Indien var poet, målare och tonsättare. År 1913 blev han den förste från Asien som fick Nobelpriset i litteratur. ”Stray Birds” (1916) är en samling korta tankar som han själv skrev på engelska. Detta är nummer 77.",
+        "da": "Rabindranath Tagore fra Bengalen i Indien var digter, maler og komponist. I 1913 blev han den første fra Asien, der fik Nobelprisen i litteratur. »Stray Birds« (1916) er en samling korte tanker, som han selv skrev på engelsk. Dette er nummer 77.",
+        "en": "Rabindranath Tagore from Bengal in India was a poet, painter and composer. In 1913 he became the first person from Asia to win the Nobel Prize in Literature. Stray Birds (1916) is a collection of short thoughts he wrote in English. This is number 77."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "En dikter fra India mente at hver gang et barn blir født, er det et tegn på håp for hele verden. Det gjelder deg også!",
+        "sv": "En poet från Indien menade att varje gång ett barn föds är det ett tecken på hopp för hela världen. Det gäller dig också!",
+        "da": "En digter fra Indien mente, at hver gang et barn bliver født, er det et tegn på håb for hele verden. Det gælder også dig!",
+        "en": "A poet from India believed that every time a child is born, it is a sign of hope for the whole world. That means you too!"
+      },
+      "gap": {
+        "word": "discouraged",
+        "wrong": [
+          "disappointed",
+          "tired"
+        ]
+      },
+      "sources": [
+        "pg_stray_birds"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_b_gibran_barn",
+      "kind": "ekte",
+      "person": "Kahlil Gibran",
+      "person_info": {
+        "nb": "libanesisk-amerikansk dikter og maler",
+        "sv": "libanesisk-amerikansk poet och målare",
+        "da": "libanesisk-amerikansk digter og maler",
+        "en": "Lebanese-American poet and painter"
+      },
+      "year": 1923,
+      "regions": [
+        "midtosten",
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "Your children are not your children. They are the sons and daughters of Life's longing for itself."
+      },
+      "translation": {
+        "nb": "Barna deres er ikke barna deres. De er sønner og døtre av livets lengsel etter seg selv.",
+        "sv": "Era barn är inte era barn. De är söner och döttrar av livets längtan efter sig självt.",
+        "da": "Jeres børn er ikke jeres børn. De er sønner og døtre af livets længsel efter sig selv."
+      },
+      "context": {
+        "nb": "Kahlil Gibran ble født i Libanon i 1883 og flyttet som barn til USA. «Profeten» (1923) er en av verdens mest solgte diktbøker. I kapitlet om barn sier profeten til foreldrene at de ikke eier barna sine: barna har egne tanker og hører fremtiden til.",
+        "sv": "Kahlil Gibran föddes i Libanon 1883 och flyttade som barn till USA. ”Profeten” (1923) är en av världens mest sålda diktböcker. I kapitlet om barn säger profeten till föräldrarna att de inte äger sina barn: barnen har egna tankar och hör framtiden till.",
+        "da": "Kahlil Gibran blev født i Libanon i 1883 og flyttede som barn til USA. »Profeten« (1923) er en af verdens mest solgte digtsamlinger. I kapitlet om børn siger profeten til forældrene, at de ikke ejer deres børn: børnene har egne tanker og hører fremtiden til.",
+        "en": "Kahlil Gibran was born in Lebanon in 1883 and moved to the United States as a child. The Prophet (1923) is one of the world's best-selling books of poetry. In the chapter on children, the prophet tells parents they do not own their children: children have their own thoughts and belong to the future."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "En dikter fra Libanon skrev at barn ikke tilhører foreldrene sine. Barn har egne tanker og drømmer, og fremtiden er deres!",
+        "sv": "En poet från Libanon skrev att barn inte tillhör sina föräldrar. Barn har egna tankar och drömmar, och framtiden är deras!",
+        "da": "En digter fra Libanon skrev, at børn ikke tilhører deres forældre. Børn har egne tanker og drømme, og fremtiden er deres!",
+        "en": "A poet from Lebanon wrote that children don't belong to their parents. Children have their own thoughts and dreams, and the future is theirs!"
+      },
+      "sources": [
+        "pg_prophet"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_b_lego_bedste",
+      "kind": "ekte",
+      "person": "Ole Kirk Christiansen",
+      "person_info": {
+        "nb": "dansk snekker, grunnla LEGO",
+        "sv": "dansk snickare, grundade LEGO",
+        "da": "dansk tømrer, grundlagde LEGO",
+        "en": "Danish carpenter, founder of LEGO"
+      },
+      "year": 1936,
+      "year_approx": true,
+      "year_shown": false,
+      "regions": [
+        "skandinavia"
+      ],
+      "original": {
+        "lang": "da",
+        "text": "Det bedste er ikke for godt."
+      },
+      "translation": {
+        "nb": "Det beste er ikke for godt.",
+        "sv": "Det bästa är inte för bra.",
+        "en": "Only the best is good enough."
+      },
+      "context": {
+        "nb": "Ole Kirk Christiansen var snekker i Billund i Danmark og begynte å lage leker av tre. På 1930-tallet ga han firmaet navnet LEGO, av «leg godt». Mottoet hans betydde at kvaliteten alltid skulle være på topp. Sønnen Godtfred skar det senere ut på skilt til fabrikkveggen.",
+        "sv": "Ole Kirk Christiansen var snickare i Billund i Danmark och började tillverka leksaker av trä. På 1930-talet gav han firman namnet LEGO, av danskans ”leg godt” (lek bra). Mottot betydde att kvaliteten alltid skulle vara bäst. Sonen Godtfred skar senare ut det på skyltar i fabriken.",
+        "da": "Ole Kirk Christiansen var tømrer i Billund og begyndte at lave legetøj af træ. I 1930'erne gav han firmaet navnet LEGO, af »leg godt«. Mottoet betød, at kvaliteten altid skulle være i top. Sønnen Godtfred skar det senere ud på skilte til fabriksvæggen.",
+        "en": "Ole Kirk Christiansen was a carpenter in Billund, Denmark, who started making wooden toys. In the 1930s he named his firm LEGO, from Danish \"leg godt\" (play well). His motto meant quality must always be top-notch. His son Godtfred later carved it on signs for the factory wall."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Mannen som startet LEGO, lagde først leker av tre. Han ville at alt skulle være skikkelig bra. Navnet LEGO kommer av «leg godt», lek godt!",
+        "sv": "Mannen som startade LEGO gjorde först leksaker av trä. Han ville att allt skulle vara riktigt bra. Namnet LEGO kommer av danskans ”leg godt”, lek bra!",
+        "da": "Manden, der startede LEGO, lavede først legetøj af træ. Han ville have, at alt skulle være rigtig godt. Navnet LEGO kommer af »leg godt«!",
+        "en": "The man who started LEGO first made wooden toys. He wanted everything to be really good. The name LEGO comes from Danish \"leg godt\", play well!"
+      },
+      "sources": [
+        "lex_ole_kirk",
+        "lego_historie"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Ingen kilde gir årstall for mottoet; 1936 er et anslag. Kildene spriker om navnet LEGO (Lex: 1934; LEGO selv: valgt sent i 1935, brukt fra januar 1936). LEGO bruker engelsk «Only the best is good enough».",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_b_saint_exupery_hjertet",
+      "kind": "ekte",
+      "person": "Antoine de Saint-Exupéry",
+      "person_info": {
+        "nb": "fransk flyger og forfatter",
+        "sv": "fransk flygare och författare",
+        "da": "fransk flyver og forfatter",
+        "en": "French pilot and author"
+      },
+      "year": 1943,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "fr",
+        "text": "On ne voit bien qu'avec le cœur. L'essentiel est invisible pour les yeux."
+      },
+      "translation": {
+        "nb": "Man ser bare godt med hjertet. Det viktigste er usynlig for øynene.",
+        "sv": "Man ser bara riktigt med hjärtat. Det viktigaste är osynligt för ögat.",
+        "da": "Man ser kun godt med hjertet. Det vigtigste er usynligt for øjnene.",
+        "en": "You can only see properly with the heart. What matters most is invisible to the eyes."
+      },
+      "context": {
+        "nb": "Antoine de Saint-Exupéry var postflyger og forfatter. «Den lille prinsen» (1943), som han også tegnet selv, handler om en gutt fra en liten planet. En rev lærer prinsen at vennskap gjør noen spesielle, og gir ham denne hemmeligheten til slutt.",
+        "sv": "Antoine de Saint-Exupéry var postflygare och författare. ”Lille prinsen” (1943), som han också illustrerade själv, handlar om en pojke från en liten planet. En räv lär prinsen att vänskap gör någon speciell och ger honom denna hemlighet till sist.",
+        "da": "Antoine de Saint-Exupéry var postflyver og forfatter. »Den lille prins« (1943), som han også selv tegnede, handler om en dreng fra en lille planet. En ræv lærer prinsen, at venskab gør nogen særlige, og giver ham til sidst denne hemmelighed.",
+        "en": "Antoine de Saint-Exupéry was an airmail pilot and author. The Little Prince (1943), which he also illustrated, is about a boy from a tiny planet. A fox teaches the prince that friendship makes someone special, and finally gives him this secret."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "I «Den lille prinsen» forteller en rev en hemmelighet: Det som betyr mest, som vennskap og kjærlighet, kan du ikke se med øynene.",
+        "sv": "I ”Lille prinsen” berättar en räv en hemlighet: Det som betyder mest, som vänskap och kärlek, kan du inte se med ögonen.",
+        "da": "I »Den lille prins« fortæller en ræv en hemmelighed: Det, der betyder mest, som venskab og kærlighed, kan du ikke se med øjnene.",
+        "en": "In The Little Prince a fox shares a secret: the things that matter most, like friendship and love, can't be seen with your eyes."
+      },
+      "gap": {
+        "word": "cœur",
+        "wrong": [
+          "esprit",
+          "cerveau"
+        ]
+      },
+      "sources": [
+        "snl_lille_prinsen",
+        "wq_little_prince"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Teksten er sjekket mot Wikiquote (kap. XXI), ikke mot en trykt utgave. Boken er fortsatt opphavsrettslig vernet i noen land; sitatet er kort.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_b_egner_kardemommeloven",
+      "kind": "ekte",
+      "person": "Thorbjørn Egner",
+      "person_info": {
+        "nb": "norsk barnebokforfatter og tegner",
+        "sv": "norsk barnboksförfattare och tecknare",
+        "da": "norsk børnebogsforfatter og tegner",
+        "en": "Norwegian children's author and illustrator"
+      },
+      "year": 1955,
+      "regions": [
+        "skandinavia"
+      ],
+      "original": {
+        "lang": "nb",
+        "text": "Man skal ikke plage andre, man skal være grei og snill, og for øvrig kan man gjøre hva man vil."
+      },
+      "translation": {
+        "sv": "Man ska inte plåga andra, man ska vara schysst och snäll, och för övrigt får man göra vad man vill.",
+        "da": "Man skal ikke plage andre, man skal være rar og flink, og ellers kan man gøre, hvad man vil.",
+        "en": "You must not bother others, you must be kind and nice, and otherwise you may do as you please."
+      },
+      "context": {
+        "nb": "Kardemommeloven er fra Thorbjørn Egners bok «Folk og røvere i Kardemomme by» (1955). I den fredelige byen er dette den eneste loven, og politimester Bastian passer på den. Til og med røverne Kasper, Jesper og Jonatan blir til slutt snille borgere.",
+        "sv": "Kamomillalagen kommer från Thorbjørn Egners bok ”Folk och rövare i Kamomilla stad” (1955). I den fridfulla staden är detta den enda lagen, och polismästare Bastian vakar över den. Till och med rövarna Kasper, Jesper och Jonatan blir till slut snälla medborgare.",
+        "da": "Kardemommeloven er fra Thorbjørn Egners bog »Folk og røvere i Kardemomme by« (1955). I den fredelige by er dette den eneste lov, og politimester Bastian passer på den. Selv røverne Kasper, Jesper og Jonatan bliver til sidst rare borgere.",
+        "en": "The Cardamom Law comes from Thorbjørn Egner's book When the Robbers Came to Cardamom Town (1955). It is the only law in the peaceful town, and police chief Bastian looks after it. Even the robbers Casper, Jasper and Jonathan end up as good citizens."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "I Kardemomme by finnes bare én lov. Den er så enkel at alle kan huske den. Til og med røverne lærer seg å følge den til slutt!",
+        "sv": "I Kamomilla stad finns bara en lag. Den är så enkel att alla kan komma ihåg den. Till och med rövarna lär sig följa den till slut!",
+        "da": "I Kardemomme by findes kun én lov. Den er så enkel, at alle kan huske den. Selv røverne lærer at følge den til sidst!",
+        "en": "Cardamom Town has only one law. It is so simple that everyone can remember it. Even the robbers learn to follow it in the end!"
+      },
+      "gap": {
+        "word": "snill",
+        "wrong": [
+          "flink",
+          "stille"
+        ]
+      },
+      "sources": [
+        "snl_kardemommeloven"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Norsk ordlyd er bekreftet. De svenske og danske oversettelsene av loven er egne, ikke ordlyden fra de utgitte utgavene.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_b_pele_kjaerlighet",
+      "kind": "ekte",
+      "person": "Pelé",
+      "person_info": {
+        "nb": "brasiliansk fotballspiller",
+        "sv": "brasiliansk fotbollsspelare",
+        "da": "brasiliansk fodboldspiller",
+        "en": "Brazilian footballer"
+      },
+      "year": 1977,
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "Love! Love! Love!"
+      },
+      "translation": {
+        "nb": "Kjærlighet! Kjærlighet! Kjærlighet!",
+        "sv": "Kärlek! Kärlek! Kärlek!",
+        "da": "Kærlighed! Kærlighed! Kærlighed!"
+      },
+      "context": {
+        "nb": "Pelé vant VM tre ganger med Brasil og regnes som en av tidenes beste fotballspillere. 1. oktober 1977 spilte han sin siste kamp, New York Cosmos mot Santos, med én omgang for hvert lag. Før kampen sa han at kjærlighet er det viktigste i livet, og ba publikum rope med ham.",
+        "sv": "Pelé vann VM tre gånger med Brasilien och räknas som en av tidernas bästa fotbollsspelare. Den 1 oktober 1977 spelade han sin sista match, New York Cosmos mot Santos, med en halvlek för varje lag. Före matchen sa han att kärlek är det viktigaste i livet och bad publiken ropa med.",
+        "da": "Pelé vandt VM tre gange med Brasilien og regnes som en af alle tiders bedste fodboldspillere. Den 1. oktober 1977 spillede han sin sidste kamp, New York Cosmos mod Santos, med én halvleg for hvert hold. Før kampen sagde han, at kærlighed er det vigtigste i livet, og bad publikum råbe med.",
+        "en": "Pelé won the World Cup three times with Brazil and is seen as one of the greatest footballers ever. On 1 October 1977 he played his last match, New York Cosmos v Santos, with one half for each team. Beforehand he said love is the most important thing in life and asked the crowd to shout with him."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Fotballkongen Pelé spilte sin aller siste kamp like utenfor New York. Han ba 75 000 mennesker rope med ham: Kjærlighet! Kjærlighet! Kjærlighet!",
+        "sv": "Fotbollskungen Pelé spelade sin allra sista match strax utanför New York. Han bad 75 000 människor ropa med honom: Kärlek! Kärlek! Kärlek!",
+        "da": "Fodboldkongen Pelé spillede sin allersidste kamp lige uden for New York. Han bad 75.000 mennesker råbe med: Kærlighed! Kærlighed! Kærlighed!",
+        "en": "Football king Pelé played his very last match just outside New York. He asked 75,000 people to shout with him: Love! Love! Love!"
+      },
+      "sources": [
+        "history_pele"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Bare én kilde (History.com) er sjekket; den oppgir 75 646 tilskuere. Bekreft gjerne med samtidig avis (f.eks. New York Times 2. oktober 1977).",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_b_ride_stjernene",
+      "kind": "ekte",
+      "person": "Sally Ride",
+      "person_info": {
+        "nb": "første amerikanske kvinne i rommet",
+        "sv": "första amerikanska kvinnan i rymden",
+        "da": "første amerikanske kvinde i rummet",
+        "en": "first American woman in space"
+      },
+      "year": 1998,
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "The stars don't look bigger, but they do look brighter."
+      },
+      "translation": {
+        "nb": "Stjernene ser ikke større ut, men de ser klarere ut.",
+        "sv": "Stjärnorna ser inte större ut, men de ser klarare ut.",
+        "da": "Stjernerne ser ikke større ud, men de ser klarere ud."
+      },
+      "context": {
+        "nb": "Sally Ride ble i 1983 den første amerikanske kvinnen i rommet, med romfergen Challenger. Senere jobbet hun for å få flere jenter til å like naturfag. I et nettintervju hos Scholastic i 1998 svarte hun elever på hvordan stjernene ser ut fra rommet.",
+        "sv": "Sally Ride blev 1983 den första amerikanska kvinnan i rymden, med rymdfärjan Challenger. Senare arbetade hon för att få fler flickor att gilla naturvetenskap. I en nätintervju hos Scholastic 1998 svarade hon elever på hur stjärnorna ser ut från rymden.",
+        "da": "Sally Ride blev i 1983 den første amerikanske kvinde i rummet, med rumfærgen Challenger. Senere arbejdede hun for at få flere piger til at holde af naturfag. I et netinterview hos Scholastic i 1998 svarede hun elever på, hvordan stjernerne ser ud fra rummet.",
+        "en": "In 1983 Sally Ride became the first American woman in space, aboard the shuttle Challenger. Later she worked to get more girls interested in science. In a 1998 online interview with Scholastic she answered pupils' questions about how the stars look from space."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Barn spurte astronauten Sally Ride hvordan stjernene ser ut fra rommet. Svaret: ikke større, men mye klarere!",
+        "sv": "Barn frågade astronauten Sally Ride hur stjärnorna ser ut från rymden. Svaret: inte större, men mycket klarare!",
+        "da": "Børn spurgte astronauten Sally Ride, hvordan stjernerne ser ud fra rummet. Svaret: ikke større, men meget klarere!",
+        "en": "Children asked astronaut Sally Ride how the stars look from space. Her answer: not bigger, but much brighter!"
+      },
+      "gap": {
+        "word": "brighter",
+        "wrong": [
+          "smaller",
+          "closer"
+        ]
+      },
+      "sources": [
+        "space_ride",
+        "todayinsci_ride"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "To sekundærkilder (Space.com, Today in Science History) viser til Scholastics nettintervju 20. november 1998; originalintervjuet er ikke sjekket.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_b_goodall_forstaa",
+      "kind": "ekte",
+      "person": "Jane Goodall",
+      "person_info": {
+        "nb": "britisk forsker på sjimpanser",
+        "sv": "brittisk schimpansforskare",
+        "da": "britisk chimpanseforsker",
+        "en": "British chimpanzee researcher"
+      },
+      "year": 2002,
+      "regions": [
+        "europa",
+        "afrika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "The greatest danger to our future is apathy."
+      },
+      "translation": {
+        "nb": "Den største faren for framtiden vår er likegyldighet.",
+        "sv": "Den största faran för vår framtid är likgiltighet.",
+        "da": "Den største fare for vores fremtid er ligegyldighed."
+      },
+      "context": {
+        "nb": "Jane Goodall begynte i 1960 å studere sjimpanser i Gombe i Tanzania. Hun oppdaget blant annet at de lager og bruker redskaper. Senere reiste hun verden rundt for å verne naturen og startet barne- og ungdomsprogrammet Roots & Shoots. Ordene er fra en artikkel hun selv skrev i det amerikanske bladet TIME i 2002.",
+        "sv": "Jane Goodall började 1960 studera schimpanser i Gombe i Tanzania. Hon upptäckte bland annat att de gör och använder redskap. Senare reste hon jorden runt för att skydda naturen och startade barn- och ungdomsprogrammet Roots & Shoots. Orden kommer från en artikel hon själv skrev i den amerikanska tidningen TIME 2002.",
+        "da": "Jane Goodall begyndte i 1960 at studere chimpanser i Gombe i Tanzania. Hun opdagede blandt andet, at de laver og bruger redskaber. Senere rejste hun verden rundt for at beskytte naturen og startede børne- og ungdomsprogrammet Roots & Shoots. Ordene er fra en artikel, hun selv skrev i det amerikanske blad TIME i 2002.",
+        "en": "In 1960 Jane Goodall began studying chimpanzees at Gombe in Tanzania. Among other things she discovered that they make and use tools. Later she travelled the world to protect nature and founded the youth programme Roots & Shoots. The words come from an article she wrote herself for the American magazine TIME in 2002."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Jane Goodall bodde blant sjimpanser i Afrika. Hun mente at det farligste er når folk ikke bryr seg om naturen og om hverandre.",
+        "sv": "Jane Goodall bodde bland schimpanser i Afrika. Hon menade att det farligaste är när människor inte bryr sig om naturen och om varandra.",
+        "da": "Jane Goodall boede blandt chimpanser i Afrika. Hun mente, at det farligste er, når folk er ligeglade med naturen og med hinanden.",
+        "en": "Jane Goodall lived among chimpanzees in Africa. She believed the most dangerous thing is when people don't care about nature or about each other."
+      },
+      "sources": [
+        "time_goodall_2002"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_b_kipchoge_grenser",
+      "kind": "ekte",
+      "person": "Eliud Kipchoge",
+      "person_info": {
+        "nb": "kenyansk maratonløper",
+        "sv": "kenyansk maratonlöpare",
+        "da": "kenyansk maratonløber",
+        "en": "Kenyan marathon runner"
+      },
+      "year": 2019,
+      "regions": [
+        "afrika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "No human is limited."
+      },
+      "translation": {
+        "nb": "Ingen mennesker har grenser.",
+        "sv": "Ingen människa har gränser.",
+        "da": "Intet menneske har grænser."
+      },
+      "context": {
+        "nb": "12. oktober 2019 løp Eliud Kipchoge fra Kenya maratondistansen, 42,2 kilometer, på 1:59:40 i Wien. Han var det første mennesket under to timer. Det var et spesialløp med fartsholdere og ble ikke godkjent som verdensrekord. Etterpå sa han at ingen mennesker har grenser.",
+        "sv": "Den 12 oktober 2019 sprang Eliud Kipchoge från Kenya maratondistansen, 42,2 kilometer, på 1:59:40 i Wien. Han var den första människan under två timmar. Det var ett specialopp med farthållare och godkändes inte som världsrekord. Efteråt sa han att ingen människa har gränser.",
+        "da": "Den 12. oktober 2019 løb Eliud Kipchoge fra Kenya maratondistancen, 42,2 kilometer, på 1:59:40 i Wien. Han var det første menneske under to timer. Det var et specialløb med fartholdere og blev ikke godkendt som verdensrekord. Bagefter sagde han, at intet menneske har grænser.",
+        "en": "On 12 October 2019 Eliud Kipchoge of Kenya ran the marathon distance, 42.2 kilometres, in 1:59:40 in Vienna. He was the first human under two hours. It was a special event with pacemakers and was not ratified as a world record. Afterwards he said no human is limited."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Eliud Kipchoge løp et helt maraton på under to timer. Ingen hadde klart det før! Han ville vise at vi kan mer enn vi tror.",
+        "sv": "Eliud Kipchoge sprang ett helt maraton på under två timmar. Ingen hade klarat det förut! Han ville visa att vi kan mer än vi tror.",
+        "da": "Eliud Kipchoge løb et helt maraton på under to timer. Ingen havde klaret det før! Han ville vise, at vi kan mere, end vi tror.",
+        "en": "Eliud Kipchoge ran a whole marathon in under two hours. Nobody had done it before! He wanted to show that we can do more than we think."
+      },
+      "gap": {
+        "word": "limited",
+        "wrong": [
+          "alone",
+          "perfect"
+        ]
+      },
+      "sources": [
+        "wa_kipchoge"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_b_einstein_fisken",
+      "kind": "feiltilskrevet",
+      "person": "Albert Einstein",
+      "person_info": {
+        "nb": "tysk-amerikansk fysiker",
+        "sv": "tysk-amerikansk fysiker",
+        "da": "tysk-amerikansk fysiker",
+        "en": "German-American physicist"
+      },
+      "regions": [
+        "europa",
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "Everybody is a genius. But if you judge a fish by its ability to climb a tree, it will live its whole life believing that it is stupid."
+      },
+      "translation": {
+        "nb": "Alle er genier. Men hvis du bedømmer en fisk etter hvor godt den klatrer i trær, vil den leve hele livet og tro at den er dum.",
+        "sv": "Alla är genier. Men om du bedömer en fisk efter hur bra den klättrar i träd, kommer den att leva hela livet i tron att den är dum.",
+        "da": "Alle er genier. Men hvis du bedømmer en fisk efter, hvor godt den klatrer i træer, vil den leve hele livet i den tro, at den er dum."
+      },
+      "context": {
+        "nb": "Albert Einstein (1879–1955) er kjent for relativitetsteorien og fikk Nobelprisen i fysikk i 1921. Han er kanskje den personen i verden som flest sitater blir tillagt, også mange han aldri sa.",
+        "sv": "Albert Einstein (1879–1955) är känd för relativitetsteorin och fick Nobelpriset i fysik 1921. Han är kanske den person i världen som flest citat tillskrivs, även många han aldrig sa.",
+        "da": "Albert Einstein (1879–1955) er kendt for relativitetsteorien og fik Nobelprisen i fysik i 1921. Han er måske den person i verden, flest citater tillægges, også mange han aldrig sagde.",
+        "en": "Albert Einstein (1879–1955) is famous for the theory of relativity and won the 1921 Nobel Prize in Physics. He may be the person most often credited with quotes, including many he never said."
+      },
+      "truth": {
+        "nb": "Ingen har funnet sitatet hos Einstein. Den nærmeste versjonen er fra en selvhjelpsbok fra 2004. Ideen kommer trolig fra en fabel fra 1898 om dyr på skolen som alle måtte lære å svømme, klatre, løpe og fly.",
+        "sv": "Ingen har hittat citatet hos Einstein. Den närmaste versionen kommer från en självhjälpsbok från 2004. Idén kommer troligen från en fabel från 1898 om djur i skolan som alla måste lära sig simma, klättra, springa och flyga.",
+        "da": "Ingen har fundet citatet hos Einstein. Den nærmeste version er fra en selvhjælpsbog fra 2004. Idéen kommer nok fra en fabel fra 1898 om dyr i skolen, der alle skulle lære at svømme, klatre, løbe og flyve.",
+        "en": "Nobody has found the quote in Einstein's words. The closest version is from a 2004 self-help book. The idea probably comes from an 1898 fable about animals at a school where all had to learn to swim, climb, run and fly."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Klok tanke, men Einstein sa det ikke! Den kommer trolig fra en gammel fabel om dyr på skolen. Alle er flinke til noe forskjellig.",
+        "sv": "Klok tanke, men Einstein sa det inte! Den kommer troligen från en gammal fabel om djur i skolan. Alla är bra på olika saker.",
+        "da": "Klog tanke, men Einstein sagde det ikke! Den kommer nok fra en gammel fabel om dyr i skolen. Alle er gode til noget forskelligt.",
+        "en": "A wise thought, but Einstein didn't say it! It probably comes from an old fable about animals at school. Everyone is good at different things."
+      },
+      "sources": [
+        "qi_fish"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_b_disney_droemme",
+      "kind": "feiltilskrevet",
+      "person": "Walt Disney",
+      "person_info": {
+        "nb": "amerikansk tegnefilmskaper",
+        "sv": "amerikansk animatör och filmproducent",
+        "da": "amerikansk tegnefilmsskaber",
+        "en": "American animator and film producer"
+      },
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "If you can dream it, you can do it."
+      },
+      "translation": {
+        "nb": "Hvis du kan drømme det, kan du gjøre det.",
+        "sv": "Om du kan drömma det, kan du göra det.",
+        "da": "Hvis du kan drømme det, kan du gøre det."
+      },
+      "context": {
+        "nb": "Walt Disney (1901–1966) skapte Mikke Mus, laget den første lange tegnefilmen i farger, «Snøhvit og de sju dvergene» (1937), og åpnet Disneyland i 1955.",
+        "sv": "Walt Disney (1901–1966) skapade Musse Pigg, gjorde den första långa tecknade filmen i färg, ”Snövit och de sju dvärgarna” (1937), och öppnade Disneyland 1955.",
+        "da": "Walt Disney (1901–1966) skabte Mickey Mouse, lavede den første lange tegnefilm i farver, »Snehvide og de syv små dværge« (1937), og åbnede Disneyland i 1955.",
+        "en": "Walt Disney (1901–1966) created Mickey Mouse, made the first full-length colour cartoon feature, Snow White and the Seven Dwarfs (1937), and opened Disneyland in 1955."
+      },
+      "truth": {
+        "nb": "Disneys egen arkivar, Dave Smith, sier at Walt aldri sa dette. Disney-designeren Tom Fitzgerald forteller at han skrev linjen «If we can dream it, we can do it» til attraksjonen Horizons i Epcot, som åpnet i 1983, 17 år etter at Walt døde.",
+        "sv": "Disneys egen arkivarie, Dave Smith, säger att Walt aldrig sa detta. Disneydesignern Tom Fitzgerald berättar att han skrev raden ”If we can dream it, we can do it” till attraktionen Horizons i Epcot, som öppnade 1983, 17 år efter Walts död.",
+        "da": "Disneys egen arkivar, Dave Smith, siger, at Walt aldrig sagde det. Disney-designeren Tom Fitzgerald fortæller, at han skrev linjen »If we can dream it, we can do it« til forlystelsen Horizons i Epcot, der åbnede i 1983, 17 år efter Walts død.",
+        "en": "Disney's own archivist, Dave Smith, says Walt never said this. Disney Imagineer Tom Fitzgerald says he wrote the line \"If we can dream it, we can do it\" for the Horizons attraction at Epcot, which opened in 1983, 17 years after Walt died."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Mange tror Walt Disney sa dette, men nei! En Disney-designer skrev det til en fornøyelsespark i 1983, lenge etter at Walt var død.",
+        "sv": "Många tror att Walt Disney sa detta, men nej! En Disneydesigner skrev det till en nöjespark 1983, långt efter att Walt hade dött.",
+        "da": "Mange tror, Walt Disney sagde det, men nej! En Disney-designer skrev det til en forlystelsespark i 1983, længe efter at Walt var død.",
+        "en": "Lots of people think Walt Disney said this, but no! A Disney designer wrote it for a theme park in 1983, long after Walt had died."
+      },
+      "sources": [
+        "d23_dream"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Reklametekstforfatter Sheralyn Silverstein hevder å ha skrevet en lignende linje for General Electric i 1981. Opphavet er altså ikke helt avklart, men det er ikke Walt Disney.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_b_leonardo_flyging",
+      "kind": "feiltilskrevet",
+      "person": "Leonardo da Vinci",
+      "person_info": {
+        "nb": "italiensk kunstner og oppfinner",
+        "sv": "italiensk konstnär och uppfinnare",
+        "da": "italiensk kunstner og opfinder",
+        "en": "Italian artist and inventor"
+      },
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "Once you have tasted flight, you will forever walk the earth with your eyes turned skyward, for there you have been, and there you will always long to return."
+      },
+      "translation": {
+        "nb": "Når du først har smakt på det å fly, vil du alltid gå på jorden med blikket mot himmelen, for der har du vært, og dit vil du alltid lengte tilbake.",
+        "sv": "När du väl har smakat på att flyga kommer du alltid att gå på jorden med blicken mot himlen, för där har du varit, och dit kommer du alltid att längta tillbaka.",
+        "da": "Når du først har smagt på at flyve, vil du altid gå på jorden med blikket mod himlen, for der har du været, og dertil vil du altid længes tilbage."
+      },
+      "context": {
+        "nb": "Leonardo da Vinci (1452–1519) malte «Mona Lisa» og fylte notatbøkene sine med tegninger av flygemaskiner, fallskjerm og studier av hvordan fugler flyr.",
+        "sv": "Leonardo da Vinci (1452–1519) målade ”Mona Lisa” och fyllde sina anteckningsböcker med teckningar av flygmaskiner, fallskärm och studier av hur fåglar flyger.",
+        "da": "Leonardo da Vinci (1452–1519) malede »Mona Lisa« og fyldte sine notesbøger med tegninger af flyvemaskiner, faldskærm og studier af, hvordan fugle flyver.",
+        "en": "Leonardo da Vinci (1452–1519) painted the Mona Lisa and filled his notebooks with drawings of flying machines, a parachute and studies of how birds fly."
+      },
+      "truth": {
+        "nb": "Sitatet finnes ikke i Leonardos notatbøker. Det kommer trolig fra den amerikanske undervisningsfilmen «I, Leonardo da Vinci» fra 1965, der manusforfatteren John H. Secondari la oppdiktede tanker i munnen på Leonardo.",
+        "sv": "Citatet finns inte i Leonardos anteckningsböcker. Det kommer troligen från den amerikanska undervisningsfilmen ”I, Leonardo da Vinci” från 1965, där manusförfattaren John H. Secondari lade påhittade tankar i munnen på Leonardo.",
+        "da": "Citatet findes ikke i Leonardos notesbøger. Det kommer nok fra den amerikanske undervisningsfilm »I, Leonardo da Vinci« fra 1965, hvor manuskriptforfatteren John H. Secondari lagde opdigtede tanker i munden på Leonardo.",
+        "en": "The quote is not in Leonardo's notebooks. It probably comes from the 1965 American educational film \"I, Leonardo da Vinci\", in which writer John H. Secondari put invented thoughts into Leonardo's mouth."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Leonardo drømte om å fly, men disse ordene skrev han ikke. De ble diktet opp til en film om ham i 1965, nesten 450 år senere.",
+        "sv": "Leonardo drömde om att flyga, men de här orden skrev han inte. De hittades på till en film om honom 1965, nästan 450 år senare.",
+        "da": "Leonardo drømte om at flyve, men disse ord skrev han ikke. De blev digtet til en film om ham i 1965, næsten 450 år senere.",
+        "en": "Leonardo dreamed of flying, but he never wrote these words. They were made up for a film about him in 1965, almost 450 years later."
+      },
+      "sources": [
+        "qi_flight"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_b_michelangelo_david",
+      "kind": "feiltilskrevet",
+      "person": "Michelangelo",
+      "person_info": {
+        "nb": "italiensk billedhugger og maler",
+        "sv": "italiensk skulptör och målare",
+        "da": "italiensk billedhugger og maler",
+        "en": "Italian sculptor and painter"
+      },
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "You just chip away everything that doesn't look like David."
+      },
+      "translation": {
+        "nb": "Du hogger bare bort alt som ikke ligner på David.",
+        "sv": "Du hugger bara bort allt som inte liknar David.",
+        "da": "Du hugger bare alt det væk, der ikke ligner David."
+      },
+      "context": {
+        "nb": "Michelangelo (1475–1564) hogg statuen «David» ut av en stor marmorblokk i Firenze i årene 1501–1504. Den er over fem meter høy. Ifølge en kjent historie svarte han slik da noen spurte hvordan han hadde klart det.",
+        "sv": "Michelangelo (1475–1564) högg statyn ”David” ur ett stort marmorblock i Florens åren 1501–1504. Den är över fem meter hög. Enligt en känd historia svarade han så här när någon frågade hur han hade burit sig åt.",
+        "da": "Michelangelo (1475–1564) huggede statuen »David« ud af en stor marmorblok i Firenze i årene 1501–1504. Den er over fem meter høj. Ifølge en kendt historie svarede han sådan, da nogen spurgte, hvordan han havde båret sig ad.",
+        "en": "Michelangelo (1475–1564) carved the statue of David from a huge block of marble in Florence between 1501 and 1504. It stands over five metres tall. According to a well-known story, this was his answer when someone asked how he had done it."
+      },
+      "truth": {
+        "nb": "Det er en vits, og ingen kilder fra Michelangelos tid har den. En lignende spøk om hvor lett det er å hogge en statue sto i et amerikansk blad i 1879. I 1963 handlet den om å hogge ut en elefant, og først i 1964, 400 år etter at Michelangelo døde, ble den fortalt om ham og David.",
+        "sv": "Det är ett skämt, och inga källor från Michelangelos tid har det. Ett liknande skämt om hur lätt det är att hugga en staty stod i en amerikansk tidskrift 1879. År 1963 handlade det om att hugga ut en elefant, och först 1964, 400 år efter Michelangelos död, berättades det om honom och David.",
+        "da": "Det er en vits, og ingen kilder fra Michelangelos tid har den. En lignende spøg om, hvor let det er at hugge en statue, stod i et amerikansk blad i 1879. I 1963 handlede den om at hugge en elefant ud, og først i 1964, 400 år efter Michelangelos død, blev den fortalt om ham og David.",
+        "en": "It is a joke, and no source from Michelangelo's time has it. A similar quip about how easy it is to carve a statue appeared in an American paper in 1879. In 1963 it was about carving an elephant, and only in 1964, 400 years after Michelangelo died, was it told about him and David."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "En morsom vits, men Michelangelo sa det ikke. Den ble først fortalt om ham 400 år etter at han døde. Før det handlet vitsen om en elefant!",
+        "sv": "Ett roligt skämt, men Michelangelo sa det inte. Det berättades om honom först 400 år efter hans död. Innan dess handlade skämtet om en elefant!",
+        "da": "En sjov vits, men Michelangelo sagde det ikke. Den blev først fortalt om ham 400 år efter hans død. Før det handlede vitsen om en elefant!",
+        "en": "A funny joke, but Michelangelo didn't say it. It was first told about him 400 years after he died. Before that the joke was about an elephant!"
+      },
+      "sources": [
+        "qi_chip_away",
+        "snl_michelangelo"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_b_doyle_watson",
+      "kind": "feiltilskrevet",
+      "person": "Arthur Conan Doyle",
+      "person_info": {
+        "nb": "skotsk forfatter, skapte Sherlock Holmes",
+        "sv": "skotsk författare, skapade Sherlock Holmes",
+        "da": "skotsk forfatter, skabte Sherlock Holmes",
+        "en": "Scottish author, creator of Sherlock Holmes"
+      },
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "Elementary, my dear Watson."
+      },
+      "translation": {
+        "nb": "Elementært, min kjære Watson.",
+        "sv": "Elementärt, min käre Watson.",
+        "da": "Elementært, min kære Watson."
+      },
+      "context": {
+        "nb": "Arthur Conan Doyle skrev fire romaner og 56 noveller om mesterdetektiven Sherlock Holmes og vennen doktor Watson, fra 1887 til 1927. Replikken er kjent som Holmes' faste uttrykk.",
+        "sv": "Arthur Conan Doyle skrev fyra romaner och 56 noveller om mästerdetektiven Sherlock Holmes och vännen doktor Watson, från 1887 till 1927. Repliken är känd som Holmes fasta uttryck.",
+        "da": "Arthur Conan Doyle skrev fire romaner og 56 noveller om mesterdetektiven Sherlock Holmes og vennen doktor Watson, fra 1887 til 1927. Replikken er kendt som Holmes' faste udtryk.",
+        "en": "Arthur Conan Doyle wrote four novels and 56 stories about the master detective Sherlock Holmes and his friend Dr Watson, from 1887 to 1927. The line is known as Holmes's catchphrase."
+      },
+      "truth": {
+        "nb": "Holmes sier aldri dette i Doyles bøker. Han sier «elementært» og «min kjære Watson», men ikke sammen. Uttrykket finnes i aviser fra 1908 og i P.G. Wodehouses roman «Psmith, Journalist» (1915), og ble kjent fra filmen «The Return of Sherlock Holmes» (1929).",
+        "sv": "Holmes säger aldrig detta i Doyles böcker. Han säger ”elementärt” och ”min käre Watson”, men inte tillsammans. Uttrycket finns i tidningar från 1908 och i P.G. Wodehouses roman ”Psmith, Journalist” (1915) och blev känt genom filmen ”The Return of Sherlock Holmes” (1929).",
+        "da": "Holmes siger aldrig dette i Doyles bøger. Han siger »elementært« og »min kære Watson«, men ikke sammen. Udtrykket findes i aviser fra 1908 og i P.G. Wodehouses roman »Psmith, Journalist« (1915) og blev kendt fra filmen »The Return of Sherlock Holmes« (1929).",
+        "en": "Holmes never says this in Doyle's books. He says \"elementary\" and \"my dear Watson\", but never together. The phrase appears in newspapers from 1908 and in P.G. Wodehouse's Psmith, Journalist (1915), and became famous through the 1929 film The Return of Sherlock Holmes."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Alle tror Sherlock Holmes sier dette, men det står ikke i en eneste av bøkene! Det ble kjent fra en film i 1929.",
+        "sv": "Alla tror att Sherlock Holmes säger detta, men det står inte i en enda av böckerna! Det blev känt genom en film 1929.",
+        "da": "Alle tror, Sherlock Holmes siger det, men det står ikke i en eneste af bøgerne! Det blev kendt fra en film i 1929.",
+        "en": "Everyone thinks Sherlock Holmes says this, but it isn't in a single one of the books! It became famous from a 1929 film."
+      },
+      "sources": [
+        "qi_watson"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_b_seuss_smil",
+      "kind": "feiltilskrevet",
+      "person": "Dr. Seuss",
+      "person_info": {
+        "nb": "amerikansk barnebokforfatter",
+        "sv": "amerikansk barnboksförfattare",
+        "da": "amerikansk børnebogsforfatter",
+        "en": "American children's author"
+      },
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "Don't cry because it's over, smile because it happened."
+      },
+      "translation": {
+        "nb": "Ikke gråt fordi det er over, smil fordi det skjedde.",
+        "sv": "Gråt inte för att det är över, le för att det hände.",
+        "da": "Græd ikke, fordi det er forbi, smil, fordi det skete."
+      },
+      "context": {
+        "nb": "Dr. Seuss (Theodor Geisel, 1904–1991) skrev og tegnet morsomme rimbøker som «Katten i hatten» (1957) og «Grinchen».",
+        "sv": "Dr. Seuss (Theodor Geisel, 1904–1991) skrev och tecknade roliga rimböcker som ”Katten i hatten” (1957) och ”Grinchen”.",
+        "da": "Dr. Seuss (Theodor Geisel, 1904–1991) skrev og tegnede sjove rimbøger som »Katten i hatten« (1957) og »Grinchen«.",
+        "en": "Dr. Seuss (Theodor Geisel, 1904–1991) wrote and illustrated funny rhyming books such as The Cat in the Hat (1957) and How the Grinch Stole Christmas!"
+      },
+      "truth": {
+        "nb": "Ingen har funnet ordene hos Dr. Seuss. En lignende linje står i et tysk dikt av Ludwig Jacobowski fra 1899. En engelsk versjon er kjent fra 1988, og først i 1998, etter at Seuss var død, ble den knyttet til ham.",
+        "sv": "Ingen har hittat orden hos Dr. Seuss. En liknande rad finns i en tysk dikt av Ludwig Jacobowski från 1899. En engelsk version är känd från 1988, och först 1998, efter Seuss död, knöts den till honom.",
+        "da": "Ingen har fundet ordene hos Dr. Seuss. En lignende linje står i et tysk digt af Ludwig Jacobowski fra 1899. En engelsk version kendes fra 1988, og først i 1998, efter Seuss' død, blev den knyttet til ham.",
+        "en": "Nobody has found the words in Dr. Seuss's work. A similar line appears in an 1899 German poem by Ludwig Jacobowski. An English version is known from 1988, and it was only linked to Seuss in 1998, after he died."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Fint sagt, men det står ikke i noen av bøkene til Dr. Seuss. En tysk dikter skrev noe lignende for over hundre år siden.",
+        "sv": "Fint sagt, men det står inte i någon av Dr. Seuss böcker. En tysk poet skrev något liknande för över hundra år sedan.",
+        "da": "Fint sagt, men det står ikke i nogen af Dr. Seuss' bøger. En tysk digter skrev noget lignende for over hundrede år siden.",
+        "en": "Nicely put, but it isn't in any Dr. Seuss book. A German poet wrote something similar over a hundred years ago."
+      },
+      "sources": [
+        "qi_smile"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_b_wilde_deg_selv",
+      "kind": "feiltilskrevet",
+      "person": "Oscar Wilde",
+      "person_info": {
+        "nb": "irsk forfatter og vittig dramatiker",
+        "sv": "irländsk författare och dramatiker",
+        "da": "irsk forfatter og dramatiker",
+        "en": "Irish writer and playwright"
+      },
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "Be yourself; everyone else is already taken."
+      },
+      "translation": {
+        "nb": "Vær deg selv – alle andre er allerede opptatt.",
+        "sv": "Var dig själv – alla andra är redan upptagna.",
+        "da": "Vær dig selv – alle andre er allerede optaget."
+      },
+      "context": {
+        "nb": "Oscar Wilde (1854–1900) var kjent for sine vittige replikker og skrev blant annet eventyret «Den selviske kjempen» og komedien «Bunbury» (The Importance of Being Earnest).",
+        "sv": "Oscar Wilde (1854–1900) var känd för sina kvicka repliker och skrev bland annat sagan ”Den själviske jätten” och komedin ”Mister Ernest”.",
+        "da": "Oscar Wilde (1854–1900) var kendt for sine vittige replikker og skrev blandt andet eventyret »Den selviske kæmpe« og komedien »Bunbury«.",
+        "en": "Oscar Wilde (1854–1900) was famous for his witty lines and wrote, among other things, the fairy tale \"The Selfish Giant\" and the comedy The Importance of Being Earnest."
+      },
+      "truth": {
+        "nb": "Sitatet finnes ikke i Wildes bøker, skuespill eller brev, og heller ikke i store samlinger av hans ord. Det eldste kjente eksemplet er fra 1999, 99 år etter at Wilde døde.",
+        "sv": "Citatet finns inte i Wildes böcker, pjäser eller brev, och inte heller i stora samlingar av hans ord. Det äldsta kända exemplet är från 1999, 99 år efter Wildes död.",
+        "da": "Citatet findes ikke i Wildes bøger, skuespil eller breve og heller ikke i store samlinger af hans ord. Det ældste kendte eksempel er fra 1999, 99 år efter Wildes død.",
+        "en": "The quote is not in Wilde's books, plays or letters, nor in large collections of his sayings. The earliest known example is from 1999, 99 years after Wilde died."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Det høres ut som den morsomme Oscar Wilde, men han sa det ikke. Sitatet dukket først opp i 1999, nesten hundre år etter at han døde.",
+        "sv": "Det låter som den roliga Oscar Wilde, men han sa det inte. Citatet dök upp först 1999, nästan hundra år efter hans död.",
+        "da": "Det lyder som den sjove Oscar Wilde, men han sagde det ikke. Citatet dukkede først op i 1999, næsten hundrede år efter hans død.",
+        "en": "It sounds like witty Oscar Wilde, but he didn't say it. The quote first appeared in 1999, almost a hundred years after he died."
+      },
+      "sources": [
+        "qi_be_yourself"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    }
+  ]
+}

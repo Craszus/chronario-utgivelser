@@ -1,0 +1,3611 @@
+{
+  "pack": "personer_01",
+  "people": [
+    {
+      "id": "per_harald_harfagre",
+      "name": {
+        "nb": "Harald Hårfagre",
+        "sv": "Harald Hårfager",
+        "da": "Harald Hårfager",
+        "en": "Harald Fairhair"
+      },
+      "born": 865,
+      "died": 932,
+      "approx": true,
+      "dates": "reign",
+      "era": "vikingtiden",
+      "regions": [
+        "skandinavia"
+      ],
+      "free": true,
+      "child": true,
+      "role": {
+        "nb": "konge i Norge",
+        "sv": "kung i Norge",
+        "da": "konge i Norge",
+        "en": "king in Norway"
+      },
+      "image": {
+        "file": "assets/media/por_harald_harfagre.jpg",
+        "alt": {
+          "nb": "Harald Hårfagre får riket av faren, bilde fra Flateyjarbók",
+          "sv": "Harald Hårfager får riket av sin far, bild ur Flateyjarbók",
+          "da": "Harald Hårfager får riget af sin far, billede fra Flateyjarbók",
+          "en": "Harald Fairhair receives the kingdom from his father, from Flateyjarbók"
+        },
+        "license": "PD",
+        "author": "Ukjent (Flateyjarbók, 1300-tallet)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Flateyjarbok_Haraldr_Halfdan.jpg"
+      },
+      "facts": [
+        {
+          "nb": "Harald var konge i Norge fra rundt 865 til han døde omkring 930–933.",
+          "sv": "Harald var kung i Norge från omkring 865 till sin död runt 930–933.",
+          "da": "Harald var konge i Norge fra omkring 865 til sin død omkring 930–933.",
+          "en": "Harald was king in Norway from around 865 until his death around 930–933."
+        },
+        {
+          "nb": "Han regnes tradisjonelt som den første kongen over hele Norge, etter slaget i Hafrsfjord.",
+          "sv": "Han räknas traditionellt som den förste kungen över hela Norge, efter slaget i Hafrsfjord.",
+          "da": "Han regnes traditionelt som den første konge over hele Norge, efter slaget i Hafrsfjord.",
+          "en": "He is traditionally seen as the first king of all Norway, after the battle of Hafrsfjord."
+        },
+        {
+          "nb": "Ifølge sagaene ville han ikke klippe håret før Norge var samlet. Derav navnet Hårfagre.",
+          "sv": "Enligt sagorna ville han inte klippa håret förrän Norge var enat. Därav namnet Hårfager.",
+          "da": "Ifølge sagaerne ville han ikke klippe håret, før Norge var samlet. Deraf navnet Hårfager.",
+          "en": "According to the sagas he refused to cut his hair until Norway was united. Hence the name."
+        }
+      ],
+      "clues": [
+        {
+          "nb": "Jeg levde på 800-tallet, i vikingtiden.",
+          "sv": "Jag levde på 800-talet, under vikingatiden.",
+          "da": "Jeg levede i 800-tallet, i vikingetiden.",
+          "en": "I lived in the 800s, in the Viking Age."
+        },
+        {
+          "nb": "Riket mitt hadde trolig sitt sentrum på Sør-Vestlandet i Norge.",
+          "sv": "Mitt rike hade troligen sitt centrum på sydvästra Norges kust.",
+          "da": "Mit rige havde formentlig sit centrum i det sydvestlige Norge.",
+          "en": "My kingdom was probably centred in south-western Norway."
+        },
+        {
+          "nb": "Skalder diktet om meg, men sagaene om meg ble skrevet flere hundre år senere.",
+          "sv": "Skalder diktade om mig, men sagorna om mig skrevs flera hundra år senare.",
+          "da": "Skjalde digtede om mig, men sagaerne om mig blev skrevet flere hundrede år senere.",
+          "en": "Skalds made poems about me, but the sagas about me were written centuries later."
+        },
+        {
+          "nb": "Jeg vant et kjent slag i Hafrsfjord, ved Stavanger.",
+          "sv": "Jag vann ett berömt slag i Hafrsfjord, vid Stavanger.",
+          "da": "Jeg vandt et kendt slag i Hafrsfjord ved Stavanger.",
+          "en": "I won a famous battle at Hafrsfjord, near Stavanger."
+        },
+        {
+          "nb": "Ifølge sagaene klippet jeg ikke håret før Norge var samlet.",
+          "sv": "Enligt sagorna klippte jag inte håret förrän Norge var enat.",
+          "da": "Ifølge sagaerne klippede jeg ikke håret, før Norge var samlet.",
+          "en": "According to the sagas, I did not cut my hair until Norway was united."
+        }
+      ],
+      "interview": [
+        {
+          "q": {
+            "nb": "Var du konge over hele Norge?",
+            "sv": "Var du kung över hela Norge?",
+            "da": "Var du konge over hele Norge?",
+            "en": "Were you king of all Norway?"
+          },
+          "a": {
+            "nb": "Det har vært fortalt slik. Men historikere i dag mener at riket mitt nok var størst på Sør-Vestlandet, og at samlingen av Norge tok lang tid etter meg.",
+            "sv": "Så har det berättats. Men historiker i dag menar att mitt rike nog var störst på Norges sydvästkust och att enandet av Norge tog lång tid efter mig.",
+            "da": "Sådan er det blevet fortalt. Men historikere mener i dag, at mit rige nok var størst i det sydvestlige Norge, og at samlingen af Norge tog lang tid efter mig.",
+            "en": "That is how the story goes. But historians today think my kingdom was probably largest in south-western Norway, and that uniting Norway took a long time after me."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hvordan vet vi om deg?",
+            "sv": "Hur vet vi något om dig?",
+            "da": "Hvordan ved vi noget om dig?",
+            "en": "How do we know about you?"
+          },
+          "a": {
+            "nb": "Noen få dikt fra min egen tid nevner meg og slaget i Hafrsfjord. Det meste vi hører om meg, kommer fra sagaer som ble skrevet ned på 1100- og 1200-tallet.",
+            "sv": "Några få dikter från min egen tid nämner mig och slaget i Hafrsfjord. Det mesta om mig kommer från sagor som skrevs ned på 1100- och 1200-talet.",
+            "da": "Nogle få digte fra min egen tid nævner mig og slaget i Hafrsfjord. Det meste om mig kommer fra sagaer, der blev skrevet ned i 1100- og 1200-tallet.",
+            "en": "A few poems from my own time mention me and the battle of Hafrsfjord. Most of what we hear about me comes from sagas written down in the 1100s and 1200s."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hvorfor heter du Hårfagre?",
+            "sv": "Varför heter du Hårfager?",
+            "da": "Hvorfor hedder du Hårfager?",
+            "en": "Why are you called Fairhair?"
+          },
+          "a": {
+            "nb": "Sagaene sier at jeg lovet ikke å klippe hår og skjegg før hele Norge var mitt. Da det var gjort, ble håret klippet, og jeg fikk navnet Hårfagre.",
+            "sv": "Sagorna säger att jag lovade att inte klippa hår och skägg förrän hela Norge var mitt. När det var gjort klipptes håret, och jag fick namnet Hårfager.",
+            "da": "Sagaerne siger, at jeg lovede ikke at klippe hår og skæg, før hele Norge var mit. Da det var sket, blev håret klippet, og jeg fik navnet Hårfager.",
+            "en": "The sagas say I vowed not to cut my hair or beard until all Norway was mine. When that was done, my hair was cut and I got the name Fairhair."
+          }
+        }
+      ],
+      "lessons": [
+        "vik_v05_kristningen"
+      ],
+      "sources": [
+        {
+          "title": "Harald Hårfagre",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Harald_H%C3%A5rfagre"
+        }
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Årene på kortet er regjeringstiden, fordi fødselsåret er ukjent eller omstridt.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "per_olav_tryggvason",
+      "name": {
+        "nb": "Olav Tryggvason",
+        "sv": "Olav Tryggvason",
+        "da": "Olav Tryggvason",
+        "en": "Olaf Tryggvason"
+      },
+      "born": 968,
+      "died": 1000,
+      "approx": true,
+      "era": "vikingtiden",
+      "regions": [
+        "skandinavia"
+      ],
+      "free": true,
+      "child": true,
+      "role": {
+        "nb": "konge i Norge",
+        "sv": "kung i Norge",
+        "da": "konge i Norge",
+        "en": "king in Norway"
+      },
+      "image": {
+        "file": "assets/media/por_olav_tryggvason.jpg",
+        "alt": {
+          "nb": "Olav Tryggvason drar til dronning Geira, tegning av Erik Werenskiold",
+          "sv": "Olav Tryggvason far till drottning Geira, teckning av Erik Werenskiold",
+          "da": "Olav Tryggvason drager til dronning Geira, tegning af Erik Werenskiold",
+          "en": "Olaf Tryggvason travels to Queen Geira, drawing by Erik Werenskiold"
+        },
+        "license": "PD",
+        "author": "Erik Werenskiold",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Olav_Tryggvason_drar_til_dronning_Geira.jpg"
+      },
+      "facts": [
+        {
+          "nb": "Olav var konge i Norge fra rundt 995 til 1000.",
+          "sv": "Olav var kung i Norge från omkring 995 till 1000.",
+          "da": "Olav var konge i Norge fra omkring 995 til 1000.",
+          "en": "Olaf was king in Norway from around 995 to 1000."
+        },
+        {
+          "nb": "Han er kjent som en av kongene som innførte kristendommen i Norge.",
+          "sv": "Han är känd som en av kungarna som införde kristendomen i Norge.",
+          "da": "Han er kendt som en af de konger, der indførte kristendommen i Norge.",
+          "en": "He is known as one of the kings who brought Christianity to Norway."
+        },
+        {
+          "nb": "Ifølge sagaene grunnla han Nidaros, i dag Trondheim. Han falt i slaget ved Svolder rundt år 1000.",
+          "sv": "Enligt sagorna grundade han Nidaros, i dag Trondheim. Han stupade i slaget vid Svolder runt år 1000.",
+          "da": "Ifølge sagaerne grundlagde han Nidaros, i dag Trondheim. Han faldt i slaget ved Svold omkring år 1000.",
+          "en": "According to the sagas he founded Nidaros, now Trondheim. He fell at the battle of Svolder around 1000."
+        }
+      ],
+      "clues": [
+        {
+          "nb": "Jeg levde i vikingtiden og var konge i bare rundt fem år.",
+          "sv": "Jag levde under vikingatiden och var kung i bara cirka fem år.",
+          "da": "Jeg levede i vikingetiden og var konge i kun omkring fem år.",
+          "en": "I lived in the Viking Age and was king for only about five years."
+        },
+        {
+          "nb": "Ifølge sagaene var jeg oldebarnet til en kjent norsk konge.",
+          "sv": "Enligt sagorna var jag barnbarnsbarn till en känd norsk kung.",
+          "da": "Ifølge sagaerne var jeg oldebarn af en kendt norsk konge.",
+          "en": "According to the sagas, I was the great-grandson of a famous Norwegian king."
+        },
+        {
+          "nb": "Sagaene sier at jeg grunnla byen som i dag heter Trondheim.",
+          "sv": "Sagorna säger att jag grundade staden som i dag heter Trondheim.",
+          "da": "Sagaerne siger, at jeg grundlagde byen, der i dag hedder Trondheim.",
+          "en": "The sagas say I founded the town now called Trondheim."
+        },
+        {
+          "nb": "Jeg falt i et sjøslag ved Svolder rundt år 1000.",
+          "sv": "Jag stupade i ett sjöslag vid Svolder runt år 1000.",
+          "da": "Jeg faldt i et søslag ved Svold omkring år 1000.",
+          "en": "I fell in a sea battle at Svolder around the year 1000."
+        },
+        {
+          "nb": "Jeg er kjent som en av kongene som kristnet Norge, rundt år 995–1000.",
+          "sv": "Jag är känd som en av kungarna som kristnade Norge, runt år 995–1000.",
+          "da": "Jeg er kendt som en af de konger, der kristnede Norge, omkring år 995–1000.",
+          "en": "I am known as one of the kings who made Norway Christian, around 995–1000."
+        }
+      ],
+      "interview": [
+        {
+          "q": {
+            "nb": "Var Norge hedensk før du kom?",
+            "sv": "Var Norge hedniskt innan du kom?",
+            "da": "Var Norge hedensk, før du kom?",
+            "en": "Was Norway pagan before you came?"
+          },
+          "a": {
+            "nb": "Ikke helt. Kristendommen var allerede ganske utbredt i deler av landet, særlig i Viken og på Vestlandet, før jeg ble konge.",
+            "sv": "Inte helt. Kristendomen var redan ganska utbredd i delar av landet, särskilt i Viken och på Vestlandet, innan jag blev kung.",
+            "da": "Ikke helt. Kristendommen var allerede ret udbredt i dele af landet, især i Viken og på Vestlandet, før jeg blev konge.",
+            "en": "Not entirely. Christianity was already quite widespread in parts of the country, especially in Viken and western Norway, before I became king."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hvor mye vet vi om deg?",
+            "sv": "Hur mycket vet vi om dig?",
+            "da": "Hvor meget ved vi om dig?",
+            "en": "How much do we know about you?"
+          },
+          "a": {
+            "nb": "Mindre enn mange tror. Det meste står i sagaer fra 1100- og 1200-tallet, og historikere mener at det som står om meg der, er svært usikkert.",
+            "sv": "Mindre än många tror. Det mesta står i sagor från 1100- och 1200-talet, och historiker menar att det som står om mig där är mycket osäkert.",
+            "da": "Mindre end mange tror. Det meste står i sagaer fra 1100- og 1200-tallet, og historikere mener, at det, der står om mig dér, er meget usikkert.",
+            "en": "Less than many think. Most of it is in sagas from the 1100s and 1200s, and historians consider what they say about me very uncertain."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hvordan endte livet ditt?",
+            "sv": "Hur slutade ditt liv?",
+            "da": "Hvordan endte dit liv?",
+            "en": "How did your life end?"
+          },
+          "a": {
+            "nb": "Jeg falt i slaget ved Svolder omkring år 1000. Ifølge sagaene var det et stort sjøslag.",
+            "sv": "Jag stupade i slaget vid Svolder omkring år 1000. Enligt sagorna var det ett stort sjöslag.",
+            "da": "Jeg faldt i slaget ved Svold omkring år 1000. Ifølge sagaerne var det et stort søslag.",
+            "en": "I fell in the battle of Svolder around the year 1000. According to the sagas, it was a great sea battle."
+          }
+        }
+      ],
+      "lessons": [
+        "vik_v05_kristningen"
+      ],
+      "sources": [
+        {
+          "title": "Olav Tryggvason",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Olav_Tryggvason"
+        }
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Fødselsåret er usikkert (sagaene gir ulike år). Nesten alt om Olav bygger på sagaene.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "per_olav_haraldsson",
+      "name": {
+        "nb": "Olav den hellige",
+        "sv": "Olav den helige",
+        "da": "Olav den Hellige",
+        "en": "Saint Olaf"
+      },
+      "born": 995,
+      "died": 1030,
+      "approx": true,
+      "era": "vikingtiden",
+      "regions": [
+        "skandinavia"
+      ],
+      "free": true,
+      "child": true,
+      "role": {
+        "nb": "konge i Norge og helgen",
+        "sv": "kung i Norge och helgon",
+        "da": "konge i Norge og helgen",
+        "en": "king in Norway and saint"
+      },
+      "image": {
+        "file": "assets/media/por_olav_haraldsson.jpg",
+        "alt": {
+          "nb": "Skulptur av Olav den hellige fra Tylldalen kirke",
+          "sv": "Skulptur av Olav den helige från Tylldalens kyrka",
+          "da": "Skulptur af Olav den Hellige fra Tylldalen Kirke",
+          "en": "Sculpture of Saint Olaf from Tylldalen church"
+        },
+        "license": "CC-BY-SA-4.0",
+        "author": "Orf3us",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Hellig_Olav_fra_Tylldalen_Kirke.jpg"
+      },
+      "facts": [
+        {
+          "nb": "Olav Haraldsson var konge i Norge fra 1015 til 1028.",
+          "sv": "Olav Haraldsson var kung i Norge från 1015 till 1028.",
+          "da": "Olav Haraldsson var konge i Norge fra 1015 til 1028.",
+          "en": "Olaf Haraldsson was king in Norway from 1015 to 1028."
+        },
+        {
+          "nb": "Han falt i slaget på Stiklestad 29. juli 1030.",
+          "sv": "Han stupade i slaget vid Stiklestad den 29 juli 1030.",
+          "da": "Han faldt i slaget ved Stiklestad den 29. juli 1030.",
+          "en": "He fell at the battle of Stiklestad on 29 July 1030."
+        },
+        {
+          "nb": "Etter sin død ble han helgen og Norges «evige konge». Derfor kalles han Olav den hellige.",
+          "sv": "Efter sin död blev han helgon och Norges ”evige kung”. Därför kallas han Olav den helige.",
+          "da": "Efter sin død blev han helgen og Norges »evige konge«. Derfor kaldes han Olav den Hellige.",
+          "en": "After his death he became a saint and Norway's \"eternal king\". So he is called Saint Olaf."
+        }
+      ],
+      "clues": [
+        {
+          "nb": "Jeg levde rundt år 1000 og vokste ifølge sagaene opp på Ringerike.",
+          "sv": "Jag levde runt år 1000 och växte enligt sagorna upp på Ringerike.",
+          "da": "Jeg levede omkring år 1000 og voksede ifølge sagaerne op på Ringerike.",
+          "en": "I lived around the year 1000 and, according to the sagas, grew up in Ringerike."
+        },
+        {
+          "nb": "Jeg var konge i Norge fra 1015 til 1028.",
+          "sv": "Jag var kung i Norge från 1015 till 1028.",
+          "da": "Jeg var konge i Norge fra 1015 til 1028.",
+          "en": "I was king in Norway from 1015 to 1028."
+        },
+        {
+          "nb": "Jeg spilte en stor rolle da kristendommen ble innført i Norge.",
+          "sv": "Jag spelade en stor roll när kristendomen infördes i Norge.",
+          "da": "Jeg spillede en stor rolle, da kristendommen blev indført i Norge.",
+          "en": "I played a big part when Christianity was introduced in Norway."
+        },
+        {
+          "nb": "Etter at jeg døde, ble jeg en av Nord-Europas viktigste helgener.",
+          "sv": "Efter min död blev jag ett av Nordeuropas viktigaste helgon.",
+          "da": "Efter min død blev jeg en af Nordeuropas vigtigste helgener.",
+          "en": "After I died, I became one of northern Europe's most important saints."
+        },
+        {
+          "nb": "Jeg falt i slaget på Stiklestad i 1030.",
+          "sv": "Jag stupade i slaget vid Stiklestad 1030.",
+          "da": "Jeg faldt i slaget ved Stiklestad i 1030.",
+          "en": "I fell at the battle of Stiklestad in 1030."
+        }
+      ],
+      "interview": [
+        {
+          "q": {
+            "nb": "Hva gjorde du som konge?",
+            "sv": "Vad gjorde du som kung?",
+            "da": "Hvad gjorde du som konge?",
+            "en": "What did you do as king?"
+          },
+          "a": {
+            "nb": "Jeg førte samlingen av landet videre og spilte en grunnleggende rolle da kristendommen ble innført i Norge.",
+            "sv": "Jag förde enandet av landet vidare och spelade en grundläggande roll när kristendomen infördes i Norge.",
+            "da": "Jeg førte samlingen af landet videre og spillede en grundlæggende rolle, da kristendommen blev indført i Norge.",
+            "en": "I carried on uniting the country and played a key role when Christianity was introduced in Norway."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hva skjedde på Stiklestad?",
+            "sv": "Vad hände vid Stiklestad?",
+            "da": "Hvad skete ved Stiklestad?",
+            "en": "What happened at Stiklestad?"
+          },
+          "a": {
+            "nb": "Jeg hadde mistet makten i 1028 og kom tilbake for å vinne landet igjen. På Stiklestad 29. juli 1030 falt jeg i slaget.",
+            "sv": "Jag hade förlorat makten 1028 och kom tillbaka för att vinna landet igen. Vid Stiklestad den 29 juli 1030 stupade jag i slaget.",
+            "da": "Jeg havde mistet magten i 1028 og vendte tilbage for at vinde landet igen. Ved Stiklestad den 29. juli 1030 faldt jeg i slaget.",
+            "en": "I had lost power in 1028 and came back to win the country again. At Stiklestad on 29 July 1030, I fell in the battle."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hvorfor kalles du den hellige?",
+            "sv": "Varför kallas du den helige?",
+            "da": "Hvorfor kaldes du den Hellige?",
+            "en": "Why are you called a saint?"
+          },
+          "a": {
+            "nb": "Etter min død ble jeg dyrket som helgen. Jeg ble kalt Norges «evige konge», og Olav ble det mest populære guttenavnet i Norge i århundrene før reformasjonen.",
+            "sv": "Efter min död dyrkades jag som helgon. Jag kallades Norges ”evige kung”, och Olav blev det populäraste pojknamnet i Norge under århundradena före reformationen.",
+            "da": "Efter min død blev jeg dyrket som helgen. Jeg blev kaldt Norges »evige konge«, og Olav blev det mest populære drengenavn i Norge i århundrederne før reformationen.",
+            "en": "After my death I was venerated as a saint. I was called Norway's \"eternal king\", and Olav became Norway's most popular boy's name in the centuries before the Reformation."
+          }
+        }
+      ],
+      "lessons": [
+        "vik_v02_harald_hardrade",
+        "vik_v05_kristningen"
+      ],
+      "sources": [
+        {
+          "title": "Olav den hellige",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Olav_den_hellige"
+        }
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Fødselsåret 995 kommer fra sagaene; noen mener han var noe eldre.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "per_harald_hardrade",
+      "name": {
+        "nb": "Harald Hardråde",
+        "sv": "Harald Hårdråde",
+        "da": "Harald Hårderåde",
+        "en": "Harald Hardrada"
+      },
+      "born": 1015,
+      "died": 1066,
+      "era": "vikingtiden",
+      "regions": [
+        "skandinavia",
+        "europa"
+      ],
+      "free": true,
+      "child": true,
+      "role": {
+        "nb": "konge i Norge og væring",
+        "sv": "kung i Norge och väring",
+        "da": "konge i Norge og væring",
+        "en": "king in Norway and Varangian"
+      },
+      "image": {
+        "file": "assets/media/por_harald_hardrade.jpg",
+        "alt": {
+          "nb": "Relieff av Harald Hardråde på minnesteinen i Oslo",
+          "sv": "Relief av Harald Hårdråde på minnesstenen i Oslo",
+          "da": "Relief af Harald Hårderåde på mindestenen i Oslo",
+          "en": "Relief of Harald Hardrada on the memorial stone in Oslo"
+        },
+        "license": "CC-BY-SA-4.0",
+        "author": "Janusz Grzegorz Panasiuk",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Harald_Hardr%C3%A5de_3.jpg"
+      },
+      "facts": [
+        {
+          "nb": "Før han ble konge, tjente Harald som væring i den bysantinske keiserens garde i Konstantinopel.",
+          "sv": "Innan han blev kung tjänade Harald som väring i den bysantinske kejsarens garde i Konstantinopel.",
+          "da": "Før han blev konge, tjente Harald som væring i den byzantinske kejsers garde i Konstantinopel.",
+          "en": "Before he became king, Harald served as a Varangian in the Byzantine emperor's guard in Constantinople."
+        },
+        {
+          "nb": "Han var konge i Norge fra 1045 til 1066, de to første årene sammen med nevøen Magnus den gode.",
+          "sv": "Han var kung i Norge 1045–1066, de två första åren tillsammans med brorsonen Magnus den gode.",
+          "da": "Han var konge i Norge fra 1045 til 1066, de to første år sammen med nevøen Magnus den Gode.",
+          "en": "He was king in Norway from 1045 to 1066, the first two years together with his nephew Magnus the Good."
+        },
+        {
+          "nb": "Han falt i slaget ved Stamford Bridge i England i 1066.",
+          "sv": "Han stupade i slaget vid Stamford Bridge i England 1066.",
+          "da": "Han faldt i slaget ved Stamford Bridge i England i 1066.",
+          "en": "He fell at the battle of Stamford Bridge in England in 1066."
+        }
+      ],
+      "clues": [
+        {
+          "nb": "Jeg levde på 1000-tallet og reiste langt østover som ung.",
+          "sv": "Jag levde på 1000-talet och reste långt österut som ung.",
+          "da": "Jeg levede i 1000-tallet og rejste langt mod øst som ung.",
+          "en": "I lived in the 1000s and travelled far to the east as a young man."
+        },
+        {
+          "nb": "Jeg tjente i keiserens garde i Miklagard, som i dag heter Istanbul.",
+          "sv": "Jag tjänade i kejsarens garde i Miklagård, som i dag heter Istanbul.",
+          "da": "Jeg tjente i kejserens garde i Miklagård, som i dag hedder Istanbul.",
+          "en": "I served in the emperor's guard in Miklagard, now called Istanbul."
+        },
+        {
+          "nb": "Jeg delte kongemakten i Norge med nevøen min de første to årene.",
+          "sv": "Jag delade kungamakten i Norge med min brorson de första två åren.",
+          "da": "Jeg delte kongemagten i Norge med min nevø de første to år.",
+          "en": "I shared the royal power in Norway with my nephew for the first two years."
+        },
+        {
+          "nb": "Alle de senere norske kongene fram til 1387 stammet fra meg.",
+          "sv": "Alla senare norska kungar fram till 1387 härstammade från mig.",
+          "da": "Alle senere norske konger frem til 1387 nedstammede fra mig.",
+          "en": "All later Norwegian kings up to 1387 descended from me."
+        },
+        {
+          "nb": "Jeg falt ved Stamford Bridge i 1066, og mange regner det som slutten på vikingtiden.",
+          "sv": "Jag stupade vid Stamford Bridge 1066, och många ser det som slutet på vikingatiden.",
+          "da": "Jeg faldt ved Stamford Bridge i 1066, og mange ser det som afslutningen på vikingetiden.",
+          "en": "I fell at Stamford Bridge in 1066, which many see as the end of the Viking Age."
+        }
+      ],
+      "interview": [
+        {
+          "q": {
+            "nb": "Hva gjorde du i Miklagard?",
+            "sv": "Vad gjorde du i Miklagård?",
+            "da": "Hvad lavede du i Miklagård?",
+            "en": "What did you do in Miklagard?"
+          },
+          "a": {
+            "nb": "Jeg kom til Konstantinopel i 1034 eller 1035 og tjente som væring i den bysantinske keiserens garde.",
+            "sv": "Jag kom till Konstantinopel 1034 eller 1035 och tjänade som väring i den bysantinske kejsarens garde.",
+            "da": "Jeg kom til Konstantinopel i 1034 eller 1035 og tjente som væring i den byzantinske kejsers garde.",
+            "en": "I came to Constantinople in 1034 or 1035 and served as a Varangian in the Byzantine emperor's guard."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hvordan ble du konge?",
+            "sv": "Hur blev du kung?",
+            "da": "Hvordan blev du konge?",
+            "en": "How did you become king?"
+          },
+          "a": {
+            "nb": "Fra 1045 var jeg konge i Norge sammen med nevøen min, Magnus den gode. Etter to år var jeg konge alene.",
+            "sv": "Från 1045 var jag kung i Norge tillsammans med min brorson Magnus den gode. Efter två år var jag ensam kung.",
+            "da": "Fra 1045 var jeg konge i Norge sammen med min nevø, Magnus den Gode. Efter to år var jeg konge alene.",
+            "en": "From 1045 I was king in Norway together with my nephew, Magnus the Good. After two years I ruled alone."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hva skjedde i 1066?",
+            "sv": "Vad hände 1066?",
+            "da": "Hvad skete i 1066?",
+            "en": "What happened in 1066?"
+          },
+          "a": {
+            "nb": "Jeg dro til England med en hær. 25. september 1066 falt jeg i slaget ved Stamford Bridge.",
+            "sv": "Jag for till England med en här. Den 25 september 1066 stupade jag i slaget vid Stamford Bridge.",
+            "da": "Jeg drog til England med en hær. Den 25. september 1066 faldt jeg i slaget ved Stamford Bridge.",
+            "en": "I went to England with an army. On 25 September 1066 I fell at the battle of Stamford Bridge."
+          }
+        }
+      ],
+      "lessons": [
+        "vik_v01_lindisfarne",
+        "vik_v02_harald_hardrade",
+        "vik_v05_kristningen"
+      ],
+      "sources": [
+        {
+          "title": "Harald Hardråde",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Harald_Hardr%C3%A5de"
+        },
+        {
+          "title": "slaget ved Stamford Bridge",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/slaget_ved_Stamford_Bridge"
+        }
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Bildet er et relieff fra 1905 (Lars Utne), ikke et samtidig portrett.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "per_leiv_eiriksson",
+      "name": {
+        "nb": "Leiv Eiriksson",
+        "sv": "Leif Eriksson",
+        "da": "Leif Eriksson",
+        "en": "Leif Erikson"
+      },
+      "born": 975,
+      "died": 1020,
+      "approx": true,
+      "era": "vikingtiden",
+      "regions": [
+        "skandinavia",
+        "amerika"
+      ],
+      "free": true,
+      "child": true,
+      "role": {
+        "nb": "norrøn oppdager",
+        "sv": "nordisk upptäcktsresande",
+        "da": "nordisk opdagelsesrejsende",
+        "en": "Norse explorer"
+      },
+      "image": {
+        "file": "assets/media/por_leiv_eiriksson.jpg",
+        "alt": {
+          "nb": "Statue av Leiv Eiriksson i Boston",
+          "sv": "Staty av Leif Eriksson i Boston",
+          "da": "Statue af Leif Eriksson i Boston",
+          "en": "Statue of Leif Erikson in Boston"
+        },
+        "license": "CC-BY-2.0",
+        "author": "Rob Larsen from Boston, USA",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Leif_Eriksson_statue,_Boston.jpg"
+      },
+      "facts": [
+        {
+          "nb": "Leiv var sønn av Eirik Raude og vokste opp på Grønland.",
+          "sv": "Leif var son till Erik Röde och växte upp på Grönland.",
+          "da": "Leif var søn af Erik den Røde og voksede op i Grønland.",
+          "en": "Leif was the son of Erik the Red and grew up in Greenland."
+        },
+        {
+          "nb": "Omkring år 1000 seilte han til Vinland i Amerika, ifølge sagaene.",
+          "sv": "Omkring år 1000 seglade han till Vinland i Amerika, enligt sagorna.",
+          "da": "Omkring år 1000 sejlede han til Vinland i Amerika, ifølge sagaerne.",
+          "en": "Around the year 1000 he sailed to Vinland in America, according to the sagas."
+        },
+        {
+          "nb": "Han og følget hans kan ha vært de første europeerne i Amerika.",
+          "sv": "Han och hans följe kan ha varit de första européerna i Amerika.",
+          "da": "Han og hans følge kan have været de første europæere i Amerika.",
+          "en": "He and his crew may have been the first Europeans in America."
+        }
+      ],
+      "clues": [
+        {
+          "nb": "Jeg ble trolig født på Island på 970-tallet.",
+          "sv": "Jag föddes troligen på Island på 970-talet.",
+          "da": "Jeg blev formentlig født på Island i 970'erne.",
+          "en": "I was probably born in Iceland in the 970s."
+        },
+        {
+          "nb": "Jeg vokste opp på en gård som het Brattalid, på Grønland.",
+          "sv": "Jag växte upp på en gård som hette Brattahlid, på Grönland.",
+          "da": "Jeg voksede op på en gård, der hed Brattahlid, i Grønland.",
+          "en": "I grew up on a farm called Brattahlid, in Greenland."
+        },
+        {
+          "nb": "Faren min var en kjent landnåmsmann med rødt hår.",
+          "sv": "Min far var en känd nybyggare med rött hår.",
+          "da": "Min far var en kendt landnamsmand med rødt hår.",
+          "en": "My father was a famous settler with red hair."
+        },
+        {
+          "nb": "Jeg seilte vestover til et land jeg kalte Vinland.",
+          "sv": "Jag seglade västerut till ett land som jag kallade Vinland.",
+          "da": "Jeg sejlede mod vest til et land, jeg kaldte Vinland.",
+          "en": "I sailed west to a land I called Vinland."
+        },
+        {
+          "nb": "Jeg kom til Amerika rundt år 1000, lenge før Columbus.",
+          "sv": "Jag kom till Amerika runt år 1000, långt före Columbus.",
+          "da": "Jeg kom til Amerika omkring år 1000, længe før Columbus.",
+          "en": "I reached America around the year 1000, long before Columbus."
+        }
+      ],
+      "interview": [
+        {
+          "q": {
+            "nb": "Hvor vokste du opp?",
+            "sv": "Var växte du upp?",
+            "da": "Hvor voksede du op?",
+            "en": "Where did you grow up?"
+          },
+          "a": {
+            "nb": "Jeg ble trolig født på Island, men vokste opp på Grønland, på farens gård Brattalid.",
+            "sv": "Jag föddes troligen på Island, men växte upp på Grönland, på min fars gård Brattahlid.",
+            "da": "Jeg blev formentlig født på Island, men voksede op i Grønland, på min fars gård Brattahlid.",
+            "en": "I was probably born in Iceland, but grew up in Greenland, on my father's farm Brattahlid."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hva var Vinland?",
+            "sv": "Vad var Vinland?",
+            "da": "Hvad var Vinland?",
+            "en": "What was Vinland?"
+          },
+          "a": {
+            "nb": "Det var landet jeg seilte til vest for Grønland, i dagens Canada. Det vi vet, står i sagaene. Ved L'Anse aux Meadows på Newfoundland er det funnet spor etter norrøne folk.",
+            "sv": "Det var landet jag seglade till väster om Grönland, i dagens Kanada. Det vi vet står i sagorna. Vid L'Anse aux Meadows på Newfoundland har man hittat spår av nordbor.",
+            "da": "Det var landet, jeg sejlede til vest for Grønland, i det nuværende Canada. Det, vi ved, står i sagaerne. Ved L'Anse aux Meadows på Newfoundland er der fundet spor efter nordboer.",
+            "en": "It was the land I sailed to west of Greenland, in today's Canada. What we know comes from the sagas. Traces of Norse people have been found at L'Anse aux Meadows, Newfoundland."
+          }
+        },
+        {
+          "q": {
+            "nb": "Var du kristen?",
+            "sv": "Var du kristen?",
+            "da": "Var du kristen?",
+            "en": "Were you a Christian?"
+          },
+          "a": {
+            "nb": "Ifølge Eirik Raudes saga ble jeg døpt i Norge hos kong Olav Tryggvason i 999. Jeg fikk i oppdrag å innføre kristendommen på Grønland.",
+            "sv": "Enligt Erik Rödes saga döptes jag i Norge hos kung Olav Tryggvason 999. Jag fick i uppdrag att införa kristendomen på Grönland.",
+            "da": "Ifølge Erik den Rødes saga blev jeg døbt i Norge hos kong Olav Tryggvason i 999. Jeg fik til opgave at indføre kristendommen i Grønland.",
+            "en": "According to the Saga of Erik the Red, I was baptised in Norway at the court of King Olaf Tryggvason in 999. I was asked to bring Christianity to Greenland."
+          }
+        }
+      ],
+      "lessons": [
+        "vik_b05_vinland"
+      ],
+      "sources": [
+        {
+          "title": "Leiv Eiriksson",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Leiv_Eiriksson"
+        },
+        {
+          "title": "L'Anse aux Meadows",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/L'Anse_aux_Meadows"
+        }
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Fødsels- og dødsår er usikre (født sent på 970-tallet, død trolig før 1025). Vinlandsferden kjennes fra sagaene.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "per_eirik_raude",
+      "name": {
+        "nb": "Eirik Raude",
+        "sv": "Erik Röde",
+        "da": "Erik den Røde",
+        "en": "Erik the Red"
+      },
+      "born": 940,
+      "died": 1000,
+      "approx": true,
+      "era": "vikingtiden",
+      "regions": [
+        "skandinavia",
+        "amerika"
+      ],
+      "free": true,
+      "child": true,
+      "role": {
+        "nb": "landnåmsmann på Grønland",
+        "sv": "nybyggare på Grönland",
+        "da": "landnamsmand i Grønland",
+        "en": "settler of Greenland"
+      },
+      "image": {
+        "file": "assets/media/por_eirik_raude.jpg",
+        "alt": {
+          "nb": "Eirik Raude i et tresnitt fra 1688",
+          "sv": "Erik Röde i ett träsnitt från 1688",
+          "da": "Erik den Røde i et træsnit fra 1688",
+          "en": "Erik the Red in a woodcut from 1688"
+        },
+        "license": "PD",
+        "author": "Arngrímur Jónsson (Gronlandia, 1688)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Eric_the_Red.png"
+      },
+      "facts": [
+        {
+          "nb": "Eirik var den første europeeren som utforsket vestkysten av Grønland.",
+          "sv": "Erik var den förste européen som utforskade Grönlands västkust.",
+          "da": "Erik var den første europæer, der udforskede Grønlands vestkyst.",
+          "en": "Erik was the first European to explore the west coast of Greenland."
+        },
+        {
+          "nb": "Mellom 984 og 986 ledet han nybyggere fra Island til Grønland.",
+          "sv": "Mellan 984 och 986 ledde han nybyggare från Island till Grönland.",
+          "da": "Mellem 984 og 986 førte han nybyggere fra Island til Grønland.",
+          "en": "Between 984 and 986 he led settlers from Iceland to Greenland."
+        },
+        {
+          "nb": "Ifølge sagaene kom han fra Jæren, og navnet Raude kom trolig av rødt hår og skjegg.",
+          "sv": "Enligt sagorna kom han från Jæren, och namnet Röde kom troligen av rött hår och skägg.",
+          "da": "Ifølge sagaerne kom han fra Jæren, og navnet den Røde kom nok af rødt hår og skæg.",
+          "en": "According to the sagas he came from Jæren, and the name \"the Red\" probably came from red hair and beard."
+        }
+      ],
+      "clues": [
+        {
+          "nb": "Jeg levde i vikingtiden og flyttet langt vestover.",
+          "sv": "Jag levde under vikingatiden och flyttade långt västerut.",
+          "da": "Jeg levede i vikingetiden og flyttede langt mod vest.",
+          "en": "I lived in the Viking Age and moved far to the west."
+        },
+        {
+          "nb": "Ifølge sagaene reiste faren min og jeg fra Jæren til Island.",
+          "sv": "Enligt sagorna reste min far och jag från Jæren till Island.",
+          "da": "Ifølge sagaerne rejste min far og jeg fra Jæren til Island.",
+          "en": "According to the sagas, my father and I left Jæren for Iceland."
+        },
+        {
+          "nb": "Jeg bodde på gården Brattalid og ledet de norrøne nybyggerne der.",
+          "sv": "Jag bodde på gården Brattahlid och ledde nybyggarna där.",
+          "da": "Jeg boede på gården Brattahlid og ledede nybyggerne dér.",
+          "en": "I lived on the farm Brattahlid and led the Norse settlers there."
+        },
+        {
+          "nb": "Sønnen min seilte til Vinland i Amerika.",
+          "sv": "Min son seglade till Vinland i Amerika.",
+          "da": "Min søn sejlede til Vinland i Amerika.",
+          "en": "My son sailed to Vinland in America."
+        },
+        {
+          "nb": "Jeg slo meg ned på Grønland rundt år 985, og jeg hadde rødt hår.",
+          "sv": "Jag slog mig ned på Grönland runt år 985, och jag hade rött hår.",
+          "da": "Jeg slog mig ned i Grønland omkring år 985, og jeg havde rødt hår.",
+          "en": "I settled in Greenland around 985, and I had red hair."
+        }
+      ],
+      "interview": [
+        {
+          "q": {
+            "nb": "Hvorfor dro du fra Norge?",
+            "sv": "Varför lämnade du Norge?",
+            "da": "Hvorfor rejste du fra Norge?",
+            "en": "Why did you leave Norway?"
+          },
+          "a": {
+            "nb": "Ifølge sagaene måtte faren min og jeg reise fra Jæren til Island på grunn av drap.",
+            "sv": "Enligt sagorna måste min far och jag resa från Jæren till Island på grund av dråp.",
+            "da": "Ifølge sagaerne måtte min far og jeg rejse fra Jæren til Island på grund af drab.",
+            "en": "According to the sagas, my father and I had to leave Jæren for Iceland because of killings."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hva gjorde du på Grønland?",
+            "sv": "Vad gjorde du på Grönland?",
+            "da": "Hvad lavede du i Grønland?",
+            "en": "What did you do in Greenland?"
+          },
+          "a": {
+            "nb": "Jeg utforsket vestkysten, og mellom 984 og 986 ledet jeg en gruppe nybyggere dit fra Island. Fra gården Brattalid ledet jeg samfunnet til jeg døde rundt år 1000.",
+            "sv": "Jag utforskade västkusten, och mellan 984 och 986 ledde jag en grupp nybyggare dit från Island. Från gården Brattahlid ledde jag samhället tills jag dog runt år 1000.",
+            "da": "Jeg udforskede vestkysten, og mellem 984 og 986 førte jeg en gruppe nybyggere dertil fra Island. Fra gården Brattahlid ledede jeg samfundet, til jeg døde omkring år 1000.",
+            "en": "I explored the west coast, and between 984 and 986 I led a group of settlers there from Iceland. From the farm Brattahlid I led the community until I died around 1000."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hvem var familien din?",
+            "sv": "Vilka var din familj?",
+            "da": "Hvem var din familie?",
+            "en": "Who was your family?"
+          },
+          "a": {
+            "nb": "Faren min het Torvald Åsvaldsson, og kona mi het Tjodhild. Sønnen vår Leiv seilte til Vinland.",
+            "sv": "Min far hette Torvald Åsvaldsson och min hustru hette Tjodhild. Vår son Leif seglade till Vinland.",
+            "da": "Min far hed Torvald Åsvaldsson, og min hustru hed Tjodhild. Vores søn Leif sejlede til Vinland.",
+            "en": "My father was Thorvald Asvaldsson and my wife was Thjodhild. Our son Leif sailed to Vinland."
+          }
+        }
+      ],
+      "lessons": [
+        "vik_b05_vinland"
+      ],
+      "sources": [
+        {
+          "title": "Eirik Raude",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Eirik_Raude"
+        },
+        {
+          "title": "Leiv Eiriksson",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Leiv_Eiriksson"
+        }
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Født en gang mellom 930 og 950 ifølge SNL; 940 er et midtpunkt. Død «rundt år 1000». Tjodhild som kone står i SNL-artikkelen om Leiv Eiriksson (moren hans).",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "per_harald_blatann",
+      "name": {
+        "nb": "Harald Blåtann",
+        "sv": "Harald Blåtand",
+        "da": "Harald Blåtand",
+        "en": "Harald Bluetooth"
+      },
+      "born": 950,
+      "died": 985,
+      "approx": true,
+      "dates": "reign",
+      "era": "vikingtiden",
+      "regions": [
+        "skandinavia"
+      ],
+      "free": true,
+      "child": true,
+      "role": {
+        "nb": "konge i Danmark",
+        "sv": "kung i Danmark",
+        "da": "konge i Danmark",
+        "en": "king of Denmark"
+      },
+      "image": {
+        "file": "assets/media/por_harald_blatann.jpg",
+        "alt": {
+          "nb": "Harald Blåtann, kalkmaleri fra 1500-tallet i Roskilde domkirke",
+          "sv": "Harald Blåtand, kalkmålning från 1500-talet i Roskilde domkyrka",
+          "da": "Harald Blåtand, kalkmaleri fra 1500-tallet i Roskilde Domkirke",
+          "en": "Harald Bluetooth, 16th-century wall painting in Roskilde Cathedral"
+        },
+        "license": "PD",
+        "author": "Ukjent (kalkmaleri, 1500-tallet)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Harald_Bl%C3%A5tand_(Roskilde_Domkirke).JPG"
+      },
+      "facts": [
+        {
+          "nb": "Harald var dansk konge fra rundt 950 til rundt 985. Han var sønn av Gorm den gamle.",
+          "sv": "Harald var dansk kung från omkring 950 till omkring 985. Han var son till Gorm den gamle.",
+          "da": "Harald var dansk konge fra omkring 950 til omkring 985. Han var søn af Gorm den Gamle.",
+          "en": "Harald was king of Denmark from around 950 to around 985. He was the son of Gorm the Old."
+        },
+        {
+          "nb": "Han lot seg døpe på 960-tallet og hersket også over deler av Norge.",
+          "sv": "Han lät döpa sig på 960-talet och härskade även över delar av Norge.",
+          "da": "Han lod sig døbe i 960'erne og herskede også over dele af Norge.",
+          "en": "He was baptised in the 960s and also ruled parts of Norway."
+        },
+        {
+          "nb": "I Jelling reiste han en stor runestein etter foreldrene Gorm og Tyra.",
+          "sv": "I Jelling reste han en stor runsten efter föräldrarna Gorm och Tyra.",
+          "da": "I Jelling rejste han en stor runesten efter forældrene Gorm og Thyra.",
+          "en": "At Jelling he raised a large rune stone for his parents, Gorm and Thyra."
+        }
+      ],
+      "clues": [
+        {
+          "nb": "Jeg var konge i vikingtiden, på 900-tallet.",
+          "sv": "Jag var kung under vikingatiden, på 900-talet.",
+          "da": "Jeg var konge i vikingetiden, i 900-tallet.",
+          "en": "I was a king in the Viking Age, in the 900s."
+        },
+        {
+          "nb": "Jeg hersket over Viken i Norge og hjalp Håkon jarl til makten.",
+          "sv": "Jag härskade över Viken i Norge och hjälpte Håkon jarl till makten.",
+          "da": "Jeg herskede over Viken i Norge og hjalp Håkon Jarl til magten.",
+          "en": "I ruled Viken in Norway and helped Earl Haakon to power."
+        },
+        {
+          "nb": "Jeg lot meg døpe på 960-tallet.",
+          "sv": "Jag lät döpa mig på 960-talet.",
+          "da": "Jeg lod mig døbe i 960'erne.",
+          "en": "I was baptised in the 960s."
+        },
+        {
+          "nb": "På en stein skrev jeg at jeg vant hele Danmark og Norge og gjorde danene kristne.",
+          "sv": "På en sten skrev jag att jag vann hela Danmark och Norge och gjorde danerna kristna.",
+          "da": "På en sten skrev jeg, at jeg vandt hele Danmark og Norge og gjorde danerne kristne.",
+          "en": "On a stone I wrote that I won all of Denmark and Norway and made the Danes Christian."
+        },
+        {
+          "nb": "Jeg var dansk konge og reiste den store runesteinen i Jelling etter foreldrene mine.",
+          "sv": "Jag var dansk kung och reste den stora runstenen i Jelling efter mina föräldrar.",
+          "da": "Jeg var dansk konge og rejste den store runesten i Jelling efter mine forældre.",
+          "en": "I was a Danish king and raised the great rune stone at Jelling for my parents."
+        }
+      ],
+      "interview": [
+        {
+          "q": {
+            "nb": "Hva står på steinen din i Jelling?",
+            "sv": "Vad står det på din sten i Jelling?",
+            "da": "Hvad står der på din sten i Jelling?",
+            "en": "What does your stone at Jelling say?"
+          },
+          "a": {
+            "nb": "Jeg reiste den etter foreldrene mine, Gorm og Tyra. Der kaller jeg meg den Harald som vant hele Danmark og Norge og gjorde danene kristne.",
+            "sv": "Jag reste den efter mina föräldrar Gorm och Tyra. Där kallar jag mig den Harald som vann hela Danmark och Norge och gjorde danerna kristna.",
+            "da": "Jeg rejste den efter mine forældre, Gorm og Thyra. Dér kalder jeg mig den Harald, som vandt hele Danmark og Norge og gjorde danerne kristne.",
+            "en": "I raised it for my parents, Gorm and Thyra. On it I call myself the Harald who won all of Denmark and Norway and made the Danes Christian."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hva gjorde du i Norge?",
+            "sv": "Vad gjorde du i Norge?",
+            "da": "Hvad gjorde du i Norge?",
+            "en": "What did you do in Norway?"
+          },
+          "a": {
+            "nb": "Jeg hersket over Viken. Jeg hjalp Håkon jarl til makten i nord og vest, og han deltok med en norsk hær på min side i 974.",
+            "sv": "Jag härskade över Viken. Jag hjälpte Håkon jarl till makten i norr och väster, och han deltog med en norsk här på min sida 974.",
+            "da": "Jeg herskede over Viken. Jeg hjalp Håkon Jarl til magten i nord og vest, og han deltog med en norsk hær på min side i 974.",
+            "en": "I ruled Viken. I helped Earl Haakon to power in the north and west, and in 974 he joined me with a Norwegian army."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hvordan endte det for deg?",
+            "sv": "Hur slutade det för dig?",
+            "da": "Hvordan endte det for dig?",
+            "en": "How did it end for you?"
+          },
+          "a": {
+            "nb": "I mine siste år måtte jeg kjempe mot min egen sønn, Svein Tjugeskjegg. Ifølge kildene døde jeg i Jomsborg.",
+            "sv": "Under mina sista år fick jag kämpa mot min egen son, Sven Tveskägg. Enligt källorna dog jag i Jomsborg.",
+            "da": "I mine sidste år måtte jeg kæmpe mod min egen søn, Svend Tveskæg. Ifølge kilderne døde jeg i Jomsborg.",
+            "en": "In my last years I had to fight my own son, Sweyn Forkbeard. According to the sources, I died at Jomsborg."
+          }
+        }
+      ],
+      "lessons": [
+        "vik_b04_runer",
+        "vik_v04_runer"
+      ],
+      "sources": [
+        {
+          "title": "Harald Blåtann",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Harald_Bl%C3%A5tann"
+        },
+        {
+          "title": "Jellingsteinene",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Jellingsteinene"
+        }
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Årene på kortet er regjeringstiden, fordi fødselsåret er ukjent eller omstridt.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "per_hammurabi",
+      "name": {
+        "nb": "Hammurabi",
+        "sv": "Hammurabi",
+        "da": "Hammurabi",
+        "en": "Hammurabi"
+      },
+      "born": -1792,
+      "died": -1750,
+      "approx": true,
+      "dates": "reign",
+      "era": "oldtiden",
+      "regions": [
+        "midtosten"
+      ],
+      "free": true,
+      "child": true,
+      "role": {
+        "nb": "konge av Babylon",
+        "sv": "kung av Babylon",
+        "da": "konge af Babylon",
+        "en": "king of Babylon"
+      },
+      "image": {
+        "file": "assets/media/por_hammurabi.jpg",
+        "alt": {
+          "nb": "Toppen av steinen med Hammurabis lov: kongen står foran en gud",
+          "sv": "Toppen av stenen med Hammurabis lag: kungen står framför en gud",
+          "da": "Toppen af stenen med Hammurabis lov: kongen står foran en gud",
+          "en": "Top of the stone with Hammurabi's laws: the king stands before a god"
+        },
+        "license": "CC-BY-3.0",
+        "author": "Mbzt",
+        "source_url": "https://commons.wikimedia.org/wiki/File:P1050771_Louvre_code_Hammurabi_bas_relief_rwk.JPG"
+      },
+      "facts": [
+        {
+          "nb": "Hammurabi var den sjette kongen i det første babylonske dynastiet og regjerte cirka 1792–1750 f.Kr.",
+          "sv": "Hammurabi var den sjätte kungen i den första babyloniska dynastin och regerade cirka 1792–1750 f.Kr.",
+          "da": "Hammurabi var den sjette konge i det første babyloniske dynasti og regerede ca. 1792–1750 f.Kr.",
+          "en": "Hammurabi was the sixth king of the First Babylonian dynasty and ruled about 1792–1750 BC."
+        },
+        {
+          "nb": "Han erobret mange bystater og gjorde Babylonia til et samlet rike.",
+          "sv": "Han erövrade många stadsstater och gjorde Babylonien till ett enat rike.",
+          "da": "Han erobrede mange bystater og gjorde Babylonien til et samlet rige.",
+          "en": "He conquered many city-states and made Babylonia a united kingdom."
+        },
+        {
+          "nb": "I dag er han mest kjent for lovsamlingen sin, Hammurabis lov, skrevet med kileskrift på en stor stein.",
+          "sv": "I dag är han mest känd för sin lagsamling, Hammurabis lag, skriven med kilskrift på en stor sten.",
+          "da": "I dag er han mest kendt for sin lovsamling, Hammurabis lov, skrevet med kileskrift på en stor sten.",
+          "en": "Today he is best known for his law code, written in cuneiform on a large stone."
+        }
+      ],
+      "clues": [
+        {
+          "nb": "Jeg levde for nesten 4000 år siden, mellom elvene Eufrat og Tigris.",
+          "sv": "Jag levde för nästan 4000 år sedan, mellan floderna Eufrat och Tigris.",
+          "da": "Jeg levede for næsten 4000 år siden, mellem floderne Eufrat og Tigris.",
+          "en": "I lived almost 4,000 years ago, between the Euphrates and Tigris rivers."
+        },
+        {
+          "nb": "Jeg var den sjette kongen i dynastiet mitt og overtok etter faren min.",
+          "sv": "Jag var den sjätte kungen i min dynasti och tog över efter min far.",
+          "da": "Jeg var den sjette konge i mit dynasti og overtog magten efter min far.",
+          "en": "I was the sixth king of my dynasty and took over from my father."
+        },
+        {
+          "nb": "Mange av brevene mine på leirtavler er bevart.",
+          "sv": "Många av mina brev på lertavlor finns bevarade.",
+          "da": "Mange af mine breve på lertavler er bevaret.",
+          "en": "Many of my letters on clay tablets have survived."
+        },
+        {
+          "nb": "Byen min, Babylon, ble sentrum i et stort rike.",
+          "sv": "Min stad, Babylon, blev centrum i ett stort rike.",
+          "da": "Min by, Babylon, blev centrum i et stort rige.",
+          "en": "My city, Babylon, became the centre of a great kingdom."
+        },
+        {
+          "nb": "Jeg er kjent for en lovsamling hogd inn i en høy stein med kileskrift.",
+          "sv": "Jag är känd för en lagsamling inhuggen i en hög sten med kilskrift.",
+          "da": "Jeg er kendt for en lovsamling hugget ind i en høj sten med kileskrift.",
+          "en": "I am known for a law code carved in cuneiform on a tall stone."
+        }
+      ],
+      "interview": [
+        {
+          "q": {
+            "nb": "Hva gjorde deg mektig?",
+            "sv": "Vad gjorde dig mäktig?",
+            "da": "Hvad gjorde dig mægtig?",
+            "en": "What made you powerful?"
+          },
+          "a": {
+            "nb": "Da jeg ble konge, var Babylon bare én av mange bystater. Jeg erobret mange av dem, og riket mitt ble større enn det forrige storriket i Mesopotamia, Ur.",
+            "sv": "När jag blev kung var Babylon bara en av många stadsstater. Jag erövrade många av dem, och mitt rike blev större än det förra storriket i Mesopotamien, Ur.",
+            "da": "Da jeg blev konge, var Babylon kun én af mange bystater. Jeg erobrede mange af dem, og mit rige blev større end det forrige storrige i Mesopotamien, Ur.",
+            "en": "When I became king, Babylon was just one of many city-states. I conquered many of them, and my kingdom grew larger than the previous great kingdom in Mesopotamia, Ur."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hvordan vet vi så mye om deg?",
+            "sv": "Hur vet vi så mycket om dig?",
+            "da": "Hvordan ved vi så meget om dig?",
+            "en": "How do we know so much about you?"
+          },
+          "a": {
+            "nb": "Jeg skrev mange brev til fremmede herskere og sendte sendebud langt av sted. Brevene ble skrevet med kileskrift på leirtavler, og mange av dem er bevart.",
+            "sv": "Jag skrev många brev till främmande härskare och skickade sändebud långt bort. Breven skrevs med kilskrift på lertavlor, och många av dem finns kvar.",
+            "da": "Jeg skrev mange breve til fremmede herskere og sendte sendebud langt væk. Brevene blev skrevet med kileskrift på lertavler, og mange af dem er bevaret.",
+            "en": "I wrote many letters to foreign rulers and sent envoys far away. The letters were written in cuneiform on clay tablets, and many have survived."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hva er du mest kjent for i dag?",
+            "sv": "Vad är du mest känd för i dag?",
+            "da": "Hvad er du mest kendt for i dag?",
+            "en": "What are you best known for today?"
+          },
+          "a": {
+            "nb": "Lovsamlingen min, Hammurabis lov. Den står på en høy stein som i dag er i Louvre i Paris.",
+            "sv": "Min lagsamling, Hammurabis lag. Den står på en hög sten som i dag finns på Louvren i Paris.",
+            "da": "Min lovsamling, Hammurabis lov. Den står på en høj sten, som i dag er på Louvre i Paris.",
+            "en": "My law code, the Code of Hammurabi. It is on a tall stone that is now in the Louvre in Paris."
+          }
+        }
+      ],
+      "lessons": [
+        "old_v01_mesopotamia"
+      ],
+      "sources": [
+        {
+          "title": "Hammurabi",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Hammurabi"
+        },
+        {
+          "title": "Code of Hammurabi",
+          "publisher": "Wikipedia (engelsk)",
+          "url": "https://en.wikipedia.org/wiki/Code_of_Hammurabi"
+        }
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Årene på kortet er regjeringstiden, fordi fødselsåret er ukjent eller omstridt.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "per_tutankhamon",
+      "name": {
+        "nb": "Tutankhamon",
+        "sv": "Tutankhamon",
+        "da": "Tutankhamon",
+        "en": "Tutankhamun"
+      },
+      "born": -1345,
+      "died": -1327,
+      "approx": true,
+      "era": "oldtiden",
+      "regions": [
+        "afrika"
+      ],
+      "free": true,
+      "child": true,
+      "role": {
+        "nb": "farao i Egypt",
+        "sv": "farao i Egypten",
+        "da": "farao i Egypten",
+        "en": "pharaoh of Egypt"
+      },
+      "image": {
+        "file": "assets/media/por_tutankhamon.jpg",
+        "alt": {
+          "nb": "Gullmasken til Tutankhamon i Det egyptiske museet i Kairo",
+          "sv": "Tutankhamons guldmask på Egyptiska museet i Kairo",
+          "da": "Tutankhamons guldmaske på Det Egyptiske Museum i Kairo",
+          "en": "Tutankhamun's gold mask in the Egyptian Museum in Cairo"
+        },
+        "license": "PD",
+        "author": "Roland Unger",
+        "source_url": "https://commons.wikimedia.org/wiki/File:CairoEgMuseumTaaMaskMostlyPhotographed.jpg"
+      },
+      "facts": [
+        {
+          "nb": "Tutankhamon ble farao da han var rundt ni år, og regjerte cirka 1336–1327 f.Kr.",
+          "sv": "Tutankhamon blev farao när han var omkring nio år och regerade cirka 1336–1327 f.Kr.",
+          "da": "Tutankhamon blev farao, da han var omkring ni år, og regerede ca. 1336–1327 f.Kr.",
+          "en": "Tutankhamun became pharaoh at about nine and ruled about 1336–1327 BC."
+        },
+        {
+          "nb": "I 1922 fant Howard Carter graven hans i Kongenes dal. Den var nesten urørt.",
+          "sv": "År 1922 hittade Howard Carter hans grav i Konungarnas dal. Den var nästan orörd.",
+          "da": "I 1922 fandt Howard Carter hans grav i Kongernes Dal. Den var næsten urørt.",
+          "en": "In 1922 Howard Carter found his tomb in the Valley of the Kings. It was almost untouched."
+        },
+        {
+          "nb": "Gullmasken fra graven er blitt et symbol for hele arkeologien.",
+          "sv": "Guldmasken från graven har blivit en symbol för hela arkeologin.",
+          "da": "Guldmasken fra graven er blevet et symbol for hele arkæologien.",
+          "en": "The gold mask from his tomb has become a symbol of archaeology itself."
+        }
+      ],
+      "clues": [
+        {
+          "nb": "Jeg levde for over 3300 år siden, ved Nilen.",
+          "sv": "Jag levde för över 3300 år sedan, vid Nilen.",
+          "da": "Jeg levede for over 3300 år siden ved Nilen.",
+          "en": "I lived more than 3,300 years ago, by the Nile."
+        },
+        {
+          "nb": "Faren min var også konge, og jeg giftet meg med halvsøsteren min.",
+          "sv": "Min far var också kung, och jag gifte mig med min halvsyster.",
+          "da": "Min far var også konge, og jeg giftede mig med min halvsøster.",
+          "en": "My father was also a king, and I married my half-sister."
+        },
+        {
+          "nb": "Jeg ble konge som barn og døde ung. Ingen vet sikkert hvorfor.",
+          "sv": "Jag blev kung som barn och dog ung. Ingen vet säkert varför.",
+          "da": "Jeg blev konge som barn og døde ung. Ingen ved med sikkerhed hvorfor.",
+          "en": "I became king as a child and died young. Nobody knows for sure why."
+        },
+        {
+          "nb": "Graven min ble funnet i Kongenes dal i 1922.",
+          "sv": "Min grav hittades i Konungarnas dal 1922.",
+          "da": "Min grav blev fundet i Kongernes Dal i 1922.",
+          "en": "My tomb was found in the Valley of the Kings in 1922."
+        },
+        {
+          "nb": "Jeg er barnefaraoen med den berømte gullmasken.",
+          "sv": "Jag är barnfaraon med den berömda guldmasken.",
+          "da": "Jeg er barnefaraoen med den berømte guldmaske.",
+          "en": "I am the boy pharaoh with the famous gold mask."
+        }
+      ],
+      "interview": [
+        {
+          "q": {
+            "nb": "Hvor gammel var du da du ble farao?",
+            "sv": "Hur gammal var du när du blev farao?",
+            "da": "Hvor gammel var du, da du blev farao?",
+            "en": "How old were you when you became pharaoh?"
+          },
+          "a": {
+            "nb": "Jeg var rundt ni år. Jeg regjerte i omtrent ti år, fra cirka 1336 til 1327 før vår tidsregning.",
+            "sv": "Jag var omkring nio år. Jag regerade i ungefär tio år, från cirka 1336 till 1327 före vår tideräkning.",
+            "da": "Jeg var omkring ni år. Jeg regerede i omkring ti år, fra ca. 1336 til 1327 før vor tidsregning.",
+            "en": "I was about nine. I ruled for about ten years, from around 1336 to 1327 BC."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hvorfor er du så kjent?",
+            "sv": "Varför är du så känd?",
+            "da": "Hvorfor er du så kendt?",
+            "en": "Why are you so famous?"
+          },
+          "a": {
+            "nb": "Mest på grunn av graven min. Den er den eneste kongegraven fra Det nye riket som er funnet nesten urørt, full av skatter.",
+            "sv": "Mest på grund av min grav. Den är den enda kungagraven från Nya riket som har hittats nästan orörd, full av skatter.",
+            "da": "Mest på grund af min grav. Den er den eneste kongegrav fra Det Nye Rige, der er fundet næsten urørt, fuld af skatte.",
+            "en": "Mostly because of my tomb. It is the only royal tomb from the New Kingdom found almost untouched, full of treasures."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hvor er skattene dine nå?",
+            "sv": "Var finns dina skatter nu?",
+            "da": "Hvor er dine skatte nu?",
+            "en": "Where are your treasures now?"
+          },
+          "a": {
+            "nb": "De står i Det store egyptiske museet i Giza, like ved pyramidene. Mumien min ligger fortsatt i graven i Kongenes dal.",
+            "sv": "De finns på Stora egyptiska museet i Giza, nära pyramiderna. Min mumie ligger fortfarande i graven i Konungarnas dal.",
+            "da": "De står på Det Store Egyptiske Museum i Giza, tæt ved pyramiderne. Min mumie ligger stadig i graven i Kongernes Dal.",
+            "en": "They are in the Grand Egyptian Museum in Giza, close to the pyramids. My mummy still lies in the tomb in the Valley of the Kings."
+          }
+        }
+      ],
+      "lessons": [
+        "old_v02_egypt"
+      ],
+      "sources": [
+        {
+          "title": "Tutankhamon",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Tutankhamon"
+        },
+        {
+          "title": "Tomb of Tutankhamun",
+          "publisher": "Wikipedia (engelsk)",
+          "url": "https://en.wikipedia.org/wiki/Tomb_of_Tutankhamun"
+        },
+        {
+          "title": "Grand Egyptian Museum",
+          "publisher": "Wikipedia (engelsk)",
+          "url": "https://en.wikipedia.org/wiki/Grand_Egyptian_Museum"
+        }
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Fødselsåret er regnet ut fra at han ble konge rundt ni år gammel i ca. 1336 f.Kr.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "per_kleopatra",
+      "name": {
+        "nb": "Kleopatra",
+        "sv": "Kleopatra",
+        "da": "Kleopatra",
+        "en": "Cleopatra"
+      },
+      "born": -69,
+      "died": -30,
+      "approx": true,
+      "era": "oldtiden",
+      "regions": [
+        "afrika"
+      ],
+      "free": true,
+      "child": true,
+      "role": {
+        "nb": "dronning i Egypt",
+        "sv": "drottning i Egypten",
+        "da": "dronning i Egypten",
+        "en": "queen of Egypt"
+      },
+      "image": {
+        "file": "assets/media/por_kleopatra.jpg",
+        "alt": {
+          "nb": "Marmorbyste av Kleopatra i Altes Museum i Berlin",
+          "sv": "Marmorbyst av Kleopatra i Altes Museum i Berlin",
+          "da": "Marmorbuste af Kleopatra i Altes Museum i Berlin",
+          "en": "Marble bust of Cleopatra in the Altes Museum in Berlin"
+        },
+        "license": "PD",
+        "author": "Louis le Grand",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kleopatra-VII.-Altes-Museum-Berlin1.jpg"
+      },
+      "facts": [
+        {
+          "nb": "Kleopatra regjerte i Egypt fra 51 til 31 f.Kr. og var den siste av de ptolemeiske herskerne.",
+          "sv": "Kleopatra regerade i Egypten 51–31 f.Kr. och var den sista av de ptolemeiska härskarna.",
+          "da": "Kleopatra regerede i Egypten fra 51 til 31 f.Kr. og var den sidste af de ptolemæiske herskere.",
+          "en": "Cleopatra ruled Egypt from 51 to 31 BC and was the last of the Ptolemaic rulers."
+        },
+        {
+          "nb": "Hun inngikk allianser med Julius Caesar og Marcus Antonius for å styrke Egypt.",
+          "sv": "Hon ingick allianser med Julius Caesar och Marcus Antonius för att stärka Egypten.",
+          "da": "Hun indgik alliancer med Julius Cæsar og Marcus Antonius for at styrke Egypten.",
+          "en": "She made alliances with Julius Caesar and Mark Antony to strengthen Egypt."
+        },
+        {
+          "nb": "Octavian slo Antonius og Kleopatra ved Actium i 31 f.Kr. I 30 f.Kr. ble Egypt romersk.",
+          "sv": "Octavianus besegrade Antonius och Kleopatra vid Actium 31 f.Kr. År 30 f.Kr. blev Egypten romerskt.",
+          "da": "Octavian slog Antonius og Kleopatra ved Actium i 31 f.Kr. I 30 f.Kr. blev Egypten romersk.",
+          "en": "Octavian defeated Antony and Cleopatra at Actium in 31 BC. In 30 BC Egypt became Roman."
+        }
+      ],
+      "clues": [
+        {
+          "nb": "Jeg levde for over 2000 år siden og ble født rundt 69 f.Kr.",
+          "sv": "Jag levde för över 2000 år sedan och föddes runt 69 f.Kr.",
+          "da": "Jeg levede for over 2000 år siden og blev født omkring 69 f.Kr.",
+          "en": "I lived over 2,000 years ago and was born around 69 BC."
+        },
+        {
+          "nb": "Jeg lærte litteratur, språk, matematikk, astronomi og medisin.",
+          "sv": "Jag lärde mig litteratur, språk, matematik, astronomi och medicin.",
+          "da": "Jeg lærte litteratur, sprog, matematik, astronomi og medicin.",
+          "en": "I studied literature, languages, mathematics, astronomy and medicine."
+        },
+        {
+          "nb": "Formelt styrte jeg sammen med to brødre og senere sønnen min.",
+          "sv": "Formellt styrde jag tillsammans med två bröder och senare min son.",
+          "da": "Formelt regerede jeg sammen med to brødre og senere min søn.",
+          "en": "Formally I ruled together with two brothers and later my son."
+        },
+        {
+          "nb": "Jeg var alliert med både Julius Caesar og Marcus Antonius.",
+          "sv": "Jag var allierad med både Julius Caesar och Marcus Antonius.",
+          "da": "Jeg var allieret med både Julius Cæsar og Marcus Antonius.",
+          "en": "I was allied with both Julius Caesar and Mark Antony."
+        },
+        {
+          "nb": "Jeg var den siste dronningen i Det gamle Egypt før romerne tok over.",
+          "sv": "Jag var den sista drottningen i det gamla Egypten innan romarna tog över.",
+          "da": "Jeg var den sidste dronning i det gamle Egypten, før romerne tog over.",
+          "en": "I was the last queen of ancient Egypt before the Romans took over."
+        }
+      ],
+      "interview": [
+        {
+          "q": {
+            "nb": "Styrte du alene?",
+            "sv": "Styrde du ensam?",
+            "da": "Regerede du alene?",
+            "en": "Did you rule alone?"
+          },
+          "a": {
+            "nb": "Formelt styrte jeg sammen med to brødre og senere sønnen min. Men det var liten tvil om hvem som bestemte.",
+            "sv": "Formellt styrde jag tillsammans med två bröder och senare min son. Men det rådde liten tvekan om vem som bestämde.",
+            "da": "Formelt regerede jeg sammen med to brødre og senere min søn. Men der var ikke megen tvivl om, hvem der bestemte.",
+            "en": "Formally I ruled together with two brothers and later my son. But there was little doubt about who was in charge."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hvorfor allierte du deg med romerne?",
+            "sv": "Varför allierade du dig med romarna?",
+            "da": "Hvorfor allierede du dig med romerne?",
+            "en": "Why did you ally with the Romans?"
+          },
+          "a": {
+            "nb": "Roma var den store makten rundt Middelhavet. Jeg inngikk allianser med Julius Caesar og senere Marcus Antonius for å styrke Egypts stilling.",
+            "sv": "Rom var stormakten runt Medelhavet. Jag ingick allianser med Julius Caesar och senare Marcus Antonius för att stärka Egyptens ställning.",
+            "da": "Rom var stormagten omkring Middelhavet. Jeg indgik alliancer med Julius Cæsar og senere Marcus Antonius for at styrke Egyptens stilling.",
+            "en": "Rome was the great power around the Mediterranean. I made alliances with Julius Caesar and later Mark Antony to strengthen Egypt's position."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hvordan endte det?",
+            "sv": "Hur slutade det?",
+            "da": "Hvordan endte det?",
+            "en": "How did it end?"
+          },
+          "a": {
+            "nb": "Antonius og jeg tapte for Octavian ved Actium i 31 f.Kr. Året etter døde jeg, og Egypt ble en del av Romerriket.",
+            "sv": "Antonius och jag förlorade mot Octavianus vid Actium 31 f.Kr. Året efter dog jag, och Egypten blev en del av Romarriket.",
+            "da": "Antonius og jeg tabte til Octavian ved Actium i 31 f.Kr. Året efter døde jeg, og Egypten blev en del af Romerriget.",
+            "en": "Antony and I lost to Octavian at Actium in 31 BC. The next year I died, and Egypt became part of the Roman Empire."
+          }
+        }
+      ],
+      "lessons": [
+        "old_v02_egypt",
+        "old_v05_roma"
+      ],
+      "sources": [
+        {
+          "title": "Kleopatra",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Kleopatra"
+        }
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Fødselsåret er «cirka 69 f.Kr.» i SNL.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "per_julius_caesar",
+      "name": {
+        "nb": "Julius Caesar",
+        "sv": "Julius Caesar",
+        "da": "Julius Cæsar",
+        "en": "Julius Caesar"
+      },
+      "born": -100,
+      "died": -44,
+      "era": "oldtiden",
+      "regions": [
+        "europa"
+      ],
+      "free": true,
+      "child": true,
+      "role": {
+        "nb": "romersk feltherre og statsmann",
+        "sv": "romersk fältherre och statsman",
+        "da": "romersk feltherre og statsmand",
+        "en": "Roman general and statesman"
+      },
+      "image": {
+        "file": "assets/media/por_julius_caesar.jpg",
+        "alt": {
+          "nb": "Marmorhode av Julius Caesar, funnet i Tusculum",
+          "sv": "Marmorhuvud av Julius Caesar, funnet i Tusculum",
+          "da": "Marmorhoved af Julius Cæsar, fundet i Tusculum",
+          "en": "Marble head of Julius Caesar, found at Tusculum"
+        },
+        "license": "PD",
+        "author": "Marie-Lan Taÿ Pamart",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Head_of_Julius_Caesar_from_Tusculum_MAntTorino_2089_n01.jpg"
+      },
+      "facts": [
+        {
+          "nb": "Caesar erobret Gallia, dagens Frankrike, i årene 58–50 f.Kr.",
+          "sv": "Caesar erövrade Gallien, dagens Frankrike, åren 58–50 f.Kr.",
+          "da": "Cæsar erobrede Gallien, det nuværende Frankrig, i årene 58–50 f.Kr.",
+          "en": "Caesar conquered Gaul, today's France, in 58–50 BC."
+        },
+        {
+          "nb": "I 49 f.Kr. krysset han elva Rubicon med hæren og startet borgerkrig. Han vant og ble diktator på livstid.",
+          "sv": "År 49 f.Kr. korsade han floden Rubicon med sin armé och startade inbördeskrig. Han vann och blev diktator på livstid.",
+          "da": "I 49 f.Kr. krydsede han floden Rubicon med hæren og startede borgerkrig. Han vandt og blev diktator på livstid.",
+          "en": "In 49 BC he crossed the river Rubicon with his army and started a civil war. He won and became dictator for life."
+        },
+        {
+          "nb": "Han ble drept i senatet 15. mars 44 f.Kr. av en gruppe sammensvorne, blant dem Brutus.",
+          "sv": "Han dödades i senaten den 15 mars 44 f.Kr. av en grupp sammansvurna, bland dem Brutus.",
+          "da": "Han blev dræbt i senatet den 15. marts 44 f.Kr. af en gruppe sammensvorne, blandt dem Brutus.",
+          "en": "He was killed in the Senate on 15 March 44 BC by a group of conspirators, among them Brutus."
+        }
+      ],
+      "clues": [
+        {
+          "nb": "Jeg levde for over 2000 år siden og var både soldat, politiker og forfatter.",
+          "sv": "Jag levde för över 2000 år sedan och var både soldat, politiker och författare.",
+          "da": "Jeg levede for over 2000 år siden og var både soldat, politiker og forfatter.",
+          "en": "I lived over 2,000 years ago and was a soldier, politician and writer."
+        },
+        {
+          "nb": "Jeg erobret landet som i dag heter Frankrike.",
+          "sv": "Jag erövrade landet som i dag heter Frankrike.",
+          "da": "Jeg erobrede landet, der i dag hedder Frankrig.",
+          "en": "I conquered the land that is now called France."
+        },
+        {
+          "nb": "Jeg krysset en liten elv med hæren min, og det startet en borgerkrig.",
+          "sv": "Jag korsade en liten flod med min armé, och det startade ett inbördeskrig.",
+          "da": "Jeg krydsede en lille flod med min hær, og det startede en borgerkrig.",
+          "en": "I crossed a small river with my army, and that started a civil war."
+        },
+        {
+          "nb": "Jeg ble diktator på livstid, og adoptivsønnen min ble den første keiseren.",
+          "sv": "Jag blev diktator på livstid, och min adoptivson blev den förste kejsaren.",
+          "da": "Jeg blev diktator på livstid, og min adoptivsøn blev den første kejser.",
+          "en": "I became dictator for life, and my adopted son became the first emperor."
+        },
+        {
+          "nb": "Jeg ble drept i det romerske senatet 15. mars 44 f.Kr.",
+          "sv": "Jag dödades i den romerska senaten den 15 mars 44 f.Kr.",
+          "da": "Jeg blev dræbt i det romerske senat den 15. marts 44 f.Kr.",
+          "en": "I was killed in the Roman Senate on 15 March 44 BC."
+        }
+      ],
+      "interview": [
+        {
+          "q": {
+            "nb": "Hva var Rubicon?",
+            "sv": "Vad var Rubicon?",
+            "da": "Hvad var Rubicon?",
+            "en": "What was the Rubicon?"
+          },
+          "a": {
+            "nb": "En grenseelv i Nord-Italia. Da jeg krysset den med hæren i 49 f.Kr. uten å oppløse den, startet jeg en borgerkrig mot Pompeius og senatet.",
+            "sv": "En gränsflod i norra Italien. När jag korsade den med min armé 49 f.Kr. utan att upplösa den, startade jag ett inbördeskrig mot Pompejus och senaten.",
+            "da": "En grænseflod i Norditalien. Da jeg krydsede den med hæren i 49 f.Kr. uden at opløse den, startede jeg en borgerkrig mod Pompejus og senatet.",
+            "en": "A border river in northern Italy. When I crossed it with my army in 49 BC without disbanding it, I started a civil war against Pompey and the Senate."
+          }
+        },
+        {
+          "q": {
+            "nb": "Var du keiser?",
+            "sv": "Var du kejsare?",
+            "da": "Var du kejser?",
+            "en": "Were you an emperor?"
+          },
+          "a": {
+            "nb": "Nei. Jeg ble diktator på livstid og la grunnlaget for keiserdømmet, men jeg regnes ikke blant keiserne. Den første keiseren var adoptivsønnen min, Augustus.",
+            "sv": "Nej. Jag blev diktator på livstid och lade grunden till kejsardömet, men jag räknas inte bland kejsarna. Den förste kejsaren var min adoptivson Augustus.",
+            "da": "Nej. Jeg blev diktator på livstid og lagde grunden til kejserdømmet, men jeg regnes ikke blandt kejserne. Den første kejser var min adoptivsøn, Augustus.",
+            "en": "No. I became dictator for life and laid the foundation for the empire, but I am not counted among the emperors. The first emperor was my adopted son, Augustus."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hvorfor ble du drept?",
+            "sv": "Varför blev du dödad?",
+            "da": "Hvorfor blev du dræbt?",
+            "en": "Why were you killed?"
+          },
+          "a": {
+            "nb": "Motstanden mot meg vokste. En gruppe republikanere ville stoppe makten min, og 15. mars 44 f.Kr. angrep de meg under et senatsmøte.",
+            "sv": "Motståndet mot mig växte. En grupp republikaner ville stoppa min makt, och den 15 mars 44 f.Kr. angrep de mig under ett senatsmöte.",
+            "da": "Modstanden mod mig voksede. En gruppe republikanere ville standse min magt, og den 15. marts 44 f.Kr. angreb de mig under et senatsmøde.",
+            "en": "Opposition to me grew. A group of republicans wanted to end my power, and on 15 March 44 BC they attacked me during a Senate meeting."
+          }
+        }
+      ],
+      "lessons": [
+        "old_v05_roma"
+      ],
+      "sources": [
+        {
+          "title": "Julius Caesar",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Julius_Caesar"
+        }
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "per_augustus",
+      "name": {
+        "nb": "Augustus",
+        "sv": "Augustus",
+        "da": "Augustus",
+        "en": "Augustus"
+      },
+      "born": -63,
+      "died": 14,
+      "era": "oldtiden",
+      "regions": [
+        "europa"
+      ],
+      "free": true,
+      "child": true,
+      "role": {
+        "nb": "Romerrikets første keiser",
+        "sv": "Romarrikets förste kejsare",
+        "da": "Romerrigets første kejser",
+        "en": "first Roman emperor"
+      },
+      "image": {
+        "file": "assets/media/por_augustus.jpg",
+        "alt": {
+          "nb": "Statuen av Augustus fra Prima Porta",
+          "sv": "Statyn av Augustus från Prima Porta",
+          "da": "Statuen af Augustus fra Prima Porta",
+          "en": "The Augustus of Prima Porta statue"
+        },
+        "license": "PD",
+        "author": "Till Niermann",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Statue-Augustus.jpg"
+      },
+      "facts": [
+        {
+          "nb": "Augustus het egentlig Gaius Octavius og ble adoptert av Julius Caesar i testamentet hans.",
+          "sv": "Augustus hette egentligen Gaius Octavius och adopterades av Julius Caesar i hans testamente.",
+          "da": "Augustus hed egentlig Gaius Octavius og blev adopteret af Julius Cæsar i hans testamente.",
+          "en": "Augustus was born Gaius Octavius and was adopted by Julius Caesar in his will."
+        },
+        {
+          "nb": "Han var keiser fra 27 f.Kr. til 14 e.Kr. og regnes som Romerrikets første keiser.",
+          "sv": "Han var kejsare från 27 f.Kr. till 14 e.Kr. och räknas som Romarrikets förste kejsare.",
+          "da": "Han var kejser fra 27 f.Kr. til 14 e.Kr. og regnes som Romerrigets første kejser.",
+          "en": "He was emperor from 27 BC to AD 14 and is counted as the first Roman emperor."
+        },
+        {
+          "nb": "Styret hans innledet en lang fredstid, Pax Romana. Måneden august er oppkalt etter ham.",
+          "sv": "Hans styre inledde en lång fredstid, Pax Romana. Månaden augusti är uppkallad efter honom.",
+          "da": "Hans styre indledte en lang fredstid, Pax Romana. Måneden august er opkaldt efter ham.",
+          "en": "His rule began a long era of peace, the Pax Romana. The month of August is named after him."
+        }
+      ],
+      "clues": [
+        {
+          "nb": "Jeg levde for rundt 2000 år siden og het først Gaius Octavius.",
+          "sv": "Jag levde för omkring 2000 år sedan och hette först Gaius Octavius.",
+          "da": "Jeg levede for omkring 2000 år siden og hed først Gaius Octavius.",
+          "en": "I lived about 2,000 years ago and was first called Gaius Octavius."
+        },
+        {
+          "nb": "En berømt slektning adopterte meg i testamentet sitt.",
+          "sv": "En berömd släkting adopterade mig i sitt testamente.",
+          "da": "En berømt slægtning adopterede mig i sit testamente.",
+          "en": "A famous relative adopted me in his will."
+        },
+        {
+          "nb": "Jeg vant over Antonius og Kleopatra ved Actium i 31 f.Kr.",
+          "sv": "Jag besegrade Antonius och Kleopatra vid Actium 31 f.Kr.",
+          "da": "Jeg besejrede Antonius og Kleopatra ved Actium i 31 f.Kr.",
+          "en": "I defeated Antony and Cleopatra at Actium in 31 BC."
+        },
+        {
+          "nb": "Jeg beholdt senatet, men hadde den virkelige makten selv.",
+          "sv": "Jag behöll senaten, men hade själv den verkliga makten.",
+          "da": "Jeg beholdt senatet, men havde selv den virkelige magt.",
+          "en": "I kept the Senate, but held the real power myself."
+        },
+        {
+          "nb": "Jeg var Romas første keiser, og en måned i året har navnet mitt.",
+          "sv": "Jag var Roms förste kejsare, och en månad på året bär mitt namn.",
+          "da": "Jeg var Roms første kejser, og en måned i året bærer mit navn.",
+          "en": "I was Rome's first emperor, and a month of the year carries my name."
+        }
+      ],
+      "interview": [
+        {
+          "q": {
+            "nb": "Hvordan fikk du makten?",
+            "sv": "Hur fick du makten?",
+            "da": "Hvordan fik du magten?",
+            "en": "How did you gain power?"
+          },
+          "a": {
+            "nb": "Etter at Caesar ble drept, ble jeg en av lederne i kampen om makten. Da jeg hadde slått Marcus Antonius i 30 f.Kr., sto jeg igjen som enehersker.",
+            "sv": "Efter att Caesar dödats blev jag en av ledarna i kampen om makten. När jag hade besegrat Marcus Antonius år 30 f.Kr. stod jag kvar som ensam härskare.",
+            "da": "Efter at Cæsar var blevet dræbt, blev jeg en af lederne i kampen om magten. Da jeg havde slået Marcus Antonius i 30 f.Kr., stod jeg tilbage som enehersker.",
+            "en": "After Caesar was killed, I became one of the leaders in the struggle for power. When I had beaten Mark Antony in 30 BC, I was left as sole ruler."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hva betyr navnet Augustus?",
+            "sv": "Vad betyder namnet Augustus?",
+            "da": "Hvad betyder navnet Augustus?",
+            "en": "What does the name Augustus mean?"
+          },
+          "a": {
+            "nb": "Det betyr «den opphøyde». Jeg fikk tittelen i 27 f.Kr., og fra da av regnes jeg ofte som keiser.",
+            "sv": "Det betyder ”den upphöjde”. Jag fick titeln 27 f.Kr., och från och med då räknas jag ofta som kejsare.",
+            "da": "Det betyder »den ophøjede«. Jeg fik titlen i 27 f.Kr., og fra da af regnes jeg ofte som kejser.",
+            "en": "It means \"the exalted one\". I received the title in 27 BC, and from then on I am often counted as emperor."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hva huskes du for?",
+            "sv": "Vad minns du för?",
+            "da": "Hvad huskes du for?",
+            "en": "What are you remembered for?"
+          },
+          "a": {
+            "nb": "For en lang fredstid, Pax Romana, og for mye bygging og kultur. Måneden august er oppkalt etter meg.",
+            "sv": "För en lång fredstid, Pax Romana, och för mycket byggande och kultur. Månaden augusti är uppkallad efter mig.",
+            "da": "For en lang fredstid, Pax Romana, og for meget byggeri og kultur. Måneden august er opkaldt efter mig.",
+            "en": "For a long era of peace, the Pax Romana, and for a great deal of building and culture. The month of August is named after me."
+          }
+        }
+      ],
+      "lessons": [
+        "old_v05_roma"
+      ],
+      "sources": [
+        {
+          "title": "Augustus – første romerske keiser",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Augustus_-_f%C3%B8rste_romerske_keiser"
+        }
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "per_aleksander_den_store",
+      "name": {
+        "nb": "Aleksander den store",
+        "sv": "Alexander den store",
+        "da": "Alexander den Store",
+        "en": "Alexander the Great"
+      },
+      "born": -356,
+      "died": -323,
+      "era": "oldtiden",
+      "regions": [
+        "europa",
+        "midtosten"
+      ],
+      "free": true,
+      "child": true,
+      "role": {
+        "nb": "konge av Makedonia",
+        "sv": "kung av Makedonien",
+        "da": "konge af Makedonien",
+        "en": "king of Macedonia"
+      },
+      "image": {
+        "file": "assets/media/por_aleksander_den_store.jpg",
+        "alt": {
+          "nb": "Byste av Aleksander den store i Musei Capitolini i Roma",
+          "sv": "Byst av Alexander den store i Musei Capitolini i Rom",
+          "da": "Buste af Alexander den Store i Musei Capitolini i Rom",
+          "en": "Bust of Alexander the Great in the Capitoline Museums, Rome"
+        },
+        "license": "CC-BY-SA-4.0",
+        "author": "Livioandronico2013",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bust_of_Alexander_the_Great_in_Musei_Capitolini.jpg"
+      },
+      "facts": [
+        {
+          "nb": "Aleksander var konge av Makedonia fra 336 f.Kr. til han døde i 323 f.Kr.",
+          "sv": "Alexander var kung av Makedonien från 336 f.Kr. till sin död 323 f.Kr.",
+          "da": "Alexander var konge af Makedonien fra 336 f.Kr. til sin død i 323 f.Kr.",
+          "en": "Alexander was king of Macedonia from 336 BC until his death in 323 BC."
+        },
+        {
+          "nb": "Filosofen Aristoteles var læreren hans.",
+          "sv": "Filosofen Aristoteles var hans lärare.",
+          "da": "Filosoffen Aristoteles var hans lærer.",
+          "en": "The philosopher Aristotle was his teacher."
+        },
+        {
+          "nb": "Han erobret Perserriket fra kong Dareios 3. Etter ham spredte gresk kultur seg i øst.",
+          "sv": "Han erövrade Perserriket från kung Dareios III. Efter honom spreds grekisk kultur österut.",
+          "da": "Han erobrede Perserriget fra kong Dareios 3. Efter ham bredte græsk kultur sig mod øst.",
+          "en": "He conquered the Persian Empire from King Darius III. After him, Greek culture spread east."
+        }
+      ],
+      "clues": [
+        {
+          "nb": "Jeg ble født i 356 f.Kr. og var sønn av en konge.",
+          "sv": "Jag föddes 356 f.Kr. och var son till en kung.",
+          "da": "Jeg blev født i 356 f.Kr. og var søn af en konge.",
+          "en": "I was born in 356 BC and was the son of a king."
+        },
+        {
+          "nb": "En av de mest kjente filosofene i historien var læreren min.",
+          "sv": "En av historiens mest kända filosofer var min lärare.",
+          "da": "En af historiens mest kendte filosoffer var min lærer.",
+          "en": "One of history's most famous philosophers was my teacher."
+        },
+        {
+          "nb": "Jeg beleiret og stormet byen Tyros i 332 f.Kr.",
+          "sv": "Jag belägrade och stormade staden Tyros 332 f.Kr.",
+          "da": "Jeg belejrede og stormede byen Tyros i 332 f.Kr.",
+          "en": "I besieged and stormed the city of Tyre in 332 BC."
+        },
+        {
+          "nb": "Jeg erobret Perserriket fra kong Dareios 3.",
+          "sv": "Jag erövrade Perserriket från kung Dareios III.",
+          "da": "Jeg erobrede Perserriget fra kong Dareios 3.",
+          "en": "I conquered the Persian Empire from King Darius III."
+        },
+        {
+          "nb": "Jeg var konge av Makedonia, erobret et kjempestort rike og døde ung i 323 f.Kr.",
+          "sv": "Jag var kung av Makedonien, erövrade ett jättestort rike och dog ung 323 f.Kr.",
+          "da": "Jeg var konge af Makedonien, erobrede et kæmpestort rige og døde ung i 323 f.Kr.",
+          "en": "I was king of Macedonia, conquered a huge empire and died young in 323 BC."
+        }
+      ],
+      "interview": [
+        {
+          "q": {
+            "nb": "Hvem var foreldrene dine?",
+            "sv": "Vilka var dina föräldrar?",
+            "da": "Hvem var dine forældre?",
+            "en": "Who were your parents?"
+          },
+          "a": {
+            "nb": "Faren min var Filip 2. av Makedonia, og moren min, Olympias, var en kongsdatter fra Epeiros.",
+            "sv": "Min far var Filip II av Makedonien, och min mor Olympias var en kungadotter från Epirus.",
+            "da": "Min far var Filip 2. af Makedonien, og min mor, Olympias, var en kongedatter fra Epirus.",
+            "en": "My father was Philip II of Macedonia, and my mother, Olympias, was a princess from Epirus."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hvem lærte deg?",
+            "sv": "Vem undervisade dig?",
+            "da": "Hvem underviste dig?",
+            "en": "Who taught you?"
+          },
+          "a": {
+            "nb": "Filosofen Aristoteles var læreren og veilederen min. Jeg tok til meg den greske kulturen.",
+            "sv": "Filosofen Aristoteles var min lärare och vägledare. Jag tog till mig den grekiska kulturen.",
+            "da": "Filosoffen Aristoteles var min lærer og vejleder. Jeg tog den græske kultur til mig.",
+            "en": "The philosopher Aristotle was my teacher and guide. I embraced Greek culture."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hva skjedde etter deg?",
+            "sv": "Vad hände efter dig?",
+            "da": "Hvad skete efter dig?",
+            "en": "What happened after you?"
+          },
+          "a": {
+            "nb": "Riket mitt gikk i oppløsning etter at jeg døde i 323 f.Kr. Men gresk kultur ble værende i det østlige Middelhavet. Den tiden kalles hellenismen.",
+            "sv": "Mitt rike föll sönder efter min död 323 f.Kr. Men grekisk kultur fanns kvar i östra Medelhavet. Den tiden kallas hellenismen.",
+            "da": "Mit rige gik i opløsning, efter at jeg døde i 323 f.Kr. Men græsk kultur blev ved med at leve i det østlige Middelhavsområde. Den tid kaldes hellenismen.",
+            "en": "My empire broke apart after I died in 323 BC. But Greek culture remained in the eastern Mediterranean. That period is called the Hellenistic age."
+          }
+        }
+      ],
+      "lessons": [
+        "old_v02_egypt",
+        "old_v04_hellas",
+        "mot_v01_persiariket",
+        "mot_v02_fonikerne"
+      ],
+      "sources": [
+        {
+          "title": "Aleksander den store",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Aleksander_den_store"
+        }
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "per_sokrates",
+      "name": {
+        "nb": "Sokrates",
+        "sv": "Sokrates",
+        "da": "Sokrates",
+        "en": "Socrates"
+      },
+      "born": -469,
+      "died": -399,
+      "approx": true,
+      "era": "oldtiden",
+      "regions": [
+        "europa"
+      ],
+      "free": true,
+      "child": true,
+      "role": {
+        "nb": "gresk filosof",
+        "sv": "grekisk filosof",
+        "da": "græsk filosof",
+        "en": "Greek philosopher"
+      },
+      "image": {
+        "file": "assets/media/por_sokrates.jpg",
+        "alt": {
+          "nb": "Marmorbyste av Sokrates i Louvre",
+          "sv": "Marmorbyst av Sokrates på Louvren",
+          "da": "Marmorbuste af Sokrates på Louvre",
+          "en": "Marble bust of Socrates in the Louvre"
+        },
+        "license": "PD",
+        "author": "Romersk kopi (kanskje etter Lysippos)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Socrates_Louvre.jpg"
+      },
+      "facts": [
+        {
+          "nb": "Sokrates var filosof i Athen og regnes som en av de viktigste tenkerne i vestlig historie.",
+          "sv": "Sokrates var filosof i Aten och räknas som en av de viktigaste tänkarna i västerländsk historia.",
+          "da": "Sokrates var filosof i Athen og regnes som en af de vigtigste tænkere i vestlig historie.",
+          "en": "Socrates was a philosopher in Athens and is seen as one of the most important thinkers in Western history."
+        },
+        {
+          "nb": "Han skrev ingenting selv. Vi kjenner ham gjennom andre, særlig eleven Platon.",
+          "sv": "Han skrev ingenting själv. Vi känner honom genom andra, särskilt eleven Platon.",
+          "da": "Han skrev ingenting selv. Vi kender ham gennem andre, især eleven Platon.",
+          "en": "He wrote nothing himself. We know him through others, especially his student Plato."
+        },
+        {
+          "nb": "Han stilte spørsmål som avslørte motsigelser. I 399 f.Kr. dømte athenerne ham til døden.",
+          "sv": "Han ställde frågor som avslöjade motsägelser. År 399 f.Kr. dömde atenarna honom till döden.",
+          "da": "Han stillede spørgsmål, der afslørede modsigelser. I 399 f.Kr. dømte athenerne ham til døden.",
+          "en": "He asked questions that exposed contradictions. In 399 BC the Athenians sentenced him to death."
+        }
+      ],
+      "clues": [
+        {
+          "nb": "Jeg levde i Hellas på 400-tallet f.Kr.",
+          "sv": "Jag levde i Grekland på 400-talet f.Kr.",
+          "da": "Jeg levede i Grækenland i 400-tallet f.Kr.",
+          "en": "I lived in Greece in the 400s BC."
+        },
+        {
+          "nb": "Jeg skrev aldri ned tankene mine. Jeg snakket med folk i stedet.",
+          "sv": "Jag skrev aldrig ned mina tankar. Jag samtalade med folk i stället.",
+          "da": "Jeg skrev aldrig mine tanker ned. Jeg talte med folk i stedet.",
+          "en": "I never wrote down my thoughts. I talked with people instead."
+        },
+        {
+          "nb": "Spørsmålene mine viste at folk ikke visste så mye som de trodde.",
+          "sv": "Mina frågor visade att folk inte visste så mycket som de trodde.",
+          "da": "Mine spørgsmål viste, at folk ikke vidste så meget, som de troede.",
+          "en": "My questions showed that people did not know as much as they thought."
+        },
+        {
+          "nb": "Eleven min Platon skrev om meg i mange dialoger.",
+          "sv": "Min elev Platon skrev om mig i många dialoger.",
+          "da": "Min elev Platon skrev om mig i mange dialoger.",
+          "en": "My student Plato wrote about me in many dialogues."
+        },
+        {
+          "nb": "Jeg var filosof i Athen og ble dømt til døden i 399 f.Kr.",
+          "sv": "Jag var filosof i Aten och dömdes till döden 399 f.Kr.",
+          "da": "Jeg var filosof i Athen og blev dømt til døden i 399 f.Kr.",
+          "en": "I was a philosopher in Athens and was sentenced to death in 399 BC."
+        }
+      ],
+      "interview": [
+        {
+          "q": {
+            "nb": "Hvorfor skrev du ingenting?",
+            "sv": "Varför skrev du ingenting?",
+            "da": "Hvorfor skrev du ingenting?",
+            "en": "Why did you write nothing?"
+          },
+          "a": {
+            "nb": "Kildene forteller bare at jeg holdt meg til samtaler med andre. Derfor kjenner dere meg bare gjennom det andre skrev, særlig Platon.",
+            "sv": "Källorna berättar bara att jag höll mig till samtal med andra. Därför känner ni mig bara genom det andra skrev, särskilt Platon.",
+            "da": "Kilderne fortæller kun, at jeg holdt mig til samtaler med andre. Derfor kender I mig kun gennem det, andre skrev, især Platon.",
+            "en": "The sources only tell us that I kept to conversations with others. So you know me only through what others wrote, especially Plato."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hvordan snakket du med folk?",
+            "sv": "Hur samtalade du med folk?",
+            "da": "Hvordan talte du med folk?",
+            "en": "How did you talk with people?"
+          },
+          "a": {
+            "nb": "Jeg stilte spørsmål. Svarene viste ofte motsigelser i det folk mente. Denne utspørringen ble et utgangspunkt for filosofisk metode.",
+            "sv": "Jag ställde frågor. Svaren visade ofta motsägelser i det folk tyckte. Det här utfrågandet blev en utgångspunkt för filosofisk metod.",
+            "da": "Jeg stillede spørgsmål. Svarene viste ofte modsigelser i det, folk mente. Denne udspørgen blev et udgangspunkt for filosofisk metode.",
+            "en": "I asked questions. The answers often revealed contradictions in what people believed. This questioning became a starting point for philosophical method."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hvordan endte livet ditt?",
+            "sv": "Hur slutade ditt liv?",
+            "da": "Hvordan endte dit liv?",
+            "en": "How did your life end?"
+          },
+          "a": {
+            "nb": "I 399 f.Kr. ble jeg dømt til døden av athenerne. Det regnes som et viktig øyeblikk i forholdet mellom filosofi og politikk.",
+            "sv": "År 399 f.Kr. dömdes jag till döden av atenarna. Det ses som ett viktigt ögonblick i förhållandet mellan filosofi och politik.",
+            "da": "I 399 f.Kr. blev jeg dømt til døden af athenerne. Det regnes som et vigtigt øjeblik i forholdet mellem filosofi og politik.",
+            "en": "In 399 BC the Athenians sentenced me to death. It is seen as a key moment in the relationship between philosophy and politics."
+          }
+        }
+      ],
+      "lessons": [
+        "old_v04_hellas"
+      ],
+      "sources": [
+        {
+          "title": "Sokrates",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Sokrates"
+        }
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Fødselsåret er omtrentlig (ca. 470/469 f.Kr.).",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "per_kyros_den_store",
+      "name": {
+        "nb": "Kyros den store",
+        "sv": "Kyros den store",
+        "da": "Kyros den Store",
+        "en": "Cyrus the Great"
+      },
+      "born": -559,
+      "died": -530,
+      "approx": true,
+      "dates": "reign",
+      "era": "oldtiden",
+      "regions": [
+        "midtosten"
+      ],
+      "free": true,
+      "child": true,
+      "role": {
+        "nb": "konge av Persia",
+        "sv": "kung av Persien",
+        "da": "konge af Persien",
+        "en": "king of Persia"
+      },
+      "image": {
+        "file": "assets/media/por_kyros_den_store.jpg",
+        "alt": {
+          "nb": "Relieff av en bevinget skikkelse i Pasargadae, ofte tolket som Kyros",
+          "sv": "Relief av en bevingad gestalt i Pasargadae, ofta tolkad som Kyros",
+          "da": "Relief af en bevinget skikkelse i Pasargadae, ofte tolket som Kyros",
+          "en": "Relief of a winged figure at Pasargadae, often seen as Cyrus"
+        },
+        "license": "CC-BY-SA-3.0",
+        "author": "Pentocelo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pasargades_winged_man.jpg"
+      },
+      "facts": [
+        {
+          "nb": "Kyros var konge av Persia fra cirka 559 til 530 f.Kr. og grunnla et stort rike.",
+          "sv": "Kyros var kung av Persien från cirka 559 till 530 f.Kr. och grundade ett stort rike.",
+          "da": "Kyros var konge af Persien fra ca. 559 til 530 f.Kr. og grundlagde et stort rige.",
+          "en": "Cyrus was king of Persia from about 559 to 530 BC and founded a great empire."
+        },
+        {
+          "nb": "I 539 f.Kr. tok han Babylon, men lot folk der fortsette å dyrke gudene sine.",
+          "sv": "År 539 f.Kr. intog han Babylon men lät folket där fortsätta att dyrka sina gudar.",
+          "da": "I 539 f.Kr. indtog han Babylon, men lod folk dér fortsætte med at dyrke deres guder.",
+          "en": "In 539 BC he took Babylon but let the people there keep worshipping their gods."
+        },
+        {
+          "nb": "Ifølge Det gamle testamentet lot han jødene reise hjem fra eksilet i Babylon.",
+          "sv": "Enligt Gamla testamentet lät han judarna återvända hem från exilen i Babylon.",
+          "da": "Ifølge Det Gamle Testamente lod han jøderne vende hjem fra eksilet i Babylon.",
+          "en": "According to the Old Testament, he let the Jews return home from exile in Babylon."
+        }
+      ],
+      "clues": [
+        {
+          "nb": "Jeg levde for over 2500 år siden og var først fyrste av Anshan.",
+          "sv": "Jag levde för över 2500 år sedan och var först furste av Anshan.",
+          "da": "Jeg levede for over 2500 år siden og var først fyrste af Anshan.",
+          "en": "I lived over 2,500 years ago and was first the prince of Anshan."
+        },
+        {
+          "nb": "Jeg vant over mederkongen og erobret Lydia.",
+          "sv": "Jag besegrade mederkungen och erövrade Lydien.",
+          "da": "Jeg besejrede mederkongen og erobrede Lydien.",
+          "en": "I defeated the king of the Medes and conquered Lydia."
+        },
+        {
+          "nb": "Jeg ble begravet i Pasargadae, byen jeg selv grunnla.",
+          "sv": "Jag begravdes i Pasargadae, staden som jag själv grundade.",
+          "da": "Jeg blev begravet i Pasargadae, byen, som jeg selv grundlagde.",
+          "en": "I was buried in Pasargadae, the city I founded myself."
+        },
+        {
+          "nb": "En leirsylinder med kileskrift roser meg for å la folk reise hjem.",
+          "sv": "En lercylinder med kilskrift prisar mig för att jag lät folk resa hem.",
+          "da": "En lercylinder med kileskrift roser mig for at lade folk rejse hjem.",
+          "en": "A clay cylinder in cuneiform praises me for letting people return home."
+        },
+        {
+          "nb": "Jeg grunnla Perserriket og tok Babylon i 539 f.Kr.",
+          "sv": "Jag grundade Perserriket och intog Babylon 539 f.Kr.",
+          "da": "Jeg grundlagde Perserriget og indtog Babylon i 539 f.Kr.",
+          "en": "I founded the Persian Empire and took Babylon in 539 BC."
+        }
+      ],
+      "interview": [
+        {
+          "q": {
+            "nb": "Hvordan bygde du riket ditt?",
+            "sv": "Hur byggde du ditt rike?",
+            "da": "Hvordan byggede du dit rige?",
+            "en": "How did you build your empire?"
+          },
+          "a": {
+            "nb": "Ifølge Herodot vant jeg over mederkongen Astyages i 550 f.Kr. Så erobret jeg store deler av Iran, Lydia i 546 og Babylon i 539 f.Kr.",
+            "sv": "Enligt Herodotos besegrade jag mederkungen Astyages år 550 f.Kr. Sedan erövrade jag stora delar av Iran, Lydien 546 och Babylon 539 f.Kr.",
+            "da": "Ifølge Herodot besejrede jeg mederkongen Astyages i 550 f.Kr. Så erobrede jeg store dele af Iran, Lydien i 546 og Babylon i 539 f.Kr.",
+            "en": "According to Herodotus, I defeated the Median king Astyages in 550 BC. Then I conquered much of Iran, Lydia in 546 and Babylon in 539 BC."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hva gjorde du i Babylon?",
+            "sv": "Vad gjorde du i Babylon?",
+            "da": "Hvad gjorde du i Babylon?",
+            "en": "What did you do in Babylon?"
+          },
+          "a": {
+            "nb": "Jeg lot folk dyrke gudene sine som før, og lot folk som var tvunget bort, reise hjem. Kyros-sylinderen roser meg for dette.",
+            "sv": "Jag lät folk dyrka sina gudar som förut och lät folk som tvingats bort resa hem. Kyroscylindern prisar mig för detta.",
+            "da": "Jeg lod folk dyrke deres guder som før og lod folk, der var tvunget væk, rejse hjem. Kyroscylinderen roser mig for dette.",
+            "en": "I let people worship their gods as before, and let those who had been forced away return home. The Cyrus Cylinder praises me for this."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hvor ligger du begravet?",
+            "sv": "Var ligger du begravd?",
+            "da": "Hvor ligger du begravet?",
+            "en": "Where are you buried?"
+          },
+          "a": {
+            "nb": "Jeg falt i strid i 530 f.Kr. og ble begravet i Pasargadae, hovedstaden jeg grunnla. Graven som regnes som min, står der fortsatt.",
+            "sv": "Jag stupade i strid 530 f.Kr. och begravdes i Pasargadae, huvudstaden som jag grundade. Graven som anses vara min står kvar där.",
+            "da": "Jeg faldt i kamp i 530 f.Kr. og blev begravet i Pasargadae, hovedstaden, jeg grundlagde. Graven, der regnes for min, står der stadig.",
+            "en": "I fell in battle in 530 BC and was buried at Pasargadae, the capital I founded. The tomb thought to be mine still stands there."
+          }
+        }
+      ],
+      "lessons": [
+        "old_v01_mesopotamia",
+        "mot_b01_persiske_konger",
+        "mot_v01_persiariket"
+      ],
+      "sources": [
+        {
+          "title": "Kyros 2. den store",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Kyros_2._den_store"
+        },
+        {
+          "title": "Achaemenid Empire",
+          "publisher": "Wikipedia (engelsk)",
+          "url": "https://en.wikipedia.org/wiki/Achaemenid_Empire"
+        }
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Årene på kortet er regjeringstiden, fordi fødselsåret er ukjent eller omstridt.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "per_saladin",
+      "name": {
+        "nb": "Saladin",
+        "sv": "Saladin",
+        "da": "Saladin",
+        "en": "Saladin"
+      },
+      "born": 1137,
+      "died": 1193,
+      "approx": true,
+      "era": "middelalderen",
+      "regions": [
+        "midtosten"
+      ],
+      "free": true,
+      "child": true,
+      "role": {
+        "nb": "sultan av Egypt og Syria",
+        "sv": "sultan av Egypten och Syrien",
+        "da": "sultan af Egypten og Syrien",
+        "en": "sultan of Egypt and Syria"
+      },
+      "image": {
+        "file": "assets/media/por_saladin.jpg",
+        "alt": {
+          "nb": "Saladin, tegnet av Gustave Doré på 1800-tallet",
+          "sv": "Saladin, tecknad av Gustave Doré på 1800-talet",
+          "da": "Saladin, tegnet af Gustave Doré i 1800-tallet",
+          "en": "Saladin, drawn by Gustave Doré in the 1800s"
+        },
+        "license": "PD",
+        "author": "Gustave Doré",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Saladin_the_Victorious.jpg"
+      },
+      "facts": [
+        {
+          "nb": "Saladin var sultan av Egypt og Syria og grunnla ayyubide-dynastiet. Faren var kurderhøvdingen Ayyub.",
+          "sv": "Saladin var sultan av Egypten och Syrien och grundade ayyubiddynastin. Fadern var kurdhövdingen Ayyub.",
+          "da": "Saladin var sultan af Egypten og Syrien og grundlagde ayyubide-dynastiet. Hans far var kurderhøvdingen Ayyub.",
+          "en": "Saladin was sultan of Egypt and Syria and founded the Ayyubid dynasty. His father was the Kurdish chief Ayyub."
+        },
+        {
+          "nb": "I 1187 vant han over korsfarerne ved Hattin og tok Jerusalem 2. oktober samme år.",
+          "sv": "År 1187 besegrade han korsfararna vid Hattin och intog Jerusalem den 2 oktober samma år.",
+          "da": "I 1187 besejrede han korsfarerne ved Hattin og indtog Jerusalem den 2. oktober samme år.",
+          "en": "In 1187 he defeated the crusaders at Hattin and took Jerusalem on 2 October that year."
+        },
+        {
+          "nb": "Etter det tredje korstoget sluttet han våpenhvile med korsfarerne i 1192. Han døde i Damaskus i 1193.",
+          "sv": "Efter det tredje korståget slöt han vapenvila med korsfararna 1192. Han dog i Damaskus 1193.",
+          "da": "Efter det tredje korstog sluttede han våbenhvile med korsfarerne i 1192. Han døde i Damaskus i 1193.",
+          "en": "After the Third Crusade he made a truce with the crusaders in 1192. He died in Damascus in 1193."
+        }
+      ],
+      "clues": [
+        {
+          "nb": "Jeg levde på 1100-tallet og var sønn av en kurdisk høvding.",
+          "sv": "Jag levde på 1100-talet och var son till en kurdisk hövding.",
+          "da": "Jeg levede i 1100-tallet og var søn af en kurdisk høvding.",
+          "en": "I lived in the 1100s and was the son of a Kurdish chief."
+        },
+        {
+          "nb": "Jeg ble sendt til Egypt og tok makten der i 1171.",
+          "sv": "Jag skickades till Egypten och tog makten där 1171.",
+          "da": "Jeg blev sendt til Egypten og tog magten dér i 1171.",
+          "en": "I was sent to Egypt and took power there in 1171."
+        },
+        {
+          "nb": "Jeg samlet Egypt og Syria under meg og grunnla et eget dynasti.",
+          "sv": "Jag enade Egypten och Syrien under mig och grundade en egen dynasti.",
+          "da": "Jeg samlede Egypten og Syrien under mig og grundlagde et eget dynasti.",
+          "en": "I united Egypt and Syria under my rule and founded my own dynasty."
+        },
+        {
+          "nb": "Jeg kjempet mot Rikard Løvehjerte i det tredje korstoget.",
+          "sv": "Jag kämpade mot Rikard Lejonhjärta i det tredje korståget.",
+          "da": "Jeg kæmpede mod Richard Løvehjerte i det tredje korstog.",
+          "en": "I fought Richard the Lionheart in the Third Crusade."
+        },
+        {
+          "nb": "Jeg vant slaget ved Hattin og tok Jerusalem fra korsfarerne i 1187.",
+          "sv": "Jag vann slaget vid Hattin och tog Jerusalem från korsfararna 1187.",
+          "da": "Jeg vandt slaget ved Hattin og tog Jerusalem fra korsfarerne i 1187.",
+          "en": "I won the battle of Hattin and took Jerusalem from the crusaders in 1187."
+        }
+      ],
+      "interview": [
+        {
+          "q": {
+            "nb": "Hvordan fikk du makten i Egypt?",
+            "sv": "Hur fick du makten i Egypten?",
+            "da": "Hvordan fik du magten i Egypten?",
+            "en": "How did you gain power in Egypt?"
+          },
+          "a": {
+            "nb": "Jeg tjente Syrias hersker Nur al-Din og ble sendt til Egypt. Da den siste fatimide-kalifen døde i 1171, tok jeg makten.",
+            "sv": "Jag tjänade Syriens härskare Nur al-Din och skickades till Egypten. När den siste fatimidkalifen dog 1171 tog jag makten.",
+            "da": "Jeg tjente Syriens hersker Nur al-Din og blev sendt til Egypten. Da den sidste fatimide-kalif døde i 1171, tog jeg magten.",
+            "en": "I served Syria's ruler Nur al-Din and was sent to Egypt. When the last Fatimid caliph died in 1171, I took power."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hva skjedde i 1187?",
+            "sv": "Vad hände 1187?",
+            "da": "Hvad skete i 1187?",
+            "en": "What happened in 1187?"
+          },
+          "a": {
+            "nb": "Om sommeren vant jeg en stor seier over korsfarerne ved Hattin. 2. oktober tok styrkene mine Jerusalem, som hadde vært under kristent styre siden 1099.",
+            "sv": "På sommaren vann jag en stor seger över korsfararna vid Hattin. Den 2 oktober intog mina styrkor Jerusalem, som hade varit under kristet styre sedan 1099.",
+            "da": "Om sommeren vandt jeg en stor sejr over korsfarerne ved Hattin. Den 2. oktober indtog mine styrker Jerusalem, der havde været under kristent styre siden 1099.",
+            "en": "In the summer I won a great victory over the crusaders at Hattin. On 2 October my forces took Jerusalem, which had been under Christian rule since 1099."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hvordan blir du husket?",
+            "sv": "Hur blir du ihågkommen?",
+            "da": "Hvordan bliver du husket?",
+            "en": "How are you remembered?"
+          },
+          "a": {
+            "nb": "Mange ser meg som en rettskaffen hersker som viste nåde mot de kristne. Blant sjiamuslimer er jeg mindre godt likt, fordi jeg kjempet mot sjiamuslimske rivaler.",
+            "sv": "Många ser mig som en rättrådig härskare som visade nåd mot de kristna. Bland shiamuslimer är jag mindre omtyckt, eftersom jag bekämpade shiamuslimska rivaler.",
+            "da": "Mange ser mig som en retskaffen hersker, der viste nåde mod de kristne. Blandt shiamuslimer er jeg mindre vellidt, fordi jeg bekæmpede shiamuslimske rivaler.",
+            "en": "Many see me as an upright ruler who showed mercy to the Christians. Among Shia Muslims I am less admired, because I fought Shia rivals."
+          }
+        }
+      ],
+      "lessons": [
+        "mid_v02_korstogene",
+        "mot_b03_saladin",
+        "mot_v04_saladin"
+      ],
+      "sources": [
+        {
+          "title": "Saladin",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Saladin"
+        },
+        {
+          "title": "Slaget ved Hattin",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Slaget_ved_Hattin"
+        }
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Fødselsåret er 1137 eller 1138. Med i gratisleksjonen mid_v02, derfor free: true.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "per_harun_al_rashid",
+      "name": {
+        "nb": "Harun al-Rashid",
+        "sv": "Harun al-Rashid",
+        "da": "Harun al-Rashid",
+        "en": "Harun al-Rashid"
+      },
+      "born": 786,
+      "died": 809,
+      "dates": "reign",
+      "era": "vikingtiden",
+      "regions": [
+        "midtosten"
+      ],
+      "free": false,
+      "child": true,
+      "role": {
+        "nb": "kalif i Bagdad",
+        "sv": "kalif i Bagdad",
+        "da": "kalif i Bagdad",
+        "en": "caliph in Baghdad"
+      },
+      "image": {
+        "file": "assets/media/por_harun_al_rashid.jpg",
+        "alt": {
+          "nb": "Harun al-Rashid i et persisk miniatyrmaleri fra 1500-tallet",
+          "sv": "Harun al-Rashid i en persisk miniatyrmålning från 1500-talet",
+          "da": "Harun al-Rashid i et persisk miniaturemaleri fra 1500-tallet",
+          "en": "Harun al-Rashid in a 16th-century Persian miniature"
+        },
+        "license": "PD",
+        "author": "Ukjent persisk kunstner (slutten av 1500-tallet)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Harun_Al-Rashid_and_the_World_of_the_Thousand_and_One_Nights.jpg"
+      },
+      "facts": [
+        {
+          "nb": "Harun al-Rashid var kalif i abbaside-riket med sete i Bagdad fra 786 til 809.",
+          "sv": "Harun al-Rashid var kalif i abbasidriket med säte i Bagdad från 786 till 809.",
+          "da": "Harun al-Rashid var kalif i abbaside-riget med sæde i Bagdad fra 786 til 809.",
+          "en": "Harun al-Rashid was caliph of the Abbasid realm, based in Baghdad, from 786 to 809."
+        },
+        {
+          "nb": "Hoffet hans i Bagdad trakk til seg diktere og lærde fra hele den islamske verden.",
+          "sv": "Hans hov i Bagdad lockade diktare och lärda från hela den islamiska världen.",
+          "da": "Hans hof i Bagdad tiltrak digtere og lærde fra hele den islamiske verden.",
+          "en": "His court in Baghdad attracted poets and scholars from across the Islamic world."
+        },
+        {
+          "nb": "Han er med i eventyrene i Tusen og én natt, men han levde virkelig.",
+          "sv": "Han finns med i sagorna i Tusen och en natt, men han levde på riktigt.",
+          "da": "Han optræder i eventyrene i Tusind og én nat, men han levede virkelig.",
+          "en": "He appears in the tales of the Thousand and One Nights, but he really existed."
+        }
+      ],
+      "clues": [
+        {
+          "nb": "Jeg ble født på 760-tallet i det som i dag er Iran.",
+          "sv": "Jag föddes på 760-talet i det som i dag är Iran.",
+          "da": "Jeg blev født i 760'erne i det, der i dag er Iran.",
+          "en": "I was born in the 760s in what is now Iran."
+        },
+        {
+          "nb": "Som ung ledet jeg felttog mot Det bysantinske riket.",
+          "sv": "Som ung ledde jag fälttåg mot Bysantinska riket.",
+          "da": "Som ung førte jeg felttog mod Det Byzantinske Rige.",
+          "en": "As a young man I led campaigns against the Byzantine Empire."
+        },
+        {
+          "nb": "Jeg var den femte herskeren i et dynasti som styrte fra en by ved elva Tigris.",
+          "sv": "Jag var den femte härskaren i en dynasti som styrde från en stad vid floden Tigris.",
+          "da": "Jeg var den femte hersker i et dynasti, der styrede fra en by ved floden Tigris.",
+          "en": "I was the fifth ruler of a dynasty that ruled from a city on the river Tigris."
+        },
+        {
+          "nb": "Jeg er med som rettferdig hersker i kjente eventyr, men jeg fantes virkelig.",
+          "sv": "Jag finns med som rättvis härskare i kända sagor, men jag fanns på riktigt.",
+          "da": "Jeg optræder som retfærdig hersker i kendte eventyr, men jeg fandtes virkelig.",
+          "en": "I appear as a just ruler in famous tales, but I really existed."
+        },
+        {
+          "nb": "Jeg var kalif i Bagdad og er med i Tusen og én natt.",
+          "sv": "Jag var kalif i Bagdad och finns med i Tusen och en natt.",
+          "da": "Jeg var kalif i Bagdad og er med i Tusind og én nat.",
+          "en": "I was caliph in Baghdad and appear in the Thousand and One Nights."
+        }
+      ],
+      "interview": [
+        {
+          "q": {
+            "nb": "Hvordan ble du kalif?",
+            "sv": "Hur blev du kalif?",
+            "da": "Hvordan blev du kalif?",
+            "en": "How did you become caliph?"
+          },
+          "a": {
+            "nb": "Jeg var sønn av den tredje abbaside-kalifen. Allerede som ung ledet jeg felttog mot bysantinerne, og da jeg var rundt tjue år, ble jeg kalif.",
+            "sv": "Jag var son till den tredje abbasidkalifen. Redan som ung ledde jag fälttåg mot bysantinerna, och när jag var omkring tjugo år blev jag kalif.",
+            "da": "Jeg var søn af den tredje abbaside-kalif. Allerede som ung førte jeg felttog mod byzantinerne, og da jeg var omkring tyve år, blev jeg kalif.",
+            "en": "I was the son of the third Abbasid caliph. Already as a young man I led campaigns against the Byzantines, and at about twenty I became caliph."
+          }
+        },
+        {
+          "q": {
+            "nb": "Var du virkelig så rettferdig som i eventyrene?",
+            "sv": "Var du verkligen så rättvis som i sagorna?",
+            "da": "Var du virkelig så retfærdig som i eventyrene?",
+            "en": "Were you really as just as in the tales?"
+          },
+          "a": {
+            "nb": "Ikke helt. Mye av ryktet mitt kommer fra Tusen og én natt. I min tid var det også store opprør og borgerkrig, og kildene sier at jeg kunne være grusom.",
+            "sv": "Inte riktigt. Mycket av mitt rykte kommer från Tusen och en natt. Under min tid var det också stora uppror och inbördeskrig, och källorna säger att jag kunde vara grym.",
+            "da": "Ikke helt. Meget af mit ry kommer fra Tusind og én nat. I min tid var der også store oprør og borgerkrig, og kilderne siger, at jeg kunne være grusom.",
+            "en": "Not quite. Much of my reputation comes from the Thousand and One Nights. In my time there were also great revolts and civil war, and the sources say I could be cruel."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hvor døde du?",
+            "sv": "Var dog du?",
+            "da": "Hvor døde du?",
+            "en": "Where did you die?"
+          },
+          "a": {
+            "nb": "Jeg døde i Tus i 809, på et felttog for å slå ned et opprør i Khorasan.",
+            "sv": "Jag dog i Tus 809, under ett fälttåg för att slå ned ett uppror i Khorasan.",
+            "da": "Jeg døde i Tus i 809 på et felttog for at slå et oprør ned i Khorasan.",
+            "en": "I died at Tus in 809, on a campaign to put down a revolt in Khorasan."
+          }
+        }
+      ],
+      "lessons": [
+        "mot_b05_tusen_og_en_natt",
+        "mot_v03_kalifatene"
+      ],
+      "sources": [
+        {
+          "title": "Harun al-Rashid",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Harun_al-Rashid"
+        },
+        {
+          "title": "Tusen og én natt",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Tusen_og_%C3%A9n_natt"
+        }
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Årene på kortet er regjeringstiden, fordi fødselsåret er ukjent eller omstridt.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "per_mehmet_2",
+      "name": {
+        "nb": "Mehmet 2.",
+        "sv": "Mehmet II",
+        "da": "Mehmed 2.",
+        "en": "Mehmed II"
+      },
+      "born": 1432,
+      "died": 1481,
+      "era": "renessansen",
+      "regions": [
+        "midtosten",
+        "europa"
+      ],
+      "free": false,
+      "child": true,
+      "role": {
+        "nb": "osmansk sultan",
+        "sv": "osmansk sultan",
+        "da": "osmannisk sultan",
+        "en": "Ottoman sultan"
+      },
+      "image": {
+        "file": "assets/media/por_mehmet_2.jpg",
+        "alt": {
+          "nb": "Portrett av Mehmet 2., malt av Gentile Bellini",
+          "sv": "Porträtt av Mehmet II, målat av Gentile Bellini",
+          "da": "Portræt af Mehmed 2., malet af Gentile Bellini",
+          "en": "Portrait of Mehmed II, painted by Gentile Bellini"
+        },
+        "license": "PD",
+        "author": "Gentile Bellini",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bellini,_Gentile_-_Portrait_of_Mehmed_II_-_National_Gallery,_London.jpg"
+      },
+      "facts": [
+        {
+          "nb": "Mehmet 2. ble født i Edirne i 1432 og var sultan i 1444–1446 og 1451–1481.",
+          "sv": "Mehmet II föddes i Edirne 1432 och var sultan 1444–1446 och 1451–1481.",
+          "da": "Mehmed 2. blev født i Edirne i 1432 og var sultan 1444–1446 og 1451–1481.",
+          "en": "Mehmed II was born in Edirne in 1432 and was sultan in 1444–1446 and 1451–1481."
+        },
+        {
+          "nb": "Han erobret Konstantinopel 29. mai 1453 etter 55 dagers beleiring, med kanoner som brøt murene.",
+          "sv": "Han erövrade Konstantinopel den 29 maj 1453 efter 55 dagars belägring, med kanoner som bröt murarna.",
+          "da": "Han erobrede Konstantinopel den 29. maj 1453 efter 55 dages belejring, med kanoner, der brød murene.",
+          "en": "He conquered Constantinople on 29 May 1453 after a 55-day siege, using cannons that broke the walls."
+        },
+        {
+          "nb": "Han gjorde byen til hovedstad i Det osmanske riket.",
+          "sv": "Han gjorde staden till huvudstad i Osmanska riket.",
+          "da": "Han gjorde byen til hovedstad i Det Osmanniske Rige.",
+          "en": "He made the city the capital of the Ottoman Empire."
+        }
+      ],
+      "clues": [
+        {
+          "nb": "Jeg ble født i 1432 i byen som da var hovedstaden i riket vårt.",
+          "sv": "Jag föddes 1432 i staden som då var huvudstad i vårt rike.",
+          "da": "Jeg blev født i 1432 i byen, der dengang var vores riges hovedstad.",
+          "en": "I was born in 1432 in the city that was then our empire's capital."
+        },
+        {
+          "nb": "Jeg ble hersker første gang da jeg var bare tolv år.",
+          "sv": "Jag blev härskare första gången när jag bara var tolv år.",
+          "da": "Jeg blev hersker første gang, da jeg kun var tolv år.",
+          "en": "I first became ruler when I was only twelve."
+        },
+        {
+          "nb": "Jeg beleiret en by med svært tykke murer i 55 dager.",
+          "sv": "Jag belägrade en stad med mycket tjocka murar i 55 dagar.",
+          "da": "Jeg belejrede en by med meget tykke mure i 55 dage.",
+          "en": "I besieged a city with very thick walls for 55 days."
+        },
+        {
+          "nb": "Kanonene mine var sterke nok til å bryte gjennom bymurene.",
+          "sv": "Mina kanoner var starka nog att bryta igenom stadsmurarna.",
+          "da": "Mine kanoner var stærke nok til at bryde igennem bymurene.",
+          "en": "My cannons were strong enough to break through the city walls."
+        },
+        {
+          "nb": "Jeg var sultanen som erobret Konstantinopel i 1453.",
+          "sv": "Jag var sultanen som erövrade Konstantinopel 1453.",
+          "da": "Jeg var sultanen, der erobrede Konstantinopel i 1453.",
+          "en": "I was the sultan who conquered Constantinople in 1453."
+        }
+      ],
+      "interview": [
+        {
+          "q": {
+            "nb": "Hvordan klarte du å ta Konstantinopel?",
+            "sv": "Hur lyckades du inta Konstantinopel?",
+            "da": "Hvordan lykkedes det dig at indtage Konstantinopel?",
+            "en": "How did you manage to take Constantinople?"
+          },
+          "a": {
+            "nb": "Byen hadde sterke murer, men jeg hadde kanoner som var sterke nok til å bryte dem. Etter 55 dagers beleiring falt byen 29. mai 1453.",
+            "sv": "Staden hade starka murar, men jag hade kanoner som var starka nog att bryta dem. Efter 55 dagars belägring föll staden den 29 maj 1453.",
+            "da": "Byen havde stærke mure, men jeg havde kanoner, der var stærke nok til at bryde dem. Efter 55 dages belejring faldt byen den 29. maj 1453.",
+            "en": "The city had strong walls, but I had cannons strong enough to break them. After a 55-day siege the city fell on 29 May 1453."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hva skjedde med byen etterpå?",
+            "sv": "Vad hände med staden efteråt?",
+            "da": "Hvad skete der med byen bagefter?",
+            "en": "What happened to the city afterwards?"
+          },
+          "a": {
+            "nb": "Den ble hovedstaden i riket mitt. Kirken Hagia Sofia ble gjort om til moské.",
+            "sv": "Den blev huvudstad i mitt rike. Kyrkan Hagia Sofia gjordes om till moské.",
+            "da": "Den blev hovedstad i mit rige. Kirken Hagia Sofia blev lavet om til moské.",
+            "en": "It became the capital of my empire. The church of Hagia Sophia was turned into a mosque."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hvorfor kalles du rikets grunnlegger?",
+            "sv": "Varför kallas du rikets grundare?",
+            "da": "Hvorfor kaldes du rigets grundlægger?",
+            "en": "Why are you called the empire's founder?"
+          },
+          "a": {
+            "nb": "Mange historikere mener at erobringen av Konstantinopel var den virkelige begynnelsen på Det osmanske riket. Derfor kalles jeg ofte grunnleggeren.",
+            "sv": "Många historiker menar att erövringen av Konstantinopel var den verkliga början på Osmanska riket. Därför kallas jag ofta grundaren.",
+            "da": "Mange historikere mener, at erobringen af Konstantinopel var den egentlige begyndelse på Det Osmanniske Rige. Derfor kaldes jeg ofte grundlæggeren.",
+            "en": "Many historians see the conquest of Constantinople as the real beginning of the Ottoman Empire. That is why I am often called its founder."
+          }
+        }
+      ],
+      "lessons": [
+        "mot_b04_istanbul",
+        "mot_v05_osmanerriket"
+      ],
+      "sources": [
+        {
+          "title": "Mehmet 2.",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Mehmet_2."
+        },
+        {
+          "title": "Konstantinopels fall",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Konstantinopels_fall"
+        }
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "per_suleiman",
+      "name": {
+        "nb": "Suleiman den prektige",
+        "sv": "Suleiman den magnifike",
+        "da": "Süleyman den Prægtige",
+        "en": "Suleiman the Magnificent"
+      },
+      "born": 1494,
+      "died": 1566,
+      "approx": true,
+      "era": "renessansen",
+      "regions": [
+        "midtosten",
+        "europa"
+      ],
+      "free": false,
+      "child": true,
+      "role": {
+        "nb": "osmansk sultan",
+        "sv": "osmansk sultan",
+        "da": "osmannisk sultan",
+        "en": "Ottoman sultan"
+      },
+      "image": {
+        "file": "assets/media/por_suleiman.jpg",
+        "alt": {
+          "nb": "Portrett av Suleiman, malt av Cristofano dell'Altissimo",
+          "sv": "Porträtt av Suleiman, målat av Cristofano dell'Altissimo",
+          "da": "Portræt af Süleyman, malet af Cristofano dell'Altissimo",
+          "en": "Portrait of Suleiman, painted by Cristofano dell'Altissimo"
+        },
+        "license": "PD",
+        "author": "Cristofano dell'Altissimo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Suleiman_the_Magnificent_by_Dell%27Altissimo.jpg"
+      },
+      "facts": [
+        {
+          "nb": "Suleiman var sultan i Det osmanske riket fra 1520 til han døde i 1566.",
+          "sv": "Suleiman var sultan i Osmanska riket från 1520 till sin död 1566.",
+          "da": "Süleyman var sultan i Det Osmanniske Rige fra 1520 til sin død i 1566.",
+          "en": "Suleiman was sultan of the Ottoman Empire from 1520 until his death in 1566."
+        },
+        {
+          "nb": "Under ham var riket på sitt største, med land på tre kontinenter. I 1529 beleiret han Wien uten å ta byen.",
+          "sv": "Under honom var riket som störst, med land på tre kontinenter. År 1529 belägrade han Wien utan att inta staden.",
+          "da": "Under ham var riget størst, med land på tre kontinenter. I 1529 belejrede han Wien uden at indtage byen.",
+          "en": "Under him the empire was at its largest, on three continents. In 1529 he besieged Vienna but failed to take it."
+        },
+        {
+          "nb": "Han reformerte forvaltningen, støttet kunst og vitenskap og skrev selv dikt.",
+          "sv": "Han reformerade förvaltningen, stödde konst och vetenskap och skrev själv dikter.",
+          "da": "Han reformerede forvaltningen, støttede kunst og videnskab og skrev selv digte.",
+          "en": "He reformed the government, supported art and science and wrote poems himself."
+        }
+      ],
+      "clues": [
+        {
+          "nb": "Jeg var eneste sønn av en sultan og ble selv sultan i 1520.",
+          "sv": "Jag var ende son till en sultan och blev själv sultan 1520.",
+          "da": "Jeg var eneste søn af en sultan og blev selv sultan i 1520.",
+          "en": "I was the only son of a sultan and became sultan myself in 1520."
+        },
+        {
+          "nb": "Jeg ledet selv 13 felttog og erobret Beograd i 1521.",
+          "sv": "Jag ledde själv 13 fälttåg och erövrade Belgrad 1521.",
+          "da": "Jeg førte selv 13 felttog og erobrede Beograd i 1521.",
+          "en": "I led 13 campaigns myself and conquered Belgrade in 1521."
+        },
+        {
+          "nb": "Jeg beleiret Wien i 1529, men klarte ikke å ta byen.",
+          "sv": "Jag belägrade Wien 1529, men lyckades inte inta staden.",
+          "da": "Jeg belejrede Wien i 1529, men det lykkedes ikke at indtage byen.",
+          "en": "I besieged Vienna in 1529 but could not take the city."
+        },
+        {
+          "nb": "Jeg skrev dikt på osmansk tyrkisk og persisk under et annet navn.",
+          "sv": "Jag skrev dikter på osmansk turkiska och persiska under ett annat namn.",
+          "da": "Jeg skrev digte på osmannisk tyrkisk og persisk under et andet navn.",
+          "en": "I wrote poems in Ottoman Turkish and Persian under another name."
+        },
+        {
+          "nb": "Jeg er den osmanske sultanen som fikk tilnavnet «den prektige».",
+          "sv": "Jag är den osmanske sultanen som fick tillnamnet ”den magnifike”.",
+          "da": "Jeg er den osmanniske sultan, der fik tilnavnet »den Prægtige«.",
+          "en": "I am the Ottoman sultan known as \"the Magnificent\"."
+        }
+      ],
+      "interview": [
+        {
+          "q": {
+            "nb": "Hvor stort var riket ditt?",
+            "sv": "Hur stort var ditt rike?",
+            "da": "Hvor stort var dit rige?",
+            "en": "How large was your empire?"
+          },
+          "a": {
+            "nb": "Under meg nådde riket sin største utstrekning og makt, med områder i Europa, Asia og Afrika. Jeg tok blant annet Beograd, store deler av Ungarn og Bagdad.",
+            "sv": "Under mig nådde riket sin största utbredning och makt, med områden i Europa, Asien och Afrika. Jag tog bland annat Belgrad, stora delar av Ungern och Bagdad.",
+            "da": "Under mig nåede riget sin største udstrækning og magt, med områder i Europa, Asien og Afrika. Jeg tog blandt andet Beograd, store dele af Ungarn og Bagdad.",
+            "en": "Under me the empire reached its greatest size and power, with lands in Europe, Asia and Africa. I took Belgrade, much of Hungary and Baghdad, among others."
+          }
+        },
+        {
+          "q": {
+            "nb": "Var du bare en krigerkonge?",
+            "sv": "Var du bara en krigarkung?",
+            "da": "Var du kun en krigerkonge?",
+            "en": "Were you only a warrior king?"
+          },
+          "a": {
+            "nb": "Nei. Jeg reformerte forvaltningen, hæren og finansene, og jeg støttet vitenskap og kunst. Jeg skrev dikt under navnet Muhibbi, som betyr «den som elsker».",
+            "sv": "Nej. Jag reformerade förvaltningen, armén och finanserna, och jag stödde vetenskap och konst. Jag skrev dikter under namnet Muhibbi, som betyder ”den som älskar”.",
+            "da": "Nej. Jeg reformerede forvaltningen, hæren og finanserne, og jeg støttede videnskab og kunst. Jeg skrev digte under navnet Muhibbi, som betyder »den, der elsker«.",
+            "en": "No. I reformed the government, the army and the finances, and I supported science and art. I wrote poems under the name Muhibbi, meaning \"the lover\"."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hvor ligger du begravet?",
+            "sv": "Var ligger du begravd?",
+            "da": "Hvor ligger du begravet?",
+            "en": "Where are you buried?"
+          },
+          "a": {
+            "nb": "I Istanbul, ved Süleymaniye-moskeen. Den ble tegnet av arkitekten Sinan.",
+            "sv": "I Istanbul, vid Süleymaniyemoskén. Den ritades av arkitekten Sinan.",
+            "da": "I Istanbul ved Süleymaniye-moskeen. Den blev tegnet af arkitekten Sinan.",
+            "en": "In Istanbul, by the Süleymaniye Mosque. It was designed by the architect Sinan."
+          }
+        }
+      ],
+      "lessons": [
+        "mot_b04_istanbul",
+        "mot_v05_osmanerriket"
+      ],
+      "sources": [
+        {
+          "title": "Suleyman 1. – den store",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Suleyman_1._-_den_store"
+        },
+        {
+          "title": "Det osmanske rikets historie",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Det_osmanske_rikets_historie"
+        }
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Født 1494 eller 1495. SNL skriver at han erobret «Buda på Adriaterhavskysten» – Buda ligger i Ungarn; den opplysningen er ikke brukt her.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "per_karl_den_store",
+      "name": {
+        "nb": "Karl den store",
+        "sv": "Karl den store",
+        "da": "Karl den Store",
+        "en": "Charlemagne"
+      },
+      "born": 748,
+      "died": 814,
+      "approx": true,
+      "era": "vikingtiden",
+      "regions": [
+        "europa"
+      ],
+      "free": false,
+      "child": true,
+      "role": {
+        "nb": "frankisk konge og keiser",
+        "sv": "frankisk kung och kejsare",
+        "da": "frankisk konge og kejser",
+        "en": "Frankish king and emperor"
+      },
+      "image": {
+        "file": "assets/media/por_karl_den_store.jpg",
+        "alt": {
+          "nb": "Karl den store i keiserdrakt, maleri av Albrecht Dürer",
+          "sv": "Karl den store i kejsardräkt, målning av Albrecht Dürer",
+          "da": "Karl den Store i kejserdragt, maleri af Albrecht Dürer",
+          "en": "Charlemagne in imperial robes, painting by Albrecht Dürer"
+        },
+        "license": "PD",
+        "author": "Albrecht Dürer",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Emperor_Charlemagne_-_WGA06998.jpg"
+      },
+      "facts": [
+        {
+          "nb": "Karl ble konge over frankerne i 768 og over langobardene i Italia i 774.",
+          "sv": "Karl blev kung över frankerna 768 och över langobarderna i Italien 774.",
+          "da": "Karl blev konge over frankerne i 768 og over langobarderne i Italien i 774.",
+          "en": "Charles became king of the Franks in 768 and of the Lombards in Italy in 774."
+        },
+        {
+          "nb": "Første juledag år 800 kronet pave Leo 3. ham til romersk keiser i Peterskirken i Roma.",
+          "sv": "På juldagen år 800 krönte påven Leo III honom till romersk kejsare i Peterskyrkan i Rom.",
+          "da": "Juledag år 800 kronede pave Leo 3. ham til romersk kejser i Peterskirken i Rom.",
+          "en": "On Christmas Day 800 Pope Leo III crowned him Roman emperor in St Peter's in Rome."
+        },
+        {
+          "nb": "Han samlet lærde ved hoffet sitt. Fra 808 bodde han mest i Aachen, der han døde i 814.",
+          "sv": "Han samlade lärda vid sitt hov. Från 808 bodde han mest i Aachen, där han dog 814.",
+          "da": "Han samlede lærde ved sit hof. Fra 808 boede han mest i Aachen, hvor han døde i 814.",
+          "en": "He gathered scholars at his court. From 808 he lived mostly in Aachen, where he died in 814."
+        }
+      ],
+      "clues": [
+        {
+          "nb": "Jeg ble født rundt 747 eller 748 og var eldste sønn av en konge.",
+          "sv": "Jag föddes runt 747 eller 748 och var äldste son till en kung.",
+          "da": "Jeg blev født omkring 747 eller 748 og var ældste søn af en konge.",
+          "en": "I was born around 747 or 748 and was the eldest son of a king."
+        },
+        {
+          "nb": "Jeg kjempet mot sakserne i 33 år.",
+          "sv": "Jag kämpade mot saxarna i 33 år.",
+          "da": "Jeg kæmpede mod sakserne i 33 år.",
+          "en": "I fought the Saxons for 33 years."
+        },
+        {
+          "nb": "Den lærde Alkuin fra York ledet skolen ved hoffet mitt.",
+          "sv": "Den lärde Alkuin från York ledde skolan vid mitt hov.",
+          "da": "Den lærde Alkuin fra York ledede skolen ved mit hof.",
+          "en": "The scholar Alcuin of York led the school at my court."
+        },
+        {
+          "nb": "Riket mitt ble senere delt, og delene ble grunnlaget for Frankrike og Tyskland.",
+          "sv": "Mitt rike delades senare, och delarna blev grunden för Frankrike och Tyskland.",
+          "da": "Mit rige blev senere delt, og delene blev grundlaget for Frankrig og Tyskland.",
+          "en": "My empire was later divided, and the parts became the basis of France and Germany."
+        },
+        {
+          "nb": "Jeg var frankernes konge og ble kronet til keiser av paven år 800.",
+          "sv": "Jag var frankernas kung och kröntes till kejsare av påven år 800.",
+          "da": "Jeg var frankernes konge og blev kronet til kejser af paven år 800.",
+          "en": "I was king of the Franks and was crowned emperor by the pope in 800."
+        }
+      ],
+      "interview": [
+        {
+          "q": {
+            "nb": "Hvordan ble riket ditt så stort?",
+            "sv": "Hur blev ditt rike så stort?",
+            "da": "Hvordan blev dit rige så stort?",
+            "en": "How did your realm grow so large?"
+          },
+          "a": {
+            "nb": "Hele min tid som konge var preget av erobringer og krigstog. Sakserne ble erobret etter 33 år med kamper og tvunget over til kristendommen. Bayern ble også lagt under riket.",
+            "sv": "Hela min tid som kung präglades av erövringar och krigståg. Saxarna erövrades efter 33 år av strider och tvingades till kristendomen. Bayern lades också under riket.",
+            "da": "Hele min tid som konge var præget af erobringer og krigstogter. Sakserne blev erobret efter 33 års kampe og tvunget over til kristendommen. Bayern blev også lagt under riget.",
+            "en": "My whole reign was marked by conquests and campaigns. The Saxons were conquered after 33 years of fighting and forced to become Christian. Bavaria was also added to the realm."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hva skjedde i år 800?",
+            "sv": "Vad hände år 800?",
+            "da": "Hvad skete i år 800?",
+            "en": "What happened in the year 800?"
+          },
+          "a": {
+            "nb": "Første juledag kronet pave Leo 3. meg til romersk keiser i Peterskirken. Historikerne diskuterer fortsatt hva paven ville oppnå med det.",
+            "sv": "På juldagen krönte påven Leo III mig till romersk kejsare i Peterskyrkan. Historikerna diskuterar fortfarande vad påven ville uppnå med det.",
+            "da": "Juledag kronede pave Leo 3. mig til romersk kejser i Peterskirken. Historikerne diskuterer stadig, hvad paven ville opnå med det.",
+            "en": "On Christmas Day Pope Leo III crowned me Roman emperor in St Peter's. Historians still debate what the pope wanted to achieve."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hva gjorde du for lærdommen?",
+            "sv": "Vad gjorde du för lärdomen?",
+            "da": "Hvad gjorde du for lærdommen?",
+            "en": "What did you do for learning?"
+          },
+          "a": {
+            "nb": "Jeg samlet lærde ved hoffet, blant dem Alkuin fra York. Mange latinske tekster ble skrevet av, og mye klassisk litteratur er bevart gjennom disse avskriftene.",
+            "sv": "Jag samlade lärda vid hovet, bland dem Alkuin från York. Många latinska texter skrevs av, och mycket klassisk litteratur är bevarad genom dessa avskrifter.",
+            "da": "Jeg samlede lærde ved hoffet, blandt dem Alkuin fra York. Mange latinske tekster blev skrevet af, og meget klassisk litteratur er bevaret gennem disse afskrifter.",
+            "en": "I gathered scholars at court, among them Alcuin of York. Many Latin texts were copied, and much classical literature survives through these copies."
+          }
+        }
+      ],
+      "lessons": [
+        "eur_b01_karl_den_store",
+        "eur_v01_karl_den_store"
+      ],
+      "sources": [
+        {
+          "title": "Karl den store",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Karl_1._den_store"
+        },
+        {
+          "title": "Carolingian Renaissance",
+          "publisher": "Wikipedia (engelsk)",
+          "url": "https://en.wikipedia.org/wiki/Carolingian_Renaissance"
+        }
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Fødselsåret er 747 eller 748 (enkelte kilder sier 742).",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "per_jeanne_darc",
+      "name": {
+        "nb": "Jeanne d'Arc",
+        "sv": "Jeanne d'Arc",
+        "da": "Jeanne d'Arc",
+        "en": "Joan of Arc"
+      },
+      "born": 1412,
+      "died": 1431,
+      "approx": true,
+      "era": "middelalderen",
+      "regions": [
+        "europa"
+      ],
+      "free": false,
+      "child": true,
+      "role": {
+        "nb": "fransk heltinne og helgen",
+        "sv": "fransk hjältinna och helgon",
+        "da": "fransk heltinde og helgen",
+        "en": "French heroine and saint"
+      },
+      "image": {
+        "file": "assets/media/por_jeanne_darc.jpg",
+        "alt": {
+          "nb": "Jeanne d'Arc til hest i rustning, miniatyr fra tidlig 1500-tall",
+          "sv": "Jeanne d'Arc till häst i rustning, miniatyr från tidigt 1500-tal",
+          "da": "Jeanne d'Arc til hest i rustning, miniature fra det tidlige 1500-tal",
+          "en": "Joan of Arc on horseback in armour, miniature from the early 1500s"
+        },
+        "license": "PD",
+        "author": "Jean Pichore",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Joan_of_Arc_on_horseback.png"
+      },
+      "facts": [
+        {
+          "nb": "Jeanne var en bondejente fra Domrémy i Frankrike. Hun sa at hun hørte stemmer fra himmelen.",
+          "sv": "Jeanne var en bondflicka från Domrémy i Frankrike. Hon sa att hon hörde röster från himlen.",
+          "da": "Jeanne var en bondepige fra Domrémy i Frankrig. Hun sagde, at hun hørte stemmer fra himlen.",
+          "en": "Joan was a peasant girl from Domrémy in France. She said she heard voices from heaven."
+        },
+        {
+          "nb": "I 1429 var hun med og befridde Orléans og fulgte Karl 7. til kroningen i Reims.",
+          "sv": "År 1429 var hon med och befriade Orléans och följde Karl VII till kröningen i Reims.",
+          "da": "I 1429 var hun med til at befri Orléans og fulgte Karl 7. til kroningen i Reims.",
+          "en": "In 1429 she helped free Orléans and went with Charles VII to his coronation in Reims."
+        },
+        {
+          "nb": "Hun ble dømt for trolldom og kjetteri og døde i Rouen i 1431. I 1920 ble hun helgen.",
+          "sv": "Hon dömdes för trolldom och kätteri och dog i Rouen 1431. År 1920 blev hon helgon.",
+          "da": "Hun blev dømt for trolddom og kætteri og døde i Rouen i 1431. I 1920 blev hun helgen.",
+          "en": "She was convicted of witchcraft and heresy and died in Rouen in 1431. In 1920 she became a saint."
+        }
+      ],
+      "clues": [
+        {
+          "nb": "Jeg vokste opp i en liten landsby i middelalderen.",
+          "sv": "Jag växte upp i en liten by under medeltiden.",
+          "da": "Jeg voksede op i en lille landsby i middelalderen.",
+          "en": "I grew up in a small village in the Middle Ages."
+        },
+        {
+          "nb": "Fra jeg var 13 år, mente jeg å høre stemmer fra himmelen.",
+          "sv": "Från 13 års ålder tyckte jag mig höra röster från himlen.",
+          "da": "Fra jeg var 13 år, mente jeg at høre stemmer fra himlen.",
+          "en": "From the age of 13, I believed I heard voices from heaven."
+        },
+        {
+          "nb": "Stemmene ba meg hjelpe kongen mot fiendene hans i en lang krig.",
+          "sv": "Rösterna bad mig hjälpa kungen mot hans fiender i ett långt krig.",
+          "da": "Stemmerne bad mig hjælpe kongen mod hans fjender i en lang krig.",
+          "en": "The voices told me to help the king against his enemies in a long war."
+        },
+        {
+          "nb": "I 1429 var jeg med og befridde byen Orléans.",
+          "sv": "År 1429 var jag med och befriade staden Orléans.",
+          "da": "I 1429 var jeg med til at befri byen Orléans.",
+          "en": "In 1429 I helped free the city of Orléans."
+        },
+        {
+          "nb": "Jeg var bondejenta som ledet soldater i hundreårskrigen og ble helgen.",
+          "sv": "Jag var bondflickan som ledde soldater i hundraårskriget och blev helgon.",
+          "da": "Jeg var bondepigen, der førte soldater i hundredårskrigen og blev helgen.",
+          "en": "I was the peasant girl who led soldiers in the Hundred Years' War and became a saint."
+        }
+      ],
+      "interview": [
+        {
+          "q": {
+            "nb": "Hvorfor dro du i krigen?",
+            "sv": "Varför drog du ut i kriget?",
+            "da": "Hvorfor drog du i krig?",
+            "en": "Why did you go to war?"
+          },
+          "a": {
+            "nb": "Fra jeg var 13 år, mente jeg flere ganger å høre stemmer fra himmelen. De sa at jeg var kalt til å hjelpe Frankrikes konge mot fiendene hans.",
+            "sv": "Från 13 års ålder tyckte jag mig flera gånger höra röster från himlen. De sa att jag var kallad att hjälpa Frankrikes kung mot hans fiender.",
+            "da": "Fra jeg var 13 år, mente jeg flere gange at høre stemmer fra himlen. De sagde, at jeg var kaldet til at hjælpe Frankrigs konge mod hans fjender.",
+            "en": "From the age of 13, I believed several times that I heard voices from heaven. They said I was called to help the King of France against his enemies."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hva klarte du å gjøre?",
+            "sv": "Vad lyckades du göra?",
+            "da": "Hvad lykkedes det dig at gøre?",
+            "en": "What did you achieve?"
+          },
+          "a": {
+            "nb": "I mai 1429 var jeg med og befridde Orléans. Etterpå fulgte jeg Karl 7. til Reims, der han ble kronet. Historikerne er uenige om hvor stor min militære rolle var.",
+            "sv": "I maj 1429 var jag med och befriade Orléans. Sedan följde jag Karl VII till Reims, där han kröntes. Historikerna är oense om hur stor min militära roll var.",
+            "da": "I maj 1429 var jeg med til at befri Orléans. Bagefter fulgte jeg Karl 7. til Reims, hvor han blev kronet. Historikerne er uenige om, hvor stor min militære rolle var.",
+            "en": "In May 1429 I helped free Orléans. Then I went with Charles VII to Reims, where he was crowned. Historians disagree on how large my military role was."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hva skjedde med deg til slutt?",
+            "sv": "Vad hände med dig till slut?",
+            "da": "Hvad skete der med dig til sidst?",
+            "en": "What happened to you in the end?"
+          },
+          "a": {
+            "nb": "Jeg ble tatt til fange og solgt til engelskmennene. I 1431 ble jeg dømt og henrettet i Rouen. Senere ble jeg en fransk nasjonalheltinne og helgen.",
+            "sv": "Jag togs till fånga och såldes till engelsmännen. År 1431 dömdes jag och avrättades i Rouen. Senare blev jag en fransk nationalhjältinna och ett helgon.",
+            "da": "Jeg blev taget til fange og solgt til englænderne. I 1431 blev jeg dømt og henrettet i Rouen. Senere blev jeg en fransk nationalheltinde og helgen.",
+            "en": "I was captured and sold to the English. In 1431 I was convicted and executed in Rouen. Later I became a French national heroine and a saint."
+          }
+        }
+      ],
+      "lessons": [
+        "eur_b02_jeanne_darc",
+        "eur_v02_hundrearskrigen"
+      ],
+      "sources": [
+        {
+          "title": "Jeanne d'Arc",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Jeanne_d'Arc"
+        },
+        {
+          "title": "Hundreårskrigen",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Hundre%C3%A5rskrigen"
+        }
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Fødselsåret er omtrentlig (ca. 1412). Henrettelsen er nevnt uten detaljer, slik at kortet passer for barn.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "per_dronning_victoria",
+      "name": {
+        "nb": "Dronning Victoria",
+        "sv": "Drottning Victoria",
+        "da": "Dronning Victoria",
+        "en": "Queen Victoria"
+      },
+      "born": 1819,
+      "died": 1901,
+      "era": "1800-tallet",
+      "regions": [
+        "europa"
+      ],
+      "free": false,
+      "child": true,
+      "role": {
+        "nb": "dronning av Storbritannia",
+        "sv": "drottning av Storbritannien",
+        "da": "dronning af Storbritannien",
+        "en": "queen of the United Kingdom"
+      },
+      "image": {
+        "file": "assets/media/por_dronning_victoria.jpg",
+        "alt": {
+          "nb": "Dronning Victoria, fotografi av Alexander Bassano fra 1882",
+          "sv": "Drottning Victoria, fotografi av Alexander Bassano från 1882",
+          "da": "Dronning Victoria, fotografi af Alexander Bassano fra 1882",
+          "en": "Queen Victoria, photograph by Alexander Bassano, 1882"
+        },
+        "license": "PD",
+        "author": "Alexander Bassano",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Queen_Victoria_by_Bassano.jpg"
+      },
+      "facts": [
+        {
+          "nb": "Victoria ble dronning av Storbritannia og Irland i 1837, bare 18 år gammel, og var dronning til 1901.",
+          "sv": "Victoria blev drottning av Storbritannien och Irland 1837, bara 18 år gammal, och var drottning till 1901.",
+          "da": "Victoria blev dronning af Storbritannien og Irland i 1837, kun 18 år gammel, og var dronning til 1901.",
+          "en": "Victoria became queen of Great Britain and Ireland in 1837, aged just 18, and reigned until 1901."
+        },
+        {
+          "nb": "Hun og prins Albert fikk ni barn, som giftet seg inn i kongehus over hele Europa.",
+          "sv": "Hon och prins Albert fick nio barn, som gifte in sig i kungahus över hela Europa.",
+          "da": "Hun og prins Albert fik ni børn, som giftede sig ind i kongehuse over hele Europa.",
+          "en": "She and Prince Albert had nine children, who married into royal families all over Europe."
+        },
+        {
+          "nb": "Tiden hennes kalles viktoriatiden. Hun ble også keiserinne av India.",
+          "sv": "Hennes tid kallas den viktorianska tiden. Hon blev också kejsarinna av Indien.",
+          "da": "Hendes tid kaldes victoriatiden. Hun blev også kejserinde af Indien.",
+          "en": "Her time is called the Victorian era. She also became Empress of India."
+        }
+      ],
+      "clues": [
+        {
+          "nb": "Jeg ble født i London i 1819.",
+          "sv": "Jag föddes i London 1819.",
+          "da": "Jeg blev født i London i 1819.",
+          "en": "I was born in London in 1819."
+        },
+        {
+          "nb": "Jeg arvet tronen etter onkelen min da jeg var 18 år.",
+          "sv": "Jag ärvde tronen efter min farbror när jag var 18 år.",
+          "da": "Jeg arvede tronen efter min farbror, da jeg var 18 år.",
+          "en": "I inherited the throne from my uncle when I was 18."
+        },
+        {
+          "nb": "Mannen min het Albert, og vi fikk ni barn.",
+          "sv": "Min man hette Albert, och vi fick nio barn.",
+          "da": "Min mand hed Albert, og vi fik ni børn.",
+          "en": "My husband was called Albert, and we had nine children."
+        },
+        {
+          "nb": "Jeg ble kalt «Europas bestemor».",
+          "sv": "Jag kallades ”Europas mormor”.",
+          "da": "Jeg blev kaldt »Europas bedstemor«.",
+          "en": "I was called \"the grandmother of Europe\"."
+        },
+        {
+          "nb": "Jeg var britisk dronning i 63 år, og en hel tid er oppkalt etter meg.",
+          "sv": "Jag var brittisk drottning i 63 år, och en hel epok är uppkallad efter mig.",
+          "da": "Jeg var britisk dronning i 63 år, og en hel epoke er opkaldt efter mig.",
+          "en": "I was the British queen for 63 years, and a whole era is named after me."
+        }
+      ],
+      "interview": [
+        {
+          "q": {
+            "nb": "Hvordan ble du dronning?",
+            "sv": "Hur blev du drottning?",
+            "da": "Hvordan blev du dronning?",
+            "en": "How did you become queen?"
+          },
+          "a": {
+            "nb": "Faren min var sønn av kong Georg 3. Da onkelen min, Vilhelm 4., døde i 1837, ble jeg dronning. Jeg var 18 år.",
+            "sv": "Min far var son till kung Georg III. När min farbror Vilhelm IV dog 1837 blev jag drottning. Jag var 18 år.",
+            "da": "Min far var søn af kong Georg 3. Da min farbror, Vilhelm 4., døde i 1837, blev jeg dronning. Jeg var 18 år.",
+            "en": "My father was a son of King George III. When my uncle, William IV, died in 1837, I became queen. I was 18."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hvorfor ble du kalt Europas bestemor?",
+            "sv": "Varför kallades du Europas mormor?",
+            "da": "Hvorfor blev du kaldt Europas bedstemor?",
+            "en": "Why were you called the grandmother of Europe?"
+          },
+          "a": {
+            "nb": "Albert og jeg fikk ni barn. De giftet seg inn i kongefamilier over hele Europa, så barnebarna mine satt i mange av Europas kongehus.",
+            "sv": "Albert och jag fick nio barn. De gifte in sig i kungafamiljer över hela Europa, så mina barnbarn fanns i många av Europas kungahus.",
+            "da": "Albert og jeg fik ni børn. De giftede sig ind i kongefamilier over hele Europa, så mine børnebørn sad i mange af Europas kongehuse.",
+            "en": "Albert and I had nine children. They married into royal families all over Europe, so my grandchildren were found in many of Europe's royal houses."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hvordan var tiden din?",
+            "sv": "Hur var din tid?",
+            "da": "Hvordan var din tid?",
+            "en": "What was your time like?"
+          },
+          "a": {
+            "nb": "Jeg var dronning i 63 år, i en tid med store forandringer. Landet mitt og etter hvert et helt imperium vokste raskt.",
+            "sv": "Jag var drottning i 63 år, i en tid av stora förändringar. Mitt land och så småningom ett helt imperium växte snabbt.",
+            "da": "Jeg var dronning i 63 år i en tid med store forandringer. Mit land og efterhånden et helt imperium voksede hurtigt.",
+            "en": "I was queen for 63 years, in a time of great change. My country, and in time a whole empire, grew fast."
+          }
+        }
+      ],
+      "lessons": [
+        "eur_b03_dronning_victoria"
+      ],
+      "sources": [
+        {
+          "title": "Victoria – britisk dronning",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Victoria_-_britisk_dronning"
+        },
+        {
+          "title": "Queen Victoria",
+          "publisher": "Wikipedia (engelsk)",
+          "url": "https://en.wikipedia.org/wiki/Queen_Victoria"
+        }
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "«Europas bestemor» heter på engelsk «grandmother of Europe»; den svenske formen «Europas farmor» bør sjekkes.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "per_giuseppe_garibaldi",
+      "name": {
+        "nb": "Giuseppe Garibaldi",
+        "sv": "Giuseppe Garibaldi",
+        "da": "Giuseppe Garibaldi",
+        "en": "Giuseppe Garibaldi"
+      },
+      "born": 1807,
+      "died": 1882,
+      "era": "1800-tallet",
+      "regions": [
+        "europa",
+        "amerika"
+      ],
+      "free": false,
+      "child": true,
+      "role": {
+        "nb": "italiensk frihetshelt",
+        "sv": "italiensk frihetshjälte",
+        "da": "italiensk frihedshelt",
+        "en": "Italian freedom fighter"
+      },
+      "image": {
+        "file": "assets/media/por_giuseppe_garibaldi.jpg",
+        "alt": {
+          "nb": "Fotografi av Giuseppe Garibaldi fra 1866",
+          "sv": "Fotografi av Giuseppe Garibaldi från 1866",
+          "da": "Fotografi af Giuseppe Garibaldi fra 1866",
+          "en": "Photograph of Giuseppe Garibaldi from 1866"
+        },
+        "license": "PD",
+        "author": "Fratelli Alinari",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Garibaldi_(1866).jpg"
+      },
+      "facts": [
+        {
+          "nb": "Garibaldi ble født i Nizza i 1807. Han var sjøkaptein og kjempet for at Italia skulle bli ett land.",
+          "sv": "Garibaldi föddes i Nizza 1807. Han var sjökapten och kämpade för att Italien skulle bli ett land.",
+          "da": "Garibaldi blev født i Nizza i 1807. Han var skibskaptajn og kæmpede for, at Italien skulle blive ét land.",
+          "en": "Garibaldi was born in Nice in 1807. He was a sea captain and fought for Italy to become one country."
+        },
+        {
+          "nb": "I 1860 seilte han til Sicilia med rundt tusen frivillige i røde skjorter og erobret Sør-Italia.",
+          "sv": "År 1860 seglade han till Sicilien med omkring tusen frivilliga i röda skjortor och erövrade södra Italien.",
+          "da": "I 1860 sejlede han til Sicilien med omkring tusind frivillige i røde skjorter og erobrede Syditalien.",
+          "en": "In 1860 he sailed to Sicily with about a thousand volunteers in red shirts and conquered southern Italy."
+        },
+        {
+          "nb": "Han ga landene til kong Viktor Emanuel 2., og i 1861 ble Italia et kongerike.",
+          "sv": "Han gav länderna till kung Viktor Emanuel II, och 1861 blev Italien ett kungarike.",
+          "da": "Han gav landene til kong Victor Emanuel 2., og i 1861 blev Italien et kongerige.",
+          "en": "He handed the lands to King Victor Emmanuel II, and in 1861 Italy became a kingdom."
+        }
+      ],
+      "clues": [
+        {
+          "nb": "Jeg ble født i 1807 i en by som i dag ligger i Frankrike.",
+          "sv": "Jag föddes 1807 i en stad som i dag ligger i Frankrike.",
+          "da": "Jeg blev født i 1807 i en by, der i dag ligger i Frankrig.",
+          "en": "I was born in 1807 in a city that is now in France."
+        },
+        {
+          "nb": "Jeg var sjøkaptein og kjempet både i Europa og i Sør-Amerika.",
+          "sv": "Jag var sjökapten och kämpade både i Europa och i Sydamerika.",
+          "da": "Jeg var skibskaptajn og kæmpede både i Europa og i Sydamerika.",
+          "en": "I was a sea captain and fought both in Europe and in South America."
+        },
+        {
+          "nb": "Jeg og statsminister Cavour var åpent uvenner.",
+          "sv": "Jag och premiärminister Cavour var öppet ovänner.",
+          "da": "Jeg og ministerpræsident Cavour var åbent uvenner.",
+          "en": "Prime Minister Cavour and I were openly at odds."
+        },
+        {
+          "nb": "Mennene mine gikk i røde skjorter.",
+          "sv": "Mina män bar röda skjortor.",
+          "da": "Mine mænd gik i røde skjorter.",
+          "en": "My men wore red shirts."
+        },
+        {
+          "nb": "Jeg seilte til Sicilia med tusen frivillige i 1860 og hjalp med å samle Italia.",
+          "sv": "Jag seglade till Sicilien med tusen frivilliga 1860 och hjälpte till att ena Italien.",
+          "da": "Jeg sejlede til Sicilien med tusind frivillige i 1860 og hjalp med at samle Italien.",
+          "en": "I sailed to Sicily with a thousand volunteers in 1860 and helped unite Italy."
+        }
+      ],
+      "interview": [
+        {
+          "q": {
+            "nb": "Hvorfor kjempet du?",
+            "sv": "Varför kämpade du?",
+            "da": "Hvorfor kæmpede du?",
+            "en": "Why did you fight?"
+          },
+          "a": {
+            "nb": "Italia var delt i flere stater, og mange av dem var under fremmed kontroll. Jeg ble tidlig med i Mazzinis bevegelse, som ville samle Italia.",
+            "sv": "Italien var delat i flera stater, och många av dem stod under främmande kontroll. Jag gick tidigt med i Mazzinis rörelse, som ville ena Italien.",
+            "da": "Italien var delt i flere stater, og mange af dem var under fremmed kontrol. Jeg kom tidligt med i Mazzinis bevægelse, som ville samle Italien.",
+            "en": "Italy was divided into several states, many of them under foreign control. Early on I joined Mazzini's movement, which wanted to unite Italy."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hva var tusentoget?",
+            "sv": "Vad var de tusens tåg?",
+            "da": "Hvad var de tusindes tog?",
+            "en": "What was the Expedition of the Thousand?"
+          },
+          "a": {
+            "nb": "I mai 1860 seilte jeg fra Quarto ved Genova med rundt tusen frivillige. Vi gikk i land i Marsala, erobret Sicilia og deretter Sør-Italia.",
+            "sv": "I maj 1860 seglade jag från Quarto vid Genua med omkring tusen frivilliga. Vi gick i land i Marsala, erövrade Sicilien och sedan södra Italien.",
+            "da": "I maj 1860 sejlede jeg fra Quarto ved Genova med omkring tusind frivillige. Vi gik i land i Marsala, erobrede Sicilien og derefter Syditalien.",
+            "en": "In May 1860 I sailed from Quarto near Genoa with about a thousand volunteers. We landed at Marsala, took Sicily and then southern Italy."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hvorfor kalles du helten i to verdener?",
+            "sv": "Varför kallas du hjälten i två världar?",
+            "da": "Hvorfor kaldes du helten i to verdener?",
+            "en": "Why are you called the hero of two worlds?"
+          },
+          "a": {
+            "nb": "Fordi jeg kjempet både i Europa og i Sør-Amerika.",
+            "sv": "För att jag kämpade både i Europa och i Sydamerika.",
+            "da": "Fordi jeg kæmpede både i Europa og i Sydamerika.",
+            "en": "Because I fought both in Europe and in South America."
+          }
+        }
+      ],
+      "lessons": [
+        "eur_b04_garibaldi",
+        "eur_v05_italia_og_tyskland"
+      ],
+      "sources": [
+        {
+          "title": "Giuseppe Garibaldi",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Giuseppe_Garibaldi"
+        },
+        {
+          "title": "Expedition of the Thousand",
+          "publisher": "Wikipedia (engelsk)",
+          "url": "https://en.wikipedia.org/wiki/Expedition_of_the_Thousand"
+        }
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "per_otto_von_bismarck",
+      "name": {
+        "nb": "Otto von Bismarck",
+        "sv": "Otto von Bismarck",
+        "da": "Otto von Bismarck",
+        "en": "Otto von Bismarck"
+      },
+      "born": 1815,
+      "died": 1898,
+      "era": "1800-tallet",
+      "regions": [
+        "europa"
+      ],
+      "free": true,
+      "child": true,
+      "role": {
+        "nb": "tysk rikskansler",
+        "sv": "tysk rikskansler",
+        "da": "tysk rigskansler",
+        "en": "German chancellor"
+      },
+      "image": {
+        "file": "assets/media/por_otto_von_bismarck.jpg",
+        "alt": {
+          "nb": "Fotografi av Otto von Bismarck fra 1890",
+          "sv": "Fotografi av Otto von Bismarck från 1890",
+          "da": "Fotografi af Otto von Bismarck fra 1890",
+          "en": "Photograph of Otto von Bismarck from 1890"
+        },
+        "license": "PD",
+        "author": "Jacques Pilartz",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-2005-0057,_Otto_von_Bismarck.jpg"
+      },
+      "facts": [
+        {
+          "nb": "Bismarck var Preussens ledende politiker og regnes som mannen bak Tysklands samling i 1871.",
+          "sv": "Bismarck var Preussens ledande politiker och räknas som mannen bakom Tysklands enande 1871.",
+          "da": "Bismarck var Preussens ledende politiker og regnes som manden bag Tysklands samling i 1871.",
+          "en": "Bismarck was Prussia's leading politician and is seen as the man behind Germany's unification in 1871."
+        },
+        {
+          "nb": "Preussen vant tre kriger under ham: mot Danmark i 1864, Østerrike i 1866 og Frankrike i 1870–1871.",
+          "sv": "Preussen vann tre krig under honom: mot Danmark 1864, Österrike 1866 och Frankrike 1870–1871.",
+          "da": "Preussen vandt tre krige under ham: mod Danmark i 1864, Østrig i 1866 og Frankrig i 1870–1871.",
+          "en": "Prussia won three wars under him: against Denmark in 1864, Austria in 1866 and France in 1870–1871."
+        },
+        {
+          "nb": "Han var tysk rikskansler i nesten 20 år og inviterte til Berlinkonferansen om Afrika i 1884–1885.",
+          "sv": "Han var tysk rikskansler i nästan 20 år och bjöd in till Berlinkonferensen om Afrika 1884–1885.",
+          "da": "Han var tysk rigskansler i næsten 20 år og inviterede til Berlinkonferencen om Afrika i 1884–1885.",
+          "en": "He was German chancellor for almost 20 years and hosted the Berlin Conference on Africa in 1884–1885."
+        }
+      ],
+      "clues": [
+        {
+          "nb": "Jeg ble født i 1815 på et gods i Schönhausen.",
+          "sv": "Jag föddes 1815 på ett gods i Schönhausen.",
+          "da": "Jeg blev født i 1815 på et gods i Schönhausen.",
+          "en": "I was born in 1815 on an estate in Schönhausen."
+        },
+        {
+          "nb": "Jeg ville nå målene mine med «blod og jern».",
+          "sv": "Jag ville nå mina mål med ”blod och järn”.",
+          "da": "Jeg ville nå mine mål med »blod og jern«.",
+          "en": "I wanted to reach my goals with \"blood and iron\"."
+        },
+        {
+          "nb": "Landet mitt vant kriger mot Danmark, Østerrike og Frankrike.",
+          "sv": "Mitt land vann krig mot Danmark, Österrike och Frankrike.",
+          "da": "Mit land vandt krige mod Danmark, Østrig og Frankrig.",
+          "en": "My country won wars against Denmark, Austria and France."
+        },
+        {
+          "nb": "I 1884 inviterte jeg europeiske stater til en konferanse i Berlin om Afrika.",
+          "sv": "År 1884 bjöd jag in europeiska stater till en konferens i Berlin om Afrika.",
+          "da": "I 1884 inviterede jeg europæiske stater til en konference i Berlin om Afrika.",
+          "en": "In 1884 I invited European states to a conference in Berlin about Africa."
+        },
+        {
+          "nb": "Jeg ble kalt «Jernkansleren» og samlet Tyskland i 1871.",
+          "sv": "Jag kallades ”Järnkanslern” och enade Tyskland 1871.",
+          "da": "Jeg blev kaldt »Jernkansleren« og samlede Tyskland i 1871.",
+          "en": "I was called \"the Iron Chancellor\" and united Germany in 1871."
+        }
+      ],
+      "interview": [
+        {
+          "q": {
+            "nb": "Hvordan ble Tyskland samlet?",
+            "sv": "Hur enades Tyskland?",
+            "da": "Hvordan blev Tyskland samlet?",
+            "en": "How was Germany united?"
+          },
+          "a": {
+            "nb": "Preussen vant tre kriger: mot Danmark i 1864, Østerrike i 1866 og Frankrike i 1870–1871. I januar 1871 ble Preussens konge utropt til tysk keiser i Versailles.",
+            "sv": "Preussen vann tre krig: mot Danmark 1864, Österrike 1866 och Frankrike 1870–1871. I januari 1871 utropades Preussens kung till tysk kejsare i Versailles.",
+            "da": "Preussen vandt tre krige: mod Danmark i 1864, Østrig i 1866 og Frankrig i 1870–1871. I januar 1871 blev Preussens konge udråbt til tysk kejser i Versailles.",
+            "en": "Prussia won three wars: against Denmark in 1864, Austria in 1866 and France in 1870–1871. In January 1871 the King of Prussia was proclaimed German emperor at Versailles."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hva gjorde du som rikskansler?",
+            "sv": "Vad gjorde du som rikskansler?",
+            "da": "Hvad gjorde du som rigskansler?",
+            "en": "What did you do as chancellor?"
+          },
+          "a": {
+            "nb": "Jeg var rikskansler i nesten 20 år. Gjennom diplomati holdt jeg gode forbindelser til Europas andre stormakter.",
+            "sv": "Jag var rikskansler i nästan 20 år. Genom diplomati höll jag goda förbindelser med Europas andra stormakter.",
+            "da": "Jeg var rigskansler i næsten 20 år. Gennem diplomati holdt jeg gode forbindelser til Europas andre stormagter.",
+            "en": "I was chancellor for almost 20 years. Through diplomacy I kept good relations with Europe's other great powers."
+          }
+        },
+        {
+          "q": {
+            "nb": "Hva var Berlinkonferansen?",
+            "sv": "Vad var Berlinkonferensen?",
+            "da": "Hvad var Berlinkonferencen?",
+            "en": "What was the Berlin Conference?"
+          },
+          "a": {
+            "nb": "I 1884–1885 inviterte jeg europeiske stater og USA til en konferanse i Berlin om Afrika. Ingen afrikanske ledere var med. Den regnes som høydepunktet i kappløpet om Afrika.",
+            "sv": "1884–1885 bjöd jag in europeiska stater och USA till en konferens i Berlin om Afrika. Inga afrikanska ledare var med. Den räknas som höjdpunkten i kapplöpningen om Afrika.",
+            "da": "I 1884–1885 inviterede jeg europæiske stater og USA til en konference i Berlin om Afrika. Ingen afrikanske ledere var med. Den regnes som højdepunktet i kapløbet om Afrika.",
+            "en": "In 1884–1885 I invited European states and the USA to a conference in Berlin on Africa. No African leaders took part. It is seen as the high point of the scramble for Africa."
+          }
+        }
+      ],
+      "lessons": [
+        "eur_v05_italia_og_tyskland",
+        "nas_v05_imperialismen"
+      ],
+      "sources": [
+        {
+          "title": "Otto von Bismarck",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Otto_von_Bismarck"
+        },
+        {
+          "title": "Berlinkonferansen",
+          "publisher": "Store norske leksikon",
+          "url": "https://snl.no/Berlinkonferansen"
+        }
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Med i gratisleksjonen nas_v05, derfor free: true. Barn: krigene nevnes uten detaljer.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    }
+  ]
+}

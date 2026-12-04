@@ -1,0 +1,35 @@
+{
+    "name": "Chronario",
+    "short_name": "Chronario",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#0E1420",
+    "theme_color": "#0E1420",
+    "description": "Chronario â€“ lÃ¦r historien, og bevis at du kan den.",
+    "orientation": "any",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}

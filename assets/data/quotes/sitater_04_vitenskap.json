@@ -1,0 +1,1897 @@
+{
+  "pack": "sitater_04_vitenskap",
+  "free": false,
+  "title": {
+    "nb": "Vitenskap og oppfinnelser",
+    "sv": "Vetenskap och uppfinningar",
+    "da": "Videnskab og opfindelser",
+    "en": "Science and inventions"
+  },
+  "sources": [
+    {
+      "id": "umkc_hippokrates_aforismer",
+      "title": "Hippocrates: Aphorisms, Section I (overs. Francis Adams, 1849)",
+      "publisher": "Daedalus, University of Missouri–Kansas City",
+      "url": "https://daedalus.umkc.edu/hippocrates/Adams/page.298.a.php",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "mit_hippokrates_aforismer",
+      "title": "Hippocrates: Aphorisms (overs. Francis Adams)",
+      "publisher": "The Internet Classics Archive, MIT",
+      "url": "https://classics.mit.edu/Hippocrates/aphorisms.html",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_hippokrates",
+      "title": "Hippokrates",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Hippokrates",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_kopernikus",
+      "title": "Nikolaus Kopernikus",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Nicolaus_Copernicus",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "brit_kopernikus",
+      "title": "Nicolaus Copernicus",
+      "publisher": "Encyclopædia Britannica",
+      "url": "https://www.britannica.com/biography/Nicolaus-Copernicus",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "hoi_bacon_scientia",
+      "title": "In his \"Meditationes Sacrae\" Francis Bacon writes \"Ipsa scientia potestas est\"",
+      "publisher": "HistoryofInformation.com",
+      "url": "https://www.historyofinformation.com/detail.php?id=5253",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_bacon",
+      "title": "Francis Bacon",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Francis_Bacon_-_filosof",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_pascal",
+      "title": "Blaise Pascal",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Blaise_Pascal",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "brit_pensees",
+      "title": "Pensées",
+      "publisher": "Encyclopædia Britannica",
+      "url": "https://www.britannica.com/topic/Pensees",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_linne",
+      "title": "Carl von Linné",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Carl_von_Linné",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "brit_linne",
+      "title": "Carolus Linnaeus",
+      "publisher": "Encyclopædia Britannica",
+      "url": "https://www.britannica.com/biography/Carolus-Linnaeus",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "gutenberg_lavoisier_traite",
+      "title": "Lavoisier: Traité élémentaire de chimie (1789)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/52488",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "herodote_lavoisier",
+      "title": "Lavoisier, père de la chimie moderne",
+      "publisher": "Hérodote.net",
+      "url": "https://www.herodote.net/histoire/synthese.php?ID=534",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "fourmilab_lovelace_sketch",
+      "title": "Menabrea/Lovelace: Sketch of the Analytical Engine, with Notes by the Translator (1843)",
+      "publisher": "Fourmilab",
+      "url": "https://www.fourmilab.ch/babbage/sketch.html",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "brit_lovelace",
+      "title": "Ada Lovelace",
+      "publisher": "Encyclopædia Britannica",
+      "url": "https://www.britannica.com/biography/Ada-Lovelace",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "archive_bence_jones_faraday",
+      "title": "Bence Jones: The Life and Letters of Faraday, bind 2 (1870)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/details/lifelettersoffar02joneiala",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "brit_faraday",
+      "title": "Michael Faraday",
+      "publisher": "Encyclopædia Britannica",
+      "url": "https://www.britannica.com/biography/Michael-Faraday",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "wikisource_pasteur_douai",
+      "title": "Pasteur: Discours prononcé à Douai le 7 décembre 1854",
+      "publisher": "Wikisource (fransk)",
+      "url": "https://fr.wikisource.org/wiki/Discours_prononc%C3%A9_%C3%A0_Douai_le_7_d%C3%A9cembre_1854_%C3%A0_l'occasion_de_l'installation_solennelle_de_la_facult%C3%A9_des_lettres_de_Douai_et_de_la_facult%C3%A9_des_sciences_de_Lille",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_pasteur",
+      "title": "Louis Pasteur",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Louis_Pasteur",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "gutenberg_darwin_origin",
+      "title": "Darwin: On the Origin of Species (1. utgave, 1859)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/1228",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_darwin",
+      "title": "Charles Darwin",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Charles_Darwin",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "loc_morse_today",
+      "title": "What Hath God Wrought? (Today in History: May 24)",
+      "publisher": "Library of Congress",
+      "url": "https://www.loc.gov/item/today-in-history/may-24/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "loc_morse_tape",
+      "title": "First telegraphic message, 24 May 1844 (papirstrimmel)",
+      "publisher": "Library of Congress",
+      "url": "https://www.loc.gov/item/mmorse000107",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "iath_bell_notebook",
+      "title": "Alexander Graham Bell: notatbok, 10. mars 1876, s. 40",
+      "publisher": "IATH, University of Virginia (etter Library of Congress)",
+      "url": "https://www2.iath.virginia.edu/id/AGB/V1/v1p40.html",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "loc_bell_papers",
+      "title": "Alexander Graham Bell Papers: Collection Highlights",
+      "publisher": "Library of Congress",
+      "url": "https://www.loc.gov/collections/alexander-graham-bell-papers/articles-and-essays/collection-highlights/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "qi_darwin_adapt",
+      "title": "It Is Not the Strongest of the Species that Survives But the Most Adaptable",
+      "publisher": "Quote Investigator",
+      "url": "https://quoteinvestigator.com/2014/05/04/adapt/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "dcp_six_things",
+      "title": "Six things Darwin never said – and one he did",
+      "publisher": "Darwin Correspondence Project, University of Cambridge",
+      "url": "https://www.darwinproject.ac.uk/people/about-darwin/six-things-darwin-never-said",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "qi_duell_invented",
+      "title": "Everything That Can Be Invented Has Been Invented",
+      "publisher": "Quote Investigator",
+      "url": "https://quoteinvestigator.com/2023/06/23/invented/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "arxiv_passon_kelvin",
+      "title": "Oliver Passon: Kelvin's clouds (American Journal of Physics, 2021)",
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/abs/2106.16033",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "cbs_oppenheimer_1965",
+      "title": "Watch Oppenheimer discuss use of the atomic bomb in 1965 interview",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/philadelphia/news/j-robert-oppenheimer-atomic-bomb-use-japan-cbs-1965-interview/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "truman_decision_bomb",
+      "title": "The Decision to Drop the Bomb (NBC News, 1965), MP66-18",
+      "publisher": "Harry S. Truman Library",
+      "url": "https://www.trumanlibrary.gov/movingimage-records/mp66-18-decision-drop-bomb",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "planetary_pale_blue_dot",
+      "title": "A Pale Blue Dot",
+      "publisher": "The Planetary Society",
+      "url": "https://www.planetary.org/worlds/pale-blue-dot",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "columbia_feynman_law",
+      "title": "From «The Character of Physical Law» by Richard Feynman (MIT Press, 1965)",
+      "publisher": "Nevis Laboratories, Columbia University",
+      "url": "https://www.nevis.columbia.edu/~phypharm/book/feynman_law.html",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "brit_feynman",
+      "title": "Richard Feynman",
+      "publisher": "Encyclopædia Britannica",
+      "url": "https://www.britannica.com/biography/Richard-Feynman",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "oup_turing_1950",
+      "title": "A. M. Turing: Computing Machinery and Intelligence, Mind 59 (1950)",
+      "publisher": "Oxford Academic",
+      "url": "https://academic.oup.com/mind/article/LIX/236/433/986238",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "brit_turing_test",
+      "title": "Turing test",
+      "publisher": "Encyclopædia Britannica",
+      "url": "https://www.britannica.com/technology/Turing-test",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "brit_silent_spring",
+      "title": "Silent Spring",
+      "publisher": "Encyclopædia Britannica",
+      "url": "https://www.britannica.com/topic/Silent-Spring",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "osu_origins_carson",
+      "title": "A World Drenched with Pesticides: Rachel Carson's Silent Spring",
+      "publisher": "Origins, Ohio State University",
+      "url": "https://origins.osu.edu/read/world-drenched-pesticides-rachel-carson-silent-spring",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "ctc_hawking_2012",
+      "title": "Stephen Hawking at the Paralympic Games Opening Ceremony",
+      "publisher": "Centre for Theoretical Cosmology, University of Cambridge",
+      "url": "https://www.ctc.cam.ac.uk/news/120829_newsitem.php",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "w3c_this_is_for_everyone",
+      "title": "This is for Everyone: the Tweet Heard Around the World",
+      "publisher": "W3C",
+      "url": "https://www.w3.org/news/2012/this-is-for-everyone-the-tweet-heard-around-the-world",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "nobel_fleming_lecture",
+      "title": "Sir Alexander Fleming – Nobel Lecture: Penicillin (11. desember 1945)",
+      "publisher": "Nobelprize.org",
+      "url": "https://www.nobelprize.org/prizes/medicine/1945/fleming/lecture/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "react_fleming",
+      "title": "The discovery of antibiotics",
+      "publisher": "ReAct – Action on Antibiotic Resistance",
+      "url": "https://reactgroup.org/antibiotic-resistance/course-antibiotic-resistance-the-silent-tsunami/part-1/the-discovery-of-antibiotics",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "nlm_franklin",
+      "title": "The Rosalind Franklin Papers: Biographical Overview",
+      "publisher": "U.S. National Library of Medicine",
+      "url": "https://profiles.nlm.nih.gov/spotlight/kr/feature/biographical",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "qi_franklin",
+      "title": "Quote Origin: Science and Everyday Life Cannot and Should Not Be Separated",
+      "publisher": "Quote Investigator",
+      "url": "https://quoteinvestigator.com/2021/09/12/science-everyday/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "nature_watson_crick",
+      "title": "Watson og Crick: Molecular Structure of Nucleic Acids, Nature 171, 737–738 (1953)",
+      "publisher": "Nature",
+      "url": "https://www.nature.com/articles/171737a0",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "pomona_rutherford",
+      "title": "Rutherford: The Development of the Theory of Atomic Structure (1936), i Background to Modern Science (1938), utdrag",
+      "publisher": "Pomona College",
+      "url": "https://carneades.pomona.edu/2023-PoP/12.Rutherford.handout.pdf",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "brit_rutherford",
+      "title": "Ernest Rutherford",
+      "publisher": "Encyclopædia Britannica",
+      "url": "https://www.britannica.com/biography/Ernest-Rutherford",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_schrodingers_katt",
+      "title": "Schrödingers katt",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Schrödingers_katt",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "aps_schrodinger",
+      "title": "This Month in Physics History: March 1935: Schrödinger's paradoxical cat",
+      "publisher": "American Physical Society",
+      "url": "https://www.aps.org/apsnews/2002/03/march-1935-schroedingers-paradoxical-cat",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "qi_640k",
+      "title": "Quote Origin: Computer Memory: 640K Ought to be Enough for Anyone",
+      "publisher": "Quote Investigator",
+      "url": "https://quoteinvestigator.com/2011/09/08/640k-enough/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "computerworld_gates",
+      "title": "He never really said that about 640KB of memory being enough, by the way",
+      "publisher": "Computerworld",
+      "url": "https://www.computerworld.com/article/1564172/the-quotable-bill-gates-in-his-own-words.html",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "qi_five_computers",
+      "title": "Quote Origin: I Think There Is a World Market for About Five Computers",
+      "publisher": "Quote Investigator",
+      "url": "https://quoteinvestigator.com/2026/08/29/market-five/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "ieee_watson",
+      "title": "Thomas J. Watson, Sr.",
+      "publisher": "IEEE Computer Society",
+      "url": "https://history.computer.org/pioneers/watson-sr.html",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "ws_revolutionibus_1_10",
+      "title": "Nicolaus Copernicus: De revolutionibus orbium coelestium, bok I, kap. X",
+      "publisher": "Wikisource (la)",
+      "url": "https://la.wikisource.org/wiki/De_revolutionibus_orbium_coelestium/05",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wiki_natura_saltus",
+      "title": "Natura non facit saltus",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Natura_non_facit_saltus",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wdde_schrodinger",
+      "title": "Schrödingers gespenstische Katze",
+      "publisher": "wissenschaft.de (Bild der Wissenschaft)",
+      "url": "https://www.wissenschaft.de/astronomie-physik/schroedingers-gespenstische-katze/",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "springer_schrodinger_1935",
+      "title": "Erwin Schrödinger: Die gegenwärtige Situation in der Quantenmechanik, Naturwissenschaften 23 (1935)",
+      "publisher": "Springer",
+      "url": "https://link.springer.com/article/10.1007/BF01491914",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "ip_feynman_ch6",
+      "title": "Richard Feynman: Probability and Uncertainty (The Character of Physical Law, kap. 6)",
+      "publisher": "Information Philosopher",
+      "url": "https://informationphilosopher.com/solutions/scientists/feynman/probability_and_uncertainty.2.en.html",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "cam_hawking_2012",
+      "title": "Stephen Hawking in Paralympics Opening Ceremony",
+      "publisher": "University of Cambridge",
+      "url": "https://www.cam.ac.uk/node/25422",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wiki_bw_telegraph",
+      "title": "Baltimore–Washington telegraph line",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Baltimore%E2%80%93Washington_telegraph_line",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "lindahall_bell",
+      "title": "Scientist of the Day: Alexander Graham Bell",
+      "publisher": "Linda Hall Library",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/alexander-graham-bell/",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wiki_olympics_2012_opening",
+      "title": "2012 Summer Olympics opening ceremony",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/2012_Summer_Olympics_opening_ceremony",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "spartacus_franklin",
+      "title": "Rosalind Franklin",
+      "publisher": "Spartacus Educational",
+      "url": "https://spartacus-educational.com/SCfranklinR.htm",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "fishburn_saltum",
+      "title": "Natura non facit saltum in Alfred Marshall (and Charles Darwin)",
+      "publisher": "Geoffrey Fishburn, History of Economics Review",
+      "url": "https://go.gale.com/ps/i.do?asid=318984a7&id=GALE%7CA179424935&it=r&p=AONE&sid=AONE&u=googlescholar&v=2.1",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "extra_people": [
+    {
+      "name": "Thomas Edison",
+      "lang": "en",
+      "year": 1879,
+      "regions": [
+        "amerika"
+      ]
+    },
+    {
+      "name": "Nikola Tesla",
+      "lang": "en",
+      "year": 1891,
+      "regions": [
+        "amerika",
+        "europa"
+      ]
+    },
+    {
+      "name": "Benjamin Franklin",
+      "lang": "en",
+      "year": 1752,
+      "regions": [
+        "amerika"
+      ]
+    },
+    {
+      "name": "Robert Boyle",
+      "lang": "en",
+      "year": 1661,
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "name": "Johannes Kepler",
+      "lang": "la",
+      "year": 1609,
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "name": "Tycho Brahe",
+      "lang": "la",
+      "year": 1572,
+      "regions": [
+        "skandinavia",
+        "europa"
+      ]
+    },
+    {
+      "name": "Jean-Baptiste de Lamarck",
+      "lang": "fr",
+      "year": 1809,
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "name": "Aristoteles",
+      "lang": "grc",
+      "year": -340,
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "name": "Max Planck",
+      "lang": "de",
+      "year": 1900,
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "name": "Werner Heisenberg",
+      "lang": "de",
+      "year": 1927,
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "name": "Enrico Fermi",
+      "lang": "it",
+      "year": 1942,
+      "regions": [
+        "europa",
+        "amerika"
+      ]
+    },
+    {
+      "name": "Paul Dirac",
+      "lang": "en",
+      "year": 1928,
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "name": "Edwin Hubble",
+      "lang": "en",
+      "year": 1929,
+      "regions": [
+        "amerika"
+      ]
+    },
+    {
+      "name": "Grace Hopper",
+      "lang": "en",
+      "year": 1952,
+      "regions": [
+        "amerika"
+      ]
+    },
+    {
+      "name": "Linus Pauling",
+      "lang": "en",
+      "year": 1954,
+      "regions": [
+        "amerika"
+      ]
+    },
+    {
+      "name": "Jane Goodall",
+      "lang": "en",
+      "year": 1960,
+      "regions": [
+        "europa",
+        "afrika"
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "id": "sit_v_hippokrates_livet_kort",
+      "kind": "ekte",
+      "person": "Hippokrates",
+      "person_info": {
+        "nb": "gresk lege",
+        "sv": "grekisk läkare",
+        "da": "græsk læge",
+        "en": "Greek physician"
+      },
+      "year": -400,
+      "year_approx": true,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "grc",
+        "text": "Ὁ βίος βραχύς, ἡ δὲ τέχνη μακρή, ὁ δὲ καιρὸς ὀξύς, ἡ δὲ πεῖρα σφαλερή, ἡ δὲ κρίσις χαλεπή."
+      },
+      "translation": {
+        "nb": "Livet er kort, kunsten lang, øyeblikket flyktig, erfaringen usikker og avgjørelsen vanskelig.",
+        "sv": "Livet är kort, konsten lång, tillfället flyktigt, erfarenheten osäker och avgörandet svårt.",
+        "da": "Livet er kort, kunsten lang, øjeblikket flygtigt, erfaringen usikker og afgørelsen vanskelig.",
+        "en": "Life is short, the art long, opportunity fleeting, experience perilous, and judgement difficult."
+      },
+      "context": {
+        "nb": "Slik begynner «Aforismene», en samling korte leveregler for leger fra rundt 400 f.Kr. De tilskrives Hippokrates, men ble trolig skrevet av flere leger i hans skole. «Kunsten» er legekunsten. Senere ble første del kjent på latin: «Ars longa, vita brevis».",
+        "sv": "Så börjar ”Aforismerna”, en samling korta regler för läkare från omkring 400 f.Kr. De tillskrivs Hippokrates men skrevs troligen av flera läkare i hans skola. ”Konsten” är läkekonsten. Senare blev första delen känd på latin: ”Ars longa, vita brevis”.",
+        "da": "Sådan begynder »Aforismerne«, en samling korte leveregler for læger fra omkring 400 f.Kr. De tilskrives Hippokrates, men blev nok skrevet af flere læger i hans skole. »Kunsten« er lægekunsten. Senere blev første del kendt på latin: »Ars longa, vita brevis«.",
+        "en": "These words open the \"Aphorisms\", a collection of short rules for doctors from around 400 BC. They are attributed to Hippocrates but were probably written by several doctors of his school. \"The art\" is medicine. The first part later became famous in Latin: \"Ars longa, vita brevis\"."
+      },
+      "sources": [
+        "umkc_hippokrates_aforismer",
+        "mit_hippokrates_aforismer",
+        "snl_hippokrates"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_v_kopernikus_sol",
+      "kind": "ekte",
+      "person": "Nikolaus Kopernikus",
+      "person_info": {
+        "nb": "polsk astronom",
+        "sv": "polsk astronom",
+        "da": "polsk astronom",
+        "en": "Polish astronomer"
+      },
+      "year": 1543,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "la",
+        "text": "In medio vero omnium residet Sol."
+      },
+      "translation": {
+        "nb": "Men midt i alt troner solen.",
+        "sv": "Men mitt i allt tronar solen.",
+        "da": "Men midt i det hele troner solen.",
+        "en": "But in the middle of all sits the Sun."
+      },
+      "context": {
+        "nb": "Fra Kopernikus' hovedverk «De revolutionibus orbium coelestium» (Om himmelsfærenes omløp), bok 1, kapittel 10, trykt i Nürnberg i 1543, samme år som han døde. Der setter han solen i sentrum og lar jorden og planetene gå i bane rundt den.",
+        "sv": "Ur Kopernikus huvudverk ”De revolutionibus orbium coelestium” (Om himlasfärernas omlopp), bok 1, kapitel 10, tryckt i Nürnberg 1543, samma år som han dog. Där placerar han solen i centrum och låter jorden och planeterna kretsa runt den.",
+        "da": "Fra Kopernikus' hovedværk »De revolutionibus orbium coelestium« (Om himmelsfærernes omløb), bog 1, kapitel 10, trykt i Nürnberg i 1543, samme år, som han døde. Her sætter han Solen i centrum og lader Jorden og planeterne kredse om den.",
+        "en": "From Copernicus' main work \"De revolutionibus orbium coelestium\" (On the Revolutions of the Heavenly Spheres), book 1, chapter 10, printed in Nuremberg in 1543, the year he died. In it he puts the Sun at the centre, with the Earth and planets orbiting it."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Før trodde folk at solen gikk rundt jorden. Kopernikus skrev at solen står i midten, og at jorden går rundt den.",
+        "sv": "Förr trodde man att solen gick runt jorden. Kopernikus skrev att solen står i mitten och att jorden går runt den.",
+        "da": "Før troede folk, at Solen gik rundt om Jorden. Kopernikus skrev, at Solen står i midten, og at Jorden går rundt om den.",
+        "en": "People used to think the Sun went around the Earth. Copernicus wrote that the Sun is in the middle and the Earth goes around it."
+      },
+      "gap": {
+        "word": "Sol",
+        "wrong": [
+          "Luna",
+          "Terra"
+        ]
+      },
+      "sources": [
+        "brit_kopernikus",
+        "snl_kopernikus",
+        "ws_revolutionibus_1_10"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_v_bacon_scientia",
+      "kind": "ekte",
+      "person": "Francis Bacon",
+      "person_info": {
+        "nb": "engelsk filosof og statsmann",
+        "sv": "engelsk filosof och statsman",
+        "da": "engelsk filosof og statsmand",
+        "en": "English philosopher and statesman"
+      },
+      "year": 1597,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "la",
+        "text": "Nam et ipsa scientia potestas est."
+      },
+      "translation": {
+        "nb": "For også kunnskapen selv er makt.",
+        "sv": "Ty också kunskapen själv är makt.",
+        "da": "For også viden selv er magt.",
+        "en": "For knowledge itself is power."
+      },
+      "context": {
+        "nb": "Fra «Meditationes Sacrae» (1597), Bacons latinske betraktninger over religiøse emner, i stykket om kjetterier. Der handler setningen om Guds kunnskap og makt. Den kjente formen «Kunnskap er makt» er en senere forenkling, og Bacon ble en pioner for den moderne naturvitenskapen.",
+        "sv": "Ur ”Meditationes Sacrae” (1597), Bacons latinska betraktelser över religiösa ämnen, i stycket om kätterier. Där handlar meningen om Guds kunskap och makt. Den kända formen ”Kunskap är makt” är en senare förenkling, och Bacon blev en pionjär för den moderna naturvetenskapen.",
+        "da": "Fra »Meditationes Sacrae« (1597), Bacons latinske betragtninger over religiøse emner, i stykket om kætterier. Her handler sætningen om Guds viden og magt. Den kendte form »Viden er magt« er en senere forenkling, og Bacon blev en pioner for den moderne naturvidenskab.",
+        "en": "From \"Meditationes Sacrae\" (1597), Bacon's Latin reflections on religious themes, in the piece on heresies. There the sentence is about God's knowledge and power. The familiar form \"Knowledge is power\" is a later simplification; Bacon became a pioneer of modern science."
+      },
+      "gap": {
+        "word": "potestas",
+        "wrong": [
+          "virtus",
+          "sapientia"
+        ]
+      },
+      "sources": [
+        "hoi_bacon_scientia",
+        "snl_bacon"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_v_pascal_siv",
+      "kind": "ekte",
+      "person": "Blaise Pascal",
+      "person_info": {
+        "nb": "fransk matematiker og filosof",
+        "sv": "fransk matematiker och filosof",
+        "da": "fransk matematiker og filosof",
+        "en": "French mathematician and philosopher"
+      },
+      "year": 1670,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "fr",
+        "text": "L'homme n'est qu'un roseau, le plus faible de la nature ; mais c'est un roseau pensant."
+      },
+      "translation": {
+        "nb": "Mennesket er bare et siv, det svakeste i naturen, men det er et tenkende siv.",
+        "sv": "Människan är bara ett strå, det svagaste i naturen, men hon är ett tänkande strå.",
+        "da": "Mennesket er kun et siv, det svageste i naturen, men det er et tænkende siv.",
+        "en": "Man is only a reed, the weakest in nature, but he is a thinking reed."
+      },
+      "context": {
+        "nb": "Pascal bygde en av de første regnemaskinene og la grunnlaget for sannsynlighetsregningen. Ordene står i «Pensées» (Tanker), notater han skrev på 1650-tallet til et forsvar for kristendommen. De ble utgitt i 1670, åtte år etter at han døde.",
+        "sv": "Pascal byggde en av de första räknemaskinerna och lade grunden till sannolikhetsläran. Orden står i ”Pensées” (Tankar), anteckningar han skrev på 1650-talet till ett försvar för kristendomen. De gavs ut 1670, åtta år efter hans död.",
+        "da": "Pascal byggede en af de første regnemaskiner og lagde grunden til sandsynlighedsregningen. Ordene står i »Pensées« (Tanker), noter, han skrev i 1650'erne til et forsvar for kristendommen. De blev udgivet i 1670, otte år efter hans død.",
+        "en": "Pascal built one of the first calculating machines and laid the foundations of probability theory. The words are in \"Pensées\" (Thoughts), notes he wrote in the 1650s for a defence of Christianity. They were published in 1670, eight years after his death."
+      },
+      "gap": {
+        "word": "pensant",
+        "wrong": [
+          "vivant",
+          "parlant"
+        ]
+      },
+      "sources": [
+        "brit_pensees",
+        "snl_pascal"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_v_linne_saltus",
+      "kind": "ekte",
+      "person": "Carl von Linné",
+      "person_info": {
+        "nb": "svensk naturforsker og botaniker",
+        "sv": "svensk naturforskare och botaniker",
+        "da": "svensk naturforsker og botaniker",
+        "en": "Swedish naturalist and botanist"
+      },
+      "year": 1751,
+      "regions": [
+        "skandinavia"
+      ],
+      "original": {
+        "lang": "la",
+        "text": "Natura non facit saltus."
+      },
+      "translation": {
+        "nb": "Naturen gjør ingen sprang.",
+        "sv": "Naturen gör inga språng.",
+        "da": "Naturen gør ingen spring.",
+        "en": "Nature does not make leaps."
+      },
+      "context": {
+        "nb": "Fra Linnés lærebok «Philosophia Botanica» (1751), paragraf 77. Han mente at plantene henger sammen i glidende overganger, uten skarpe skiller. Tanken var eldre, og Leibniz hadde brukt lignende ord. Linné ga plantene og dyrene sine latinske dobbeltnavn.",
+        "sv": "Ur Linnés lärobok ”Philosophia Botanica” (1751), paragraf 77. Han menade att växterna hänger ihop i glidande övergångar, utan skarpa gränser. Tanken var äldre, och Leibniz hade använt liknande ord. Linné gav växter och djur deras latinska dubbelnamn.",
+        "da": "Fra Linnés lærebog »Philosophia Botanica« (1751), paragraf 77. Han mente, at planterne hænger sammen i glidende overgange uden skarpe skel. Tanken var ældre, og Leibniz havde brugt lignende ord. Linné gav planter og dyr deres latinske dobbeltnavne.",
+        "en": "From Linnaeus' textbook \"Philosophia Botanica\" (1751), section 77. He held that plants are linked by gradual transitions, without sharp divisions. The idea was older, and Leibniz had used similar words. Linnaeus gave plants and animals their two-part Latin names."
+      },
+      "gap": {
+        "word": "saltus",
+        "wrong": [
+          "gradus",
+          "passus"
+        ]
+      },
+      "sources": [
+        "brit_linne",
+        "snl_linne",
+        "wiki_natura_saltus",
+        "fishburn_saltum"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Ordlyden i § 77 er gjengitt i Fishburns artikkel; selve førsteutgaven er ikke åpnet.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_v_lavoisier_rien",
+      "kind": "ekte",
+      "person": "Antoine Lavoisier",
+      "person_info": {
+        "nb": "fransk kjemiker",
+        "sv": "fransk kemist",
+        "da": "fransk kemiker",
+        "en": "French chemist"
+      },
+      "year": 1789,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "fr",
+        "text": "Rien ne se crée, ni dans les opérations de l'art, ni dans celles de la nature."
+      },
+      "translation": {
+        "nb": "Ingenting skapes, verken i menneskets arbeid eller i naturens.",
+        "sv": "Ingenting skapas, varken i människans verk eller i naturens.",
+        "da": "Intet skabes, hverken i menneskets arbejde eller i naturens.",
+        "en": "Nothing is created, either in the operations of art or in those of nature."
+      },
+      "context": {
+        "nb": "Fra «Traité élémentaire de chimie» (1789), boken som grunnla den moderne kjemien. Lavoisier slår fast at det er like mye stoff før og etter en kjemisk reaksjon. Den kjente formen «Ingenting går tapt, ingenting skapes, alt forvandles» er en senere omskriving.",
+        "sv": "Ur ”Traité élémentaire de chimie” (1789), boken som grundade den moderna kemin. Lavoisier slår fast att det finns lika mycket materia före och efter en kemisk reaktion. Den kända formen ”Ingenting går förlorat, ingenting skapas, allt förvandlas” är en senare omskrivning.",
+        "da": "Fra »Traité élémentaire de chimie« (1789), bogen, der grundlagde den moderne kemi. Lavoisier slår fast, at der er lige meget stof før og efter en kemisk reaktion. Den kendte form »Intet går tabt, intet skabes, alt forvandles« er en senere omskrivning.",
+        "en": "From \"Traité élémentaire de chimie\" (1789), the book that founded modern chemistry. Lavoisier states that there is as much matter before a chemical reaction as after it. The familiar form \"Nothing is lost, nothing is created, everything is transformed\" is a later rewording."
+      },
+      "gap": {
+        "word": "crée",
+        "wrong": [
+          "perd",
+          "détruit"
+        ]
+      },
+      "sources": [
+        "gutenberg_lavoisier_traite",
+        "herodote_lavoisier"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_v_faraday_wonderful",
+      "kind": "ekte",
+      "person": "Michael Faraday",
+      "person_info": {
+        "nb": "britisk fysiker og kjemiker",
+        "sv": "brittisk fysiker och kemist",
+        "da": "britisk fysiker og kemiker",
+        "en": "British physicist and chemist"
+      },
+      "year": 1849,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "Nothing is too wonderful to be true, if it be consistent with the laws of nature."
+      },
+      "translation": {
+        "nb": "Ingenting er for fantastisk til å være sant, hvis det stemmer med naturlovene.",
+        "sv": "Ingenting är för fantastiskt för att vara sant, om det stämmer med naturlagarna.",
+        "da": "Intet er for fantastisk til at være sandt, hvis det stemmer med naturlovene.",
+        "en": "Nothing is too wonderful to be true, if it is consistent with the laws of nature."
+      },
+      "context": {
+        "nb": "Faraday skrev dette i laboratoriedagboken sin 19. mars 1849, da han lette etter en sammenheng mellom tyngdekraft og elektrisitet. Han la til at eksperimentet er den beste prøven. Faraday oppdaget elektromagnetisk induksjon, grunnlaget for generatoren.",
+        "sv": "Faraday skrev detta i sin laboratoriedagbok den 19 mars 1849, när han sökte ett samband mellan tyngdkraft och elektricitet. Han tillade att experimentet är det bästa provet. Faraday upptäckte elektromagnetisk induktion, grunden för generatorn.",
+        "da": "Faraday skrev dette i sin laboratoriedagbog den 19. marts 1849, da han ledte efter en sammenhæng mellem tyngdekraft og elektricitet. Han tilføjede, at eksperimentet er den bedste prøve. Faraday opdagede elektromagnetisk induktion, grundlaget for generatoren.",
+        "en": "Faraday wrote this in his laboratory diary on 19 March 1849, while searching for a link between gravity and electricity. He added that experiment is the best test. Faraday discovered electromagnetic induction, the basis of the electric generator."
+      },
+      "gap": {
+        "word": "wonderful",
+        "wrong": [
+          "strange",
+          "beautiful"
+        ]
+      },
+      "sources": [
+        "archive_bence_jones_faraday",
+        "brit_faraday"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_v_pasteur_hasard",
+      "kind": "ekte",
+      "person": "Louis Pasteur",
+      "person_info": {
+        "nb": "fransk kjemiker og mikrobiolog",
+        "sv": "fransk kemist och mikrobiolog",
+        "da": "fransk kemiker og mikrobiolog",
+        "en": "French chemist and microbiologist"
+      },
+      "year": 1854,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "fr",
+        "text": "Dans les champs de l'observation le hasard ne favorise que les esprits préparés."
+      },
+      "translation": {
+        "nb": "Når det gjelder observasjon, begunstiger tilfeldighetene bare de forberedte sinn.",
+        "sv": "Inom observationens område gynnar slumpen bara de förberedda sinnena.",
+        "da": "Når det gælder iagttagelse, begunstiger tilfældet kun de forberedte sind.",
+        "en": "In the fields of observation, chance favours only the prepared mind."
+      },
+      "context": {
+        "nb": "Pasteur sa dette i Douai 7. desember 1854, i talen da han ble dekan for det nye naturvitenskapelige fakultetet i Lille. Han viste til at Ørsted oppdaget elektromagnetismen ved et tilfelle. Pasteur ble senere kjent for vaksiner og pasteurisering.",
+        "sv": "Pasteur sa detta i Douai den 7 december 1854, i sitt tal när han blev dekanus för den nya naturvetenskapliga fakulteten i Lille. Han syftade på att Ørsted upptäckte elektromagnetismen av en slump. Pasteur blev senare känd för vacciner och pastörisering.",
+        "da": "Pasteur sagde dette i Douai den 7. december 1854 i sin tale, da han blev dekan for det nye naturvidenskabelige fakultet i Lille. Han henviste til, at Ørsted opdagede elektromagnetismen ved et tilfælde. Pasteur blev senere kendt for vacciner og pasteurisering.",
+        "en": "Pasteur said this in Douai on 7 December 1854, in his speech on becoming dean of the new science faculty of Lille. He was referring to Ørsted's chance discovery of electromagnetism. Pasteur later became famous for vaccines and pasteurisation."
+      },
+      "gap": {
+        "word": "préparés",
+        "wrong": [
+          "curieux",
+          "patients"
+        ]
+      },
+      "sources": [
+        "wikisource_pasteur_douai",
+        "snl_pasteur"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_v_darwin_endless_forms",
+      "kind": "ekte",
+      "person": "Charles Darwin",
+      "person_info": {
+        "nb": "britisk naturforsker",
+        "sv": "brittisk naturforskare",
+        "da": "britisk naturforsker",
+        "en": "British naturalist"
+      },
+      "year": 1859,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "From so simple a beginning endless forms most beautiful and most wonderful have been, and are being, evolved."
+      },
+      "translation": {
+        "nb": "Fra en så enkel begynnelse har uendelig mange former, de vakreste og mest forunderlige, utviklet seg og utvikler seg fortsatt.",
+        "sv": "Ur en så enkel början har oändligt många former, de vackraste och mest underbara, utvecklats och utvecklas fortfarande.",
+        "da": "Fra en så enkel begyndelse har uendeligt mange former, de smukkeste og mest forunderlige, udviklet sig og udvikler sig stadig."
+      },
+      "context": {
+        "nb": "Slik slutter «On the Origin of Species» (Artenes opprinnelse) fra 1859, boken der Darwin la fram teorien om evolusjon gjennom naturlig utvalg. «Evolved» er det aller siste ordet i boken.",
+        "sv": "Så slutar ”On the Origin of Species” (Om arternas uppkomst) från 1859, boken där Darwin lade fram teorin om evolution genom naturligt urval. ”Evolved” är det allra sista ordet i boken.",
+        "da": "Sådan slutter »On the Origin of Species« (Arternes oprindelse) fra 1859, bogen, hvor Darwin fremlagde teorien om evolution gennem naturlig udvælgelse. »Evolved« er det allersidste ord i bogen.",
+        "en": "These are the closing words of \"On the Origin of Species\" (1859), the book in which Darwin set out the theory of evolution by natural selection. \"Evolved\" is the very last word of the book."
+      },
+      "gap": {
+        "word": "evolved",
+        "wrong": [
+          "created",
+          "formed"
+        ]
+      },
+      "sources": [
+        "gutenberg_darwin_origin",
+        "snl_darwin"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_v_morse_wrought",
+      "kind": "ekte",
+      "person": "Samuel Morse",
+      "person_info": {
+        "nb": "amerikansk oppfinner og maler",
+        "sv": "amerikansk uppfinnare och målare",
+        "da": "amerikansk opfinder og maler",
+        "en": "American inventor and painter"
+      },
+      "year": 1844,
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "What hath God wrought"
+      },
+      "translation": {
+        "nb": "Hva har Gud utrettet",
+        "sv": "Vad har Gud uträttat",
+        "da": "Hvad har Gud udrettet"
+      },
+      "context": {
+        "nb": "Den første offisielle meldingen på Morses telegraflinje fra Washington til Baltimore, sendt fra Kongressbygningen 24. mai 1844. Ordene er fra Bibelen (4. Mosebok 23,23) og ble valgt av Annie Ellsworth, datter av en venn. Papirstrimmelen ligger i Library of Congress.",
+        "sv": "Det första officiella meddelandet på Morses telegraflinje från Washington till Baltimore, skickat från Kapitolium den 24 maj 1844. Orden är från Bibeln (4 Mos 23:23) och valdes av Annie Ellsworth, dotter till en vän. Pappersremsan finns i Library of Congress.",
+        "da": "Den første officielle meddelelse på Morses telegraflinje fra Washington til Baltimore, sendt fra Kongresbygningen den 24. maj 1844. Ordene er fra Bibelen (4. Mosebog 23,23) og blev valgt af Annie Ellsworth, datter af en ven. Papirstrimlen ligger i Library of Congress.",
+        "en": "The first official message on Morse's telegraph line from Washington to Baltimore, sent from the US Capitol on 24 May 1844. The words are from the Bible (Numbers 23:23) and were chosen by Annie Ellsworth, a friend's daughter. The paper tape is in the Library of Congress."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Dette var en av de første meldingene sendt med telegraf, i 1844. Den gikk som prikker og streker gjennom en ledning fra Washington til Baltimore.",
+        "sv": "Detta var ett av de första meddelandena som skickades med telegraf, år 1844. Det gick som prickar och streck genom en tråd från Washington till Baltimore.",
+        "da": "Dette var en af de første meddelelser sendt med telegraf, i 1844. Den gik som prikker og streger gennem en ledning fra Washington til Baltimore.",
+        "en": "This was one of the first messages sent by telegraph, in 1844. It went as dots and dashes along a wire from Washington to Baltimore."
+      },
+      "gap": {
+        "word": "wrought",
+        "wrong": [
+          "brought",
+          "taught"
+        ]
+      },
+      "sources": [
+        "loc_morse_today",
+        "loc_morse_tape",
+        "wiki_bw_telegraph"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_v_bell_watson",
+      "kind": "ekte",
+      "person": "Alexander Graham Bell",
+      "person_info": {
+        "nb": "skotsk-amerikansk oppfinner",
+        "sv": "skotsk-amerikansk uppfinnare",
+        "da": "skotsk-amerikansk opfinder",
+        "en": "Scottish-American inventor"
+      },
+      "year": 1876,
+      "regions": [
+        "amerika",
+        "europa"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "Mr. Watson — Come here — I want to see you."
+      },
+      "translation": {
+        "nb": "Mr. Watson, kom hit, jeg vil se deg.",
+        "sv": "Mr. Watson, kom hit, jag vill träffa dig.",
+        "da": "Mr. Watson, kom herind, jeg vil se dig."
+      },
+      "context": {
+        "nb": "Bell ropte dette i telefonen til assistenten Thomas Watson i rommet ved siden av, i Boston 10. mars 1876. Samme dag skrev han i notatboken at Watson kom og sa at han hadde hørt og forstått hva han sa. Det regnes som den første vellykkede telefonsamtalen.",
+        "sv": "Bell ropade detta i telefonen till assistenten Thomas Watson i rummet bredvid, i Boston den 10 mars 1876. Samma dag skrev han i sin anteckningsbok att Watson kom och sa att han hade hört och förstått vad han sa. Det räknas som det första lyckade telefonsamtalet.",
+        "da": "Bell råbte dette i telefonen til assistenten Thomas Watson i værelset ved siden af, i Boston den 10. marts 1876. Samme dag skrev han i sin notesbog, at Watson kom og sagde, at han havde hørt og forstået, hvad han sagde. Det regnes for den første vellykkede telefonsamtale.",
+        "en": "Bell shouted these words into the telephone to his assistant Thomas Watson in the next room, in Boston on 10 March 1876. That day he wrote in his notebook that Watson came and said he had heard and understood what he said. It counts as the first successful telephone call."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Dette var de første ordene i en telefon som virket! Bell snakket til hjelperen sin i rommet ved siden av, og Watson hørte ham.",
+        "sv": "Detta var de första orden i en telefon som fungerade! Bell pratade med sin medhjälpare i rummet bredvid, och Watson hörde honom.",
+        "da": "Dette var de første ord i en telefon, der virkede! Bell talte til sin hjælper i værelset ved siden af, og Watson hørte ham.",
+        "en": "These were the first words in a telephone that worked! Bell spoke to his helper in the next room, and Watson heard him."
+      },
+      "gap": {
+        "word": "Watson",
+        "wrong": [
+          "Wilson",
+          "Thomson"
+        ]
+      },
+      "sources": [
+        "iath_bell_notebook",
+        "loc_bell_papers",
+        "lindahall_bell"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Ordlyd og dato er bekreftet via Linda Hall Library; selve notatboksiden (iath/LOC) kunne ikke åpnes.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_v_darwin_tilpasning",
+      "kind": "feiltilskrevet",
+      "person": "Charles Darwin",
+      "person_info": {
+        "nb": "britisk naturforsker",
+        "sv": "brittisk naturforskare",
+        "da": "britisk naturforsker",
+        "en": "British naturalist"
+      },
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "It is not the strongest of the species that survives, nor the most intelligent, but the one most responsive to change."
+      },
+      "translation": {
+        "nb": "Det er ikke den sterkeste av artene som overlever, heller ikke den mest intelligente, men den som best tilpasser seg forandring.",
+        "sv": "Det är inte den starkaste av arterna som överlever, inte heller den mest intelligenta, utan den som bäst anpassar sig till förändring.",
+        "da": "Det er ikke den stærkeste af arterne, der overlever, heller ikke den mest intelligente, men den, der bedst tilpasser sig forandring."
+      },
+      "context": {
+        "nb": "Sitatet deles ofte som om det står i Darwins «Artenes opprinnelse» (1859), og brukes mye i foredrag om ledelse og omstilling.",
+        "sv": "Citatet delas ofta som om det stod i Darwins ”Om arternas uppkomst” (1859) och används mycket i föredrag om ledarskap och omställning.",
+        "da": "Citatet deles ofte, som om det står i Darwins »Arternes oprindelse« (1859), og bruges meget i foredrag om ledelse og omstilling.",
+        "en": "The quote is often shared as if it came from Darwin's \"On the Origin of Species\" (1859), and is popular in talks on leadership and change."
+      },
+      "truth": {
+        "nb": "Darwin skrev det aldri. Det eldste sporet er en tale i 1963 av Leon C. Megginson, en amerikansk professor i bedriftsøkonomi, som med egne ord forklarte hvordan han forsto Darwin. Senere ble omskrivingen sitert som Darwins egne ord.",
+        "sv": "Darwin skrev det aldrig. Det äldsta spåret är ett tal 1963 av Leon C. Megginson, en amerikansk professor i företagsekonomi, som med egna ord förklarade hur han förstod Darwin. Senare citerades omskrivningen som Darwins egna ord.",
+        "da": "Darwin skrev det aldrig. Det ældste spor er en tale i 1963 af Leon C. Megginson, en amerikansk professor i erhvervsøkonomi, som med egne ord forklarede, hvordan han forstod Darwin. Senere blev omskrivningen citeret som Darwins egne ord.",
+        "en": "Darwin never wrote it. The earliest trace is a 1963 speech by Leon C. Megginson, an American business professor, who explained in his own words how he understood Darwin. Later his paraphrase was quoted as Darwin's own words."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Mange tror Darwin skrev dette, men det gjorde han ikke. En amerikansk professor sa det i 1963, over 80 år etter at Darwin døde.",
+        "sv": "Många tror att Darwin skrev detta, men det gjorde han inte. En amerikansk professor sa det 1963, över 80 år efter att Darwin dog.",
+        "da": "Mange tror, Darwin skrev dette, men det gjorde han ikke. En amerikansk professor sagde det i 1963, over 80 år efter Darwins død.",
+        "en": "Many think Darwin wrote this, but he didn't. An American professor said it in 1963, more than 80 years after Darwin died."
+      },
+      "sources": [
+        "qi_darwin_adapt",
+        "dcp_six_things"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_v_duell_oppfunnet",
+      "kind": "feiltilskrevet",
+      "person": "Charles H. Duell",
+      "person_info": {
+        "nb": "leder for USAs patentkontor",
+        "sv": "chef för USA:s patentverk",
+        "da": "leder af USA's patentkontor",
+        "en": "US Commissioner of Patents"
+      },
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "Everything that can be invented has been invented."
+      },
+      "translation": {
+        "nb": "Alt som kan oppfinnes, er allerede oppfunnet.",
+        "sv": "Allt som kan uppfinnas har redan uppfunnits.",
+        "da": "Alt, hvad der kan opfindes, er allerede opfundet."
+      },
+      "context": {
+        "nb": "Duell ledet det amerikanske patentkontoret fra 1898 til 1901. Ifølge en kjent historie sa han dette i 1899 og ville legge ned kontoret.",
+        "sv": "Duell ledde det amerikanska patentverket 1898–1901. Enligt en känd historia sa han detta 1899 och ville lägga ner verket.",
+        "da": "Duell ledede det amerikanske patentkontor fra 1898 til 1901. Ifølge en kendt historie sagde han dette i 1899 og ville lukke kontoret.",
+        "en": "Duell headed the US Patent Office from 1898 to 1901. According to a well-known story, he said this in 1899 and wanted to close the office."
+      },
+      "truth": {
+        "nb": "Ingen kilde viser at Duell sa det. Linjen står i en spøk i det britiske humorbladet Punch i 1899. Selv spådde Duell i 1901 store framskritt og enda flere oppfinnelser. Myten ble avlivet av Samuel Sass i 1989.",
+        "sv": "Ingen källa visar att Duell sa det. Raden finns i ett skämt i den brittiska skämttidningen Punch 1899. Själv spådde Duell 1901 stora framsteg och ännu fler uppfinningar. Myten avlivades av Samuel Sass 1989.",
+        "da": "Ingen kilde viser, at Duell sagde det. Linjen står i en spøg i det britiske satireblad Punch i 1899. Selv spåede Duell i 1901 store fremskridt og endnu flere opfindelser. Myten blev aflivet af Samuel Sass i 1989.",
+        "en": "No source shows Duell said it. The line appears in a joke in the British humour magazine Punch in 1899. In 1901 Duell himself predicted great progress and even more inventions. Samuel Sass debunked the myth in 1989."
+      },
+      "sources": [
+        "qi_duell_invented"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_v_kelvin_fysikk",
+      "kind": "feiltilskrevet",
+      "person": "Lord Kelvin",
+      "person_info": {
+        "nb": "britisk fysiker",
+        "sv": "brittisk fysiker",
+        "da": "britisk fysiker",
+        "en": "British physicist"
+      },
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "There is nothing new to be discovered in physics now. All that remains is more and more precise measurement."
+      },
+      "translation": {
+        "nb": "Det er ikke noe nytt å oppdage i fysikken nå. Alt som gjenstår, er stadig mer nøyaktige målinger.",
+        "sv": "Det finns inget nytt att upptäcka inom fysiken nu. Allt som återstår är allt noggrannare mätningar.",
+        "da": "Der er intet nyt at opdage i fysikken nu. Alt, hvad der er tilbage, er stadig mere nøjagtige målinger."
+      },
+      "context": {
+        "nb": "William Thomson, Lord Kelvin, var en av 1800-tallets ledende fysikere, og temperaturskalaen kelvin er oppkalt etter ham. Sitatet sies ofte å være fra et foredrag i 1900, rett før relativitetsteorien og kvantefysikken.",
+        "sv": "William Thomson, Lord Kelvin, var en av 1800-talets ledande fysiker, och temperaturskalan kelvin är uppkallad efter honom. Citatet sägs ofta komma från ett föredrag år 1900, strax före relativitetsteorin och kvantfysiken.",
+        "da": "William Thomson, Lord Kelvin, var en af 1800-tallets førende fysikere, og temperaturskalaen kelvin er opkaldt efter ham. Citatet siges ofte at stamme fra et foredrag i 1900, lige før relativitetsteorien og kvantefysikken.",
+        "en": "William Thomson, Lord Kelvin, was one of the leading physicists of the 1800s, and the kelvin temperature scale is named after him. The quote is often said to come from a lecture in 1900, just before relativity and quantum physics."
+      },
+      "truth": {
+        "nb": "Sitatet finnes ikke i foredraget fra 1900 eller i noe annet Kelvin skrev. I foredraget sa han tvert imot at to «skyer» hang over fysikken, uløste problemer som senere førte til ny fysikk.",
+        "sv": "Citatet finns inte i föredraget från 1900 eller i något annat Kelvin skrev. I föredraget sa han tvärtom att två ”moln” hängde över fysiken, olösta problem som senare ledde till ny fysik.",
+        "da": "Citatet findes ikke i foredraget fra 1900 eller i noget andet, Kelvin skrev. I foredraget sagde han tværtimod, at to »skyer« hang over fysikken, uløste problemer, som senere førte til ny fysik.",
+        "en": "The quote is not in the 1900 lecture or anywhere else in Kelvin's writings. In that lecture he said instead that two \"clouds\" hung over physics, unsolved problems that later led to new physics."
+      },
+      "sources": [
+        "arxiv_passon_kelvin"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_v_oppenheimer_doden",
+      "kind": "ekte",
+      "person": "J. Robert Oppenheimer",
+      "person_info": {
+        "nb": "amerikansk fysiker",
+        "sv": "amerikansk fysiker",
+        "da": "amerikansk fysiker",
+        "en": "American physicist"
+      },
+      "year": 1965,
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "Now I am become Death, the destroyer of worlds."
+      },
+      "translation": {
+        "nb": "Nå er jeg blitt Døden, verdeners ødelegger.",
+        "sv": "Nu har jag blivit Döden, världarnas förgörare.",
+        "da": "Nu er jeg blevet Døden, verdeners ødelægger."
+      },
+      "context": {
+        "nb": "Oppenheimer ledet arbeidet med atombomben i Los Alamos. I NBC-dokumentaren «The Decision to Drop the Bomb» (1965) fortalte han at han kom til å tenke på denne linjen fra den hinduistiske boken Bhagavadgita da den første prøvebomben ble sprengt i juli 1945.",
+        "sv": "Oppenheimer ledde arbetet med atombomben i Los Alamos. I NBC-dokumentären ”The Decision to Drop the Bomb” (1965) berättade han att han kom att tänka på denna rad ur den hinduiska skriften Bhagavadgita när den första provbomben sprängdes i juli 1945.",
+        "da": "Oppenheimer ledede arbejdet med atombomben i Los Alamos. I NBC-dokumentaren »The Decision to Drop the Bomb« (1965) fortalte han, at han kom til at tænke på denne linje fra det hinduistiske skrift Bhagavadgita, da den første prøvebombe blev sprængt i juli 1945.",
+        "en": "Oppenheimer led the work on the atomic bomb at Los Alamos. In the NBC documentary “The Decision to Drop the Bomb” (1965) he said this line from the Hindu scripture the Bhagavad Gita came to his mind when the first test bomb exploded in July 1945."
+      },
+      "gap": {
+        "word": "worlds",
+        "wrong": [
+          "nations",
+          "cities"
+        ]
+      },
+      "sources": [
+        "cbs_oppenheimer_1965",
+        "truman_decision_bomb"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_v_sagan_prikken",
+      "kind": "ekte",
+      "person": "Carl Sagan",
+      "person_info": {
+        "nb": "amerikansk astronom",
+        "sv": "amerikansk astronom",
+        "da": "amerikansk astronom",
+        "en": "American astronomer"
+      },
+      "year": 1994,
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "Look again at that dot. That's here. That's home. That's us."
+      },
+      "translation": {
+        "nb": "Se en gang til på den prikken. Det er her. Det er hjemme. Det er oss.",
+        "sv": "Titta en gång till på den pricken. Det är här. Det är hemma. Det är vi.",
+        "da": "Se en gang til på den prik. Det er her. Det er hjemme. Det er os."
+      },
+      "context": {
+        "nb": "I 1990 tok romsonden Voyager 1 et bilde av jorden fra rundt seks milliarder kilometers avstand, etter forslag fra Sagan. Jorden ble en bitte liten lyseblå prikk. Sagan skrev om bildet i boken «Pale Blue Dot» (1994).",
+        "sv": "År 1990 tog rymdsonden Voyager 1 en bild av jorden från ungefär sex miljarder kilometers avstånd, på förslag av Sagan. Jorden blev en pytteliten ljusblå prick. Sagan skrev om bilden i boken ”Pale Blue Dot” (1994).",
+        "da": "I 1990 tog rumsonden Voyager 1 et billede af Jorden fra omkring seks milliarder kilometers afstand, efter forslag fra Sagan. Jorden blev en bitte lille lyseblå prik. Sagan skrev om billedet i bogen »Pale Blue Dot« (1994).",
+        "en": "In 1990 the Voyager 1 probe photographed Earth from about six billion kilometres away, at Sagan's suggestion. Earth appeared as a tiny pale blue dot. Sagan wrote about the image in his book “Pale Blue Dot” (1994)."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "En romsonde tok et bilde av jorden langt ute i verdensrommet. Jorden var bare en liten blå prikk! Sagan minnet oss på at alle vi kjenner, bor der.",
+        "sv": "En rymdsond tog en bild av jorden långt ute i rymden. Jorden var bara en liten blå prick! Sagan påminde oss om att alla vi känner bor där.",
+        "da": "En rumsonde tog et billede af Jorden langt ude i rummet. Jorden var kun en lille blå prik! Sagan mindede os om, at alle, vi kender, bor der.",
+        "en": "A space probe took a picture of Earth from far out in space. Earth was just a tiny blue dot! Sagan reminded us that everyone we know lives there."
+      },
+      "gap": {
+        "word": "home",
+        "wrong": [
+          "Earth",
+          "ours"
+        ]
+      },
+      "sources": [
+        "planetary_pale_blue_dot"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_v_feynman_kvante",
+      "kind": "ekte",
+      "person": "Richard Feynman",
+      "person_info": {
+        "nb": "amerikansk fysiker, nobelprisvinner",
+        "sv": "amerikansk fysiker, nobelpristagare",
+        "da": "amerikansk fysiker, nobelprisvinder",
+        "en": "American physicist, Nobel laureate"
+      },
+      "year": 1964,
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "I think I can safely say that nobody understands quantum mechanics."
+      },
+      "translation": {
+        "nb": "Jeg tror jeg trygt kan si at ingen forstår kvantemekanikk.",
+        "sv": "Jag tror att jag tryggt kan säga att ingen förstår kvantmekanik.",
+        "da": "Jeg tror, jeg roligt kan sige, at ingen forstår kvantemekanik."
+      },
+      "context": {
+        "nb": "Feynman holdt Messenger-forelesningene ved Cornell-universitetet i november 1964. De ble gitt ut som boken «The Character of Physical Law» (1965). Han mente at kvantemekanikken virker, men strider mot all hverdagserfaring.",
+        "sv": "Feynman höll Messenger-föreläsningarna vid Cornelluniversitetet i november 1964. De gavs ut som boken ”The Character of Physical Law” (1965). Han menade att kvantmekaniken fungerar men strider mot all vardagserfarenhet.",
+        "da": "Feynman holdt Messenger-forelæsningerne ved Cornell-universitetet i november 1964. De blev udgivet som bogen »The Character of Physical Law« (1965). Han mente, at kvantemekanikken virker, men strider mod al hverdagserfaring.",
+        "en": "Feynman gave the Messenger Lectures at Cornell University in November 1964. They were published as the book “The Character of Physical Law” (1965). His point was that quantum mechanics works, but defies all everyday experience."
+      },
+      "gap": {
+        "word": "nobody",
+        "wrong": [
+          "everybody",
+          "somebody"
+        ]
+      },
+      "sources": [
+        "columbia_feynman_law",
+        "brit_feynman",
+        "ip_feynman_ch6"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_v_turing_maskiner",
+      "kind": "ekte",
+      "person": "Alan Turing",
+      "person_info": {
+        "nb": "britisk matematiker og datapioner",
+        "sv": "brittisk matematiker och datapionjär",
+        "da": "britisk matematiker og datapioner",
+        "en": "British mathematician and computer pioneer"
+      },
+      "year": 1950,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "I propose to consider the question, “Can machines think?”"
+      },
+      "translation": {
+        "nb": "Jeg foreslår å drøfte spørsmålet: «Kan maskiner tenke?»",
+        "sv": "Jag föreslår att vi överväger frågan: ”Kan maskiner tänka?”",
+        "da": "Jeg foreslår at overveje spørgsmålet: »Kan maskiner tænke?«"
+      },
+      "context": {
+        "nb": "Slik begynner Turings artikkel «Computing Machinery and Intelligence» i tidsskriftet Mind i 1950. Der beskrev han «imitasjonsleken», senere kalt Turing-testen: Kan en maskin svare så godt at vi ikke skiller den fra et menneske?",
+        "sv": "Så börjar Turings artikel ”Computing Machinery and Intelligence” i tidskriften Mind år 1950. Där beskrev han ”imitationsleken”, senare kallad Turingtestet: kan en maskin svara så bra att vi inte skiljer den från en människa?",
+        "da": "Sådan begynder Turings artikel »Computing Machinery and Intelligence« i tidsskriftet Mind i 1950. Her beskrev han »imitationslegen«, senere kaldt Turingtesten: Kan en maskine svare så godt, at vi ikke kan skelne den fra et menneske?",
+        "en": "These are the opening words of Turing's paper “Computing Machinery and Intelligence” in the journal Mind in 1950. In it he described the “imitation game”, later called the Turing test: can a machine answer so well that we cannot tell it from a human?"
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Turing var med på å finne opp datamaskinen. Allerede i 1950 lurte han på om en maskin kunne tenke som et menneske.",
+        "sv": "Turing var med och uppfann datorn. Redan år 1950 undrade han om en maskin kunde tänka som en människa.",
+        "da": "Turing var med til at opfinde computeren. Allerede i 1950 spekulerede han på, om en maskine kunne tænke som et menneske.",
+        "en": "Turing helped invent the computer. Back in 1950 he wondered whether a machine could think like a human."
+      },
+      "gap": {
+        "word": "machines",
+        "wrong": [
+          "computers",
+          "robots"
+        ]
+      },
+      "sources": [
+        "oup_turing_1950",
+        "brit_turing_test"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_v_carson_by",
+      "kind": "ekte",
+      "person": "Rachel Carson",
+      "person_info": {
+        "nb": "amerikansk biolog og forfatter",
+        "sv": "amerikansk biolog och författare",
+        "da": "amerikansk biolog og forfatter",
+        "en": "American biologist and writer"
+      },
+      "year": 1962,
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "There was once a town in the heart of America where all life seemed to live in harmony with its surroundings."
+      },
+      "translation": {
+        "nb": "Det var en gang en by midt i Amerika der alt liv så ut til å leve i harmoni med omgivelsene.",
+        "sv": "Det var en gång en stad mitt i Amerika där allt liv tycktes leva i harmoni med sin omgivning.",
+        "da": "Der var engang en by midt i Amerika, hvor alt liv syntes at leve i harmoni med sine omgivelser."
+      },
+      "context": {
+        "nb": "Første setning i boken «Silent Spring» (1962). Carson forteller om en oppdiktet by der fuglene har stilnet etter bruk av sprøytemidler som DDT. Boken vekket miljøbevegelsen, og DDT ble senere forbudt i USA.",
+        "sv": "Första meningen i boken ”Tyst vår” (”Silent Spring”, 1962). Carson berättar om en påhittad stad där fåglarna tystnat efter användning av bekämpningsmedel som DDT. Boken väckte miljörörelsen, och DDT förbjöds senare i USA.",
+        "da": "Første sætning i bogen »Det tavse forår« (»Silent Spring«, 1962). Carson fortæller om en opdigtet by, hvor fuglene er forstummet efter brug af sprøjtemidler som DDT. Bogen vakte miljøbevægelsen, og DDT blev senere forbudt i USA.",
+        "en": "The first sentence of the book “Silent Spring” (1962). Carson describes an imaginary town where the birds have fallen silent after the use of pesticides such as DDT. The book sparked the environmental movement, and DDT was later banned in the US."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Slik begynner en kjent bok om naturen. Carson viste at giftsprøyting kunne ta livet av fugler, og mange begynte å passe bedre på naturen.",
+        "sv": "Så börjar en känd bok om naturen. Carson visade att giftbesprutning kunde döda fåglar, och många började vara mer rädda om naturen.",
+        "da": "Sådan begynder en kendt bog om naturen. Carson viste, at giftsprøjtning kunne slå fugle ihjel, og mange begyndte at passe bedre på naturen.",
+        "en": "This is how a famous book about nature begins. Carson showed that spraying poison could kill birds, and many people began to take better care of nature."
+      },
+      "gap": {
+        "word": "harmony",
+        "wrong": [
+          "peace",
+          "balance"
+        ]
+      },
+      "sources": [
+        "brit_silent_spring",
+        "osu_origins_carson"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_v_hawking_stjernene",
+      "kind": "ekte",
+      "person": "Stephen Hawking",
+      "person_info": {
+        "nb": "britisk fysiker",
+        "sv": "brittisk fysiker",
+        "da": "britisk fysiker",
+        "en": "British physicist"
+      },
+      "year": 2012,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "Look up at the stars, and not down at your feet."
+      },
+      "translation": {
+        "nb": "Se opp mot stjernene og ikke ned på føttene dine.",
+        "sv": "Titta upp mot stjärnorna och inte ner på dina fötter.",
+        "da": "Se op mod stjernerne og ikke ned på dine fødder."
+      },
+      "context": {
+        "nb": "Hawking hadde sykdommen ALS og snakket med en talemaskin. Han talte under åpningsseremonien for Paralympics i London 29. august 2012 og ba publikum være nysgjerrige og prøve å forstå universet.",
+        "sv": "Hawking hade sjukdomen ALS och talade med hjälp av en talmaskin. Han talade under öppningsceremonin för Paralympics i London den 29 augusti 2012 och bad publiken att vara nyfikna och försöka förstå universum.",
+        "da": "Hawking havde sygdommen ALS og talte ved hjælp af en talemaskine. Han talte under åbningsceremonien for Paralympics i London den 29. august 2012 og bad publikum om at være nysgerrige og prøve at forstå universet.",
+        "en": "Hawking had the disease ALS and spoke through a speech computer. He spoke at the opening ceremony of the Paralympic Games in London on 29 August 2012, urging the audience to be curious and try to understand the universe."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Hawking satt i rullestol og snakket ved hjelp av en datamaskin. Da Paralympics startet i London, ba han alle om å være nysgjerrige på verdensrommet.",
+        "sv": "Hawking satt i rullstol och talade med hjälp av en dator. När Paralympics började i London bad han alla att vara nyfikna på rymden.",
+        "da": "Hawking sad i kørestol og talte ved hjælp af en computer. Da Paralympics begyndte i London, bad han alle om at være nysgerrige på rummet.",
+        "en": "Hawking used a wheelchair and spoke using a computer. When the Paralympics began in London, he asked everyone to be curious about space."
+      },
+      "gap": {
+        "word": "stars",
+        "wrong": [
+          "sky",
+          "clouds"
+        ]
+      },
+      "sources": [
+        "ctc_hawking_2012",
+        "cam_hawking_2012"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_v_bernerslee_alle",
+      "kind": "ekte",
+      "person": "Tim Berners-Lee",
+      "person_info": {
+        "nb": "britisk oppfinner av verdensveven",
+        "sv": "brittisk uppfinnare av webben",
+        "da": "britisk opfinder af World Wide Web",
+        "en": "British inventor of the World Wide Web"
+      },
+      "year": 2012,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "This is for everyone."
+      },
+      "translation": {
+        "nb": "Dette er for alle.",
+        "sv": "Det här är för alla.",
+        "da": "Dette er for alle."
+      },
+      "context": {
+        "nb": "Berners-Lee fant opp World Wide Web ved CERN i 1989 og tok aldri patent på den. Under åpningen av OL i London 27. juli 2012 satt han ved en datamaskin på scenen og sendte meldingen på Twitter, mens ordene lyste opp på stadion.",
+        "sv": "Berners-Lee uppfann World Wide Web vid CERN år 1989 och tog aldrig patent på den. Under öppningen av OS i London den 27 juli 2012 satt han vid en dator på scenen och skickade meddelandet på Twitter, medan orden lyste på arenan.",
+        "da": "Berners-Lee opfandt World Wide Web på CERN i 1989 og tog aldrig patent på det. Under åbningen af OL i London den 27. juli 2012 sad han ved en computer på scenen og sendte beskeden på Twitter, mens ordene lyste op på stadion.",
+        "en": "Berners-Lee invented the World Wide Web at CERN in 1989 and never patented it. During the opening of the London Olympics on 27 July 2012 he sat at a computer on stage and sent the message on Twitter, while the words lit up the stadium."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Berners-Lee fant opp nettet du bruker hver dag, og ga det bort gratis. Under OL i London skrev han disse ordene til hele verden.",
+        "sv": "Berners-Lee uppfann webben som du använder varje dag och gav bort den gratis. Under OS i London skrev han de här orden till hela världen.",
+        "da": "Berners-Lee opfandt nettet, som du bruger hver dag, og gav det væk gratis. Under OL i London skrev han disse ord til hele verden.",
+        "en": "Berners-Lee invented the web you use every day and gave it away for free. During the London Olympics he wrote these words to the whole world."
+      },
+      "gap": {
+        "word": "everyone",
+        "wrong": [
+          "you",
+          "me"
+        ]
+      },
+      "sources": [
+        "w3c_this_is_for_everyone",
+        "wiki_olympics_2012_opening"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_v_fleming_penicillin",
+      "kind": "ekte",
+      "person": "Alexander Fleming",
+      "person_info": {
+        "nb": "skotsk bakteriolog, fant penicillinet",
+        "sv": "skotsk bakteriolog, upptäckte penicillinet",
+        "da": "skotsk bakteriolog, opdagede penicillinet",
+        "en": "Scottish bacteriologist, discovered penicillin"
+      },
+      "year": 1945,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "The time may come when penicillin can be bought by anyone in the shops."
+      },
+      "translation": {
+        "nb": "Det kan komme en tid da hvem som helst kan kjøpe penicillin i butikken.",
+        "sv": "Det kan komma en tid då vem som helst kan köpa penicillin i affären.",
+        "da": "Der kan komme en tid, hvor enhver kan købe penicillin i butikkerne."
+      },
+      "context": {
+        "nb": "Fleming oppdaget penicillinet i 1928. I nobelforelesningen 11. desember 1945 advarte han om at for små doser kan gjøre bakteriene motstandsdyktige. Antibiotikaresistens er i dag et stort helseproblem.",
+        "sv": "Fleming upptäckte penicillinet år 1928. I sin nobelföreläsning den 11 december 1945 varnade han för att för små doser kan göra bakterierna motståndskraftiga. Antibiotikaresistens är i dag ett stort hälsoproblem.",
+        "da": "Fleming opdagede penicillinet i 1928. I sin nobelforelæsning den 11. december 1945 advarede han om, at for små doser kan gøre bakterierne modstandsdygtige. Antibiotikaresistens er i dag et stort sundhedsproblem.",
+        "en": "Fleming discovered penicillin in 1928. In his Nobel lecture on 11 December 1945 he warned that too small doses could make bacteria resistant. Antibiotic resistance is a major health problem today."
+      },
+      "gap": {
+        "word": "penicillin",
+        "wrong": [
+          "aspirin",
+          "insulin"
+        ]
+      },
+      "sources": [
+        "nobel_fleming_lecture",
+        "react_fleming"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Ordlyden og nobelforelesningen 1945 er bekreftet via ReAct; selve forelesningsteksten hos nobelprize.org kunne ikke åpnes (403).",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_v_franklin_hverdagsliv",
+      "kind": "ekte",
+      "person": "Rosalind Franklin",
+      "person_info": {
+        "nb": "britisk kjemiker",
+        "sv": "brittisk kemist",
+        "da": "britisk kemiker",
+        "en": "British chemist"
+      },
+      "year": 1940,
+      "year_approx": true,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "Science and everyday life cannot and should not be separated."
+      },
+      "translation": {
+        "nb": "Vitenskap og hverdagsliv kan ikke og bør ikke skilles.",
+        "sv": "Vetenskap och vardagsliv kan inte och bör inte skiljas åt.",
+        "da": "Videnskab og hverdagsliv kan ikke og bør ikke adskilles."
+      },
+      "context": {
+        "nb": "Franklin skrev dette som student i Cambridge, trolig sommeren 1940, i et brev til faren, som mente hun så alt bare med vitenskapens øyne. Senere tok hun røntgenbildene som viste DNA-ets spiralform.",
+        "sv": "Franklin skrev detta som student i Cambridge, troligen sommaren 1940, i ett brev till sin far, som tyckte att hon såg allt bara med vetenskapens ögon. Senare tog hon röntgenbilderna som visade DNA:s spiralform.",
+        "da": "Franklin skrev dette som studerende i Cambridge, formentlig sommeren 1940, i et brev til sin far, der mente, at hun kun så alt med videnskabens øjne. Senere tog hun røntgenbillederne, der viste DNA's spiralform.",
+        "en": "Franklin wrote this as a student at Cambridge, probably in the summer of 1940, in a letter to her father, who felt she saw everything only through science. She later took the X-ray images that revealed DNA's helical shape."
+      },
+      "gap": {
+        "word": "separated",
+        "wrong": [
+          "combined",
+          "compared"
+        ]
+      },
+      "sources": [
+        "nlm_franklin",
+        "qi_franklin",
+        "spartacus_franklin"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Spartacus Educational daterer brevet til sommeren 1940; Maddox’ biografi (s. 60–61) er ikke sjekket.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_v_watsoncrick_dna",
+      "kind": "ekte",
+      "person": "Watson & Crick",
+      "person_info": {
+        "nb": "forskerne bak DNA-modellen",
+        "sv": "forskarna bakom DNA-modellen",
+        "da": "forskerne bag DNA-modellen",
+        "en": "scientists behind the DNA model"
+      },
+      "year": 1953,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "It has not escaped our notice that the specific pairing we have postulated immediately suggests a possible copying mechanism for the genetic material."
+      },
+      "translation": {
+        "nb": "Det har ikke unngått vår oppmerksomhet at den bestemte paringen vi har foreslått, straks antyder en mulig kopieringsmekanisme for arvestoffet.",
+        "sv": "Det har inte undgått oss att den särskilda parbildning vi har föreslagit omedelbart antyder en möjlig kopieringsmekanism för arvsmassan.",
+        "da": "Det er ikke undgået vores opmærksomhed, at den bestemte parring, vi har foreslået, straks antyder en mulig kopieringsmekanisme for arvematerialet."
+      },
+      "context": {
+        "nb": "Amerikaneren James Watson og briten Francis Crick beskrev DNA-ets dobbeltspiral i en kort artikkel i Nature 25. april 1953. Setningen hintet forsiktig om at modellen forklarer hvordan arvestoffet kopieres når celler deler seg.",
+        "sv": "Amerikanen James Watson och britten Francis Crick beskrev DNA:s dubbelspiral i en kort artikel i Nature den 25 april 1953. Meningen antydde försiktigt att modellen förklarar hur arvsmassan kopieras när celler delar sig.",
+        "da": "Amerikaneren James Watson og briten Francis Crick beskrev DNA's dobbeltspiral i en kort artikel i Nature den 25. april 1953. Sætningen antydede forsigtigt, at modellen forklarer, hvordan arvematerialet kopieres, når celler deler sig.",
+        "en": "The American James Watson and the Briton Francis Crick described the DNA double helix in a short paper in Nature on 25 April 1953. The sentence cautiously hinted that the model explains how genetic material is copied when cells divide."
+      },
+      "gap": {
+        "word": "copying",
+        "wrong": [
+          "repair",
+          "folding"
+        ]
+      },
+      "sources": [
+        "nature_watson_crick"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_v_rutherford_granat",
+      "kind": "ekte",
+      "person": "Ernest Rutherford",
+      "person_info": {
+        "nb": "britisk-newzealandsk fysiker",
+        "sv": "brittisk-nyzeeländsk fysiker",
+        "da": "britisk-newzealandsk fysiker",
+        "en": "British-New Zealand physicist"
+      },
+      "year": 1936,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "It was almost as incredible as if you fired a 15-inch shell at a piece of tissue paper and it came back and hit you."
+      },
+      "translation": {
+        "nb": "Det var nesten like utrolig som om man skjøt en 15-tommers granat mot et stykke silkepapir, og den kom tilbake og traff en.",
+        "sv": "Det var nästan lika otroligt som om man sköt en 15-tums granat mot ett silkespapper och den kom tillbaka och träffade en.",
+        "da": "Det var næsten lige så utroligt, som hvis man skød en 15-tommers granat mod et stykke silkepapir, og den kom tilbage og ramte en."
+      },
+      "context": {
+        "nb": "I Manchester rundt 1909–1911 skjøt Rutherfords medarbeidere alfapartikler mot tynt gullfolie. Noen spratt rett tilbake. Det viste at atomet har en liten, tung kjerne. Rutherford beskrev overraskelsen i en forelesning i 1936.",
+        "sv": "I Manchester omkring 1909–1911 sköt Rutherfords medarbetare alfapartiklar mot tunn guldfolie. Några studsade rakt tillbaka. Det visade att atomen har en liten, tung kärna. Rutherford beskrev överraskningen i en föreläsning år 1936.",
+        "da": "I Manchester omkring 1909–1911 skød Rutherfords medarbejdere alfapartikler mod tynd guldfolie. Nogle sprang lige tilbage. Det viste, at atomet har en lille, tung kerne. Rutherford beskrev overraskelsen i en forelæsning i 1936.",
+        "en": "In Manchester around 1909–1911, Rutherford's colleagues fired alpha particles at thin gold foil. Some bounced straight back. This showed that the atom has a small, heavy nucleus. Rutherford described his surprise in a lecture in 1936."
+      },
+      "gap": {
+        "word": "shell",
+        "wrong": [
+          "bullet",
+          "stone"
+        ]
+      },
+      "sources": [
+        "pomona_rutherford",
+        "brit_rutherford"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_v_schrodinger_katt",
+      "kind": "ekte",
+      "person": "Erwin Schrödinger",
+      "person_info": {
+        "nb": "østerriksk fysiker, nobelprisvinner",
+        "sv": "österrikisk fysiker, nobelpristagare",
+        "da": "østrigsk fysiker, nobelprisvinder",
+        "en": "Austrian physicist, Nobel laureate"
+      },
+      "year": 1935,
+      "regions": [
+        "europa"
+      ],
+      "original": {
+        "lang": "de",
+        "text": "Man kann auch ganz burleske Fälle konstruieren."
+      },
+      "translation": {
+        "nb": "Man kan også konstruere helt absurde tilfeller.",
+        "sv": "Man kan också konstruera helt absurda fall.",
+        "da": "Man kan også konstruere helt absurde tilfælde.",
+        "en": "One can even construct quite ridiculous cases."
+      },
+      "context": {
+        "nb": "Med denne setningen innleder Schrödinger tankeeksperimentet om katten i boksen, i artikkelen «Die gegenwärtige Situation in der Quantenmechanik» (1935). Katten skulle vise hvor rart det blir å bruke kvanteregler på hverdagsting.",
+        "sv": "Med den här meningen inleder Schrödinger tankeexperimentet om katten i lådan, i artikeln ”Die gegenwärtige Situation in der Quantenmechanik” (1935). Katten skulle visa hur märkligt det blir att tillämpa kvantregler på vardagliga ting.",
+        "da": "Med denne sætning indleder Schrödinger tankeeksperimentet om katten i kassen, i artiklen »Die gegenwärtige Situation in der Quantenmechanik« (1935). Katten skulle vise, hvor mærkeligt det bliver at bruge kvanteregler på hverdagsting.",
+        "en": "With this sentence Schrödinger introduces the thought experiment of the cat in the box, in his paper “Die gegenwärtige Situation in der Quantenmechanik” (1935). The cat was meant to show how strange it is to apply quantum rules to everyday objects."
+      },
+      "gap": {
+        "word": "burleske",
+        "wrong": [
+          "einfache",
+          "seltsame"
+        ]
+      },
+      "sources": [
+        "snl_schrodingers_katt",
+        "aps_schrodinger",
+        "wdde_schrodinger",
+        "springer_schrodinger_1935"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Den tyske setningen er bekreftet i sekundærkilde (wissenschaft.de); originalartikkelen i Naturwissenschaften er ført opp, men ikke lest.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_v_gates_640k",
+      "kind": "feiltilskrevet",
+      "person": "Bill Gates",
+      "person_info": {
+        "nb": "amerikansk grunnlegger av Microsoft",
+        "sv": "amerikansk grundare av Microsoft",
+        "da": "amerikansk grundlægger af Microsoft",
+        "en": "American co-founder of Microsoft"
+      },
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "640K ought to be enough for anybody."
+      },
+      "translation": {
+        "nb": "640K burde være nok for hvem som helst.",
+        "sv": "640K borde räcka för vem som helst.",
+        "da": "640K burde være nok for enhver."
+      },
+      "context": {
+        "nb": "Sitatet skal være fra 1981, da IBMs første PC kom med Microsofts operativsystem MS-DOS. Den kunne bruke 640 kilobyte arbeidsminne, en bitteliten mengde etter dagens målestokk.",
+        "sv": "Citatet ska vara från 1981, då IBM:s första PC kom med Microsofts operativsystem MS-DOS. Den kunde använda 640 kilobyte arbetsminne, en pytteliten mängd med dagens mått.",
+        "da": "Citatet skulle være fra 1981, da IBM's første pc kom med Microsofts styresystem MS-DOS. Den kunne bruge 640 kilobyte arbejdshukommelse, en bitte lille mængde efter nutidens målestok.",
+        "en": "The quote is said to date from 1981, when IBM's first PC came with Microsoft's MS-DOS operating system. It could use 640 kilobytes of memory, a tiny amount by today's standards."
+      },
+      "truth": {
+        "nb": "Ingen har funnet sitatet i noe intervju eller skrift fra Gates, og han benektet det i 1996. Ifølge Quote Investigator kom den første tilskrivingen til Gates i en lederartikkel i InfoWorld i 1985, og ordlyden «640K ought to be enough» dukket opp rundt 1990.",
+        "sv": "Ingen har hittat citatet i någon intervju eller text av Gates, och han förnekade det 1996. Enligt Quote Investigator kom den första tillskrivningen till Gates i en ledare i InfoWorld 1985, och formuleringen ”640K ought to be enough” dök upp runt 1990.",
+        "da": "Ingen har fundet citatet i noget interview eller skrift fra Gates, og han benægtede det i 1996. Ifølge Quote Investigator kom den første tilskrivning til Gates i en leder i InfoWorld i 1985, og ordlyden »640K ought to be enough« dukkede op omkring 1990.",
+        "en": "No one has found the quote in any interview or writing by Gates, and he denied it in 1996. According to Quote Investigator, the first attribution to Gates appeared in an InfoWorld editorial in 1985, and the wording \"640K ought to be enough\" emerged around 1990."
+      },
+      "sources": [
+        "qi_640k",
+        "computerworld_gates"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_v_watson_fem_datamaskiner",
+      "kind": "feiltilskrevet",
+      "person": "Thomas J. Watson",
+      "person_info": {
+        "nb": "amerikansk sjef for IBM",
+        "sv": "amerikansk chef för IBM",
+        "da": "amerikansk chef for IBM",
+        "en": "American head of IBM"
+      },
+      "regions": [
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "I think there is a world market for about five computers."
+      },
+      "translation": {
+        "nb": "Jeg tror det finnes et verdensmarked for omtrent fem datamaskiner.",
+        "sv": "Jag tror att det finns en världsmarknad för ungefär fem datorer.",
+        "da": "Jeg tror, der er et verdensmarked for omkring fem computere."
+      },
+      "context": {
+        "nb": "Watson ledet IBM fra 1914 til 1956 og gjorde selskapet til verdens største innen kontormaskiner og datamaskiner. Sitatet dateres ofte til 1943 og brukes som eksempel på en spådom som slo helt feil.",
+        "sv": "Watson ledde IBM från 1914 till 1956 och gjorde företaget till världens största inom kontorsmaskiner och datorer. Citatet dateras ofta till 1943 och används som exempel på en spådom som slog helt fel.",
+        "da": "Watson ledede IBM fra 1914 til 1956 og gjorde selskabet til verdens største inden for kontormaskiner og computere. Citatet dateres ofte til 1943 og bruges som eksempel på en spådom, der slog helt fejl.",
+        "en": "Watson led IBM from 1914 to 1956 and made it the world's largest maker of office machines and computers. The quote is often dated to 1943 and used as an example of a prediction that went completely wrong."
+      },
+      "truth": {
+        "nb": "Det finnes ingen kilde fra 1943. Denne ordlyden er først kjent fra en bok i 1981, nesten 40 år senere. Watson-biografen Kevin Maney (2003) fant ingen bevis for at han sa det, og IEEE kaller sitatet trolig oppdiktet.",
+        "sv": "Det finns ingen källa från 1943. Den här ordalydelsen är först känd från en bok 1981, nästan 40 år senare. Watsonbiografen Kevin Maney (2003) fann inga bevis för att han sa det, och IEEE kallar citatet troligen påhittat.",
+        "da": "Der findes ingen kilde fra 1943. Denne ordlyd kendes først fra en bog i 1981, næsten 40 år senere. Watson-biografen Kevin Maney (2003) fandt intet bevis for, at han sagde det, og IEEE kalder citatet sandsynligvis opdigtet.",
+        "en": "There is no source from 1943. This wording is first known from a 1981 book, almost 40 years later. Watson's biographer Kevin Maney (2003) found no evidence he said it, and the IEEE calls the quote probably apocryphal."
+      },
+      "sources": [
+        "qi_five_computers",
+        "ieee_watson"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    }
+  ]
+}

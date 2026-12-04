@@ -1,0 +1,1965 @@
+{
+  "pack": "sitater_02_norden",
+  "free": false,
+  "title": {
+    "nb": "Norden",
+    "sv": "Norden",
+    "da": "Norden",
+    "en": "The Nordics"
+  },
+  "sources": [
+    {
+      "id": "snl_folkefiende",
+      "title": "En folkefiende",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/En_folkefiende",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "tidsskriftet_sterkest_alene",
+      "title": "Sterkest alene? (leder, 2006)",
+      "publisher": "Tidsskrift for Den norske legeforening",
+      "url": "https://tidsskriftet.no/2006/12/leder/sterkest-alene",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_ja_vi_elsker",
+      "title": "Ja, vi elsker dette landet",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Ja,_vi_elsker_dette_landet",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_wergeland",
+      "title": "Henrik Wergeland",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Henrik_Wergeland",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "tidsskriftet_gyldenlak",
+      "title": "Ingen er borte før det siste ordet er borte (2008)",
+      "publisher": "Tidsskrift for Den norske legeforening",
+      "url": "https://tidsskriftet.no/2008/12/medisin-og-kunst/ingen-er-borte-det-siste-ordet-er-borte",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_einar_tambarskjelve",
+      "title": "Einar Tambarskjelve",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Einar_Tambarskjelve",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_svolder",
+      "title": "Slaget ved Svolder",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Slaget_ved_Svolder",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "wikisource_olafs_saga_108",
+      "title": "Heimskringla: Ólafs saga Tryggvasonar, kap. 108",
+      "publisher": "Wikisource (islandsk)",
+      "url": "https://is.wikisource.org/wiki/Heimskringla/%C3%93lafs_saga_Tryggvasonar/108",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "lex_jeppe",
+      "title": "Jeppe på Bjerget",
+      "publisher": "Den Store Danske (lex.dk)",
+      "url": "https://lex.dk/Jeppe_p%C3%A5_Bjerget",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "bokselskap_jeppe",
+      "title": "Ludvig Holberg: Jeppe paa Bierget (1723), e-bok",
+      "publisher": "Bokselskap.no",
+      "url": "https://www.bokselskap.no/wp-content/themes/bokselskap2/tekster/epub/jeppe.epub",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "kb_sks_jj167",
+      "title": "Søren Kierkegaards Skrifter: Journalen JJ, JJ:167",
+      "publisher": "Det Kgl. Bibliotek / Søren Kierkegaard Forskningscenteret",
+      "url": "https://tekster.kb.dk/text/sks-jj-txt-root",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "runeberg_hca_keiser",
+      "title": "H.C. Andersen: Keiserens nye Klæder, i Eventyr, fortalte for Børn",
+      "publisher": "Projekt Runeberg",
+      "url": "https://runeberg.org/hcaeventyr/0218.html",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "grs_bugge_menneske",
+      "title": "K.E. Bugge: Menneske først – Grundtvig og hedningemissionen",
+      "publisher": "Grundtvig-Studier (tidsskrift.dk)",
+      "url": "https://tidsskrift.dk/grs/article/view/16400",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "lex_grundtvig",
+      "title": "N.F.S. Grundtvig",
+      "publisher": "Den Store Danske (lex.dk)",
+      "url": "https://lex.dk/N.F.S._Grundtvig",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "nobel_lagerlof",
+      "title": "Selma Lagerlöf – Biographical",
+      "publisher": "Nobelprize.org",
+      "url": "https://www.nobelprize.org/prizes/literature/1909/lagerlof/biographical/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "se_gosta_berling_ch1",
+      "title": "Selma Lagerlöf: The Story of Gösta Berling, kap. 1 (overs. P. B. Flach)",
+      "publisher": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/selma-lagerlof/the-story-of-gosta-berling/pauline-bancroft-flach/text/chapter-1-1",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "wikisource_tegner_epilog",
+      "title": "Esaias Tegnér: Epilog vid magisterpromotionen i Lund 1820",
+      "publisher": "Wikisource (svensk)",
+      "url": "https://sv.wikisource.org/wiki/Epilog_vid_magisterpromotionen_i_Lund_1820",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_tegner",
+      "title": "Esaias Tegnér",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Esaias_Tegn%C3%A9r",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_fanrik_stal",
+      "title": "Fänrik Ståls sägner",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/F%C3%A4nrik_St%C3%A5ls_s%C3%A4gner",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "runeberg_vart_land",
+      "title": "J.L. Runeberg: Vårt land, i Fänrik Ståls sägner",
+      "publisher": "Projekt Runeberg",
+      "url": "https://runeberg.org/fstal/1a.html",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "wikisource_islendingabok",
+      "title": "Ari Þorgilsson: Íslendingabók, kap. 7",
+      "publisher": "Wikisource (islandsk)",
+      "url": "https://is.wikisource.org/wiki/%C3%8Dslendingab%C3%B3k",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_krakumal",
+      "title": "Krákumál",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Kr%C3%A1kum%C3%A1l",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "lex_ragnar",
+      "title": "Ragnar Lodbrog",
+      "publisher": "Den Store Danske (lex.dk)",
+      "url": "https://lex.dk/Ragnar_Lodbrog",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "helsinki_arwidsson",
+      "title": "Adolf Ivar Arwidsson",
+      "publisher": "375 humanister, Helsingfors universitet",
+      "url": "https://375humanistia.helsinki.fi/en/humanists/adolf-ivar-arwidsson",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "wist_kierkegaard_life",
+      "title": "Søren Kierkegaard: \"Life is not a problem to be solved …\" (misattributed)",
+      "publisher": "WIST Quotations",
+      "url": "https://wist.info/kierkegaard-soren/35743/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "npolar_amundsen_dagbok",
+      "title": "Amundsens dagbok 14. desember 1911",
+      "publisher": "Norsk Polarinstitutt (Sørpolen 1911–2011)",
+      "url": "https://sorpolen2011.npolar.no/no/dagbok-amundsen/1911-12-14.html",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_fram_ekspedisjonen",
+      "title": "Fram-ekspedisjonen 1910–1912",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Fram-ekspedisjonen_-_1910%E2%80%931912",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_valgsprak",
+      "title": "valgspråk",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/valgspr%C3%A5k",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "stortinget_monarkiet",
+      "title": "Det republikanske monarkiet",
+      "publisher": "Stortinget",
+      "url": "https://stortinget.no/no/Stortinget-og-demokratiet/Historikk/stortinget-og-unionen-med-sverige/ut-av-unionen/det-republikanske-monarkiet/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_nordahl_grieg",
+      "title": "Nordahl Grieg",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Nordahl_Grieg",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "lex_nordahl_grieg",
+      "title": "Nordahl Grieg",
+      "publisher": "Den Store Danske (lex.dk)",
+      "url": "https://lex.dk/Nordahl_Grieg",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "regjeringen_stoltenberg_domkirke",
+      "title": "Tale ved statsminister Jens Stoltenberg i Oslo domkirke 24. juli 2011",
+      "publisher": "Regjeringen.no",
+      "url": "https://www.regjeringen.no/no/aktuelt/tale-ved-statsminister-jens-stoltenberg-/id651789/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "dhs_hammarskjold_spirituality",
+      "title": "Dag Hammarskjöld: engaged spirituality",
+      "publisher": "Dag Hammarskjöld Foundation",
+      "url": "https://www.daghammarskjold.se/blog/dh-engaged-spirituality/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "svk_hammarskjold_resan",
+      "title": "Kulturnatta: en resa mot det inre rummet",
+      "publisher": "Svenska kyrkan, Göteborgs stift",
+      "url": "https://www.svenskakyrkan.se/goteborgsstift/kultursamverkan/kulturnatta-en-resa-mot-det-inre-rummet",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "arbark_palme_1964",
+      "title": "Olof Palme: Politik är att vilja (kongressfest, Blå hallen, 12 maj 1964)",
+      "publisher": "Arbetarrörelsens arkiv och bibliotek",
+      "url": "https://olofpalme.arbark.se/wp-content/dokument/640512a_politik_ar_att_vilja.pdf",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "npr_thunberg_2019",
+      "title": "Transcript: Greta Thunberg's Speech At The U.N. Climate Action Summit",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2019/09/23/763452863/transcriptgreta-thunbergs-speechat-the-u-n-climate-action-summit",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "lex_karen_blixen",
+      "title": "Karen Blixen",
+      "publisher": "Den Store Danske (lex.dk)",
+      "url": "https://lex.dk/Karen_Blixen",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "gutenbergca_seven_gothic_tales",
+      "title": "Isak Dinesen: Seven Gothic Tales (1934)",
+      "publisher": "Project Gutenberg Canada",
+      "url": "https://gutenberg.ca/ebooks/blixenk-sevengothictales/blixenk-sevengothictales-00-e.html",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "kongehuset_nytaarstale_2023",
+      "title": "Læs H.M. Dronningens nytårstale 2023",
+      "publisher": "Kongehuset (kongehuset.dk)",
+      "url": "https://www.kongehuset.dk/nyheder/laes-h-m-dronningens-nytaarstale-2023",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "icelandreview_vigdis",
+      "title": "President Vigdís (intervju, 1982)",
+      "publisher": "Iceland Review",
+      "url": "https://www.icelandreview.com/magazine/president-vigdis/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_vigdis",
+      "title": "Vigdís Finnbogadóttir",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Vigd%C3%ADs_Finnbogad%C3%B3ttir",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "nobel_ahtisaari_lecture",
+      "title": "Martti Ahtisaari – Nobel Lecture, Oslo 10 December 2008",
+      "publisher": "Nobelprize.org",
+      "url": "https://www.nobelprize.org/prizes/peace/2008/ahtisaari/lecture/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "moomin_trollvinter",
+      "title": "Moominland Midwinter quotes",
+      "publisher": "Moomin Characters (moomin.com)",
+      "url": "https://moomin.com/en/blog/moominland-midwinter-quotes",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "marginalian_tooticky",
+      "title": "Too-ticky quotes: Tove Jansson",
+      "publisher": "The Marginalian",
+      "url": "https://www.themarginalian.org/2014/09/29/too-ticky-quotes-tove-jansson/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "qi_bohr_predictions",
+      "title": "It's Difficult to Make Predictions, Especially About the Future",
+      "publisher": "Quote Investigator",
+      "url": "https://quoteinvestigator.com/2013/10/20/no-predict/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_niels_bohr",
+      "title": "Niels Bohr",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Niels_Bohr",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "qi_nansen_impossible",
+      "title": "The Difficult We Do Immediately. The Impossible Takes a Little Longer",
+      "publisher": "Quote Investigator",
+      "url": "https://quoteinvestigator.com/2015/06/10/impossible-longer/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_nansen",
+      "title": "Fridtjof Nansen",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Fridtjof_Nansen",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "klikk_pippi",
+      "title": "Nei, Pippi og Ole Brumm har ALDRI sagt dette",
+      "publisher": "Klikk.no",
+      "url": "https://www.klikk.no/underholdning/nei-pippi-og-ole-brumm-har-aldri-sagt-dette-7565021",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "snl_pippi",
+      "title": "Pippi Langstrømpe",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Pippi_Langstr%C3%B8mpe",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "bokselskap_friheten",
+      "title": "Nordahl Grieg: Friheten (Helgafell, Reykjavík 1943)",
+      "publisher": "Bokselskap.no",
+      "url": "https://www.bokselskap.no/wp-content/themes/bokselskap2/tekster/epub/friheten.epub",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "goodreads_trollvinter",
+      "title": "Moominland Midwinter Quotes (svensk sitat)",
+      "publisher": "Goodreads",
+      "url": "https://www.goodreads.com/work/quotes/215575",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "svenskatal_wikstrom_2011",
+      "title": "Gabriel Wikström: Avslutningstal, SSU:s kongress 2011",
+      "publisher": "Svenska tal",
+      "url": "https://www.svenskatal.se/tal/gabriel-wikstrom-avslutningstal-ssus-kongress-2011.pdf",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "alc_faq_misquotes",
+      "title": "FAQ: Popular misquotes",
+      "publisher": "Astrid Lindgren Company",
+      "url": "https://www.astridlindgren.com/gb/faq",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "sdsu_conquest_illusion",
+      "title": "J.J. van der Leeuw: The Conquest of Illusion (1928)",
+      "publisher": "San Diego State University, Humanities Hub",
+      "url": "https://humanitieshub.sdsu.edu/omeka/items/show/2651",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wiki_krakumal",
+      "title": "Krákumál",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Kr%C3%A1kum%C3%A1l",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "signum_jansson",
+      "title": "Trygghet och katastrof – Tove Jansson 100 år",
+      "publisher": "Signum",
+      "url": "https://signum.se/trygghet-och-katastrof-tove-jansson-100-ar/",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "popastro_tooticki",
+      "title": "”Du förstår inte”, sa Too-Ticki vänligt",
+      "publisher": "Populär Astronomi",
+      "url": "https://www.popularastronomi.se/2009/03/du-forstar-inte-sa-too-ticki-vanligt/",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "extra_people": [
+    {
+      "name": "August Strindberg",
+      "lang": "sv",
+      "year": 1888,
+      "regions": [
+        "skandinavia",
+        "europa"
+      ]
+    },
+    {
+      "name": "Carl von Linné",
+      "lang": "sv",
+      "year": 1753,
+      "regions": [
+        "skandinavia",
+        "europa"
+      ]
+    },
+    {
+      "name": "Gustav II Adolf",
+      "lang": "sv",
+      "year": 1630,
+      "regions": [
+        "skandinavia",
+        "europa"
+      ]
+    },
+    {
+      "name": "Camilla Collett",
+      "lang": "nb",
+      "year": 1855,
+      "regions": [
+        "skandinavia"
+      ]
+    },
+    {
+      "name": "Christian IV",
+      "lang": "da",
+      "year": 1630,
+      "regions": [
+        "skandinavia",
+        "europa"
+      ]
+    },
+    {
+      "name": "Snorre Sturlason",
+      "lang": "non",
+      "year": 1230,
+      "regions": [
+        "skandinavia"
+      ]
+    },
+    {
+      "name": "Jónas Hallgrímsson",
+      "lang": "is",
+      "year": 1840,
+      "regions": [
+        "skandinavia"
+      ]
+    },
+    {
+      "name": "Elias Lönnrot",
+      "lang": "fi",
+      "year": 1835,
+      "regions": [
+        "skandinavia"
+      ]
+    },
+    {
+      "name": "Sigrid Undset",
+      "lang": "nb",
+      "year": 1928,
+      "regions": [
+        "skandinavia"
+      ]
+    },
+    {
+      "name": "Thor Heyerdahl",
+      "lang": "nb",
+      "year": 1947,
+      "regions": [
+        "skandinavia"
+      ]
+    },
+    {
+      "name": "Ingmar Bergman",
+      "lang": "sv",
+      "year": 1957,
+      "regions": [
+        "skandinavia"
+      ]
+    },
+    {
+      "name": "Carl Nielsen",
+      "lang": "da",
+      "year": 1920,
+      "regions": [
+        "skandinavia"
+      ]
+    },
+    {
+      "name": "Halldór Laxness",
+      "lang": "is",
+      "year": 1955,
+      "regions": [
+        "skandinavia"
+      ]
+    },
+    {
+      "name": "Jean Sibelius",
+      "lang": "sv",
+      "year": 1915,
+      "regions": [
+        "skandinavia"
+      ]
+    },
+    {
+      "name": "Urho Kekkonen",
+      "lang": "fi",
+      "year": 1970,
+      "regions": [
+        "skandinavia"
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "id": "sit_n_ibsen_folkefiende",
+      "kind": "ekte",
+      "person": "Henrik Ibsen",
+      "person_info": {
+        "nb": "norsk dramatiker",
+        "sv": "norsk dramatiker",
+        "da": "norsk dramatiker",
+        "en": "Norwegian playwright"
+      },
+      "year": 1882,
+      "regions": [
+        "skandinavia",
+        "europa"
+      ],
+      "original": {
+        "lang": "nb",
+        "text": "Sagen er den, ser I, at den stærkeste mand i verden, det er han, som står mest alene."
+      },
+      "translation": {
+        "sv": "Saken är den, ser ni, att den starkaste mannen i världen, det är han som står mest ensam.",
+        "da": "Sagen er den, ser I, at den stærkeste mand i verden, det er ham, som står mest alene.",
+        "en": "The thing is, you see, that the strongest man in the world is the one who stands most alone."
+      },
+      "context": {
+        "nb": "Doktor Stockmanns siste replikk i skuespillet «En folkefiende» (1882). Doktor Stockmann har avslørt at byens kurbad er forurenset, og blir stemplet som folkefiende av byen. Ibsen skrev stykket etter den harde mottakelsen av «Gengangere» året før.",
+        "sv": "Doktor Stockmanns sista replik i pjäsen ”En folkfiende” (1882). Doktor Stockmann har avslöjat att stadens kurbad är förorenat och stämplas som folkfiende av staden. Ibsen skrev pjäsen efter det hårda mottagandet av ”Gengångare” året innan.",
+        "da": "Doktor Stockmanns sidste replik i skuespillet »En folkefjende« (1882). Doktor Stockmann har afsløret, at byens kurbad er forurenet, og bliver stemplet som folkefjende af byen. Ibsen skrev stykket efter den hårde modtagelse af »Gengangere« året før.",
+        "en": "Dr Stockmann's last line in the play \"An Enemy of the People\" (1882). Dr Stockmann has revealed that the town's spa baths are polluted and is branded an enemy of the people. Ibsen wrote the play after the harsh reception of \"Ghosts\" the year before."
+      },
+      "gap": {
+        "word": "stærkeste",
+        "wrong": [
+          "klogeste",
+          "rigeste"
+        ]
+      },
+      "sources": [
+        "snl_folkefiende",
+        "tidsskriftet_sterkest_alene"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_n_bjornson_ja_vi_elsker",
+      "kind": "ekte",
+      "person": "Bjørnstjerne Bjørnson",
+      "person_info": {
+        "nb": "norsk dikter, nobelprisvinner 1903",
+        "sv": "norsk diktare, nobelpristagare 1903",
+        "da": "norsk digter, nobelprisvinder 1903",
+        "en": "Norwegian poet, Nobel laureate 1903"
+      },
+      "year": 1859,
+      "regions": [
+        "skandinavia"
+      ],
+      "original": {
+        "lang": "nb",
+        "text": "Ja, vi elsker dette landet, som det stiger frem"
+      },
+      "translation": {
+        "sv": "Ja, vi älskar detta landet, som det stiger fram",
+        "da": "Ja, vi elsker dette landet, som det stiger frem",
+        "en": "Yes, we love this country, as it rises forth"
+      },
+      "context": {
+        "nb": "Åpningen av Norges nasjonalsang. Første versjon sto i Aftenbladet 1. oktober 1859. Med melodi av Rikard Nordraak ble sangen fremført ved Eidsvollsbygningen 17. mai 1864. Stortinget vedtok den som offisiell nasjonalsang i 2019.",
+        "sv": "Inledningen av Norges nationalsång. Den första versionen trycktes i Aftenbladet den 1 oktober 1859. Med melodi av Rikard Nordraak framfördes sången vid Eidsvollsbygningen den 17 maj 1864. Stortinget antog den som officiell nationalsång 2019.",
+        "da": "Begyndelsen på Norges nationalsang. Første version stod i Aftenbladet 1. oktober 1859. Med melodi af Rikard Nordraak blev sangen opført ved Eidsvollsbygningen 17. maj 1864. Stortinget vedtog den som officiel nationalsang i 2019.",
+        "en": "The opening of Norway's national anthem. The first version appeared in Aftenbladet on 1 October 1859. Set to Rikard Nordraak's melody, it was performed at Eidsvoll on 17 May 1864. The Storting adopted it as the official anthem in 2019."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Dette er begynnelsen på Norges nasjonalsang. Bjørnson skrev den, og den synges særlig på 17. mai.",
+        "sv": "Det här är början på Norges nationalsång. Bjørnson skrev den, och den sjungs särskilt på nationaldagen 17 maj.",
+        "da": "Det her er begyndelsen på Norges nationalsang. Bjørnson skrev den, og den synges især på nationaldagen 17. maj.",
+        "en": "This is how Norway's national anthem begins. Bjørnson wrote it, and it is sung especially on 17 May, Norway's national day."
+      },
+      "gap": {
+        "word": "landet",
+        "wrong": [
+          "fjellet",
+          "folket"
+        ]
+      },
+      "sources": [
+        "snl_ja_vi_elsker"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_n_wergeland_gyldenlak",
+      "kind": "ekte",
+      "person": "Henrik Wergeland",
+      "person_info": {
+        "nb": "norsk dikter",
+        "sv": "norsk diktare",
+        "da": "norsk digter",
+        "en": "Norwegian poet"
+      },
+      "year": 1845,
+      "regions": [
+        "skandinavia"
+      ],
+      "original": {
+        "lang": "nb",
+        "text": "Gyldenlak, før du din Glands har tabt, da er jeg Det, hvoraf Alt er skabt."
+      },
+      "translation": {
+        "nb": "Gyldenlakk, før du har mistet glansen din, er jeg det som alt er skapt av.",
+        "sv": "Gyllenlack, innan du har förlorat din glans är jag det som allt är skapat av.",
+        "da": "Gyldenlak, før du har mistet din glans, er jeg det, som alt er skabt af.",
+        "en": "Wallflower, before you have lost your glow, I shall be that from which all things are made."
+      },
+      "context": {
+        "nb": "Åpningen av diktet «Til min Gyldenlak», som Wergeland skrev på dødsleiet våren 1845. Han var alvorlig lungesyk og døde 12. juli samme år, 37 år gammel. Blomsten blir et bilde på hans egen død.",
+        "sv": "Inledningen av dikten ”Til min Gyldenlak”, som Wergeland skrev på dödsbädden våren 1845. Han var svårt lungsjuk och dog den 12 juli samma år, 37 år gammal. Blomman blir en bild av hans egen död.",
+        "da": "Begyndelsen af digtet »Til min Gyldenlak«, som Wergeland skrev på dødslejet i foråret 1845. Han var alvorligt lungesyg og døde 12. juli samme år, 37 år gammel. Blomsten bliver et billede på hans egen død.",
+        "en": "The opening of the poem \"To My Wallflower\", which Wergeland wrote on his deathbed in spring 1845. Gravely ill with lung disease, he died on 12 July that year, aged 37. The flower becomes an image of his own death."
+      },
+      "gap": {
+        "word": "Glands",
+        "wrong": [
+          "Duft",
+          "Farve"
+        ]
+      },
+      "sources": [
+        "snl_wergeland",
+        "tidsskriftet_gyldenlak"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_n_einar_norge",
+      "kind": "ekte",
+      "person": "Einar Tambarskjelve",
+      "person_info": {
+        "nb": "norsk høvding og bueskytter",
+        "sv": "norsk hövding och bågskytt",
+        "da": "norsk høvding og bueskytte",
+        "en": "Norwegian chieftain and archer"
+      },
+      "year": 1000,
+      "year_approx": true,
+      "regions": [
+        "skandinavia"
+      ],
+      "original": {
+        "lang": "non",
+        "text": "Nóregr ór hendi þér, konungr."
+      },
+      "translation": {
+        "nb": "Norge av din hånd, konge.",
+        "sv": "Norge ur din hand, kung.",
+        "da": "Norge af din hånd, konge.",
+        "en": "Norway, from your hand, King."
+      },
+      "context": {
+        "nb": "Snorre Sturlason forteller i Heimskringla (ca. 1230) at Einars bue brast i slaget ved Svolder rundt år 1000. Olav Tryggvason spurte hva som brast, og fikk dette svaret. Historikere mener anekdoten er en legende, og at Einar trolig ikke var med i slaget.",
+        "sv": "Snorre Sturlasson berättar i Heimskringla (ca 1230) att Einars båge brast i slaget vid Svolder omkring år 1000. Olav Tryggvason frågade vad som brast och fick detta svar. Historiker anser att anekdoten är en legend och att Einar troligen inte deltog i slaget.",
+        "da": "Snorre Sturlason fortæller i Heimskringla (ca. 1230), at Einars bue brast i slaget ved Svold omkring år 1000. Olav Tryggvason spurgte, hvad der brast, og fik dette svar. Historikere mener, at anekdoten er en legende, og at Einar nok ikke var med i slaget.",
+        "en": "In Heimskringla (c. 1230), Snorri Sturluson tells how Einar's bow broke at the Battle of Svolder around 1000. King Olaf Tryggvason asked what had broken and got this reply. Historians regard the story as legend and think Einar was probably not at the battle."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "I et sjøslag brakk buen til Einar. Kongen spurte hva som brast. «Norge av din hånd,» svarte Einar. Kongen tapte slaget og landet.",
+        "sv": "I ett sjöslag gick Einars båge sönder. Kungen frågade vad som brast. ”Norge ur din hand”, svarade Einar. Kungen förlorade slaget och landet.",
+        "da": "I et søslag knækkede Einars bue. Kongen spurgte, hvad der brast. »Norge af din hånd,« svarede Einar. Kongen tabte slaget og landet.",
+        "en": "In a sea battle, Einar's bow broke. The king asked what had snapped. \"Norway, from your hand,\" Einar said. The king lost the battle and his kingdom."
+      },
+      "gap": {
+        "word": "Nóregr",
+        "wrong": [
+          "Danmörk",
+          "Svíþjóð"
+        ]
+      },
+      "sources": [
+        "wikisource_olafs_saga_108",
+        "snl_einar_tambarskjelve",
+        "snl_svolder"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_n_holberg_jeppe",
+      "kind": "ekte",
+      "person": "Ludvig Holberg",
+      "person_info": {
+        "nb": "dansk-norsk forfatter, født i Bergen",
+        "sv": "dansk-norsk författare, född i Bergen",
+        "da": "dansk-norsk forfatter, født i Bergen",
+        "en": "Danish-Norwegian writer, born in Bergen"
+      },
+      "year": 1722,
+      "regions": [
+        "skandinavia",
+        "europa"
+      ],
+      "original": {
+        "lang": "da",
+        "text": "Folk siger vel i Herredet, at Jeppe dricker; men de siger icke, hvorfor Jeppe dricker."
+      },
+      "translation": {
+        "nb": "Folk sier nok i bygda at Jeppe drikker, men de sier ikke hvorfor Jeppe drikker.",
+        "sv": "Folk säger nog i häradet att Jeppe dricker, men de säger inte varför Jeppe dricker.",
+        "da": "Folk siger nok i herredet, at Jeppe drikker, men de siger ikke, hvorfor Jeppe drikker.",
+        "en": "People in the district say that Jeppe drinks, but they don't say why Jeppe drinks."
+      },
+      "context": {
+        "nb": "Fra Jeppes åpningsmonolog i komedien «Jeppe paa Bierget», skrevet og første gang spilt i København i 1722 og trykt i 1723. Bonden Jeppe forklarer at kona slår ham og fogden plager ham. Replikken er blitt et ordtak om å se årsakene bak en handling.",
+        "sv": "Ur Jeppes inledande monolog i komedin ”Jeppe paa Bierget”, skriven och först spelad i Köpenhamn 1722 och tryckt 1723. Bonden Jeppe förklarar att hustrun slår honom och fogden plågar honom. Repliken har blivit ett talesätt om att se orsakerna bakom en handling.",
+        "da": "Fra Jeppes åbningsmonolog i komedien »Jeppe paa Bierget«, skrevet og første gang opført i København i 1722 og trykt i 1723. Bonden Jeppe forklarer, at konen slår ham, og fogeden plager ham. Replikken er blevet et ordsprog om at se årsagerne bag en handling.",
+        "en": "From Jeppe's opening monologue in the comedy \"Jeppe of the Hill\", written and first staged in Copenhagen in 1722 and printed in 1723. The peasant Jeppe explains that his wife beats him and the bailiff torments him. The line became a saying about looking for the causes behind behaviour."
+      },
+      "gap": {
+        "word": "Herredet",
+        "wrong": [
+          "Sognet",
+          "Byen"
+        ]
+      },
+      "sources": [
+        "lex_jeppe",
+        "bokselskap_jeppe"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_n_kierkegaard_baglaens",
+      "kind": "ekte",
+      "person": "Søren Kierkegaard",
+      "person_info": {
+        "nb": "dansk filosof og teolog",
+        "sv": "dansk filosof och teolog",
+        "da": "dansk filosof og teolog",
+        "en": "Danish philosopher and theologian"
+      },
+      "year": 1843,
+      "year_approx": true,
+      "regions": [
+        "skandinavia",
+        "europa"
+      ],
+      "original": {
+        "lang": "da",
+        "text": "Det er ganske sandt, hvad Philosophien siger, at Livet maa forstaaes baglænds. Men derover glemmer man den anden Sætning, at det maa leves forlænds."
+      },
+      "translation": {
+        "nb": "Det er helt sant, som filosofien sier, at livet må forstås baklengs. Men da glemmer man den andre setningen, at det må leves forlengs.",
+        "sv": "Det är alldeles sant, som filosofin säger, att livet måste förstås baklänges. Men då glömmer man den andra satsen, att det måste levas framlänges.",
+        "da": "Det er ganske sandt, hvad filosofien siger, at livet må forstås baglæns. Men derover glemmer man den anden sætning, at det må leves forlæns.",
+        "en": "It is quite true what philosophy says, that life must be understood backwards. But then one forgets the other principle, that it must be lived forwards."
+      },
+      "context": {
+        "nb": "Fra Kierkegaards dagbok, journalen JJ (notat JJ:167), skrevet i 1843, året han ga ut «Enten – Eller». Ordene er oftest sitert i kortform: «Livet forstås baklengs, men må leves forlengs.» Teksten finnes i den vitenskapelige utgaven Søren Kierkegaards Skrifter.",
+        "sv": "Ur Kierkegaards dagbok, journalen JJ (anteckning JJ:167), skriven 1843, året då han gav ut ”Antingen – eller”. Orden citeras oftast i kortform: ”Livet förstås baklänges men måste levas framlänges.” Texten finns i den vetenskapliga utgåvan Søren Kierkegaards Skrifter.",
+        "da": "Fra Kierkegaards dagbog, journalen JJ (notat JJ:167), skrevet i 1843, året hvor han udgav »Enten – Eller«. Ordene citeres oftest i kort form: »Livet forstås baglæns, men må leves forlæns.« Teksten findes i den videnskabelige udgave Søren Kierkegaards Skrifter.",
+        "en": "From Kierkegaard's journal JJ (entry JJ:167), written in 1843, the year he published \"Either/Or\". The words are usually quoted in short form: \"Life is understood backwards, but must be lived forwards.\" The text is in the scholarly edition Søren Kierkegaards Skrifter."
+      },
+      "gap": {
+        "word": "Philosophien",
+        "wrong": [
+          "Theologien",
+          "Historien"
+        ]
+      },
+      "sources": [
+        "kb_sks_jj167"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_n_andersen_keiser",
+      "kind": "ekte",
+      "person": "H.C. Andersen",
+      "person_info": {
+        "nb": "dansk eventyrforfatter",
+        "sv": "dansk sagoförfattare",
+        "da": "dansk eventyrforfatter",
+        "en": "Danish writer of fairy tales"
+      },
+      "year": 1837,
+      "regions": [
+        "skandinavia",
+        "europa"
+      ],
+      "original": {
+        "lang": "da",
+        "text": "Men han har jo ikke noget paa, sagde et lille Barn."
+      },
+      "translation": {
+        "nb": "Men han har jo ikke noe på seg, sa et lite barn.",
+        "sv": "Men han har ju ingenting på sig, sa ett litet barn.",
+        "da": "Men han har jo ikke noget på, sagde et lille barn.",
+        "en": "But he hasn't got anything on, said a little child."
+      },
+      "context": {
+        "nb": "Fra eventyret «Keiserens nye Klæder», utgitt i København 7. april 1837 sammen med «Den lille Havfrue». To svindlere lurer keiseren til å tro at han har på seg klær som bare kloke folk kan se. Ingen tør si noe, før et barn sier sannheten.",
+        "sv": "Ur sagan ”Kejsarens nya kläder”, utgiven i Köpenhamn den 7 april 1837 tillsammans med ”Den lilla sjöjungfrun”. Två bedragare lurar kejsaren att tro att han bär kläder som bara kloka människor kan se. Ingen vågar säga något, tills ett barn säger sanningen.",
+        "da": "Fra eventyret »Kejserens nye klæder«, udgivet i København 7. april 1837 sammen med »Den lille havfrue«. To svindlere narrer kejseren til at tro, at han har klæder på, som kun kloge folk kan se. Ingen tør sige noget, før et barn siger sandheden.",
+        "en": "From the fairy tale \"The Emperor's New Clothes\", published in Copenhagen on 7 April 1837 together with \"The Little Mermaid\". Two swindlers trick the emperor into thinking he wears clothes only clever people can see. No one dares speak until a child tells the truth."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "To lurendreiere sa at keiserens nye klær var usynlige for dumme folk. Alle lot som de så dem. Bare et lite barn turte å si sannheten!",
+        "sv": "Två skojare sa att kejsarens nya kläder var osynliga för dumma människor. Alla låtsades se dem. Bara ett litet barn vågade säga sanningen!",
+        "da": "To svindlere sagde, at kejserens nye klæder var usynlige for dumme folk. Alle lod, som om de så dem. Kun et lille barn turde sige sandheden!",
+        "en": "Two tricksters said the emperor's new clothes were invisible to foolish people. Everyone pretended to see them. Only a little child dared to tell the truth!"
+      },
+      "gap": {
+        "word": "Barn",
+        "wrong": [
+          "Pige",
+          "Dreng"
+        ]
+      },
+      "sources": [
+        "runeberg_hca_keiser"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_n_grundtvig_menneske",
+      "kind": "ekte",
+      "person": "N.F.S. Grundtvig",
+      "person_info": {
+        "nb": "dansk prest, salmedikter og tenker",
+        "sv": "dansk präst, psalmdiktare och tänkare",
+        "da": "dansk præst, salmedigter og tænker",
+        "en": "Danish pastor, hymn writer and thinker"
+      },
+      "year": 1837,
+      "year_approx": true,
+      "regions": [
+        "skandinavia"
+      ],
+      "original": {
+        "lang": "da",
+        "text": "Menneske først og Christen saa"
+      },
+      "translation": {
+        "nb": "Menneske først og kristen så",
+        "sv": "Människa först och kristen sedan",
+        "da": "Menneske først og kristen så",
+        "en": "Human first, and Christian next"
+      },
+      "context": {
+        "nb": "Åpningslinjen i et dikt Grundtvig skrev i 1837–38. Linjen gjentas i starten av alle tre delene av diktet, som først ble trykt etter hans død. Tanken om at det menneskelige kommer før det kristne, ble viktig for folkehøyskolene og debatten om Grundtvig.",
+        "sv": "Inledningsraden i en dikt som Grundtvig skrev 1837–38. Raden upprepas i början av diktens alla tre delar, som trycktes först efter hans död. Tanken att det mänskliga kommer före det kristna blev viktig för folkhögskolorna och debatten om Grundtvig.",
+        "da": "Åbningslinjen i et digt, Grundtvig skrev i 1837–38. Linjen gentages i starten af alle digtets tre dele, som først blev trykt efter hans død. Tanken om, at det menneskelige kommer før det kristne, blev vigtig for højskolerne og debatten om Grundtvig.",
+        "en": "The opening line of a poem Grundtvig wrote in 1837–38. The line begins each of the poem's three parts, which were first printed after his death. The idea that the human comes before the Christian became important to the folk high schools and to debates about Grundtvig."
+      },
+      "gap": {
+        "word": "Christen",
+        "wrong": [
+          "Borger",
+          "Kriger"
+        ]
+      },
+      "sources": [
+        "grs_bugge_menneske",
+        "lex_grundtvig"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Dateringen er omstridt: Grundtvig-Studier daterer diktet både til 1837 og 1838 (knyttet til Nordisk Kirke-Tidende 8.1.1838).",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_n_lagerlof_gosta",
+      "kind": "ekte",
+      "person": "Selma Lagerlöf",
+      "person_info": {
+        "nb": "svensk forfatter, nobelprisvinner 1909",
+        "sv": "svensk författare, nobelpristagare 1909",
+        "da": "svensk forfatter, nobelprisvinder 1909",
+        "en": "Swedish writer, Nobel laureate 1909"
+      },
+      "year": 1891,
+      "regions": [
+        "skandinavia"
+      ],
+      "original": {
+        "lang": "sv",
+        "text": "Äntligen stod prästen i predikstolen."
+      },
+      "translation": {
+        "nb": "Endelig sto presten på prekestolen.",
+        "da": "Endelig stod præsten på prædikestolen.",
+        "en": "At last the minister stood in the pulpit."
+      },
+      "context": {
+        "nb": "Den første setningen i «Gösta Berlings saga» (1891), Lagerlöfs debutroman fra Värmland. Presten er Gösta Berling, som drikker og snart blir avsatt. Åpningen regnes som en av de mest kjente i svensk litteratur. I 1909 ble hun den første kvinnen som fikk Nobelprisen i litteratur.",
+        "sv": "Den första meningen i ”Gösta Berlings saga” (1891), Lagerlöfs debutroman från Värmland. Prästen är Gösta Berling, som dricker och snart blir avsatt. Inledningen räknas som en av de mest kända i svensk litteratur. År 1909 blev hon den första kvinnan som fick Nobelpriset i litteratur.",
+        "da": "Den første sætning i »Gösta Berlings saga« (1891), Lagerlöfs debutroman fra Värmland. Præsten er Gösta Berling, som drikker og snart bliver afsat. Åbningen regnes for en af de mest kendte i svensk litteratur. I 1909 blev hun den første kvinde, der fik Nobelprisen i litteratur.",
+        "en": "The first sentence of \"Gösta Berling's Saga\" (1891), Lagerlöf's debut novel set in Värmland. The minister is Gösta Berling, a drinker who is soon defrocked. It is one of the best-known openings in Swedish literature. In 1909 she became the first woman to win the Nobel Prize in Literature."
+      },
+      "gap": {
+        "word": "predikstolen",
+        "wrong": [
+          "altaret",
+          "kyrkbacken"
+        ]
+      },
+      "sources": [
+        "nobel_lagerlof",
+        "se_gosta_berling_ch1"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_n_tegner_dunkelt",
+      "kind": "ekte",
+      "person": "Esaias Tegnér",
+      "person_info": {
+        "nb": "svensk dikter og biskop",
+        "sv": "svensk skald och biskop",
+        "da": "svensk digter og biskop",
+        "en": "Swedish poet and bishop"
+      },
+      "year": 1820,
+      "regions": [
+        "skandinavia"
+      ],
+      "original": {
+        "lang": "sv",
+        "text": "Det dunkelt sagda är det dunkelt tänkta."
+      },
+      "translation": {
+        "nb": "Det uklart sagte er det uklart tenkte.",
+        "da": "Det dunkelt sagte er det dunkelt tænkte.",
+        "en": "What is obscurely said is obscurely thought."
+      },
+      "context": {
+        "nb": "Fra diktet «Epilog vid magisterpromotionen i Lund 1820», som Tegnér fremførte som professor ved Lunds universitet. Like før står linjen «Vad du ej klart kan säga, vet du ej». Ordene er blitt et kjent motto for klar tenkning og klart språk.",
+        "sv": "Ur dikten ”Epilog vid magisterpromotionen i Lund 1820”, som Tegnér framförde som professor vid Lunds universitet. Strax före står raden ”Vad du ej klart kan säga, vet du ej”. Orden har blivit ett känt motto för klart tänkande och klart språk.",
+        "da": "Fra digtet »Epilog vid magisterpromotionen i Lund 1820«, som Tegnér fremførte som professor ved Lunds universitet. Lige før står linjen »Vad du ej klart kan säga, vet du ej«. Ordene er blevet et kendt motto for klar tænkning og klart sprog.",
+        "en": "From the poem \"Epilogue at the Master's Degree Ceremony in Lund 1820\", which Tegnér delivered as a professor at Lund University. Just before comes the line \"What you cannot say clearly, you do not know\". The words became a well-known motto for clear thinking and language."
+      },
+      "gap": {
+        "word": "tänkta",
+        "wrong": [
+          "skrivna",
+          "glömda"
+        ]
+      },
+      "sources": [
+        "wikisource_tegner_epilog",
+        "snl_tegner"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_n_runeberg_vart_land",
+      "kind": "ekte",
+      "person": "Johan Ludvig Runeberg",
+      "person_info": {
+        "nb": "finlandssvensk nasjonaldikter",
+        "sv": "finlandssvensk nationalskald",
+        "da": "finlandssvensk nationaldigter",
+        "en": "Finnish national poet (wrote in Swedish)"
+      },
+      "year": 1848,
+      "regions": [
+        "skandinavia"
+      ],
+      "original": {
+        "lang": "sv",
+        "text": "Vårt land, vårt land, vårt fosterland, ljud högt, o dyra ord!"
+      },
+      "translation": {
+        "nb": "Vårt land, vårt land, vårt fedreland, lyd høyt, o kjære ord!",
+        "da": "Vort land, vort land, vort fædreland, lyd højt, o kære ord!",
+        "en": "Our land, our land, our native land, ring loud, O precious word!"
+      },
+      "context": {
+        "nb": "Åpningen av «Vårt land», første dikt i diktsamlingen «Fänrik Ståls sägner» (1848) om finskekrigen 1808–09. Med melodi av Fredrik Pacius ble det sunget i Helsingfors i mai 1848 og ble raskt Finlands nasjonalsang, på finsk «Maamme».",
+        "sv": "Inledningen av ”Vårt land”, den första dikten i diktsamlingen ”Fänrik Ståls sägner” (1848) om finska kriget 1808–09. Med melodi av Fredrik Pacius sjöngs den i Helsingfors i maj 1848 och blev snabbt Finlands nationalsång, på finska ”Maamme”.",
+        "da": "Begyndelsen af »Vårt land«, det første digt i digtsamlingen »Fänrik Ståls sägner« (1848) om den finske krig 1808–09. Med melodi af Fredrik Pacius blev det sunget i Helsingfors i maj 1848 og blev hurtigt Finlands nationalsang, på finsk »Maamme«.",
+        "en": "The opening of \"Our Land\", the first poem in \"The Tales of Ensign Stål\" (1848) about the Finnish War of 1808–09. Set to music by Fredrik Pacius and sung in Helsinki in May 1848, it soon became Finland's national anthem, in Finnish \"Maamme\"."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Slik begynner Finlands nasjonalsang. Runeberg skrev den på svensk, og den synges også på finsk.",
+        "sv": "Så börjar Finlands nationalsång. Runeberg skrev den på svenska, och den sjungs också på finska.",
+        "da": "Sådan begynder Finlands nationalsang. Runeberg skrev den på svensk, og den synges også på finsk.",
+        "en": "This is how Finland's national anthem begins. Runeberg wrote it in Swedish, and it is also sung in Finnish."
+      },
+      "gap": {
+        "word": "fosterland",
+        "wrong": [
+          "hemland",
+          "fädernesland"
+        ]
+      },
+      "sources": [
+        "snl_fanrik_stal",
+        "runeberg_vart_land"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_n_thorgeir_lov_fred",
+      "kind": "ekte",
+      "person": "Þorgeir Ljósvetningagoði",
+      "person_info": {
+        "nb": "islandsk lovsigemann",
+        "sv": "isländsk lagsagoman",
+        "da": "islandsk lovsigemand",
+        "en": "Icelandic lawspeaker"
+      },
+      "year": 1000,
+      "year_approx": true,
+      "regions": [
+        "skandinavia"
+      ],
+      "original": {
+        "lang": "non",
+        "text": "Þat mun verða satt, er vér slítum í sundr lögin, at vér munum slíta ok friðinn."
+      },
+      "translation": {
+        "nb": "Det vil vise seg sant at når vi splitter loven, splitter vi også freden.",
+        "sv": "Det kommer att visa sig sant att när vi splittrar lagen, splittrar vi också freden.",
+        "da": "Det vil vise sig sandt, at når vi splitter loven, splitter vi også freden.",
+        "en": "It will prove true that if we tear apart the law, we will also tear apart the peace."
+      },
+      "context": {
+        "nb": "På Alltinget rundt år 1000 sto hedninger og kristne mot hverandre. Lovsigemannen Torgeir, selv hedning, fikk avgjøre saken og sa dette før han bestemte at Island skulle bli kristent. Ari Torgilsson gjenga talen i Íslendingabók rundt 1125.",
+        "sv": "På alltinget omkring år 1000 stod hedningar och kristna mot varandra. Lagsagomannen Torgeir, själv hedning, fick avgöra saken och sa detta innan han bestämde att Island skulle bli kristet. Ari Torgilsson återgav talet i Íslendingabók omkring 1125.",
+        "da": "På Altinget omkring år 1000 stod hedninger og kristne over for hinanden. Lovsigemanden Torgeir, selv hedning, fik afgøre sagen og sagde dette, før han bestemte, at Island skulle være kristent. Ari Torgilsson gengav talen i Íslendingabók omkring 1125.",
+        "en": "At the Althing around 1000, pagans and Christians were at odds. The lawspeaker Thorgeir, himself a pagan, was asked to decide, and said this before ruling that Iceland would become Christian. Ari Thorgilsson recorded the speech in Íslendingabók around 1125."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Islendingene var uenige om de skulle bli kristne. Torgeir sa at hvis de fikk to lover, ville det bli strid. Derfor valgte han én lov for alle.",
+        "sv": "Islänningarna var oense om de skulle bli kristna. Torgeir sa att om de fick två lagar skulle det bli strid. Därför valde han en lag för alla.",
+        "da": "Islændingene var uenige om, de skulle være kristne. Torgeir sagde, at hvis de fik to love, ville der blive strid. Derfor valgte han én lov for alle.",
+        "en": "Icelanders disagreed about becoming Christian. Thorgeir said that two sets of laws would lead to fighting. So he chose one law for everyone."
+      },
+      "gap": {
+        "word": "friðinn",
+        "wrong": [
+          "landit",
+          "ríkit"
+        ]
+      },
+      "sources": [
+        "wikisource_islendingabok"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_n_ragnar_leende",
+      "kind": "feiltilskrevet",
+      "person": "Ragnar Lodbrok",
+      "person_info": {
+        "nb": "sagnomsust vikinghøvding",
+        "sv": "sägenomspunnen vikingahövding",
+        "da": "sagnomspunden vikingehøvding",
+        "en": "legendary Viking chieftain"
+      },
+      "regions": [
+        "skandinavia",
+        "europa"
+      ],
+      "original": {
+        "lang": "non",
+        "text": "Hlæjandi skal ek deyja."
+      },
+      "translation": {
+        "nb": "Leende skal jeg dø.",
+        "sv": "Leende skall jag dö.",
+        "da": "Leende skal jeg dø.",
+        "en": "Laughing I shall die."
+      },
+      "context": {
+        "nb": "Ifølge sagaene ble vikinghøvdingen Ragnar Lodbrok kastet i en ormegrop av kong Ælla i England. Der skal han ha diktet en dødssang om slagene sine, som slutter med disse ordene.",
+        "sv": "Enligt sagorna kastades vikingahövdingen Ragnar Lodbrok i en ormgrop av kung Ælla i England. Där ska han ha diktat en dödssång om sina slag, som slutar med dessa ord.",
+        "da": "Ifølge sagaerne blev vikingehøvdingen Ragnar Lodbrog kastet i en slangegrav af kong Ælla i England. Dér skal han have digtet en dødssang om sine slag, som slutter med disse ord.",
+        "en": "According to the sagas, the Viking chieftain Ragnar Lodbrok was thrown into a snake pit by King Ælla in England. There he supposedly composed a death song about his battles, ending with these words."
+      },
+      "truth": {
+        "nb": "Ordene er siste linje i diktet Krákumál, laget av en ukjent skald som legger ordene i Ragnars munn. Diktet regnes som mye yngre enn vikingtiden, trolig fra 1100-tallet, og er bevart i islandske håndskrifter. Det er usikkert om Ragnar i det hele tatt har levd.",
+        "sv": "Orden är sista raden i dikten Krákumál, skriven av en okänd skald som lägger orden i Ragnars mun. Dikten anses vara mycket yngre än vikingatiden, troligen från 1100-talet, och är bevarad i isländska handskrifter. Det är osäkert om Ragnar alls har levt.",
+        "da": "Ordene er sidste linje i digtet Krákumál, skrevet af en ukendt skjald, der lægger ordene i Ragnars mund. Digtet regnes for meget yngre end vikingetiden, sandsynligvis fra 1100-tallet, og er bevaret i islandske håndskrifter. Det er usikkert, om Ragnar overhovedet har levet.",
+        "en": "The words are the last line of the poem Krákumál, composed by an unknown skald who put them in Ragnar's mouth. The poem is thought to be much later than the Viking Age, probably 12th century, and survives in Icelandic manuscripts. Whether Ragnar existed at all is uncertain."
+      },
+      "sources": [
+        "snl_krakumal",
+        "lex_ragnar",
+        "wiki_krakumal"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Ormegården og kong Ælla er belagt i lex.dk (Ragnar Lodbrog). Dateringen til 1100-tallet bygger på Wikipedia; bør støttes med en faglig kilde.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_n_arwidsson_finner",
+      "kind": "feiltilskrevet",
+      "person": "Adolf Ivar Arwidsson",
+      "person_info": {
+        "nb": "finsk skribent og historiker",
+        "sv": "finländsk publicist och historiker",
+        "da": "finsk skribent og historiker",
+        "en": "Finnish writer and historian"
+      },
+      "regions": [
+        "skandinavia"
+      ],
+      "original": {
+        "lang": "sv",
+        "text": "Svenskar äro vi icke mera, ryssar vilja vi icke bli, låt oss alltså vara finnar."
+      },
+      "translation": {
+        "nb": "Svensker er vi ikke lenger, russere vil vi ikke bli, la oss altså være finner.",
+        "da": "Svenskere er vi ikke længere, russere vil vi ikke blive, lad os altså være finner.",
+        "en": "Swedes we are no longer, Russians we do not want to become, so let us be Finns."
+      },
+      "context": {
+        "nb": "Etter 1809 var Finland ikke lenger svensk, men et storfyrstedømme under Russland. Slagordet om å være finner blir ofte tilskrevet Adolf Ivar Arwidsson (1791–1858), en tidlig forkjemper for finsk nasjonal identitet.",
+        "sv": "Efter 1809 var Finland inte längre svenskt utan ett storfurstendöme under Ryssland. Slagordet om att vara finnar tillskrivs ofta Adolf Ivar Arwidsson (1791–1858), en tidig förkämpe för finsk nationell identitet.",
+        "da": "Efter 1809 var Finland ikke længere svensk, men et storfyrstendømme under Rusland. Slagordet om at være finner tilskrives ofte Adolf Ivar Arwidsson (1791–1858), en tidlig forkæmper for finsk national identitet.",
+        "en": "After 1809, Finland was no longer Swedish but a grand duchy under Russia. The slogan about being Finns is often attributed to Adolf Ivar Arwidsson (1791–1858), an early champion of Finnish national identity."
+      },
+      "truth": {
+        "nb": "Arwidsson verken sa eller skrev disse ordene. Forskere ved Helsingfors universitet viser at slagordet bygger på J.V. Snellmans tilspissede tolkning av Arwidssons tanker i 1861, og at lignende formuleringer dukket opp i pressen på den tiden.",
+        "sv": "Arwidsson varken sa eller skrev dessa ord. Forskare vid Helsingfors universitet visar att slagordet bygger på J.V. Snellmans tillspetsade tolkning av Arwidssons tankar 1861, och att liknande formuleringar dök upp i pressen vid den tiden.",
+        "da": "Arwidsson hverken sagde eller skrev disse ord. Forskere ved Helsingfors Universitet viser, at slagordet bygger på J.V. Snellmans tilspidsede tolkning af Arwidssons tanker i 1861, og at lignende formuleringer dukkede op i pressen på den tid.",
+        "en": "Arwidsson neither said nor wrote these words. Researchers at the University of Helsinki show that the slogan rests on J.V. Snellman's pointed reading of Arwidsson's ideas in 1861, and similar phrasings appeared in the press around then."
+      },
+      "sources": [
+        "helsinki_arwidsson"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_n_kierkegaard_mysterium",
+      "kind": "feiltilskrevet",
+      "person": "Søren Kierkegaard",
+      "person_info": {
+        "nb": "dansk filosof og teolog",
+        "sv": "dansk filosof och teolog",
+        "da": "dansk filosof og teolog",
+        "en": "Danish philosopher and theologian"
+      },
+      "regions": [
+        "skandinavia",
+        "europa"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "Life is not a problem to be solved, but a reality to be experienced."
+      },
+      "translation": {
+        "nb": "Livet er ikke et problem som skal løses, men en virkelighet som skal oppleves.",
+        "sv": "Livet är inte ett problem som ska lösas, utan en verklighet som ska upplevas.",
+        "da": "Livet er ikke et problem, der skal løses, men en virkelighed, der skal opleves."
+      },
+      "context": {
+        "nb": "Sitatet går igjen på nettsider, plakater og i sosiale medier med Kierkegaards navn under, gjerne på engelsk. Det passer godt med hans tanker om at livet må leves, ikke bare tenkes.",
+        "sv": "Citatet förekommer på webbsidor, affischer och i sociala medier med Kierkegaards namn under, ofta på engelska. Det passar bra med hans tankar om att livet måste levas, inte bara tänkas.",
+        "da": "Citatet går igen på hjemmesider, plakater og sociale medier med Kierkegaards navn under, ofte på engelsk. Det passer godt med hans tanker om, at livet skal leves, ikke bare tænkes.",
+        "en": "The quote appears on websites, posters and social media under Kierkegaard's name, usually in English. It fits well with his idea that life must be lived, not just thought about."
+      },
+      "truth": {
+        "nb": "Ordene finnes ikke hos Kierkegaard. En nesten lik setning står i J.J. van der Leeuws bok «The Conquest of Illusion» (1928): livets mysterium er ikke et problem som skal løses. Feilen kan spores til en artikkel av Cyril Connolly i tidsskriftet Horizon i 1945.",
+        "sv": "Orden finns inte hos Kierkegaard. En nästan likadan mening står i J.J. van der Leeuws bok ”The Conquest of Illusion” (1928): livets mysterium är inte ett problem som ska lösas. Felet kan spåras till en artikel av Cyril Connolly i tidskriften Horizon 1945.",
+        "da": "Ordene findes ikke hos Kierkegaard. En næsten enslydende sætning står i J.J. van der Leeuws bog »The Conquest of Illusion« (1928): livets mysterium er ikke et problem, der skal løses. Fejlen kan spores til en artikel af Cyril Connolly i tidsskriftet Horizon i 1945.",
+        "en": "The words are not found in Kierkegaard. A near-identical sentence appears in J.J. van der Leeuw's book \"The Conquest of Illusion\" (1928): the mystery of life is not a problem to be solved. The error can be traced to a 1945 piece by Cyril Connolly in the magazine Horizon."
+      },
+      "sources": [
+        "wist_kierkegaard_life",
+        "sdsu_conquest_illusion"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_n_amundsen_sydpolen",
+      "kind": "ekte",
+      "person": "Roald Amundsen",
+      "person_info": {
+        "nb": "norsk polarforsker",
+        "sv": "norsk polarforskare",
+        "da": "norsk polarforsker",
+        "en": "Norwegian polar explorer"
+      },
+      "year": 1911,
+      "regions": [
+        "skandinavia"
+      ],
+      "original": {
+        "lang": "nb",
+        "text": "Så rakk vi da fremm å fikk plantet vårt flagg på den geografiske sydpol – Kong Håkon VII’s Vidde."
+      },
+      "translation": {
+        "sv": "Så nådde vi då fram och fick plantera vår flagga på den geografiska sydpolen – Kung Haakon VII:s vidd.",
+        "da": "Så nåede vi da frem og fik plantet vores flag på den geografiske sydpol – Kong Haakon VII's Vidde.",
+        "en": "So we arrived and were able to plant our flag at the geographical South Pole – King Haakon VII's Plateau."
+      },
+      "context": {
+        "nb": "Amundsen og fire andre nordmenn nådde Sydpolen 14. desember 1911, over en måned før britene under Robert F. Scott. Han skrev dette i dagboken samme dag (han daterte den feilaktig 15. desember). Skrivemåten er Amundsens egen.",
+        "sv": "Amundsen och fyra andra norrmän nådde Sydpolen den 14 december 1911, över en månad före britterna under Robert F. Scott. Han skrev detta i dagboken samma dag (han daterade den felaktigt 15 december). Stavningen är Amundsens egen.",
+        "da": "Amundsen og fire andre nordmænd nåede Sydpolen den 14. december 1911, over en måned før briterne under Robert F. Scott. Han skrev dette i dagbogen samme dag (han daterede den fejlagtigt 15. december). Stavemåden er Amundsens egen.",
+        "en": "Amundsen and four other Norwegians reached the South Pole on 14 December 1911, more than a month before the British party led by Robert F. Scott. He wrote this in his diary that day (mistakenly dating it 15 December). The spelling is Amundsen's own."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Amundsen og fire venner var de første som kom fram til Sydpolen, i 1911. Der satte de opp det norske flagget og skrev om det i dagboken.",
+        "sv": "Amundsen och fyra vänner var först fram till Sydpolen, år 1911. Där satte de upp den norska flaggan och skrev om det i dagboken.",
+        "da": "Amundsen og fire venner var de første, der nåede frem til Sydpolen, i 1911. Der satte de det norske flag op og skrev om det i dagbogen.",
+        "en": "Amundsen and four friends were the first to reach the South Pole, in 1911. They put up the Norwegian flag and wrote about it in the diary."
+      },
+      "gap": {
+        "word": "flagg",
+        "wrong": [
+          "telt",
+          "merke"
+        ]
+      },
+      "sources": [
+        "npolar_amundsen_dagbok",
+        "snl_fram_ekspedisjonen"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_n_haakon_alt_for_norge",
+      "kind": "ekte",
+      "person": "Kong Haakon VII",
+      "person_info": {
+        "nb": "Norges konge 1905–1957",
+        "sv": "Norges kung 1905–1957",
+        "da": "Norges konge 1905–1957",
+        "en": "King of Norway 1905–1957"
+      },
+      "year": 1905,
+      "regions": [
+        "skandinavia"
+      ],
+      "original": {
+        "lang": "nb",
+        "text": "Alt for Norge."
+      },
+      "translation": {
+        "sv": "Allt för Norge.",
+        "da": "Alt for Norge.",
+        "en": "All for Norway."
+      },
+      "context": {
+        "nb": "Da Norge gikk ut av unionen med Sverige i 1905, valgte Stortinget den danske prins Carl til konge. Han tok navnet Haakon VII og kunngjorde valgspråket «Alt for Norge» i en tale. Under andre verdenskrig ble det et symbol på motstanden, og senere konger har brukt det samme valgspråket.",
+        "sv": "När Norge lämnade unionen med Sverige 1905 valde Stortinget den danske prins Carl till kung. Han tog namnet Haakon VII och kungjorde valspråket ”Alt for Norge” i ett tal. Under andra världskriget blev det en symbol för motståndet, och senare kungar har använt samma valspråk.",
+        "da": "Da Norge forlod unionen med Sverige i 1905, valgte Stortinget den danske prins Carl til konge. Han tog navnet Haakon 7. og bekendtgjorde valgsproget »Alt for Norge« i en tale. Under Anden Verdenskrig blev det et symbol på modstanden, og senere konger har brugt samme valgsprog.",
+        "en": "When Norway left its union with Sweden in 1905, the Storting chose the Danish Prince Carl as king. He took the name Haakon VII and announced the motto \"Alt for Norge\" in a speech. During the Second World War it became a symbol of resistance, and later kings have kept the same motto."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Da Norge fikk sin egen konge i 1905, valgte han ordene «Alt for Norge». Det betyr at han ville gjøre alt for landet sitt.",
+        "sv": "När Norge fick en egen kung 1905 valde han orden ”Alt for Norge”. Det betyder att han ville göra allt för sitt land.",
+        "da": "Da Norge fik sin egen konge i 1905, valgte han ordene »Alt for Norge«. Det betyder, at han ville gøre alt for sit land.",
+        "en": "When Norway got its own king in 1905, he chose the words \"All for Norway\". It means he wanted to do everything for his country."
+      },
+      "gap": {
+        "word": "Norge",
+        "wrong": [
+          "kongen",
+          "folket"
+        ]
+      },
+      "sources": [
+        "snl_valgsprak",
+        "stortinget_monarkiet"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_n_grieg_17mai1940",
+      "kind": "ekte",
+      "person": "Nordahl Grieg",
+      "person_info": {
+        "nb": "norsk forfatter og krigskorrespondent",
+        "sv": "norsk författare och krigskorrespondent",
+        "da": "norsk forfatter og krigskorrespondent",
+        "en": "Norwegian writer and war correspondent"
+      },
+      "year": 1940,
+      "regions": [
+        "skandinavia",
+        "europa"
+      ],
+      "original": {
+        "lang": "nb",
+        "text": "Vi er så få her i landet; hver fallen er bror og venn."
+      },
+      "translation": {
+        "sv": "Vi är så få här i landet; varje stupad är bror och vän.",
+        "da": "Vi er så få her i landet; hver falden er bror og ven.",
+        "en": "We are so few in this country; every fallen one is brother and friend."
+      },
+      "context": {
+        "nb": "Fra diktet «17. mai 1940», skrevet mens Norge kjempet mot den tyske invasjonen. Grieg leste diktet i radio fra Tromsø 17. mai 1940. Det kom senere i samlingen «Friheten» (1943), som ble smuglet inn i det okkuperte Norge. Grieg falt selv over Berlin i 1943.",
+        "sv": "Ur dikten ”17. mai 1940”, skriven medan Norge kämpade mot den tyska invasionen. Grieg läste dikten i radio från Tromsø den 17 maj 1940. Den kom senare i samlingen ”Friheten” (1943), som smugglades in i det ockuperade Norge. Grieg omkom själv över Berlin 1943.",
+        "da": "Fra digtet »17. mai 1940«, skrevet mens Norge kæmpede mod den tyske invasion. Grieg læste digtet i radioen fra Tromsø den 17. maj 1940. Det kom senere i samlingen »Friheten« (1943), som blev smuglet ind i det besatte Norge. Grieg faldt selv over Berlin i 1943.",
+        "en": "From the poem \"17 May 1940\", written while Norway was fighting the German invasion. Grieg read it on the radio from Tromsø on 17 May 1940. It later appeared in the collection \"Friheten\" (1943), which was smuggled into occupied Norway. Grieg himself was killed over Berlin in 1943."
+      },
+      "gap": {
+        "word": "bror",
+        "wrong": [
+          "far",
+          "helt"
+        ]
+      },
+      "sources": [
+        "snl_nordahl_grieg",
+        "lex_nordahl_grieg",
+        "bokselskap_friheten"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_n_stoltenberg_aapenhet",
+      "kind": "ekte",
+      "person": "Jens Stoltenberg",
+      "person_info": {
+        "nb": "norsk statsminister og NATOs generalsekretær",
+        "sv": "norsk statsminister och Natos generalsekreterare",
+        "da": "norsk statsminister og NATO's generalsekretær",
+        "en": "Norwegian prime minister, NATO chief"
+      },
+      "year": 2011,
+      "regions": [
+        "skandinavia"
+      ],
+      "original": {
+        "lang": "nb",
+        "text": "Vårt svar er mer demokrati, mer åpenhet og mer humanitet. Men aldri naivitet."
+      },
+      "translation": {
+        "sv": "Vårt svar är mer demokrati, mer öppenhet och mer humanitet. Men aldrig naivitet.",
+        "da": "Vores svar er mere demokrati, mere åbenhed og mere humanitet. Men aldrig naivitet.",
+        "en": "Our answer is more democracy, more openness and more humanity. But never naivety."
+      },
+      "context": {
+        "nb": "22. juli 2011 ble 77 mennesker drept i terrorangrepene mot regjeringskvartalet i Oslo og AUFs sommerleir på Utøya. To dager senere, 24. juli, sa statsminister Stoltenberg dette i minnegudstjenesten i Oslo domkirke.",
+        "sv": "Den 22 juli 2011 dödades 77 människor i terrorattackerna mot regeringskvarteret i Oslo och AUF:s sommarläger på Utøya. Två dagar senare, den 24 juli, sa statsminister Stoltenberg detta vid minnesgudstjänsten i Oslo domkyrka.",
+        "da": "Den 22. juli 2011 blev 77 mennesker dræbt i terrorangrebene mod regeringskvarteret i Oslo og AUF's sommerlejr på Utøya. To dage senere, den 24. juli, sagde statsminister Stoltenberg dette ved mindegudstjenesten i Oslo Domkirke.",
+        "en": "On 22 July 2011, 77 people were killed in the terrorist attacks on the government quarter in Oslo and the Labour youth camp on Utøya. Two days later, on 24 July, Prime Minister Stoltenberg said this at the memorial service in Oslo Cathedral."
+      },
+      "gap": {
+        "word": "humanitet",
+        "wrong": [
+          "frihet",
+          "trygghet"
+        ]
+      },
+      "sources": [
+        "regjeringen_stoltenberg_domkirke"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_n_hammarskjold_resan",
+      "kind": "ekte",
+      "person": "Dag Hammarskjöld",
+      "person_info": {
+        "nb": "svensk diplomat, FNs generalsekretær",
+        "sv": "svensk diplomat, FN:s generalsekreterare",
+        "da": "svensk diplomat, FN's generalsekretær",
+        "en": "Swedish diplomat, UN Secretary-General"
+      },
+      "year": 1950,
+      "regions": [
+        "skandinavia",
+        "europa"
+      ],
+      "original": {
+        "lang": "sv",
+        "text": "Den längsta resan är resan inåt."
+      },
+      "translation": {
+        "nb": "Den lengste reisen er reisen innover.",
+        "da": "Den længste rejse er rejsen indad.",
+        "en": "The longest journey is the journey inwards."
+      },
+      "context": {
+        "nb": "Hammarskjöld var FNs generalsekretær fra 1953 til han omkom i en flyulykke i 1961. Han førte en privat dagbok med tanker og dikt. Den ble utgitt etter hans død som «Vägmärken» (1963). Linjen står i en oppføring fra 1950.",
+        "sv": "Hammarskjöld var FN:s generalsekreterare från 1953 tills han omkom i en flygolycka 1961. Han förde en privat dagbok med tankar och dikter. Den gavs ut efter hans död som ”Vägmärken” (1963). Raden står i en anteckning från 1950.",
+        "da": "Hammarskjöld var FN's generalsekretær fra 1953, til han omkom i en flyulykke i 1961. Han førte en privat dagbog med tanker og digte. Den blev udgivet efter hans død som »Vägmärken« (1963). Linjen står i en optegnelse fra 1950.",
+        "en": "Hammarskjöld was UN Secretary-General from 1953 until he died in a plane crash in 1961. He kept a private journal of thoughts and poems, published after his death as \"Vägmärken\" (Markings, 1963). The line is from an entry written in 1950."
+      },
+      "gap": {
+        "word": "inåt",
+        "wrong": [
+          "hemåt",
+          "framåt"
+        ]
+      },
+      "sources": [
+        "dhs_hammarskjold_spirituality",
+        "svk_hammarskjold_resan"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_n_palme_vilja",
+      "kind": "ekte",
+      "person": "Olof Palme",
+      "person_info": {
+        "nb": "svensk statsminister",
+        "sv": "svensk statsminister",
+        "da": "svensk statsminister",
+        "en": "Swedish prime minister"
+      },
+      "year": 1964,
+      "regions": [
+        "skandinavia"
+      ],
+      "original": {
+        "lang": "sv",
+        "text": "Politik – kamrater – det är att vilja något."
+      },
+      "translation": {
+        "nb": "Politikk – kamerater – det er å ville noe.",
+        "da": "Politik – kammerater – det er at ville noget.",
+        "en": "Politics – comrades – is about wanting something."
+      },
+      "context": {
+        "nb": "Palme sa dette i en tale på kongressfesten til ungdomsforbundet SSU i Blå hallen i Stockholm 12. mai 1964, da han var statsråd. Ordene ble kjent som «Politik är att vilja», som også ble tittelen på en samling av talene hans i 1968. Palme ble statsminister i 1969.",
+        "sv": "Palme sa detta i ett tal på ungdomsförbundet SSU:s kongressfest i Blå hallen i Stockholm den 12 maj 1964, då han var statsråd. Orden blev kända som ”Politik är att vilja”, som också blev titeln på en samling av hans tal 1968. Palme blev statsminister 1969.",
+        "da": "Palme sagde dette i en tale ved ungdomsforbundet SSU’s kongresfest i Den Blå Sal i Stockholm den 12. maj 1964, da han var minister. Ordene blev kendt som »Politik är att vilja«, som også blev titlen på en samling af hans taler i 1968. Palme blev statsminister i 1969.",
+        "en": "Palme said this in a speech at the congress celebration of the youth league SSU in the Blue Hall in Stockholm on 12 May 1964, when he was a cabinet minister. The words became known as \"Politik är att vilja\", also the title of a 1968 collection of his speeches. He became prime minister in 1969."
+      },
+      "gap": {
+        "word": "vilja",
+        "wrong": [
+          "kunna",
+          "våga"
+        ]
+      },
+      "sources": [
+        "arbark_palme_1964",
+        "svenskatal_wikstrom_2011"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "At festen var SSUs kongressfest bygger på SSUs egen omtale (Wikström 2011); arkivdokumentet har bare overskriften «Kongressfest, Blå Hallen». Sjekk mot Palme-bibliografien for 1964.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_n_thunberg_drommer",
+      "kind": "ekte",
+      "person": "Greta Thunberg",
+      "person_info": {
+        "nb": "svensk klimaaktivist",
+        "sv": "svensk klimataktivist",
+        "da": "svensk klimaaktivist",
+        "en": "Swedish climate activist"
+      },
+      "year": 2019,
+      "regions": [
+        "skandinavia",
+        "amerika"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "You have stolen my dreams and my childhood with your empty words."
+      },
+      "translation": {
+        "nb": "Dere har stjålet drømmene mine og barndommen min med de tomme ordene deres.",
+        "sv": "Ni har stulit mina drömmar och min barndom med era tomma ord.",
+        "da": "I har stjålet mine drømme og min barndom med jeres tomme ord."
+      },
+      "context": {
+        "nb": "Thunberg begynte å skolestreike for klimaet utenfor Riksdagen i Stockholm i 2018. 23. september 2019 talte hun, 16 år gammel, til verdens ledere på FNs klimatoppmøte i New York. Talen er også kjent for ordene «How dare you!».",
+        "sv": "Thunberg började skolstrejka för klimatet utanför riksdagen i Stockholm 2018. Den 23 september 2019 talade hon, 16 år gammal, till världens ledare vid FN:s klimattoppmöte i New York. Talet är också känt för orden ”How dare you!”.",
+        "da": "Thunberg begyndte at skolestrejke for klimaet uden for Riksdagen i Stockholm i 2018. Den 23. september 2019 talte hun, 16 år gammel, til verdens ledere ved FN's klimatopmøde i New York. Talen er også kendt for ordene »How dare you!«.",
+        "en": "Thunberg began her school strike for the climate outside the Swedish parliament in 2018. On 23 September 2019, aged 16, she addressed world leaders at the UN Climate Action Summit in New York. The speech is also known for the words \"How dare you!\"."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Greta skolestreiket for klimaet. Som 16-åring talte hun til verdens ledere i FN og sa at de ikke gjorde nok for å stoppe klimaendringene.",
+        "sv": "Greta skolstrejkade för klimatet. Som 16-åring talade hon till världens ledare i FN och sa att de inte gjorde nog för att stoppa klimatförändringarna.",
+        "da": "Greta skolestrejkede for klimaet. Som 16-årig talte hun til verdens ledere i FN og sagde, at de ikke gjorde nok for at stoppe klimaforandringerne.",
+        "en": "Greta went on school strike for the climate. At 16 she spoke to world leaders at the UN and said they were not doing enough to stop climate change."
+      },
+      "gap": {
+        "word": "dreams",
+        "wrong": [
+          "hopes",
+          "future"
+        ]
+      },
+      "sources": [
+        "npr_thunberg_2019"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_n_blixen_saltvann",
+      "kind": "ekte",
+      "person": "Karen Blixen",
+      "person_info": {
+        "nb": "dansk forfatter (Isak Dinesen)",
+        "sv": "dansk författare (Isak Dinesen)",
+        "da": "dansk forfatter (Isak Dinesen)",
+        "en": "Danish writer (Isak Dinesen)"
+      },
+      "year": 1934,
+      "regions": [
+        "skandinavia",
+        "europa"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "I know of a cure for everything: salt water."
+      },
+      "translation": {
+        "nb": "Jeg vet om en kur mot alt: saltvann.",
+        "sv": "Jag vet ett botemedel mot allt: saltvatten.",
+        "da": "Jeg kender en kur mod alt: saltvand."
+      },
+      "context": {
+        "nb": "Fra novellesamlingen «Seven Gothic Tales» (1934), som Blixen skrev på engelsk under navnet Isak Dinesen. En person i boken forklarer at saltvannet kan være «svette, tårer eller havet». Sitatet gjengis ofte forkortet som «Kuren mot alt er saltvann».",
+        "sv": "Ur novellsamlingen ”Seven Gothic Tales” (1934), som Blixen skrev på engelska under namnet Isak Dinesen. En person i boken förklarar att saltvattnet kan vara ”svett, tårar eller havet”. Citatet återges ofta förkortat som ”Botemedlet mot allt är saltvatten”.",
+        "da": "Fra novellesamlingen »Seven Gothic Tales« (1934), som Blixen skrev på engelsk under navnet Isak Dinesen. En person i bogen forklarer, at saltvandet kan være »sved, tårer eller havet«. Citatet gengives ofte forkortet som »Kuren mod alt er saltvand«.",
+        "en": "From the story collection \"Seven Gothic Tales\" (1934), which Blixen wrote in English as Isak Dinesen. A character explains that the salt water can be \"sweat, or tears, or the salt sea\". It is often quoted in shortened form as \"The cure for anything is salt water\"."
+      },
+      "gap": {
+        "word": "salt",
+        "wrong": [
+          "fresh",
+          "holy"
+        ]
+      },
+      "sources": [
+        "gutenbergca_seven_gothic_tales",
+        "lex_karen_blixen"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_n_margrethe_tidspunkt",
+      "kind": "ekte",
+      "person": "Dronning Margrethe II",
+      "person_info": {
+        "nb": "Danmarks dronning 1972–2024",
+        "sv": "Danmarks drottning 1972–2024",
+        "da": "Danmarks dronning 1972–2024",
+        "en": "Queen of Denmark 1972–2024"
+      },
+      "year": 2023,
+      "regions": [
+        "skandinavia"
+      ],
+      "original": {
+        "lang": "da",
+        "text": "Jeg har besluttet, at det er nu, der er det rigtige tidspunkt."
+      },
+      "translation": {
+        "nb": "Jeg har bestemt meg for at det er nå som er det riktige tidspunktet.",
+        "sv": "Jag har bestämt att det är nu som är rätt tidpunkt.",
+        "en": "I have decided that now is the right time."
+      },
+      "context": {
+        "nb": "I nyttårstalen 31. desember 2023 overrasket dronning Margrethe hele Danmark ved å kunngjøre at hun ville gå av. Hun overlot tronen til sønnen, kong Frederik X, 14. januar 2024, nøyaktig 52 år etter at hun selv ble dronning.",
+        "sv": "I nyårstalet den 31 december 2023 överraskade drottning Margrethe hela Danmark genom att meddela att hon skulle abdikera. Hon lämnade över tronen till sonen, kung Frederik X, den 14 januari 2024, exakt 52 år efter att hon själv blev drottning.",
+        "da": "I nytårstalen den 31. december 2023 overraskede dronning Margrethe hele Danmark ved at meddele, at hun ville abdicere. Hun overlod tronen til sin søn, kong Frederik 10., den 14. januar 2024, præcis 52 år efter at hun selv blev dronning.",
+        "en": "In her New Year's Eve address on 31 December 2023, Queen Margrethe surprised Denmark by announcing her abdication. She handed the throne to her son, King Frederik X, on 14 January 2024, exactly 52 years after she became queen."
+      },
+      "gap": {
+        "word": "tidspunkt",
+        "wrong": [
+          "øjeblik",
+          "valg"
+        ]
+      },
+      "sources": [
+        "kongehuset_nytaarstale_2023"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_n_vigdis_barn",
+      "kind": "ekte",
+      "person": "Vigdís Finnbogadóttir",
+      "person_info": {
+        "nb": "Islands president 1980–1996",
+        "sv": "Islands president 1980–1996",
+        "da": "Islands præsident 1980–1996",
+        "en": "President of Iceland 1980–1996"
+      },
+      "year": 1982,
+      "regions": [
+        "skandinavia"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "I am an idealist on behalf of children."
+      },
+      "translation": {
+        "nb": "Jeg er idealist på barnas vegne.",
+        "sv": "Jag är idealist för barnens skull.",
+        "da": "Jeg er idealist på børnenes vegne."
+      },
+      "context": {
+        "nb": "I 1980 ble Vigdís Finnbogadóttir valgt til president på Island. Hun var den første kvinnen i verden som ble valgt til statsoverhode i et direkte folkevalg. Hun sa dette i et intervju med magasinet Iceland Review i 1982.",
+        "sv": "År 1980 valdes Vigdís Finnbogadóttir till president på Island. Hon var den första kvinnan i världen som valdes till statschef i ett direkt folkval. Hon sa detta i en intervju med tidskriften Iceland Review 1982.",
+        "da": "I 1980 blev Vigdís Finnbogadóttir valgt til præsident i Island. Hun var den første kvinde i verden, der blev valgt til statsoverhoved ved et direkte folkevalg. Hun sagde dette i et interview med magasinet Iceland Review i 1982.",
+        "en": "In 1980 Vigdís Finnbogadóttir was elected President of Iceland, the first woman in the world to be elected head of state in a direct popular vote. She said this in an interview with the magazine Iceland Review in 1982."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Vigdís var den første kvinnen i verden som folket valgte til president, på Island i 1980. Hun brydde seg mye om barn.",
+        "sv": "Vigdís var den första kvinnan i världen som folket valde till president, på Island 1980. Hon brydde sig mycket om barn.",
+        "da": "Vigdís var den første kvinde i verden, som folket valgte til præsident, i Island i 1980. Hun gik meget op i børn.",
+        "en": "Vigdís was the first woman in the world chosen by the people to be president, in Iceland in 1980. She cared a lot about children."
+      },
+      "gap": {
+        "word": "children",
+        "wrong": [
+          "women",
+          "Iceland"
+        ]
+      },
+      "sources": [
+        "icelandreview_vigdis",
+        "snl_vigdis"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_n_ahtisaari_fred",
+      "kind": "ekte",
+      "person": "Martti Ahtisaari",
+      "person_info": {
+        "nb": "finsk president og fredsmekler",
+        "sv": "finsk president och fredsmäklare",
+        "da": "finsk præsident og fredsmægler",
+        "en": "Finnish president and peace mediator"
+      },
+      "year": 2008,
+      "regions": [
+        "skandinavia",
+        "europa"
+      ],
+      "original": {
+        "lang": "en",
+        "text": "Peace is a question of will."
+      },
+      "translation": {
+        "nb": "Fred er et spørsmål om vilje.",
+        "sv": "Fred är en fråga om vilja.",
+        "da": "Fred er et spørgsmål om vilje."
+      },
+      "context": {
+        "nb": "Ahtisaari var Finlands president 1994–2000 og meklet fred i blant annet Namibia, Aceh i Indonesia og Kosovo. Han fikk Nobels fredspris og sa dette i nobelforelesningen i Oslo 10. desember 2008. Han la til at alle konflikter kan løses.",
+        "sv": "Ahtisaari var Finlands president 1994–2000 och medlade fred bland annat i Namibia, Aceh i Indonesien och Kosovo. Han fick Nobels fredspris och sa detta i sin Nobelföreläsning i Oslo den 10 december 2008. Han tillade att alla konflikter kan lösas.",
+        "da": "Ahtisaari var Finlands præsident 1994–2000 og mæglede fred blandt andet i Namibia, Aceh i Indonesien og Kosovo. Han fik Nobels fredspris og sagde dette i sin nobelforelæsning i Oslo den 10. december 2008. Han tilføjede, at alle konflikter kan løses.",
+        "en": "Ahtisaari was President of Finland from 1994 to 2000 and mediated peace in places such as Namibia, Aceh in Indonesia and Kosovo. He received the Nobel Peace Prize and said this in his Nobel Lecture in Oslo on 10 December 2008, adding that all conflicts can be settled."
+      },
+      "gap": {
+        "word": "will",
+        "wrong": [
+          "time",
+          "money"
+        ]
+      },
+      "sources": [
+        "nobel_ahtisaari_lecture"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_n_jansson_osakert",
+      "kind": "ekte",
+      "person": "Tove Jansson",
+      "person_info": {
+        "nb": "finlandssvensk forfatter og kunstner",
+        "sv": "finlandssvensk författare och konstnär",
+        "da": "finlandssvensk forfatter og kunstner",
+        "en": "Finnish-Swedish writer and artist"
+      },
+      "year": 1957,
+      "regions": [
+        "skandinavia"
+      ],
+      "original": {
+        "lang": "sv",
+        "text": "Allting är mycket osäkert, och det är just det som lugnar mig."
+      },
+      "translation": {
+        "nb": "Alt er svært usikkert, og det er nettopp det som beroliger meg.",
+        "da": "Alting er meget usikkert, og det er netop det, der beroliger mig.",
+        "en": "All things are so very uncertain, and that's exactly what makes me feel reassured."
+      },
+      "context": {
+        "nb": "Fra «Trollvinter» (1957), Tove Janssons bok om Mummitrollet som våkner midt i vinterdvalen. Det er Too-ticky som sier dette når hun tenker på nordlyset. Jansson skrev på svensk, og Too-ticky er inspirert av kunstneren Tuulikki Pietilä, Janssons livsledsager.",
+        "sv": "Ur ”Trollvinter” (1957), Tove Janssons bok om Mumintrollet som vaknar mitt i vintersömnen. Det är Too-ticki som säger detta när hon tänker på norrskenet. Jansson skrev på svenska, och Too-ticki är inspirerad av konstnären Tuulikki Pietilä, Janssons livskamrat.",
+        "da": "Fra »Trollvinter« (1957, på dansk »Troldvinter«), Tove Janssons bog om Mumitrolden, der vågner midt i vinterhiet. Det er Too-ticky, der siger dette, mens hun tænker på nordlyset. Jansson skrev på svensk, og Too-ticky er inspireret af kunstneren Tuulikki Pietilä, Janssons livsledsager.",
+        "en": "From \"Moominland Midwinter\" (1957), Tove Jansson's book about Moomintroll waking up in the middle of hibernation. Too-ticky says this while thinking about the northern lights. Jansson wrote in Swedish, and Too-ticky was inspired by the artist Tuulikki Pietilä, Jansson's partner."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Mummitrollet våkner midt på vinteren og møter Too-ticky. Hun tenker på nordlyset og synes det er helt greit at man ikke vet alt.",
+        "sv": "Mumintrollet vaknar mitt i vintern och möter Too-ticki. Hon tänker på norrskenet och tycker att det är helt okej att man inte vet allt.",
+        "da": "Mumitrolden vågner midt om vinteren og møder Too-ticky. Hun tænker på nordlyset og synes, det er helt i orden, at man ikke ved alt.",
+        "en": "Moomintroll wakes up in the middle of winter and meets Too-ticky. She is thinking about the northern lights and feels it's fine not to know everything."
+      },
+      "gap": {
+        "word": "osäkert",
+        "wrong": [
+          "mörkt",
+          "kallt"
+        ]
+      },
+      "sources": [
+        "moomin_trollvinter",
+        "marginalian_tooticky",
+        "goodreads_trollvinter",
+        "signum_jansson",
+        "popastro_tooticki"
+      ],
+      "status": "faktasjekket",
+      "faktasjekk_merknad": "Svensk ordlyd er bekreftet i Signum (2014) og Populär Astronomi (2009), ikke i selve boken.",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_n_bohr_spaa",
+      "kind": "feiltilskrevet",
+      "person": "Niels Bohr",
+      "person_info": {
+        "nb": "dansk fysiker, nobelprisvinner",
+        "sv": "dansk fysiker, nobelpristagare",
+        "da": "dansk fysiker, nobelpristager",
+        "en": "Danish physicist, Nobel laureate"
+      },
+      "regions": [
+        "skandinavia",
+        "europa"
+      ],
+      "original": {
+        "lang": "da",
+        "text": "Det er svært at spå, især om fremtiden."
+      },
+      "translation": {
+        "nb": "Det er vanskelig å spå, særlig om framtiden.",
+        "sv": "Det är svårt att spå, särskilt om framtiden.",
+        "en": "It is difficult to make predictions, especially about the future."
+      },
+      "context": {
+        "nb": "Atomfysikeren Niels Bohr fikk Nobelprisen i fysikk i 1922 og var kjent for sin vittighet. Dette ordtaket blir ofte kalt «Bohrs lov» og siteres verden over som hans.",
+        "sv": "Atomfysikern Niels Bohr fick Nobelpriset i fysik 1922 och var känd för sin kvickhet. Detta ordspråk kallas ofta ”Bohrs lag” och citeras över hela världen som hans.",
+        "da": "Atomfysikeren Niels Bohr fik Nobelprisen i fysik i 1922 og var kendt for sit vid. Dette ordsprog kaldes ofte »Bohrs lov« og citeres verden over som hans.",
+        "en": "The atomic physicist Niels Bohr won the Nobel Prize in Physics in 1922 and was known for his wit. This saying is often called \"Bohr's law\" and is quoted around the world as his."
+      },
+      "truth": {
+        "nb": "Det er et eldre dansk ordtak. Det eldste kjente sporet er politikeren K.K. Steinckes erindringer «Farvel og Tak» (1948), som nevner det fra Folketinget i 1937–38 uten å oppgi hvem som sa det. Det ble først knyttet til Bohr på trykk i 1971, ni år etter hans død.",
+        "sv": "Det är ett äldre danskt talesätt. Det äldsta kända spåret är politikern K.K. Steinckes memoarer ”Farvel og Tak” (1948), som nämner det från Folketinget 1937–38 utan att ange vem som sa det. Det kopplades till Bohr i tryck först 1971, nio år efter hans död.",
+        "da": "Det er et ældre dansk ordsprog. Det ældste kendte spor er politikeren K.K. Steinckes erindringer »Farvel og Tak« (1948), som nævner det fra Folketinget i 1937–38 uden at sige, hvem der sagde det. Det blev først knyttet til Bohr på tryk i 1971, ni år efter hans død.",
+        "en": "It is an older Danish saying. The earliest known trace is the politician K.K. Steincke's memoirs \"Farvel og Tak\" (1948), which records it from the Danish parliament in 1937–38 without naming a speaker. It was first linked to Bohr in print in 1971, nine years after his death."
+      },
+      "sources": [
+        "qi_bohr_predictions",
+        "snl_niels_bohr"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_n_nansen_umulige",
+      "kind": "feiltilskrevet",
+      "person": "Fridtjof Nansen",
+      "person_info": {
+        "nb": "norsk polarforsker og diplomat",
+        "sv": "norsk polarforskare och diplomat",
+        "da": "norsk polarforsker og diplomat",
+        "en": "Norwegian polar explorer and diplomat"
+      },
+      "regions": [
+        "skandinavia",
+        "europa"
+      ],
+      "original": {
+        "lang": "nb",
+        "text": "Det vanskelige er det som tar litt tid; det umulige er det som tar litt lenger tid."
+      },
+      "translation": {
+        "sv": "Det svåra är det som tar lite tid; det omöjliga är det som tar lite längre tid.",
+        "da": "Det svære er det, der tager lidt tid; det umulige er det, der tager lidt længere tid.",
+        "en": "The difficult is what takes a little time; the impossible is what takes a little longer."
+      },
+      "context": {
+        "nb": "Nansen krysset Grønland på ski i 1888 og fikk Nobels fredspris i 1922 for hjelpearbeidet sitt for flyktninger og krigsfanger. Dette sitatet brukes ofte som hans motto, blant annet i omtaler av flyktningarbeidet hans.",
+        "sv": "Nansen korsade Grönland på skidor 1888 och fick Nobels fredspris 1922 för sitt hjälparbete för flyktingar och krigsfångar. Citatet används ofta som hans motto, bland annat när man skriver om hans flyktingarbete.",
+        "da": "Nansen krydsede Grønland på ski i 1888 og fik Nobels fredspris i 1922 for sit hjælpearbejde for flygtninge og krigsfanger. Citatet bruges ofte som hans motto, blandt andet når man omtaler hans flygtningearbejde.",
+        "en": "Nansen crossed Greenland on skis in 1888 and won the Nobel Peace Prize in 1922 for his relief work for refugees and prisoners of war. This line is often presented as his motto, for example in accounts of his refugee work."
+      },
+      "truth": {
+        "nb": "Nansen brukte faktisk en variant i Folkeforbundet i 1925, men han la fram ordene som en kjent definisjon, ikke som sine egne. Tanken er mye eldre: i en engelsk anekdotesamling om Frankrike fra 1794 svarer finansministeren Calonne: «Er det umulig, skal det bli gjort!»",
+        "sv": "Nansen använde faktiskt en variant i Nationernas förbund 1925, men han presenterade orden som en känd definition, inte som sina egna. Tanken är mycket äldre: i en engelsk anekdotsamling om Frankrike från 1794 svarar finansministern Calonne: ”Är det omöjligt, ska det bli gjort!”",
+        "da": "Nansen brugte faktisk en variant i Folkeforbundet i 1925, men han fremlagde ordene som en kendt definition, ikke som sine egne. Tanken er meget ældre: i en engelsk samling anekdoter om Frankrig fra 1794 svarer finansministeren Calonne: »Er det umuligt, skal det blive gjort!«",
+        "en": "Nansen did use a version at the League of Nations in 1925, but he presented it as a known definition, not as his own. The idea is much older: in a 1794 English collection of anecdotes about France, finance minister Calonne replies, \"If it is impossible, it shall be done!\""
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Mange tror Nansen fant på disse ordene. Han brukte dem, men sa selv at det var et kjent ordtak. Det er mye eldre enn ham.",
+        "sv": "Många tror att Nansen hittade på orden. Han använde dem, men sa själv att det var ett känt talesätt. Det är mycket äldre än han.",
+        "da": "Mange tror, at Nansen fandt på ordene. Han brugte dem, men sagde selv, at det var et kendt ordsprog. Det er meget ældre end ham.",
+        "en": "Many think Nansen made up these words. He used them, but said himself that it was a known saying. It is much older than him."
+      },
+      "sources": [
+        "qi_nansen_impossible",
+        "snl_nansen"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sit_n_lindgren_pippi_provat",
+      "kind": "feiltilskrevet",
+      "person": "Astrid Lindgren",
+      "person_info": {
+        "nb": "svensk barnebokforfatter",
+        "sv": "svensk barnboksförfattare",
+        "da": "svensk børnebogsforfatter",
+        "en": "Swedish children's author"
+      },
+      "regions": [
+        "skandinavia"
+      ],
+      "original": {
+        "lang": "sv",
+        "text": "Det har jag aldrig provat förut, så det klarar jag säkert."
+      },
+      "translation": {
+        "nb": "Det har jeg aldri prøvd før, så det klarer jeg sikkert.",
+        "da": "Det har jeg aldrig prøvet før, så det klarer jeg sikkert.",
+        "en": "I have never tried that before, so I'm sure I can do it."
+      },
+      "context": {
+        "nb": "Astrid Lindgren skrev bøkene om Pippi Langstrømpe, den sterkeste jenta i verden. Den første kom i 1945. Denne setningen deles ofte som et Pippi-sitat fra Lindgrens bøker, på plakater, kopper og i sosiale medier.",
+        "sv": "Astrid Lindgren skrev böckerna om Pippi Långstrump, världens starkaste flicka. Den första kom 1945. Meningen delas ofta som ett Pippi-citat ur Lindgrens böcker, på affischer, muggar och i sociala medier.",
+        "da": "Astrid Lindgren skrev bøgerne om Pippi Langstrømpe, verdens stærkeste pige. Den første kom i 1945. Sætningen deles ofte som et Pippi-citat fra Lindgrens bøger, på plakater, krus og på sociale medier.",
+        "en": "Astrid Lindgren wrote the books about Pippi Longstocking, the strongest girl in the world. The first appeared in 1945. This line is often shared as a Pippi quote from Lindgren's books, on posters, mugs and social media."
+      },
+      "truth": {
+        "nb": "De som forvalter Lindgrens forfatterskap har lett gjennom bøkene, filmene og TV-seriene og ikke funnet setningen. Nærmest kommer «Pippi går om bord» (1946), der Pippi spør hvordan hun kan vite om hun kan spille piano når hun aldri har prøvd.",
+        "sv": "De som förvaltar Lindgrens författarskap har letat igenom böckerna, filmerna och tv-serierna utan att hitta meningen. Närmast kommer ”Pippi Långstrump går ombord” (1946), där Pippi frågar hur hon kan veta om hon kan spela piano när hon aldrig har försökt.",
+        "da": "De, der forvalter Lindgrens forfatterskab, har gennemsøgt bøgerne, filmene og tv-serierne uden at finde sætningen. Nærmest kommer »Pippi går om bord« (1946), hvor Pippi spørger, hvordan hun kan vide, om hun kan spille klaver, når hun aldrig har prøvet.",
+        "en": "The keepers of Lindgren's works have searched the books, films and TV series without finding the line. The closest is \"Pippi Goes on Board\" (1946), where Pippi asks how she can know whether she can play the piano when she has never tried."
+      },
+      "child": true,
+      "context_child": {
+        "nb": "Mange tror Pippi sa dette. Men det står ikke i noen av bøkene eller filmene om henne. Ingen vet hvem som fant på det.",
+        "sv": "Många tror att Pippi sa detta. Men det står inte i någon av böckerna eller filmerna om henne. Ingen vet vem som hittade på det.",
+        "da": "Mange tror, at Pippi sagde dette. Men det står ikke i nogen af bøgerne eller filmene om hende. Ingen ved, hvem der fandt på det.",
+        "en": "Many think Pippi said this. But it isn't in any of the books or films about her. No one knows who made it up."
+      },
+      "sources": [
+        "klikk_pippi",
+        "snl_pippi",
+        "alc_faq_misquotes"
+      ],
+      "status": "faktasjekket",
+      "checked_by": "Claude (AI, mot kilder)",
+      "checked_on": "2026-12-03"
+    }
+  ]
+}
